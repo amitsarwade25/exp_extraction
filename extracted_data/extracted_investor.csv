@@ -1,0 +1,95 @@
+company,fiscal_year,basis,field,value,unit,value_crore,matched_label,table_index,source_file,method,kind,n_candidates,fy_source,range_ok,multi_year_table,columns_reversed,needs_review,review_reason
+SBI,FY2025,standalone,eps_basic,79.44,rupees,,basic in,128.0,SBI_AR_25.pdf,table_lookup,per_share,1,table,True,False,False,False,
+SBI,FY2024,standalone,eps_basic,68.44,rupees,,basic in,128.0,SBI_AR_25.pdf,table_lookup,per_share,1,table,True,False,False,False,
+SBI,FY2025,standalone,eps_diluted,79.44,rupees,,diluted in,128.0,SBI_AR_25.pdf,table_lookup,per_share,1,table,True,False,False,False,
+SBI,FY2024,standalone,eps_diluted,68.44,rupees,,diluted in,128.0,SBI_AR_25.pdf,table_lookup,per_share,1,table,True,False,False,False,
+SBI,FY2025,standalone,net_npa_amount,19819.5,crore,19819.5,net npas,302.0,SBI_AR_25.pdf,table_lookup,amount,1,table,True,False,False,False,
+SBI,FY2025,standalone,gross_npa_ratio,1.82,percent,,gross npas to gross advances,302.0,SBI_AR_25.pdf,table_lookup,ratio,1,table,True,False,False,False,
+SBI,FY2025,standalone,net_npa_ratio,0.47,percent,,net npa to net advances,1.0,SBI_AR_25.pdf,table_lookup,ratio,2,table,True,True,True,False,
+SBI,FY2024,standalone,net_npa_ratio,0.57,percent,,net npa to net advances,1.0,SBI_AR_25.pdf,table_lookup,ratio,2,table,True,True,True,False,
+SBI,FY2025,standalone,pcr_excl_auca,74.42,percent,,Provision Coverage Ratio (PCR) for the Bank stood at 74.42%,,SBI_AR_25.pdf,text_regex,ratio,1,company_default,True,False,,True,from narrative text: verify against the PDF
+SBI,FY2025,standalone,credit_cost,0.38,percent,,credit cost at 0.38%,,SBI_AR_25.pdf,text_regex,ratio,1,company_default,True,False,,True,from narrative text: verify against the PDF
+SBI,FY2025,standalone,crar,14.25,percent,,capital to risk weighted assets ratio crar total capital as a percentage of rwas,135.0,SBI_AR_25.pdf,table_lookup,ratio,1,table,True,False,False,False,
+SBI,FY2024,standalone,crar,14.28,percent,,capital to risk weighted assets ratio crar total capital as a percentage of rwas,135.0,SBI_AR_25.pdf,table_lookup,ratio,1,table,True,False,False,False,
+SBI,FY2025,standalone,cet1,10.81,percent,,cet 1 ratio cet 1 as a percentage of rwas,135.0,SBI_AR_25.pdf,table_lookup,ratio,1,table,True,False,False,False,
+SBI,FY2024,standalone,cet1,10.36,percent,,cet 1 ratio cet 1 as a percentage of rwas,135.0,SBI_AR_25.pdf,table_lookup,ratio,1,table,True,False,False,False,
+SBI,FY2025,standalone,tier1,12.11,percent,,tier 1 capital ratio tier 1 capital as a percentage of rwas,135.0,SBI_AR_25.pdf,table_lookup,ratio,1,table,True,False,False,False,
+SBI,FY2024,standalone,tier1,11.93,percent,,tier 1 capital ratio tier 1 capital as a percentage of rwas,135.0,SBI_AR_25.pdf,table_lookup,ratio,1,table,True,False,False,False,
+SBI,FY2025,standalone,leverage_ratio,6.01,percent,,leverage ratio,135.0,SBI_AR_25.pdf,table_lookup,ratio,2,table,True,False,False,True,another table gives a different value
+SBI,FY2024,standalone,leverage_ratio,5.67,percent,,leverage ratio,135.0,SBI_AR_25.pdf,table_lookup,ratio,2,table,True,False,False,True,another table gives a different value
+SBI,FY2025,standalone,lcr,146.0,percent,,LCR @ 146%,,SBI_AR_25.pdf,text_regex,ratio,1,company_default,True,False,,True,from narrative text: verify against the PDF
+SBI,FY2025,standalone,nsfr,121.76,percent,,net stable funding ratio,141.0,SBI_AR_25.pdf,table_lookup,ratio,3,table,True,False,False,True,another table gives a different value
+SBI,FY2024,standalone,nsfr,115.8,percent,,net stable funding ratio,141.0,SBI_AR_25.pdf,table_lookup,ratio,3,table,True,False,False,True,another table gives a different value
+SBI,FY2025,standalone,casa_ratio,39.97,percent,,CASA ratio stands at 39.97%,,SBI_AR_25.pdf,text_regex,ratio,1,company_default,True,False,,True,from narrative text: verify against the PDF
+SBI,FY2025,standalone,credit_deposit_ratio_reported,69.71,percent,,CD ratio has improved to 69.71%,,SBI_AR_25.pdf,text_regex,ratio,1,company_default,True,False,,True,from narrative text: verify against the PDF
+SBI,FY2025,standalone,roa,1.1,percent,,return on average assets,1.0,SBI_AR_25.pdf,table_lookup,ratio,1,table,True,True,True,False,
+SBI,FY2024,standalone,roa,1.04,percent,,return on average assets,1.0,SBI_AR_25.pdf,table_lookup,ratio,1,table,True,True,True,False,
+SBI,FY2025,standalone,roe,19.87,percent,,return on equity,1.0,SBI_AR_25.pdf,table_lookup,ratio,1,table,True,True,True,False,
+SBI,FY2024,standalone,roe,20.32,percent,,return on equity,1.0,SBI_AR_25.pdf,table_lookup,ratio,1,table,True,True,True,False,
+SBI,FY2025,standalone,cost_to_income_reported,51.64,percent,,cost-to-income ratio improved to 51.64%,,SBI_AR_25.pdf,text_regex,ratio,1,company_default,True,False,,True,from narrative text: verify against the PDF
+SBI,FY2025,standalone,dividend_per_share,15.9,rupees,,dividend per share,1.0,SBI_AR_25.pdf,table_lookup,per_share,1,table,True,True,True,False,
+SBI,FY2024,standalone,dividend_per_share,13.7,rupees,,dividend per share,1.0,SBI_AR_25.pdf,table_lookup,per_share,1,table,True,True,True,False,
+ICICI,FY2025,standalone,total_assets,21182399687.0,thousand,2118239.97,total assets,140.0,ICICI_AR_25.pdf,table_lookup,amount,1,table,True,False,False,False,
+ICICI,FY2024,standalone,total_assets,18715145766.0,thousand,1871514.58,total assets,140.0,ICICI_AR_25.pdf,table_lookup,amount,1,table,True,False,False,False,
+ICICI,FY2025,standalone,eps_basic,67.01,rupees,,basic,141.0,ICICI_AR_25.pdf,table_lookup,per_share,1,table,True,False,False,False,
+ICICI,FY2024,standalone,eps_basic,58.38,rupees,,basic,141.0,ICICI_AR_25.pdf,table_lookup,per_share,1,table,True,False,False,False,
+ICICI,FY2025,standalone,eps_diluted,65.89,rupees,,diluted,141.0,ICICI_AR_25.pdf,table_lookup,per_share,1,table,True,False,False,False,
+ICICI,FY2024,standalone,eps_diluted,57.33,rupees,,diluted,141.0,ICICI_AR_25.pdf,table_lookup,per_share,1,table,True,False,False,False,
+ICICI,FY2025,standalone,gross_npa_ratio,1.73,percent,,gross npa to gross advances,203.0,ICICI_AR_25.pdf,table_lookup,ratio,1,table,True,False,False,False,
+ICICI,FY2024,standalone,gross_npa_ratio,2.26,percent,,gross npa to gross advances,203.0,ICICI_AR_25.pdf,table_lookup,ratio,1,table,True,False,False,False,
+ICICI,FY2025,standalone,net_npa_ratio,0.42,percent,,net npa to net advances,203.0,ICICI_AR_25.pdf,table_lookup,ratio,1,table,True,False,False,False,
+ICICI,FY2024,standalone,net_npa_ratio,0.45,percent,,net npa to net advances,203.0,ICICI_AR_25.pdf,table_lookup,ratio,1,table,True,False,False,False,
+ICICI,FY2025,standalone,pcr_excl_auca,76.2,percent,,provision coverage ratio,203.0,ICICI_AR_25.pdf,table_lookup,ratio,1,table,True,False,False,False,
+ICICI,FY2024,standalone,pcr_excl_auca,80.3,percent,,provision coverage ratio,203.0,ICICI_AR_25.pdf,table_lookup,ratio,1,table,True,False,False,False,
+ICICI,FY2025,standalone,crar,16.55,percent,,total crar,165.0,ICICI_AR_25.pdf,table_lookup,ratio,2,table,True,False,False,False,
+ICICI,FY2024,standalone,crar,16.33,percent,,total crar,165.0,ICICI_AR_25.pdf,table_lookup,ratio,2,table,True,False,False,False,
+ICICI,FY2025,standalone,cet1,15.94,percent,,Common Equity Tier 1 ratio of 15.94%,,ICICI_AR_25.pdf,text_regex,ratio,1,company_default,True,False,,True,from narrative text: verify against the PDF
+ICICI,FY2025,standalone,tier1,15.94,percent,,Tier 1 ratio of 15.94%,,ICICI_AR_25.pdf,text_regex,ratio,1,company_default,True,False,,True,from narrative text: verify against the PDF
+ICICI,FY2025,standalone,leverage_ratio,10.26,percent,,leverage ratio,165.0,ICICI_AR_25.pdf,table_lookup,ratio,1,table,True,False,False,False,
+ICICI,FY2024,standalone,leverage_ratio,9.79,percent,,leverage ratio,165.0,ICICI_AR_25.pdf,table_lookup,ratio,1,table,True,False,False,False,
+ICICI,FY2025,standalone,lcr,126.11,percent,,liquidity coverage ratio,166.0,ICICI_AR_25.pdf,table_lookup,ratio,1,table,True,True,False,False,
+ICICI,FY2024,standalone,lcr,122.84,percent,,liquidity coverage ratio,166.0,ICICI_AR_25.pdf,table_lookup,ratio,1,table,True,True,False,False,
+ICICI,FY2025,standalone,casa_ratio,39.0,percent,,CASA ratio was 39.0%,,ICICI_AR_25.pdf,text_regex,ratio,1,company_default,True,False,,True,from narrative text: verify against the PDF
+ICICI,FY2025,standalone,nim,4.32,percent,,net interest margin,116.0,ICICI_AR_25.pdf,table_lookup,ratio,5,company_default,True,False,True,False,
+ICICI,FY2024,standalone,nim,4.53,percent,,net interest margin,116.0,ICICI_AR_25.pdf,table_lookup,ratio,5,company_default,True,False,True,False,
+ICICI,FY2025,standalone,roa,2.4,percent,,return on average assets,116.0,ICICI_AR_25.pdf,table_lookup,ratio,2,company_default,True,False,True,False,
+ICICI,FY2024,standalone,roa,2.37,percent,,return on average assets,116.0,ICICI_AR_25.pdf,table_lookup,ratio,2,company_default,True,False,True,False,
+ICICI,FY2025,standalone,roe,17.95,percent,,return on average equity,116.0,ICICI_AR_25.pdf,table_lookup,ratio,2,company_default,True,False,True,False,
+ICICI,FY2024,standalone,roe,18.71,percent,,return on average equity,116.0,ICICI_AR_25.pdf,table_lookup,ratio,2,company_default,True,False,True,False,
+ICICI,FY2025,standalone,cost_to_income_reported,38.63,percent,,cost to income,116.0,ICICI_AR_25.pdf,table_lookup,ratio,1,company_default,True,False,True,False,
+ICICI,FY2024,standalone,cost_to_income_reported,40.23,percent,,cost to income,116.0,ICICI_AR_25.pdf,table_lookup,ratio,1,company_default,True,False,True,False,
+ICICI,FY2025,standalone,dividend_per_share,11.0,rupees,,dividend per share,136.0,ICICI_AR_25.pdf,table_lookup,per_share,1,company_default,True,True,True,False,
+ICICI,FY2024,standalone,dividend_per_share,10.0,rupees,,dividend per share,136.0,ICICI_AR_25.pdf,table_lookup,per_share,1,company_default,True,True,True,False,
+ICICI,FY2025,standalone,book_value_per_share,410.11,rupees,,book value per share,116.0,ICICI_AR_25.pdf,table_lookup,per_share,1,company_default,True,False,True,False,
+ICICI,FY2024,standalone,book_value_per_share,339.49,rupees,,book value per share,116.0,ICICI_AR_25.pdf,table_lookup,per_share,1,company_default,True,False,True,False,
+HDFC,FY2025,standalone,eps_basic,88.29,rupees,,basic,149.0,HDFC_AR_25.pdf,table_lookup,per_share,1,table,True,False,False,False,
+HDFC,FY2024,standalone,eps_basic,85.83,rupees,,basic,149.0,HDFC_AR_25.pdf,table_lookup,per_share,1,table,True,False,False,False,
+HDFC,FY2025,standalone,eps_diluted,87.9,rupees,,diluted,149.0,HDFC_AR_25.pdf,table_lookup,per_share,1,table,True,False,False,False,
+HDFC,FY2024,standalone,eps_diluted,85.44,rupees,,diluted,149.0,HDFC_AR_25.pdf,table_lookup,per_share,1,table,True,False,False,False,
+HDFC,FY2025,standalone,gross_npa_ratio,1.33,percent,,gross non performing assets to gross advances,208.0,HDFC_AR_25.pdf,table_lookup,ratio,1,table,True,False,False,False,
+HDFC,FY2024,standalone,gross_npa_ratio,1.24,percent,,gross non performing assets to gross advances,208.0,HDFC_AR_25.pdf,table_lookup,ratio,1,table,True,False,False,False,
+HDFC,FY2025,standalone,net_npa_ratio,0.43,percent,,net non performing assets to net advances,208.0,HDFC_AR_25.pdf,table_lookup,ratio,1,table,True,False,False,False,
+HDFC,FY2024,standalone,net_npa_ratio,0.33,percent,,net non performing assets to net advances,208.0,HDFC_AR_25.pdf,table_lookup,ratio,1,table,True,False,False,False,
+HDFC,FY2025,standalone,pcr_excl_auca,67.86,percent,,provision coverage ratio,208.0,HDFC_AR_25.pdf,table_lookup,ratio,1,table,True,False,False,False,
+HDFC,FY2024,standalone,pcr_excl_auca,74.04,percent,,provision coverage ratio,208.0,HDFC_AR_25.pdf,table_lookup,ratio,1,table,True,False,False,False,
+HDFC,FY2019,standalone,crar,17.11,percent,,total capital ratio,64.0,HDFC_AR_25.pdf,table_lookup,ratio,1,table,True,True,True,False,
+HDFC,FY2018,standalone,crar,14.82,percent,,total capital ratio,64.0,HDFC_AR_25.pdf,table_lookup,ratio,1,table,True,True,True,False,
+HDFC,FY2025,standalone,cet1,17.23,percent,,cet 1,176.0,HDFC_AR_25.pdf,table_lookup,ratio,1,table,True,False,False,False,
+HDFC,FY2024,standalone,cet1,16.3,percent,,cet 1,176.0,HDFC_AR_25.pdf,table_lookup,ratio,1,table,True,False,False,False,
+HDFC,FY2025,standalone,tier1,17.69,percent,,tier 1,176.0,HDFC_AR_25.pdf,table_lookup,ratio,2,table,True,False,False,False,
+HDFC,FY2024,standalone,tier1,16.79,percent,,tier 1,176.0,HDFC_AR_25.pdf,table_lookup,ratio,2,table,True,False,False,False,
+HDFC,FY2025,standalone,leverage_ratio,10.91,percent,,leverage ratio,176.0,HDFC_AR_25.pdf,table_lookup,ratio,1,table,True,False,False,False,
+HDFC,FY2024,standalone,leverage_ratio,10.4,percent,,leverage ratio,176.0,HDFC_AR_25.pdf,table_lookup,ratio,1,table,True,False,False,False,
+HDFC,FY2025,standalone,nsfr,100.0,percent,,NSFR well above 100 per cent,,HDFC_AR_25.pdf,text_regex,ratio,1,company_default,True,False,,True,from narrative text: verify against the PDF
+HDFC,FY2025,standalone,casa_ratio,34.8,percent,,CASA Deposits accounted for 34.8 per cent,,HDFC_AR_25.pdf,text_regex,ratio,1,company_default,True,False,,True,from narrative text: verify against the PDF
+HDFC,FY2025,standalone,credit_deposit_ratio_reported,96.0,percent,,credit deposit ratio has been brought down to 96 per cent,,HDFC_AR_25.pdf,text_regex,ratio,1,company_default,True,False,,True,from narrative text: verify against the PDF
+HDFC,FY2025,standalone,nim,3.48,percent,,Net Interest Margin stood at 3.48 per cent,,HDFC_AR_25.pdf,text_regex,ratio,1,company_default,True,False,,True,from narrative text: verify against the PDF
+HDFC,FY2025,standalone,roa,1.91,percent,,return on assets average,250.0,HDFC_AR_25.pdf,table_lookup,ratio,1,table,True,False,False,False,
+HDFC,FY2024,standalone,roa,1.98,percent,,return on assets average,250.0,HDFC_AR_25.pdf,table_lookup,ratio,1,table,True,False,False,False,
+HDFC,FY2019,standalone,roe,16.3,percent,,return on equity,64.0,HDFC_AR_25.pdf,table_lookup,ratio,2,table,True,True,True,True,another table gives a different value
+HDFC,FY2018,standalone,roe,18.22,percent,,return on equity,64.0,HDFC_AR_25.pdf,table_lookup,ratio,2,table,True,True,True,True,another table gives a different value
+HDFC,FY2025,standalone,cost_to_income_reported,40.5,percent,,Cost to Income Ratio marginally increased to 40.5 per cent,,HDFC_AR_25.pdf,text_regex,ratio,1,company_default,True,False,,True,from narrative text: verify against the PDF
+HDFC,FY2019,standalone,dividend_per_share,7.5,rupees,,dividend per share,64.0,HDFC_AR_25.pdf,table_lookup,per_share,1,table,True,True,True,False,
+HDFC,FY2018,standalone,dividend_per_share,6.5,rupees,,dividend per share,64.0,HDFC_AR_25.pdf,table_lookup,per_share,1,table,True,True,True,False,
+HDFC,FY2019,standalone,book_value_per_share,273.94,rupees,,book value per share as at march 31,64.0,HDFC_AR_25.pdf,table_lookup,per_share,1,table,True,True,True,False,
+HDFC,FY2018,standalone,book_value_per_share,204.8,rupees,,book value per share as at march 31,64.0,HDFC_AR_25.pdf,table_lookup,per_share,1,table,True,True,True,False,

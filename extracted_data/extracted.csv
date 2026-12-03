@@ -1,0 +1,183 @@
+company,fiscal_year,basis,field,value,unit,value_crore,matched_label,table_index,source_file,method,auto_detected,statement_score,needs_review
+SBI,FY2025,standalone,interest_earned,4624893535.0,thousand,462489.35,interest earned,128,SBI_AR_25.pdf,table_lookup,True,0.85,False
+SBI,FY2024,standalone,interest_earned,4151306555.0,thousand,415130.66,interest earned,128,SBI_AR_25.pdf,table_lookup,True,0.85,False
+SBI,FY2025,standalone,interest_expended,2955242252.0,thousand,295524.23,interest expended,128,SBI_AR_25.pdf,table_lookup,True,0.85,False
+SBI,FY2024,standalone,interest_expended,2552548288.0,thousand,255254.83,interest expended,128,SBI_AR_25.pdf,table_lookup,True,0.85,False
+SBI,FY2025,standalone,other_income,616830592.0,thousand,61683.06,other income,128,SBI_AR_25.pdf,table_lookup,True,0.85,False
+SBI,FY2024,standalone,other_income,516821637.0,thousand,51682.16,other income,128,SBI_AR_25.pdf,table_lookup,True,0.85,False
+SBI,FY2025,standalone,operating_expenses,1180690222.0,thousand,118069.02,operating expenses,128,SBI_AR_25.pdf,table_lookup,True,0.85,False
+SBI,FY2024,standalone,operating_expenses,1248608135.0,thousand,124860.81,operating expenses,128,SBI_AR_25.pdf,table_lookup,True,0.85,False
+SBI,FY2025,standalone,provisions,396785372.0,thousand,39678.54,provisions and contingencies,128,SBI_AR_25.pdf,table_lookup,True,0.85,False
+SBI,FY2024,standalone,provisions,256205567.0,thousand,25620.56,provisions and contingencies,128,SBI_AR_25.pdf,table_lookup,True,0.85,False
+SBI,FY2025,standalone,net_profit,709006281.0,thousand,70900.63,net profit for the year,128,SBI_AR_25.pdf,table_lookup,True,0.85,False
+SBI,FY2024,standalone,net_profit,610766202.0,thousand,61076.62,net profit for the year,128,SBI_AR_25.pdf,table_lookup,True,0.85,False
+SBI,FY2025,standalone,deposits,53821895283.0,thousand,5382189.53,deposits,113,SBI_AR_25.pdf,table_lookup,True,0.984,False
+SBI,FY2024,standalone,deposits,49160767693.0,thousand,4916076.77,deposits,113,SBI_AR_25.pdf,table_lookup,True,0.984,False
+SBI,FY2025,standalone,borrowings,5635725236.0,thousand,563572.52,borrowings,113,SBI_AR_25.pdf,table_lookup,True,0.984,False
+SBI,FY2024,standalone,borrowings,5975609078.0,thousand,597560.91,borrowings,113,SBI_AR_25.pdf,table_lookup,True,0.984,False
+SBI,FY2025,standalone,investments,16905727465.0,thousand,1690572.75,investments,113,SBI_AR_25.pdf,table_lookup,True,0.984,False
+SBI,FY2024,standalone,investments,16713396561.0,thousand,1671339.66,investments,113,SBI_AR_25.pdf,table_lookup,True,0.984,False
+SBI,FY2025,standalone,advances,41633121016.0,thousand,4163312.1,advances,113,SBI_AR_25.pdf,table_lookup,True,0.984,False
+SBI,FY2024,standalone,advances,37039708540.0,thousand,3703970.85,advances,113,SBI_AR_25.pdf,table_lookup,True,0.984,False
+SBI,FY2025,standalone,cash_from_operations,458598652.0,thousand,45859.87,net cash generated from/ (used in) operating activities a,218,SBI_AR_25.pdf,table_lookup,True,0.89,False
+SBI,FY2024,standalone,cash_from_operations,190218923.0,thousand,19021.89,net cash generated from/ (used in) operating activities a,218,SBI_AR_25.pdf,table_lookup,True,0.89,False
+SBI,FY2025,standalone,cash_from_investing,-20122510.0,thousand,-2012.25,net cash generated from/ (used in) investing activities b,218,SBI_AR_25.pdf,table_lookup,True,0.89,False
+SBI,FY2024,standalone,cash_from_investing,-30529178.0,thousand,-3052.92,net cash generated from/ (used in) investing activities b,218,SBI_AR_25.pdf,table_lookup,True,0.89,False
+SBI,FY2025,standalone,cash_from_financing,-163266181.0,thousand,-16326.62,net cash generated from/ (used in) financing activities c,219,SBI_AR_25.pdf,table_lookup,True,0.89,False
+SBI,FY2024,standalone,cash_from_financing,-138553692.0,thousand,-13855.37,net cash generated from/ (used in) financing activities c,219,SBI_AR_25.pdf,table_lookup,True,0.89,False
+SBI,FY2025,standalone,gross_npa_ratio,1.82,%,,gross npa to gross advances,157,SBI_AR_25.pdf,table_lookup,True,0.92,True
+SBI,FY2024,standalone,gross_npa_ratio,2.24,%,,gross npa to gross advances,157,SBI_AR_25.pdf,table_lookup,True,0.92,True
+SBI,FY2025,standalone,net_npa_ratio,0.47,%,,net npa to net advances,157,SBI_AR_25.pdf,table_lookup,True,0.92,True
+SBI,FY2024,standalone,net_npa_ratio,0.57,%,,net npa to net advances,157,SBI_AR_25.pdf,table_lookup,True,0.92,True
+SBI,FY2025,standalone,provision_coverage_ratio,74.42,%,,provision coverage ratio (pcr) excluding auca,157,SBI_AR_25.pdf,table_lookup,True,0.92,True
+SBI,FY2024,standalone,provision_coverage_ratio,75.02,%,,provision coverage ratio (pcr) excluding auca,157,SBI_AR_25.pdf,table_lookup,True,0.92,True
+SBI,FY2025,standalone,provision_coverage_ratio,92.08,%,,provision coverage ratio (pcr) including auca,157,SBI_AR_25.pdf,table_lookup,True,0.92,True
+SBI,FY2024,standalone,provision_coverage_ratio,91.89,%,,provision coverage ratio (pcr) including auca,157,SBI_AR_25.pdf,table_lookup,True,0.92,True
+SBI_CONSOLIDATED,FY2025,consolidated,interest_earned,4909377851.0,thousand,490937.79,interest earned,238,SBI_AR_25.pdf,table_lookup,True,0.85,False
+SBI_CONSOLIDATED,FY2024,consolidated,interest_earned,4391885123.0,thousand,439188.51,interest earned,238,SBI_AR_25.pdf,table_lookup,True,0.85,False
+SBI_CONSOLIDATED,FY2025,consolidated,interest_expended,3009433353.0,thousand,300943.34,interest expended,238,SBI_AR_25.pdf,table_lookup,True,0.85,False
+SBI_CONSOLIDATED,FY2024,consolidated,interest_expended,2597360481.0,thousand,259736.05,interest expended,238,SBI_AR_25.pdf,table_lookup,True,0.85,False
+SBI_CONSOLIDATED,FY2025,consolidated,other_income,1724055323.0,thousand,172405.53,other income,238,SBI_AR_25.pdf,table_lookup,True,0.85,False
+SBI_CONSOLIDATED,FY2024,consolidated,other_income,1553863922.0,thousand,155386.39,other income,238,SBI_AR_25.pdf,table_lookup,True,0.85,False
+SBI_CONSOLIDATED,FY2025,consolidated,operating_expenses,2365735186.0,thousand,236573.52,operating expenses,238,SBI_AR_25.pdf,table_lookup,True,0.85,False
+SBI_CONSOLIDATED,FY2024,consolidated,operating_expenses,2358938388.0,thousand,235893.84,operating expenses,238,SBI_AR_25.pdf,table_lookup,True,0.85,False
+SBI_CONSOLIDATED,FY2025,consolidated,provisions,468093091.0,thousand,46809.31,provisions and contingencies,238,SBI_AR_25.pdf,table_lookup,True,0.85,False
+SBI_CONSOLIDATED,FY2024,consolidated,provisions,308067567.0,thousand,30806.76,provisions and contingencies,238,SBI_AR_25.pdf,table_lookup,True,0.85,False
+SBI_CONSOLIDATED,FY2025,consolidated,net_profit,790171544.0,thousand,79017.15,net profit for the year (before adjustment for share in profit of associates and minority interest),238,SBI_AR_25.pdf,table_lookup,True,0.85,False
+SBI_CONSOLIDATED,FY2024,consolidated,net_profit,681382609.0,thousand,68138.26,net profit for the year (before adjustment for share in profit of associates and minority interest),238,SBI_AR_25.pdf,table_lookup,True,0.85,False
+SBI_CONSOLIDATED,FY2025,consolidated,net_profit,775613371.0,thousand,77561.34,net profit for the group,238,SBI_AR_25.pdf,table_lookup,True,0.85,False
+SBI_CONSOLIDATED,FY2024,consolidated,net_profit,670846661.0,thousand,67084.67,net profit for the group,238,SBI_AR_25.pdf,table_lookup,True,0.85,False
+SBI_CONSOLIDATED,FY2025,consolidated,deposits,54398980191.0,thousand,5439898.02,deposits,223,SBI_AR_25.pdf,table_lookup,True,0.988,False
+SBI_CONSOLIDATED,FY2024,consolidated,deposits,49665374872.0,thousand,4966537.49,deposits,223,SBI_AR_25.pdf,table_lookup,True,0.988,False
+SBI_CONSOLIDATED,FY2025,consolidated,borrowings,6108572450.0,thousand,610857.24,borrowings,223,SBI_AR_25.pdf,table_lookup,True,0.988,False
+SBI_CONSOLIDATED,FY2024,consolidated,borrowings,6396095029.0,thousand,639609.5,borrowings,223,SBI_AR_25.pdf,table_lookup,True,0.988,False
+SBI_CONSOLIDATED,FY2025,consolidated,investments,22056011083.0,thousand,2205601.11,investments,223,SBI_AR_25.pdf,table_lookup,True,0.988,False
+SBI_CONSOLIDATED,FY2024,consolidated,investments,21105482259.0,thousand,2110548.23,investments,223,SBI_AR_25.pdf,table_lookup,True,0.988,False
+SBI_CONSOLIDATED,FY2025,consolidated,advances,42508307364.0,thousand,4250830.74,advances,223,SBI_AR_25.pdf,table_lookup,True,0.988,False
+SBI_CONSOLIDATED,FY2024,consolidated,advances,37842726705.0,thousand,3784272.67,advances,223,SBI_AR_25.pdf,table_lookup,True,0.988,False
+SBI_CONSOLIDATED,FY2025,consolidated,cash_from_operations,484862946.0,thousand,48486.29,net cash generated from / (used in) operating activities (a),275,SBI_AR_25.pdf,table_lookup,True,0.73,False
+SBI_CONSOLIDATED,FY2024,consolidated,cash_from_operations,216324310.0,thousand,21632.43,net cash generated from / (used in) operating activities (a),275,SBI_AR_25.pdf,table_lookup,True,0.73,False
+SBI_CONSOLIDATED,FY2025,consolidated,cash_from_investing,-56347422.0,thousand,-5634.74,net cash generated from / (used in) investing activities (b),275,SBI_AR_25.pdf,table_lookup,True,0.73,False
+SBI_CONSOLIDATED,FY2024,consolidated,cash_from_investing,-42517153.0,thousand,-4251.72,net cash generated from / (used in) investing activities (b),275,SBI_AR_25.pdf,table_lookup,True,0.73,False
+SBI_CONSOLIDATED,FY2025,consolidated,cash_from_financing,-137390800.0,thousand,-13739.08,net cash generated from / (used in) financing activities (c),276,SBI_AR_25.pdf,table_lookup,True,0.73,False
+SBI_CONSOLIDATED,FY2024,consolidated,cash_from_financing,-98962800.0,thousand,-9896.28,net cash generated from / (used in) financing activities (c),276,SBI_AR_25.pdf,table_lookup,True,0.73,False
+ICICI,FY2025,standalone,interest_earned,1632637814.0,thousand,163263.78,interest earned,141,ICICI_AR_25.pdf,table_lookup,True,0.9,False
+ICICI,FY2024,standalone,interest_earned,1428909420.0,thousand,142890.94,interest earned,141,ICICI_AR_25.pdf,table_lookup,True,0.9,False
+ICICI,FY2025,standalone,interest_expended,820993438.0,thousand,82099.34,interest expended,141,ICICI_AR_25.pdf,table_lookup,True,0.9,False
+ICICI,FY2024,standalone,interest_expended,685852236.0,thousand,68585.22,interest expended,141,ICICI_AR_25.pdf,table_lookup,True,0.9,False
+ICICI,FY2025,standalone,other_income,285067029.0,thousand,28506.7,other income,141,ICICI_AR_25.pdf,table_lookup,True,0.9,False
+ICICI,FY2024,standalone,other_income,229577689.0,thousand,22957.77,other income,141,ICICI_AR_25.pdf,table_lookup,True,0.9,False
+ICICI,FY2025,standalone,operating_expenses,423723243.0,thousand,42372.32,operating expenses,141,ICICI_AR_25.pdf,table_lookup,True,0.9,False
+ICICI,FY2024,standalone,operating_expenses,391327336.0,thousand,39132.73,operating expenses,141,ICICI_AR_25.pdf,table_lookup,True,0.9,False
+ICICI,FY2025,standalone,provisions,200718235.0,thousand,20071.82,provisions and contingencies (refer note 18.42),141,ICICI_AR_25.pdf,table_lookup,True,0.9,False
+ICICI,FY2024,standalone,provisions,172424843.0,thousand,17242.48,provisions and contingencies (refer note 18.42),141,ICICI_AR_25.pdf,table_lookup,True,0.9,False
+ICICI,FY2025,standalone,net_profit,472269927.0,thousand,47226.99,net profit/(loss) for the year,141,ICICI_AR_25.pdf,table_lookup,True,0.9,False
+ICICI,FY2024,standalone,net_profit,408882694.0,thousand,40888.27,net profit/(loss) for the year,141,ICICI_AR_25.pdf,table_lookup,True,0.9,False
+ICICI,FY2025,standalone,deposits,16103480210.0,thousand,1610348.02,deposits,140,ICICI_AR_25.pdf,table_lookup,True,0.98,False
+ICICI,FY2024,standalone,deposits,14128249513.0,thousand,1412824.95,deposits,140,ICICI_AR_25.pdf,table_lookup,True,0.98,False
+ICICI,FY2025,standalone,borrowings,1235382601.0,thousand,123538.26,borrowings,140,ICICI_AR_25.pdf,table_lookup,True,0.98,False
+ICICI,FY2024,standalone,borrowings,1249675779.0,thousand,124967.58,borrowings,140,ICICI_AR_25.pdf,table_lookup,True,0.98,False
+ICICI,FY2025,standalone,investments,5047567369.0,thousand,504756.74,investments,140,ICICI_AR_25.pdf,table_lookup,True,0.98,False
+ICICI,FY2024,standalone,investments,4619422722.0,thousand,461942.27,investments,140,ICICI_AR_25.pdf,table_lookup,True,0.98,False
+ICICI,FY2025,standalone,advances,13417661608.0,thousand,1341766.16,advances,140,ICICI_AR_25.pdf,table_lookup,True,0.98,False
+ICICI,FY2024,standalone,advances,11844063894.0,thousand,1184406.39,advances,140,ICICI_AR_25.pdf,table_lookup,True,0.98,False
+ICICI,FY2025,standalone,cash_from_operations,1223565120.0,thousand,122356.51,net cash flow from/(used in) operating activities (i)+(ii)+(iii),142,ICICI_AR_25.pdf,table_lookup,True,0.772,False
+ICICI,FY2024,standalone,cash_from_operations,816565936.0,thousand,81656.59,net cash flow from/(used in) operating activities (i)+(ii)+(iii),142,ICICI_AR_25.pdf,table_lookup,True,0.772,False
+ICICI,FY2025,standalone,cash_from_investing,-695818129.0,thousand,-69581.81,net cash flow from/(used in) investing activities,142,ICICI_AR_25.pdf,table_lookup,True,0.772,False
+ICICI,FY2024,standalone,cash_from_investing,-626487598.0,thousand,-62648.76,net cash flow from/(used in) investing activities,142,ICICI_AR_25.pdf,table_lookup,True,0.772,False
+ICICI,FY2025,standalone,cash_from_financing,-72955673.0,thousand,-7295.57,net cash flow from/(used in) financing activities,143,ICICI_AR_25.pdf,table_lookup,True,0.772,False
+ICICI,FY2024,standalone,cash_from_financing,10758499.0,thousand,1075.85,net cash flow from/(used in) financing activities,143,ICICI_AR_25.pdf,table_lookup,True,0.772,False
+ICICI,FY2025,standalone,gross_npa_ratio,1.73,%,,gross npa to gross advances,203,ICICI_AR_25.pdf,table_lookup,True,0.916,True
+ICICI,FY2024,standalone,gross_npa_ratio,2.26,%,,gross npa to gross advances,203,ICICI_AR_25.pdf,table_lookup,True,0.916,True
+ICICI,FY2025,standalone,net_npa_ratio,0.42,%,,net npa to net advances,203,ICICI_AR_25.pdf,table_lookup,True,0.916,True
+ICICI,FY2024,standalone,net_npa_ratio,0.45,%,,net npa to net advances,203,ICICI_AR_25.pdf,table_lookup,True,0.916,True
+ICICI,FY2025,standalone,provision_coverage_ratio,76.2,%,,provision coverage ratio,203,ICICI_AR_25.pdf,table_lookup,True,0.916,True
+ICICI,FY2024,standalone,provision_coverage_ratio,80.3,%,,provision coverage ratio,203,ICICI_AR_25.pdf,table_lookup,True,0.916,True
+ICICI_CONSOLIDATED,FY2025,consolidated,interest_earned,1863314641.0,thousand,186331.46,interest earned,289,ICICI_AR_25.pdf,table_lookup,True,0.9,False
+ICICI_CONSOLIDATED,FY2024,consolidated,interest_earned,1595159252.0,thousand,159515.93,interest earned,289,ICICI_AR_25.pdf,table_lookup,True,0.9,False
+ICICI_CONSOLIDATED,FY2025,consolidated,interest_expended,890276529.0,thousand,89027.65,interest expended,289,ICICI_AR_25.pdf,table_lookup,True,0.9,False
+ICICI_CONSOLIDATED,FY2024,consolidated,interest_expended,741081627.0,thousand,74108.16,interest expended,289,ICICI_AR_25.pdf,table_lookup,True,0.9,False
+ICICI_CONSOLIDATED,FY2025,consolidated,other_income,1082554702.0,thousand,108255.47,other income,289,ICICI_AR_25.pdf,table_lookup,True,0.9,False
+ICICI_CONSOLIDATED,FY2024,consolidated,other_income,765218020.0,thousand,76521.8,other income,289,ICICI_AR_25.pdf,table_lookup,True,0.9,False
+ICICI_CONSOLIDATED,FY2025,consolidated,operating_expenses,1277999771.0,thousand,127799.98,operating expenses,289,ICICI_AR_25.pdf,table_lookup,True,0.9,False
+ICICI_CONSOLIDATED,FY2024,consolidated,operating_expenses,977827922.0,thousand,97782.79,operating expenses,289,ICICI_AR_25.pdf,table_lookup,True,0.9,False
+ICICI_CONSOLIDATED,FY2025,consolidated,provisions,233405909.0,thousand,23340.59,provisions and contingencies (refer note 18.6),289,ICICI_AR_25.pdf,table_lookup,True,0.9,False
+ICICI_CONSOLIDATED,FY2024,consolidated,provisions,191400276.0,thousand,19140.03,provisions and contingencies (refer note 18.6),289,ICICI_AR_25.pdf,table_lookup,True,0.9,False
+ICICI_CONSOLIDATED,FY2025,consolidated,net_profit,544187134.0,thousand,54418.71,net profit for the year (before share in profit of associates and minority interest),289,ICICI_AR_25.pdf,table_lookup,True,0.9,False
+ICICI_CONSOLIDATED,FY2024,consolidated,net_profit,450067447.0,thousand,45006.74,net profit for the year (before share in profit of associates and minority interest),289,ICICI_AR_25.pdf,table_lookup,True,0.9,False
+ICICI_CONSOLIDATED,FY2025,consolidated,net_profit,545693756.0,thousand,54569.38,net profit for the year before deducting minority interest,289,ICICI_AR_25.pdf,table_lookup,True,0.9,False
+ICICI_CONSOLIDATED,FY2024,consolidated,net_profit,460805127.0,thousand,46080.51,net profit for the year before deducting minority interest,289,ICICI_AR_25.pdf,table_lookup,True,0.9,False
+ICICI_CONSOLIDATED,FY2025,consolidated,net_profit,510291955.0,thousand,51029.2,consolidated profit/(loss) for the year attributable to the group,289,ICICI_AR_25.pdf,table_lookup,True,0.9,False
+ICICI_CONSOLIDATED,FY2024,consolidated,net_profit,442563735.0,thousand,44256.37,consolidated profit/(loss) for the year attributable to the group,289,ICICI_AR_25.pdf,table_lookup,True,0.9,False
+ICICI_CONSOLIDATED,FY2025,consolidated,deposits,16416374040.0,thousand,1641637.4,deposits,288,ICICI_AR_25.pdf,table_lookup,True,0.996,False
+ICICI_CONSOLIDATED,FY2024,consolidated,deposits,14435799524.0,thousand,1443579.95,deposits,288,ICICI_AR_25.pdf,table_lookup,True,0.996,False
+ICICI_CONSOLIDATED,FY2025,consolidated,borrowings,2188834453.0,thousand,218883.45,borrowings,288,ICICI_AR_25.pdf,table_lookup,True,0.996,False
+ICICI_CONSOLIDATED,FY2024,consolidated,borrowings,2074280008.0,thousand,207428.0,borrowings,288,ICICI_AR_25.pdf,table_lookup,True,0.996,False
+ICICI_CONSOLIDATED,FY2025,consolidated,investments,8863768108.0,thousand,886376.81,investments,288,ICICI_AR_25.pdf,table_lookup,True,0.996,False
+ICICI_CONSOLIDATED,FY2024,consolidated,investments,8271625050.0,thousand,827162.51,investments,288,ICICI_AR_25.pdf,table_lookup,True,0.996,False
+ICICI_CONSOLIDATED,FY2025,consolidated,advances,14206637124.0,thousand,1420663.71,advances,288,ICICI_AR_25.pdf,table_lookup,True,0.996,False
+ICICI_CONSOLIDATED,FY2024,consolidated,advances,12607762029.0,thousand,1260776.2,advances,288,ICICI_AR_25.pdf,table_lookup,True,0.996,False
+ICICI_CONSOLIDATED,FY2025,consolidated,cash_from_operations,1228052582.0,thousand,122805.26,net cash flow from/(used in) operating activities (i)+(ii)+(iii),290,ICICI_AR_25.pdf,table_lookup,True,1.0,False
+ICICI_CONSOLIDATED,FY2024,consolidated,cash_from_operations,1572844783.0,thousand,157284.48,net cash flow from/(used in) operating activities (i)+(ii)+(iii),290,ICICI_AR_25.pdf,table_lookup,True,1.0,False
+ICICI_CONSOLIDATED,FY2025,consolidated,cash_from_investing,-772883605.0,thousand,-77288.36,net cash flow from/(used in) investing activities,290,ICICI_AR_25.pdf,table_lookup,True,1.0,False
+ICICI_CONSOLIDATED,FY2024,consolidated,cash_from_investing,-1459310924.0,thousand,-145931.09,net cash flow from/(used in) investing activities,290,ICICI_AR_25.pdf,table_lookup,True,1.0,False
+ICICI_CONSOLIDATED,FY2025,consolidated,cash_from_financing,55892342.0,thousand,5589.23,net cash flow from/(used in) financing activities,290,ICICI_AR_25.pdf,table_lookup,True,1.0,False
+ICICI_CONSOLIDATED,FY2024,consolidated,cash_from_financing,137645136.0,thousand,13764.51,net cash flow from/(used in) financing activities,290,ICICI_AR_25.pdf,table_lookup,True,1.0,False
+HDFC,FY2025,standalone,interest_earned,3005170417.0,thousand,300517.04,interest earned,149,HDFC_AR_25.pdf,table_lookup,True,0.85,False
+HDFC,FY2024,standalone,interest_earned,2583405755.0,thousand,258340.58,interest earned,149,HDFC_AR_25.pdf,table_lookup,True,0.85,False
+HDFC,FY2025,standalone,interest_expended,1778469527.0,thousand,177846.95,interest expended,149,HDFC_AR_25.pdf,table_lookup,True,0.85,False
+HDFC,FY2024,standalone,interest_expended,1498081008.0,thousand,149808.1,interest expended,149,HDFC_AR_25.pdf,table_lookup,True,0.85,False
+HDFC,FY2025,standalone,other_income,456322818.0,thousand,45632.28,other income,149,HDFC_AR_25.pdf,table_lookup,True,0.85,False
+HDFC,FY2024,standalone,other_income,492409994.0,thousand,49241.0,other income,149,HDFC_AR_25.pdf,table_lookup,True,0.85,False
+HDFC,FY2025,standalone,operating_expenses,681748820.0,thousand,68174.88,operating expenses,149,HDFC_AR_25.pdf,table_lookup,True,0.85,False
+HDFC,FY2024,standalone,operating_expenses,633860240.0,thousand,63386.02,operating expenses,149,HDFC_AR_25.pdf,table_lookup,True,0.85,False
+HDFC,FY2025,standalone,provisions,327801307.0,thousand,32780.13,provisions and contingencies,149,HDFC_AR_25.pdf,table_lookup,True,0.85,False
+HDFC,FY2024,standalone,provisions,335751716.0,thousand,33575.17,provisions and contingencies,149,HDFC_AR_25.pdf,table_lookup,True,0.85,False
+HDFC,FY2025,standalone,net_profit,673473581.0,thousand,67347.36,net profit for the year,149,HDFC_AR_25.pdf,table_lookup,True,0.85,False
+HDFC,FY2024,standalone,net_profit,608122785.0,thousand,60812.28,net profit for the year,149,HDFC_AR_25.pdf,table_lookup,True,0.85,False
+HDFC,FY2025,standalone,deposits,27147148959.0,thousand,2714714.9,deposits,148,HDFC_AR_25.pdf,table_lookup,True,0.984,False
+HDFC,FY2024,standalone,deposits,23797862764.0,thousand,2379786.28,deposits,148,HDFC_AR_25.pdf,table_lookup,True,0.984,False
+HDFC,FY2025,standalone,borrowings,5479308926.0,thousand,547930.89,borrowings,148,HDFC_AR_25.pdf,table_lookup,True,0.984,False
+HDFC,FY2024,standalone,borrowings,6621530751.0,thousand,662153.08,borrowings,148,HDFC_AR_25.pdf,table_lookup,True,0.984,False
+HDFC,FY2025,standalone,investments,8363596736.0,thousand,836359.67,investments,148,HDFC_AR_25.pdf,table_lookup,True,0.984,False
+HDFC,FY2024,standalone,investments,7024149587.0,thousand,702414.96,investments,148,HDFC_AR_25.pdf,table_lookup,True,0.984,False
+HDFC,FY2025,standalone,advances,26196086171.0,thousand,2619608.62,advances,148,HDFC_AR_25.pdf,table_lookup,True,0.984,False
+HDFC,FY2024,standalone,advances,24848615188.0,thousand,2484861.52,advances,148,HDFC_AR_25.pdf,table_lookup,True,0.984,False
+HDFC,FY2025,standalone,cash_from_operations,1451773037.0,thousand,145177.3,net cash flows from operating activities,150,HDFC_AR_25.pdf,table_lookup,True,0.82,False
+HDFC,FY2024,standalone,cash_from_operations,350149646.0,thousand,35014.96,net cash flows from operating activities,150,HDFC_AR_25.pdf,table_lookup,True,0.82,False
+HDFC,FY2025,standalone,cash_from_investing,-20390054.0,thousand,-2039.01,net cash flow (used in) / from investing activities,150,HDFC_AR_25.pdf,table_lookup,True,0.82,False
+HDFC,FY2024,standalone,cash_from_investing,70941730.0,thousand,7094.17,net cash flow (used in) / from investing activities,150,HDFC_AR_25.pdf,table_lookup,True,0.82,False
+HDFC,FY2025,standalone,cash_from_financing,-1229088782.0,thousand,-122908.88,net cash flow used in financing activities,151,HDFC_AR_25.pdf,table_lookup,True,0.82,False
+HDFC,FY2024,standalone,cash_from_financing,-222369351.0,thousand,-22236.94,net cash flow used in financing activities,151,HDFC_AR_25.pdf,table_lookup,True,0.82,False
+HDFC,FY2025,standalone,gross_npa_ratio,1.33,%,,gross non-performing assets to gross advances¹,208,HDFC_AR_25.pdf,table_lookup,True,0.57,True
+HDFC,FY2024,standalone,gross_npa_ratio,1.24,%,,gross non-performing assets to gross advances¹,208,HDFC_AR_25.pdf,table_lookup,True,0.57,True
+HDFC,FY2025,standalone,net_npa_ratio,0.43,%,,net non-performing assets² to net advances³,208,HDFC_AR_25.pdf,table_lookup,True,0.57,True
+HDFC,FY2024,standalone,net_npa_ratio,0.33,%,,net non-performing assets² to net advances³,208,HDFC_AR_25.pdf,table_lookup,True,0.57,True
+HDFC,FY2025,standalone,provision_coverage_ratio,67.86,%,,provision coverage ratio⁴,208,HDFC_AR_25.pdf,table_lookup,True,0.57,True
+HDFC,FY2024,standalone,provision_coverage_ratio,74.04,%,,provision coverage ratio⁴,208,HDFC_AR_25.pdf,table_lookup,True,0.57,True
+HDFC_CONSOLIDATED,FY2025,consolidated,interest_earned,336367.43,crore,336367.43,interest earned,295,HDFC_AR_25.pdf,table_lookup,True,0.85,False
+HDFC_CONSOLIDATED,FY2024,consolidated,interest_earned,283649.02,crore,283649.02,interest earned,295,HDFC_AR_25.pdf,table_lookup,True,0.85,False
+HDFC_CONSOLIDATED,FY2025,consolidated,interest_expended,183894.2,crore,183894.2,interest expended,295,HDFC_AR_25.pdf,table_lookup,True,0.85,False
+HDFC_CONSOLIDATED,FY2024,consolidated,interest_expended,154138.55,crore,154138.55,interest expended,295,HDFC_AR_25.pdf,table_lookup,True,0.85,False
+HDFC_CONSOLIDATED,FY2025,consolidated,other_income,134548.5,crore,134548.5,other income,295,HDFC_AR_25.pdf,table_lookup,True,0.85,False
+HDFC_CONSOLIDATED,FY2024,consolidated,other_income,124345.75,crore,124345.75,other income,295,HDFC_AR_25.pdf,table_lookup,True,0.85,False
+HDFC_CONSOLIDATED,FY2025,consolidated,operating_expenses,176605.07,crore,176605.07,operating expenses,295,HDFC_AR_25.pdf,table_lookup,True,0.85,False
+HDFC_CONSOLIDATED,FY2024,consolidated,operating_expenses,152269.34,crore,152269.34,operating expenses,295,HDFC_AR_25.pdf,table_lookup,True,0.85,False
+HDFC_CONSOLIDATED,FY2025,consolidated,provisions,36976.49,crore,36976.49,provisions and contingencies,295,HDFC_AR_25.pdf,table_lookup,True,0.85,False
+HDFC_CONSOLIDATED,FY2024,consolidated,provisions,36140.38,crore,36140.38,provisions and contingencies,295,HDFC_AR_25.pdf,table_lookup,True,0.85,False
+HDFC_CONSOLIDATED,FY2025,consolidated,net_profit,70792.25,crore,70792.25,consolidated net profit for the year attributable to the group,295,HDFC_AR_25.pdf,table_lookup,True,0.85,False
+HDFC_CONSOLIDATED,FY2024,consolidated,net_profit,64062.04,crore,64062.04,consolidated net profit for the year attributable to the group,295,HDFC_AR_25.pdf,table_lookup,True,0.85,False
+HDFC_CONSOLIDATED,FY2025,consolidated,deposits,2710898.23,crore,2710898.23,deposits,294,HDFC_AR_25.pdf,table_lookup,True,0.992,False
+HDFC_CONSOLIDATED,FY2024,consolidated,deposits,2376887.28,crore,2376887.28,deposits,294,HDFC_AR_25.pdf,table_lookup,True,0.992,False
+HDFC_CONSOLIDATED,FY2025,consolidated,borrowings,634605.57,crore,634605.57,borrowings,294,HDFC_AR_25.pdf,table_lookup,True,0.992,False
+HDFC_CONSOLIDATED,FY2024,consolidated,borrowings,730615.46,crore,730615.46,borrowings,294,HDFC_AR_25.pdf,table_lookup,True,0.992,False
+HDFC_CONSOLIDATED,FY2025,consolidated,investments,1186472.89,crore,1186472.89,investments,294,HDFC_AR_25.pdf,table_lookup,True,0.992,False
+HDFC_CONSOLIDATED,FY2024,consolidated,investments,1005681.63,crore,1005681.63,investments,294,HDFC_AR_25.pdf,table_lookup,True,0.992,False
+HDFC_CONSOLIDATED,FY2025,consolidated,advances,2724938.16,crore,2724938.16,advances,294,HDFC_AR_25.pdf,table_lookup,True,0.992,False
+HDFC_CONSOLIDATED,FY2024,consolidated,advances,2571916.65,crore,2571916.65,advances,294,HDFC_AR_25.pdf,table_lookup,True,0.992,False
+HDFC_CONSOLIDATED,FY2025,consolidated,cash_from_operations,127241.84,crore,127241.84,net cash flows from operating activities,296,HDFC_AR_25.pdf,table_lookup,True,0.82,False
+HDFC_CONSOLIDATED,FY2024,consolidated,cash_from_operations,19069.34,crore,19069.34,net cash flows from operating activities,296,HDFC_AR_25.pdf,table_lookup,True,0.82,False
+HDFC_CONSOLIDATED,FY2025,consolidated,cash_from_investing,-3850.64,crore,-3850.64,net cash flow from / (used in) investing activities,296,HDFC_AR_25.pdf,table_lookup,True,0.82,False
+HDFC_CONSOLIDATED,FY2024,consolidated,cash_from_investing,5313.77,crore,5313.77,net cash flow from / (used in) investing activities,296,HDFC_AR_25.pdf,table_lookup,True,0.82,False
+HDFC_CONSOLIDATED,FY2025,consolidated,cash_from_financing,-102477.54,crore,-102477.54,net cash flow used in financing activities,297,HDFC_AR_25.pdf,table_lookup,True,0.82,False
+HDFC_CONSOLIDATED,FY2024,consolidated,cash_from_financing,-3983.06,crore,-3983.06,net cash flow used in financing activities,297,HDFC_AR_25.pdf,table_lookup,True,0.82,False

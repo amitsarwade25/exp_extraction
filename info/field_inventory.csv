@@ -1,0 +1,66 @@
+﻿ID,Type,Category,Field,What it tells an investor,Where to look (typical section),Data type,Suggested extraction method,Priority,SBI: page and label used,ICICI: page and label used,HDFC: page and label used,Present in all 3?,Status,Notes
+Q01,Quantitative,Profitability,Interest earned,Income from loans and investments,Profit and Loss Account (and its schedule),Number,Rule-based (table),1,,,,,To do,In extract.py
+Q02,Quantitative,Profitability,Interest expended,Cost of deposits and borrowings,Profit and Loss Account (and its schedule),Number,Rule-based (table),1,,,,,To do,In extract.py
+Q03,Quantitative,Profitability,Net interest income (NII),Core earnings from lending,Profit and Loss Account; MD&A,Number,Derived (earned minus expended),1,,,,,To do,Derived in extract.py; compare with the figure in the MD&A
+Q04,Quantitative,Profitability,Other income,"Fees, treasury and other non-interest income",Profit and Loss Account (and its schedule),Number,Rule-based (table),1,,,,,To do,In extract.py
+Q05,Quantitative,Profitability,Operating expenses,Cost of running the bank,Profit and Loss Account (and its schedule),Number,Rule-based (table),1,,,,,To do,In extract.py
+Q06,Quantitative,Profitability,Operating profit,Profit before provisions and tax,Profit and Loss Account,Number,Rule-based (table),1,,,,,To do,In extract.py
+Q07,Quantitative,Profitability,Provisions and contingencies,Money set aside for bad loans and other risks,Profit and Loss Account,Number,Rule-based (table),1,,,,,To do,In extract.py. Tax may be included here for some banks; confirm
+Q08,Quantitative,Profitability,Profit before tax,Profit before income tax,Profit and Loss Account,Number,Rule-based (table),1,,,,,To do,In extract.py. Not shown separately by every bank
+Q09,Quantitative,Profitability,Net profit (profit after tax),Bottom-line profit,Profit and Loss Account,Number,Rule-based (table),1,,,,,To do,In extract.py
+Q10,Quantitative,Profitability,Earnings per share (EPS),Profit per share,Profit and Loss Account; notes to accounts,Number,Rule-based (table) or text,1,,,,,To do,
+Q11,Quantitative,Profitability,Dividend per share,Cash returned to shareholders,Directors' Report,Number,Hybrid (text and rules),1,,,,,To do,
+Q12,Quantitative,Profitability,Net interest margin (NIM),Profitability of lending,MD&A; key ratios,Percent,Rule-based (text) or LLM,2,,,,,To do,
+Q13,Quantitative,Profitability,Cost-to-income ratio,Operating efficiency,MD&A; key ratios,Percent,Rule-based (text) or LLM,2,,,,,To do,
+Q14,Quantitative,Profitability,Return on assets (ROA),Profit earned per rupee of assets,MD&A; key ratios,Percent,Rule-based (text) or LLM,2,,,,,To do,
+Q15,Quantitative,Profitability,Return on equity (ROE),Return earned for shareholders,MD&A; key ratios,Percent,Rule-based (text) or LLM,2,,,,,To do,
+Q16,Quantitative,Balance sheet,Total assets,Size of the bank,Balance Sheet,Number,Rule-based (table),1,,,,,To do,
+Q17,Quantitative,Balance sheet,Deposits,Funding base,Balance Sheet (and its schedule),Number,Rule-based (table),1,,,,,To do,In extract.py
+Q18,Quantitative,Balance sheet,CASA ratio,Share of low-cost deposits,MD&A,Percent,Rule-based (text) or LLM,2,,,,,To do,
+Q19,Quantitative,Balance sheet,Advances (loans),Size of the loan book,Balance Sheet (and its schedule),Number,Rule-based (table),1,,,,,To do,In extract.py
+Q20,Quantitative,Balance sheet,Investments,Securities held,Balance Sheet (and its schedule),Number,Rule-based (table),1,,,,,To do,In extract.py
+Q21,Quantitative,Balance sheet,Borrowings,Debt funding,Balance Sheet (and its schedule),Number,Rule-based (table),1,,,,,To do,"In extract.py. Use the total row, not sub-lines such as borrowings outside India"
+Q22,Quantitative,Balance sheet,Net worth (capital and reserves),Shareholders' funds,Balance Sheet (capital and reserves schedules),Number,Rule-based (table),1,,,,,To do,
+Q23,Quantitative,Balance sheet,Book value per share,Net worth per share,MD&A; derived,Number,Derived or rule-based (text),2,,,,,To do,
+Q24,Quantitative,Asset quality,Gross NPA (amount),Bad loans before provisions,MD&A; notes to accounts (asset quality),Number,Rule-based (table),1,,,,,To do,
+Q25,Quantitative,Asset quality,Gross NPA ratio,Share of loans that are bad,MD&A; notes to accounts,Percent,Rule-based (table or text),1,,,,,To do,
+Q26,Quantitative,Asset quality,Net NPA (amount),Bad loans after provisions,MD&A; notes to accounts,Number,Rule-based (table),1,,,,,To do,
+Q27,Quantitative,Asset quality,Net NPA ratio,Net bad loans as a share of loans,MD&A; notes to accounts,Percent,Rule-based (table or text),1,,,,,To do,
+Q28,Quantitative,Asset quality,Provision coverage ratio,How much of bad loans is provided for,MD&A; notes to accounts,Percent,Rule-based (text) or LLM,2,,,,,To do,
+Q29,Quantitative,Asset quality,Slippages and write-offs,New bad loans and amounts written off,Notes to accounts; MD&A,Number,Rule-based (table),2,,,,,To do,
+Q30,Quantitative,Asset quality,Restructured advances,Loans whose terms were changed,Notes to accounts,Number,Rule-based (table),3,,,,,To do,
+Q31,Quantitative,Capital and liquidity,Capital adequacy ratio (CRAR),Ability to absorb losses,Basel III / Pillar 3 disclosures; MD&A,Percent,Rule-based (table),1,,,,,To do,
+Q32,Quantitative,Capital and liquidity,CET1 ratio,Quality of the core capital,Basel III / Pillar 3 disclosures,Percent,Rule-based (table),1,,,,,To do,
+Q33,Quantitative,Capital and liquidity,Tier 1 ratio,Going-concern capital strength,Basel III / Pillar 3 disclosures,Percent,Rule-based (table),2,,,,,To do,
+Q34,Quantitative,Capital and liquidity,Liquidity coverage ratio (LCR),Short-term liquidity strength,Pillar 3 disclosures (liquidity),Percent,Rule-based (table),2,,,,,To do,Quarterly table; use the year-end quarter
+Q35,Quantitative,Capital and liquidity,Leverage ratio,Capital against total exposure,Pillar 3 disclosures,Percent,Rule-based (table),3,,,,,To do,Table may be in millions; check the unit
+Q36,Quantitative,Capital and liquidity,Credit-deposit ratio,Loans as a share of deposits,MD&A; derived,Percent,Derived (advances / deposits),2,,,,,To do,
+Q37,Quantitative,Cash flow,Net cash from operating activities,Cash generated by the business,Cash Flow Statement,Number,Rule-based (table),1,,,,,To do,In extract.py. Statement can span two tables
+Q38,Quantitative,Cash flow,Net cash from investing activities,Cash used for investments and assets,Cash Flow Statement,Number,Rule-based (table),1,,,,,To do,In extract.py
+Q39,Quantitative,Cash flow,Net cash from financing activities,Cash from capital raising and repayments,Cash Flow Statement,Number,Rule-based (table),1,,,,,To do,In extract.py
+Q40,Quantitative,Cash flow,Cash and cash equivalents at year end,Cash position,Cash Flow Statement,Number,Rule-based (table),1,,,,,To do,
+Q41,Quantitative,Segments and exposure,Segment revenue,"Revenue by business (for example treasury, wholesale, retail)",Segment reporting note,Number,Rule-based (table),2,,,,,To do,
+Q42,Quantitative,Segments and exposure,Segment results,Profit by business segment,Segment reporting note,Number,Rule-based (table),2,,,,,To do,
+Q43,Quantitative,Segments and exposure,Sector-wise advances and gross NPAs,Concentration risk by sector,Notes to accounts,Number,Rule-based (table),3,,,,,To do,
+Q44,Quantitative,Segments and exposure,Contingent liabilities,Off-balance-sheet obligations,Balance Sheet schedule on contingent liabilities,Number,Rule-based (table),2,,,,,To do,
+Q45,Quantitative,Scale and growth,Number of branches,Physical reach,Company overview; Directors' Report,Number,Rule-based (text) or LLM,2,,,,,To do,
+Q46,Quantitative,Scale and growth,Number of employees,Workforce size,Directors' Report; BRSR,Number,Rule-based (text) or LLM,2,,,,,To do,
+Q47,Quantitative,Scale and growth,"Year-on-year growth (profit, advances, deposits)",Momentum of the business,Derived from reported figures,Percent,Derived,2,,,,,To do,Compute from the two years in the same table
+L01,Qualitative,Governance,Board of directors,Who governs the bank,Board of Directors; Corporate Governance Report,"List (name, designation)",Hybrid (rules and LLM),1,,,,,To do,SBI contents page lists Central Board of Directors at printed page 29 (verify)
+L02,Qualitative,Governance,Independent directors,Independence of the board,Corporate Governance Report,List or number,Hybrid (rules and LLM),2,,,,,To do,
+L03,Qualitative,Governance,Board committees and members,How oversight is organised,Committees of the Board,List,Hybrid (rules and LLM),1,,,,,To do,SBI contents page lists Committees of the Board at printed page 30 (verify)
+L04,Qualitative,Governance,Key managerial personnel,"Chairman, managing directors, CFO and others",Central Management Committee; Corporate Governance Report,"List (name, role)",Hybrid (rules and LLM),1,,,,,To do,SBI contents page lists Members of the Central Management Committee at printed page 32 (verify)
+L05,Qualitative,Governance,Remuneration of directors and executives,Pay and alignment with performance,Corporate Governance Report,Number or table,Rule-based (table),3,,,,,To do,
+L06,Qualitative,Ownership,Promoter or government shareholding,Who controls the bank,Corporate Governance Report (shareholding pattern),Percent,Rule-based (table),1,,,,,To do,
+L07,Qualitative,Ownership,Major institutional shareholders,Holders above 1 percent,Corporate Governance Report (shareholding pattern),"List (name, percent)",Rule-based (table),2,,,,,To do,
+L08,Qualitative,Strategy and outlook,Management outlook,What management expects ahead,Management Discussion and Analysis; Directors' Report,Text,LLM,1,,,,,To do,
+L09,Qualitative,Strategy and outlook,Strategic priorities and initiatives,Where the bank is investing and focusing,Chairman's message; MD&A,Text list,LLM,2,,,,,To do,
+L10,Qualitative,Strategy and outlook,Business overview and market position,Competitive standing,Company overview; MD&A,Text,LLM,2,,,,,To do,
+L11,Qualitative,Risk,Key risks and mitigation,Main risks and how they are managed,Risk management section; MD&A,Text list,LLM,1,,,,,To do,
+L12,Qualitative,Risk,Litigation and regulatory matters,Legal and compliance exposure,Notes to accounts; Directors' Report,Text,LLM,3,,,,,To do,
+L13,Qualitative,Audit,Auditor's opinion type,Whether accounts are signed off cleanly,Independent Auditors' Report,Text (opinion type),Hybrid (rules and LLM),1,,,,,To do,SBI contents page lists Bank's Auditors at printed page 33; the opinion itself is in the Independent Auditors' Report
+L14,Qualitative,Audit,Key audit matters,Areas the auditors flagged as most significant,Independent Auditors' Report,Text list,LLM,2,,,,,To do,
+L15,Qualitative,Audit,Emphasis of matter or qualifications,Reservations in the audit report,Independent Auditors' Report,Text,LLM,2,,,,,To do,
+L16,Qualitative,Ratings,Credit ratings,External view of credit quality,Directors' Report; Corporate Governance Report,"List (agency, rating, outlook)",Hybrid (rules and LLM),2,,,,,To do,
+L17,Qualitative,Group structure,"Subsidiaries, associates and joint ventures",Group businesses and stake held,Group Structure; notes to accounts,"List (name, stake percent)",Hybrid (rules and LLM),2,,,,,To do,SBI contents page lists Group Structure at printed page 34 (verify)
+L18,Qualitative,ESG,ESG and BRSR key indicators,Sustainability and responsibility disclosures,Business Responsibility and Sustainability Report,Mixed,Hybrid (rules and LLM),3,,,,,To do,SBI contents page lists BRSR at printed page 164 (verify)
