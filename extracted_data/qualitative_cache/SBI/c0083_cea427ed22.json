@@ -1,0 +1,20 @@
+[
+ {
+  "source_text": "We did not audit the financial statements / information of 6,185 branches, (including 35 foreign branches) included in the standalone financial statements of the Bank whose financial statements / financial information reflect total assets of ₹25,45,347.73 Cr as at 31 st March 2025 and total revenue of ₹1,96,196 Cr for the year ended on that date",
+  "topic": "Unaudited branch financial coverage",
+  "statement": "Branch auditors audited 6,185 branches representing ₹25,45,347.73 Cr in total assets and ₹1,96,196 Cr in total revenue for the year ended March 31, 2025.",
+  "category": "governance_regulatory",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "These branches and processing centres cover 60% of advances, 57.22% of deposits and 71% of Non-performing assets as at 31 st March 2025 and 37.42% of revenue for the year ended 31 st March 2025.",
+  "topic": "Branch audit coverage metrics",
+  "statement": "The branches and processing centres audited by branch auditors cover 60% of advances, 57.22% of deposits, 71% of non-performing assets, and 37.42% of revenue as of March 31, 2025.",
+  "category": "asset_quality",
+  "status": "completed",
+  "entities": []
+ }
+]

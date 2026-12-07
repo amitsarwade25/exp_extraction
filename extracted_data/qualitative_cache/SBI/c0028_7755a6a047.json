@@ -1,0 +1,77 @@
+[
+ {
+  "source_text": "During FY2025, your Bank received commendation from key statutory bodies—including the National Commissions for Scheduled Tribes and Backward Classes, as well as Parliamentary Committees on SC/ST and OBC welfare—for its effective implementation of Government of India’s reservation policies and welfare initiatives for SC/ST/OBC/EWS/PWD categories.",
+  "topic": "Statutory Commendations on Reservation Policies",
+  "statement": "State Bank of India received commendation from statutory bodies and parliamentary committees during FY2025 for implementing Government of India reservation policies and welfare initiatives.",
+  "category": "governance_regulatory",
+  "status": "completed",
+  "entities": [
+   "State Bank of India",
+   "National Commissions for Scheduled Tribes",
+   "National Commissions for Backward Classes"
+  ]
+ },
+ {
+  "source_text": "**Sanjeevani,** your Bank’s multimodal grievance redressal platform, ensures efficient grievance resolution, reducing complaints by 20% in two years.",
+  "topic": "Employee Grievance Redressal Reduction",
+  "statement": "The bank's Sanjeevani multimodal grievance redressal platform reduced employee complaints by 20 percent over a two-year period.",
+  "category": "people_customers",
+  "status": "completed",
+  "entities": [
+   "Sanjeevani"
+  ]
+ },
+ {
+  "source_text": "Your Bank has transitioned its HRMS to a cloud-based platform, streamlining payroll, performance assessment and leave management.",
+  "topic": "Cloud-Based HRMS Transition",
+  "statement": "State Bank of India transitioned its human resource management system to a cloud-based platform to streamline payroll, performance assessment, and leave management.",
+  "category": "digital_banking",
+  "status": "completed",
+  "entities": [
+   "State Bank of India",
+   "HRMS"
+  ]
+ },
+ {
+  "source_text": "Your Bank remains committed to the care and well-being of its nearly 3 Lakh Pensioners and Family Pensioners.",
+  "topic": "Pensioner and Family Pensioner Care",
+  "statement": "The bank provides care and well-being support for nearly 300,000 pensioners and family pensioners.",
+  "category": "people_customers",
+  "status": "ongoing",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "Under **Project SBI Cares**, your Bank has digitised pre and post -retirement benefits for seamless access via HRMS, with following benefits and conveniences:",
+  "topic": "Project SBI Cares Digital Retirement Benefits",
+  "statement": "Project SBI Cares has digitized pre- and post-retirement benefits for seamless access through the HRMS platform.",
+  "category": "digital_banking",
+  "status": "completed",
+  "entities": [
+   "Project SBI Cares",
+   "HRMS"
+  ]
+ },
+ {
+  "source_text": "Your Bank’s robust network of 6 Apex Training Institutes and 51 SBILDs drives this cultural shift through strategic initiatives:",
+  "topic": "Training Institutes Network",
+  "statement": "State Bank of India operates a network of 6 Apex Training Institutes and 51 SBILDs to drive continuous employee development.",
+  "category": "people_customers",
+  "status": "ongoing",
+  "entities": [
+   "State Bank of India",
+   "SBILDs"
+  ]
+ },
+ {
+  "source_text": "More than 1.60 Lakh employees covered under Executive Health Checkup Scheme",
+  "topic": "Executive Health Checkup Scheme Coverage",
+  "statement": "More than 160,000 employees are covered under the bank's Executive Health Checkup Scheme.",
+  "category": "people_customers",
+  "status": "ongoing",
+  "entities": [
+   "Executive Health Checkup Scheme"
+  ]
+ }
+]

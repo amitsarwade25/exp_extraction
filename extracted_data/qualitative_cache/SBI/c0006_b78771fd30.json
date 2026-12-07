@@ -1,0 +1,56 @@
+[
+ {
+  "source_text": "The Bank targets a 7.5% green portfolio by 2030, backed by $3.07 billion secured from DFIs and MDBs, $ 1 billion raised for small farmers, $1050 Million through green bonds, and ₹128.31 Crore raised through Green Deposits for EV loans.",
+  "topic": "Green portfolio target and funding",
+  "statement": "State Bank of India targets a 7.5% green portfolio by 2030, supported by various international borrowings, green bonds, and green deposits.",
+  "category": "esg_csr",
+  "status": "planned",
+  "entities": [
+   "SBI",
+   "Green Deposits",
+   "SBI-Green"
+  ]
+ },
+ {
+  "source_text": "Advancing towards Carbon Neutrality by 2030, SBI has installed over 31 MW of solar capacity, achieved 61 IGBC-certified buildings, and 542 rainwater harvesting systems, supported by strong employee engagement through Green Clubs and ESG workshops.",
+  "topic": "Carbon neutrality and sustainability infrastructure",
+  "statement": "SBI is advancing towards carbon neutrality by 2030 through solar capacity installation, IGBC-certified buildings, and rainwater harvesting systems.",
+  "category": "esg_csr",
+  "status": "ongoing",
+  "entities": [
+   "SBI",
+   "IGBC",
+   "Green Clubs"
+  ]
+ },
+ {
+  "source_text": "Notable advancements include the launch of an end-to-end digitised deceased claim settlement process, enabling online submission and real-time updates for claimants.",
+  "topic": "Digitised deceased claim settlement",
+  "statement": "SBI launched an end-to-end digitised deceased claim settlement process to allow online submissions and real-time updates.",
+  "category": "digital_banking",
+  "status": "completed",
+  "entities": [
+   "SBI"
+  ]
+ },
+ {
+  "source_text": "In FY2025, SBI recorded impressive performance on key customer satisfaction metrics: CSAT (3.92 for Branch Channels), NPS (95.24%), and CES (6.9), reflecting the Bank’s commitment to service excellence.",
+  "topic": "Customer satisfaction metrics in FY2025",
+  "statement": "In FY2025, SBI recorded a CSAT of 3.92 for branch channels, an NPS of 95.24%, and a CES of 6.9.",
+  "category": "people_customers",
+  "status": "completed",
+  "entities": [
+   "SBI"
+  ]
+ },
+ {
+  "source_text": "Best-in-class engagement and welfare practices have helped us maintain an attrition rate consistently below 2%. As of 31.03.2025, our workforce stood at 2,36,226 employees across Officers, Associates, and Subordinate Staff.",
+  "topic": "Employee attrition and headcount",
+  "statement": "As of March 31, 2025, SBI had a total workforce of 236,226 employees and maintained an attrition rate consistently below 2%.",
+  "category": "people_customers",
+  "status": "completed",
+  "entities": [
+   "SBI"
+  ]
+ }
+]

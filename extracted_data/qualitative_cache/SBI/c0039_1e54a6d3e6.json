@@ -1,0 +1,108 @@
+[
+ {
+  "source_text": "Constituted the Internal Audit Governance Committee (IAGC) to strengthen audit governance and suggest control enhancements.",
+  "topic": "Internal Audit Governance Committee",
+  "statement": "The bank constituted the Internal Audit Governance Committee to strengthen audit governance and suggest control enhancements.",
+  "category": "governance_regulatory",
+  "status": "completed",
+  "entities": [
+   "Internal Audit Governance Committee"
+  ]
+ },
+ {
+  "source_text": "Formed the Circle Audit Risk and Compliance (CARC) Committee to integrate assurance functions at Circle level.",
+  "topic": "Circle Audit Risk and Compliance Committee",
+  "statement": "The bank formed the Circle Audit Risk and Compliance Committee to integrate assurance functions at the circle level.",
+  "category": "governance_regulatory",
+  "status": "completed",
+  "entities": [
+   "Circle Audit Risk and Compliance Committee"
+  ]
+ },
+ {
+  "source_text": "External Assessment of Adequacy of Bank’s Internal Audit Function conducted by Deloitte Touche Tohmatsu India LLP, ensuring alignment with global best practices.",
+  "topic": "External Assessment of Internal Audit",
+  "statement": "Deloitte Touche Tohmatsu India LLP conducted an external assessment of the adequacy of the bank's internal audit function.",
+  "category": "governance_regulatory",
+  "status": "completed",
+  "entities": [
+   "Deloitte Touche Tohmatsu India LLP"
+  ]
+ },
+ {
+  "source_text": "RFIA completed for 14,151 domestic branches and CPCs in FY2025.",
+  "topic": "Risk Focused Internal Audit",
+  "statement": "Risk Focused Internal Audit was completed for 14,151 domestic branches and CPCs in FY2025.",
+  "category": "risk_management",
+  "status": "completed",
+  "entities": [
+   "Risk Focused Internal Audit"
+  ]
+ },
+ {
+  "source_text": "Audited 523 branches/units in FY2025.",
+  "topic": "FEMA Audit",
+  "statement": "The bank audited 523 branches and units under FEMA in FY2025.",
+  "category": "governance_regulatory",
+  "status": "completed",
+  "entities": [
+   "FEMA"
+  ]
+ },
+ {
+  "source_text": "IS Audit completed for 339 IT systems; IT Outsourced Activities Audit covered 543 processes.",
+  "topic": "Information Systems Audit",
+  "statement": "Information Systems Audit was completed for 339 IT systems and IT Outsourced Activities Audit covered 543 processes.",
+  "category": "digital_banking",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "Conducted externally for 118 IT applications/infrastructures.",
+  "topic": "External Cyber Security Audits",
+  "statement": "External cyber security audits were conducted for 118 IT applications and infrastructures.",
+  "category": "digital_banking",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "Conducted internally for 160 IT applications/infrastructures.",
+  "topic": "Internal Cyber Security Audits",
+  "statement": "Internal cyber security audits were conducted for 160 IT applications and infrastructures.",
+  "category": "digital_banking",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "Audited 17 Foreign Offices across 14 jurisdictions.",
+  "topic": "Foreign Office Audit",
+  "statement": "The bank audited 17 foreign offices across 14 jurisdictions.",
+  "category": "risk_management",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "3,450 branches/units covered in FY2025 under CAS.",
+  "topic": "Concurrent Audit System",
+  "statement": "The Concurrent Audit System covered 3,450 branches and units in FY2025.",
+  "category": "risk_management",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "Automated via LLMS; 22,065 accounts covered in FY2025.",
+  "topic": "Legal Audit Automation",
+  "statement": "Legal audits were automated via LLMS, covering 22,065 accounts in FY2025.",
+  "category": "risk_management",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "In FY2025, revamped scope and rating model to enhance audit effectiveness.",
+  "topic": "Management Audit Revamp",
+  "statement": "The scope and rating model for management audits were revamped in FY2025 to enhance audit effectiveness.",
+  "category": "risk_management",
+  "status": "completed",
+  "entities": []
+ }
+]

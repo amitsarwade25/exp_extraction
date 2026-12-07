@@ -1,0 +1,63 @@
+[
+ {
+  "source_text": "Senior officials (DMDs and above) attended leadership programs at London Business School, Harvard, Wharton, and the Centre for Creative Leadership, USA. 3 DMDs trained in FY2025.",
+  "topic": "External Leadership Training",
+  "statement": "Three DMDs attended external leadership programs at institutions such as London Business School, Harvard, Wharton, and the Centre for Creative Leadership in FY2025.",
+  "category": "people_customers",
+  "status": "completed",
+  "entities": [
+   "London Business School",
+   "Harvard",
+   "Wharton",
+   "Centre for Creative Leadership"
+  ]
+ },
+ {
+  "source_text": "A nine-month journey designed for Non-Executive Directors, conducted by Financial Services Institutions Bureau (FSIB) in collaboration with IBA and other stakeholders, launched the Directors Development Programme (DDP) 2023.",
+  "topic": "Director Development Programme",
+  "statement": "Non-Executive Directors participated in the nine-month Directors Development Programme conducted by FSIB in collaboration with IBA and other stakeholders.",
+  "category": "governance_regulatory",
+  "status": "completed",
+  "entities": [
+   "Financial Services Institutions Bureau",
+   "IBA",
+   "Egon Zehnder",
+   "Harvard Business Publishing"
+  ]
+ },
+ {
+  "source_text": "A session on KYC-AML-CFT was delivered by KPMG for our 12 Board of Directors.",
+  "topic": "KYC-AML-CFT Board Training",
+  "statement": "KPMG delivered a mandatory KYC-AML-CFT training session for 12 members of the Board of Directors.",
+  "category": "governance_regulatory",
+  "status": "completed",
+  "entities": [
+   "KPMG",
+   "RBI"
+  ]
+ },
+ {
+  "source_text": "An e-lesson on ESG & Climate Finance reached over 1.75 Lakh employees.",
+  "topic": "ESG and Climate Finance Training",
+  "statement": "An e-lesson on ESG and Climate Finance was completed by over 1.75 lakh employees.",
+  "category": "esg_csr",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "Additionally, 1.75 Lakh employees completed the mandatory in-house e-lesson on IS & Cyber Security by March 31, 2025.",
+  "topic": "Cyber Security Training",
+  "statement": "By March 31, 2025, 1.75 lakh employees completed the mandatory in-house e-lesson on Information Security and Cyber Security.",
+  "category": "digital_banking",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "A six-day training programme was conducted for SC/ST/OBC/PwBD employees due for promotion (TO/JMGS-I, MMGS-II & MMGS-III) in FY2026.",
+  "topic": "Pre-promotion Training",
+  "statement": "A six-day pre-promotion training programme was planned for SC, ST, OBC, and PwBD employees due for promotion in FY2026.",
+  "category": "people_customers",
+  "status": "planned",
+  "entities": []
+ }
+]

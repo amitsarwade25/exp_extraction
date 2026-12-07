@@ -1,0 +1,46 @@
+[
+ {
+  "source_text": "The Bank has a policy for creation and utilisation of Countercyclical Provisioning Buffer in good times as well as for Floating Provisions separately for advances, investments and general purposes.",
+  "topic": "Countercyclical Provisioning Buffer and Floating Provisions",
+  "statement": "The bank maintains a policy to create and utilize a Countercyclical Provisioning Buffer and Floating Provisions for advances, investments, and general purposes.",
+  "category": "risk_management",
+  "status": "ongoing",
+  "entities": [
+   "Reserve Bank of India"
+  ]
+ },
+ {
+  "source_text": "If the country exposure (net) of the Bank in respect of each country does not exceed 1% of the total funded assets, no provision is maintained on such country exposures.",
+  "topic": "Country Exposure Provisioning Threshold",
+  "statement": "No provisioning is maintained on individual country exposures if the net exposure does not exceed 1% of the bank's total funded assets.",
+  "category": "risk_management",
+  "status": "ongoing",
+  "entities": []
+ },
+ {
+  "source_text": "However, in Compromise and Resolution/ Settlement through National Company Law Tribunal (NCLT) cases, the recoveries are appropriated as per the terms of respective compromise/ resolution/ settlement.",
+  "topic": "NCLT Recovery Appropriation",
+  "statement": "Recoveries in NCLT compromise and resolution cases are appropriated according to the terms of the respective settlements.",
+  "category": "asset_quality",
+  "status": "ongoing",
+  "entities": [
+   "National Company Law Tribunal"
+  ]
+ },
+ {
+  "source_text": "Any receivable under derivative contracts, which remain overdue for more than 90 days, are reversed through Profit and Loss Account to “Suspense Account - Crystallised Receivables”.",
+  "topic": "Overdue Derivative Receivables",
+  "statement": "Derivative receivables overdue for more than 90 days are reversed through the Profit and Loss Account to a suspense account.",
+  "category": "risk_management",
+  "status": "ongoing",
+  "entities": []
+ },
+ {
+  "source_text": "The Bank enter into Interest Rate derivatives ... and Foreign Currency Derivatives ... to hedge on-balance sheet/ off-balance sheet assets and liabilities or for trading purposes.",
+  "topic": "Derivative Instruments Usage",
+  "statement": "The bank enters into various interest rate and foreign currency derivatives for hedging balance sheet items or for trading purposes.",
+  "category": "risk_management",
+  "status": "ongoing",
+  "entities": []
+ }
+]

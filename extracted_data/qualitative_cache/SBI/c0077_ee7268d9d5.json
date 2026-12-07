@@ -1,0 +1,65 @@
+[
+ {
+  "source_text": "During the previous financial year 2023-2024, no CDS transaction took place.",
+  "topic": "Credit Default Swaps volume",
+  "statement": "No Credit Default Swaps transactions took place during the financial year 2023-2024.",
+  "category": "risk_management",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "The bank has not securitised any standard assets.",
+  "topic": "Securitisation of standard assets",
+  "statement": "The bank has not securitised any standard assets.",
+  "category": "asset_quality",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "The Bank has not floated any off Balance Sheet SPV.",
+  "topic": "Off-Balance Sheet SPVs",
+  "statement": "The bank has not floated any off-balance sheet Special Purpose Vehicles.",
+  "category": "risk_management",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "During the financial year 2024-25, total of 23,604 FRCs were received by RB-IOs.",
+  "topic": "First Resort Complaints",
+  "statement": "A total of 23,604 First Resort Complaints were received by Reserve Bank Integrated Ombudsman during the financial year 2024-25.",
+  "category": "people_customers",
+  "status": "completed",
+  "entities": [
+   "RB-IOs"
+  ]
+ },
+ {
+  "source_text": "On final decision of the Appeal Board, SBISA has made the payment of R5.50 Million (₹2.48 Crore) on 23 rd May 2024.",
+  "topic": "Regulatory penalty South Africa branch",
+  "statement": "State Bank of India South Africa Branch paid a financial penalty of R5.50 Million on May 23, 2024 following an AML/CFT inspection.",
+  "category": "governance_regulatory",
+  "status": "completed",
+  "entities": [
+   "South African Reserve Bank",
+   "State Bank of India, South Africa Branch"
+  ]
+ },
+ {
+  "source_text": "During the year ended 31 st March 2025, no penalty was levied by the Reserve Bank of India (RBI) in exercise of the powers vested under the provisions of section 47A(1)(c) read with sections 46(4)(i) and 51(1) of the Banking Regulation Act, 1949.",
+  "topic": "RBI penalties",
+  "statement": "No penalty was levied by the Reserve Bank of India during the year ended March 31, 2025 under the Banking Regulation Act.",
+  "category": "governance_regulatory",
+  "status": "completed",
+  "entities": [
+   "Reserve Bank of India"
+  ]
+ },
+ {
+  "source_text": "No penalty has been levied on the Bank for contravention under the provisions of Payment and Settlement Systems Act, 2007.",
+  "topic": "Payment systems penalty",
+  "statement": "No penalty was levied on the bank for contravention under the Payment and Settlement Systems Act, 2007.",
+  "category": "governance_regulatory",
+  "status": "completed",
+  "entities": []
+ }
+]

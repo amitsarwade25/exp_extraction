@@ -1,0 +1,120 @@
+[
+ {
+  "source_text": "The balance sheet size of your Bank has crossed ₹66 Lakh Crore as at the end of March 2025. The market share of your Bank is 22.54% in Deposits and 19.36% in Advances.",
+  "topic": "Balance Sheet Size and Market Share",
+  "statement": "State Bank of India's balance sheet size crossed ₹66 lakh crore with deposit and advance market shares of 22.54% and 19.36% respectively as of March 2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "Your Bank’s deposit grew by 9.48% to ₹53.82 Lakh Crore in FY2025, of which domestic deposits grew by 9.37% to ₹51.67 Lakh Crore and foreign offices deposits grew by 12.30% to ₹2.15 Lakh Crore.",
+  "topic": "Deposit Growth",
+  "statement": "Total deposits grew by 9.48% to reach ₹53.82 lakh crore in FY2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "Consequently, your Bank’s CASA ratio stands at 39.97% as on end March 2025.",
+  "topic": "CASA Ratio",
+  "statement": "State Bank of India reported a CASA ratio of 39.97% at the end of March 2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "Your Bank’s advances grew by 12.03% to ₹42.21 Lakh Crore in FY2025. Domestic credit grew by 11.56% to ₹36.02 Lakh Crore and the foreign offices loan portfolio grew by 14.84% to ₹6.19 Lakh Crore.",
+  "topic": "Advances Growth",
+  "statement": "Advances grew by 12.03% to ₹42.21 lakh crore in FY2025, with domestic credit growing by 11.56%.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "The domestic retail advances have crossed ₹15 Lakh Crore mark in the FY2025, standing at ₹15.06 Lakh Crore, constituting 41.8% of the domestic advances of your Bank.",
+  "topic": "Domestic Retail Advances",
+  "statement": "Domestic retail advances exceeded ₹15 lakh crore, representing 41.8% of domestic advances in FY2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "It gives me immense pleasure to bring to your attention that your Bank’s SME portfolio has now crossed ₹5 Lakh Crore mark, growing by 16.86% and is ₹5.06 Lakh Crore as on March 2025.",
+  "topic": "SME Portfolio Growth",
+  "statement": "The SME portfolio grew by 16.86% to reach ₹5.06 lakh crore as of March 2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "Standalone net profit grew by 16.08% to ₹70,901 Crore, as against last year’s net profit of ₹61,077 Crore.",
+  "topic": "Standalone Net Profit Growth",
+  "statement": "Standalone net profit increased by 16.08% to reach ₹70,901 crore in FY2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "The Net Interest Income (NII) of your Bank grew by 4.43% to ₹1.67 Lakh Crore in FY2025 (₹1.60 Lakh Crore in FY2024).",
+  "topic": "Net Interest Income Growth",
+  "statement": "Net Interest Income grew by 4.43% to ₹1.67 lakh crore in FY2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "The cost-to-income ratio improved to 51.64% in FY2025 from 55.66% in FY2024.",
+  "topic": "Cost-to-Income Ratio",
+  "statement": "The cost-to-income ratio improved to 51.64% in FY2025 compared to 55.66% in FY2024.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "Return on Assets (RoA) increased to 1.10% in FY2025, against 1.04% for FY2024, signalling that the journey towards guidance of RoA of 1%+ has been on track with continuous improvement in RoA.",
+  "topic": "Return on Assets",
+  "statement": "Return on Assets rose to 1.10% in FY2025 from 1.04% in FY2024, meeting the 1%+ guidance target.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "Return on Equity (RoE) declined marginally to 19.87% for FY2025 against 20.32% during FY2024.",
+  "topic": "Return on Equity",
+  "statement": "Return on Equity declined slightly to 19.87% in FY2025 from 20.32% in FY2024.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "Factoring in the impact of trade wars, global GDP may see a downside of 30-50 bps in 2025 in a baseline scenario.",
+  "topic": "Global GDP Headwinds",
+  "statement": "Global GDP could face a downside of 30 to 50 basis points in 2025 due to trade wars.",
+  "category": "future_outlook",
+  "status": "risk",
+  "entities": []
+ }
+]

@@ -1,0 +1,94 @@
+[
+ {
+  "source_text": "It has facilitated over 151 Million PMJDY accounts with deposits of ~₹663 Billion and processes ~3.2 Million transactions daily.",
+  "topic": "PMJDY Accounts and Deposits",
+  "statement": "State Bank of India has facilitated over 151 million PMJDY accounts with deposits of approximately ₹663 billion.",
+  "category": "esg_csr",
+  "status": "ongoing",
+  "entities": [
+   "PMJDY"
+  ]
+ },
+ {
+  "source_text": "Your Bank holds a dominant market share of 47% in PMJJBY, 40% in PMSBY and drives every third enrolment under APY.",
+  "topic": "Social Security Schemes Market Share",
+  "statement": "The bank holds a 47 percent market share in PMJJBY, 40 percent in PMSBY, and drives every third enrolment under APY.",
+  "category": "business_strategy",
+  "status": "ongoing",
+  "entities": [
+   "PMJJBY",
+   "PMSBY",
+   "APY"
+  ]
+ },
+ {
+  "source_text": "Since inception, SBI RSETIs have trained about ~13.11 Lakh candidates through ~48,000 training programmes, with 74% successfully achieving self-employment.",
+  "topic": "RSETI Training and Self-Employment",
+  "statement": "SBI RSETIs have trained approximately 13.11 lakh candidates with a 74 percent success rate in achieving self-employment.",
+  "category": "esg_csr",
+  "status": "ongoing",
+  "entities": [
+   "RSETIs"
+  ]
+ },
+ {
+  "source_text": "Your Bank serves as the Lead District Manager in 275 of 786 districts and as the SLBC convenor in 14 of 36 states and Union Territories in India.",
+  "topic": "Lead Bank Scheme Presence",
+  "statement": "The bank serves as the Lead District Manager in 275 districts and as the SLBC convenor in 14 states and Union Territories.",
+  "category": "business_strategy",
+  "status": "ongoing",
+  "entities": [
+   "Lead Bank Scheme"
+  ]
+ },
+ {
+  "source_text": "Your Bank, the State Bank of India, holds the largest market share in Government Business, accounting for over 62% of the turnover in the Government sector.",
+  "topic": "Government Business Market Share",
+  "statement": "State Bank of India accounts for over 62 percent of turnover in the Government sector.",
+  "category": "business_strategy",
+  "status": "ongoing",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "As the accredited bank for the Ministry of Agriculture & Farmers Welfare, SBI facilitated ₹46,687 Crore in disbursements as Sponsor Bank",
+  "topic": "PM Kisan Samman Nidhi Disbursements",
+  "statement": "SBI facilitated ₹46,687 crore in disbursements as Sponsor Bank for the PM Kisan Samman Nidhi Yojana.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "Ministry of Agriculture & Farmers Welfare",
+   "PM Kisan Samman Nidhi Yojana"
+  ]
+ },
+ {
+  "source_text": "PM Surya Ghar Muft Bijli Yojana: SBI, as Nodal Bank, has disbursed subsidy amounting to ₹5,560 Crore to over 7.16 Lakh beneficiaries through the CNA account",
+  "topic": "PM Surya Ghar Muft Bijli Yojana Subsidies",
+  "statement": "SBI disbursed ₹5,560 crore in subsidies to over 7.16 lakh beneficiaries under the PM Surya Ghar Muft Bijli Yojana.",
+  "category": "esg_csr",
+  "status": "ongoing",
+  "entities": [
+   "Ministry of New and Renewable Energy",
+   "PM Surya Ghar Muft Bijli Yojana"
+  ]
+ },
+ {
+  "source_text": "Freight Collection: Signed 3-year MoU for e-freight collections with Indian Railways.",
+  "topic": "Indian Railways e-Freight MoU",
+  "statement": "The bank signed a 3-year Memorandum of Understanding for e-freight collections with Indian Railways.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "Indian Railways"
+  ]
+ },
+ {
+  "source_text": "SBI serves 40.39 Lakh pensioners; added 2.18 Lakh new accounts in FY2025",
+  "topic": "Pensioner Accounts",
+  "statement": "SBI serves 40.39 million pensioners and added 2.18 lakh new accounts in FY2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": []
+ }
+]

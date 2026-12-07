@@ -1,0 +1,52 @@
+[
+ {
+  "source_text": "To address this, your Bank has launched the “Fight Against Cyber Frauds” programme in November 2024, running until March 31, 2025.",
+  "topic": "Fight Against Cyber Frauds Programme",
+  "statement": "State Bank of India launched the Fight Against Cyber Frauds programme in November 2024 to run until March 31, 2025.",
+  "category": "digital_banking",
+  "status": "ongoing",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "Special Townhall Meeting (10.05.2024):- Held at 158 cyber fraud propensity branches across 110 Regions in 13 Circles.- 4,076 customers & 1,166 staff members (including BMs & Controllers) participated.",
+  "topic": "Special Townhall Meeting on Cyber Security",
+  "statement": "A special townhall meeting on cyber security awareness was held on May 10, 2024, across 158 cyber fraud propensity branches with 4,076 customers and 1,166 staff members participating.",
+  "category": "digital_banking",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "‘Go Secure, Go Digital’ Townhall (26.11.2024):- Conducted at 526 Regional Business Offices across Circles.- Attended by 25,000+ customers & 6,650 staff members.",
+  "topic": "Go Secure Go Digital Townhall",
+  "statement": "The Go Secure, Go Digital townhall was conducted on November 26, 2024, at 526 Regional Business Offices, attended by over 25,000 customers and 6,650 staff members.",
+  "category": "digital_banking",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "The major risks are credit risk, market risk, liquidity risk, and operational risk, which also includes IT risk and Third-party risk.",
+  "topic": "Major Banking Risks",
+  "statement": "The major risks identified by the bank include credit risk, market risk, liquidity risk, and operational risk encompassing IT and third-party risk.",
+  "category": "risk_management",
+  "status": "risk",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "An independent Risk Governance Structure, in line with international best practices, was put in place, in the context of separation of duties and ensuring independence of Risk Measurement, Monitoring and Control functions.",
+  "topic": "Independent Risk Governance Structure",
+  "statement": "An independent risk governance structure aligned with international best practices has been implemented to ensure independence of risk measurement, monitoring, and control functions.",
+  "category": "risk_management",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ }
+]

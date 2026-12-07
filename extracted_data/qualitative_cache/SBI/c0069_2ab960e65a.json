@@ -1,0 +1,52 @@
+[
+ {
+  "source_text": "The Bank has a policy for creation and utilisation of Countercyclical Provisioning Buffer in good times as well as for floating provisions separately for advances, investments, and general purposes.",
+  "topic": "Provisioning Buffers",
+  "statement": "The bank maintains a policy for creating and utilizing a Countercyclical Provisioning Buffer and floating provisions for advances, investments, and general purposes.",
+  "category": "risk_management",
+  "status": "ongoing",
+  "entities": []
+ },
+ {
+  "source_text": "These provisions are utilised only for contingencies under extraordinary circumstances specified in the policy with prior permission of Reserve Bank of India.",
+  "topic": "Provision Utilisation",
+  "statement": "Floating provisions and countercyclical buffers are used only for extraordinary contingencies with prior permission from the Reserve Bank of India.",
+  "category": "risk_management",
+  "status": "ongoing",
+  "entities": [
+   "Reserve Bank of India"
+  ]
+ },
+ {
+  "source_text": "If the country exposure (net) of the Bank in respect of each country does not exceed 1% of the total funded assets, no provision is maintained on such country exposures.",
+  "topic": "Country Exposure Threshold",
+  "statement": "No provisioning is maintained on net country exposures that do not exceed 1% of the bank's total funded assets.",
+  "category": "risk_management",
+  "status": "ongoing",
+  "entities": []
+ },
+ {
+  "source_text": "The Bank enter into Interest Rate derivatives (e.g. Interest Rate Swaps, Interest Rate Futures, Interest Rate Options, Interest Rate Caps and Floors, Forward Rate Agreements) and Foreign Currency Derivatives (e.g. Foreign Exchange Contracts, Currency/Cross Currency Swaps, Currency Options, Currency Futures) to hedge on-balance sheet/ off-balance sheet assets and liabilities or for trading purposes.",
+  "topic": "Derivative Instruments",
+  "statement": "The bank enters into interest rate and foreign currency derivatives for hedging balance sheet items or for trading purposes.",
+  "category": "risk_management",
+  "status": "ongoing",
+  "entities": []
+ },
+ {
+  "source_text": "Any receivable under derivative contracts, which remain overdue for more than 90 days, are reversed through Profit and Loss Account to “Suspense Account Crystallised Receivables”.",
+  "topic": "Derivative Receivables Overdue",
+  "statement": "Receivables under derivative contracts overdue for more than 90 days are reversed through the profit and loss account to a suspense account.",
+  "category": "risk_management",
+  "status": "ongoing",
+  "entities": []
+ },
+ {
+  "source_text": "Fixed Assets are carried at cost less accumulated depreciation/ amortisation except for freehold premises carried at revalued amount, being fair value at the date of revaluation less accumulated depreciation, unless stated otherwise.",
+  "topic": "Fixed Assets Valuation",
+  "statement": "Fixed assets are carried at cost less accumulated depreciation except for freehold premises which are carried at revalued amounts.",
+  "category": "asset_quality",
+  "status": "ongoing",
+  "entities": []
+ }
+]

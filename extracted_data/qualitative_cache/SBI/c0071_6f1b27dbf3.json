@@ -1,0 +1,45 @@
+[
+ {
+  "source_text": "The Bank contributes to the fund at 10% of employee's basic pay plus eligible allowance monthly. These contributions are remitted to a Trust established for this purpose and are charged to Profit and Loss Account.",
+  "topic": "Provident Fund Contribution Rate",
+  "statement": "The Bank contributes 10% of employee basic pay plus eligible allowance monthly to the Provident Fund scheme.",
+  "category": "people_customers",
+  "status": "ongoing",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "The Bank makes monthly contribution to the Pension Fund at 10% of salary in terms of SBI Employees’ Pension Fund Regulations.",
+  "topic": "Pension Fund Contribution Rate",
+  "statement": "The Bank contributes 10% of salary monthly to the Pension Fund.",
+  "category": "people_customers",
+  "status": "ongoing",
+  "entities": [
+   "State Bank of India",
+   "SBI Employees’ Pension Fund"
+  ]
+ },
+ {
+  "source_text": "The defined contribution plan i.e. a New Pension Scheme (NPS) is applicable from for all officers/ employees joining the Bank on or after 1 st August 2010. As per the scheme, these employees contribute 10% of their basic pay plus dearness allowance to the scheme together with Bank’s contribution at 14% of basic pay plus dearness allowance.",
+  "topic": "New Pension Scheme Contributions",
+  "statement": "Employees joining the Bank on or after 1st August 2010 contribute 10% of basic pay plus dearness allowance, with a Bank contribution of 14%.",
+  "category": "people_customers",
+  "status": "ongoing",
+  "entities": [
+   "New Pension Scheme",
+   "NPS Trust"
+  ]
+ },
+ {
+  "source_text": "The Bank recognises the business segment as the primary reporting segment and geographical segment as the secondary reporting segment in accordance with the RBI guidelines and in compliance with the Accounting Standard 17 issued by Institute of Chartered Accountants of India (ICAI).",
+  "topic": "Segment Reporting Framework",
+  "statement": "The Bank uses business segments as primary reporting segments and geographical segments as secondary reporting segments under RBI guidelines and ICAI standards.",
+  "category": "governance_regulatory",
+  "status": "ongoing",
+  "entities": [
+   "Reserve Bank of India",
+   "Institute of Chartered Accountants of India"
+  ]
+ }
+]

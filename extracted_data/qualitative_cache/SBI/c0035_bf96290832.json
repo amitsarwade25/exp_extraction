@@ -1,0 +1,71 @@
+[
+ {
+  "source_text": "Your Bank launched MSME digital business loans up to ₹5.0 Crores using a Business Rule Engine (BRE) for automated credit processing.",
+  "topic": "MSME digital business loans",
+  "statement": "State Bank of India launched MSME digital business loans up to ₹5.0 Crores using a Business Rule Engine for automated credit processing.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "Business Rule Engine",
+   "MSME"
+  ]
+ },
+ {
+  "source_text": "Pradhan Mantri Surya Ghar Muft Bijli Yojana: Disbursed ₹7,500.94 Crore to beneficiaries.",
+  "topic": "Pradhan Mantri Surya Ghar disbursements",
+  "statement": "The bank disbursed ₹7,500.94 Crore to beneficiaries under the Pradhan Mantri Surya Ghar Muft Bijli Yojana.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "Pradhan Mantri Surya Ghar Muft Bijli Yojana"
+  ]
+ },
+ {
+  "source_text": "DigiGOV Payments: Total payments of ₹30,496.47 Crore handled, managing 1,125 State Nodal Agency accounts with a balance of ₹30,007 Crore and 215 Central Nodal Agency accounts with a balance of ₹5,151 Crore",
+  "topic": "DigiGOV Payments handled",
+  "statement": "DigiGOV Payments handled total payments of ₹30,496.47 Crore and managed various State and Central Nodal Agency accounts.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "DigiGOV Payments"
+  ]
+ },
+ {
+  "source_text": "The sixth (last) phase of Trade Finance Revamp project (i.e. Export journeys) is under implementation and will be rolled out by 30.04.2025.",
+  "topic": "Trade Finance Revamp project",
+  "statement": "The sixth phase of the Trade Finance Revamp project is under implementation with a rollout date of 30.04.2025.",
+  "category": "digital_banking",
+  "status": "ongoing",
+  "entities": [
+   "Trade Finance Revamp project"
+  ]
+ },
+ {
+  "source_text": "Issuance Growth: 26.46 Lakh new FASTags in FY2025, total base at 60.52 Lakh.",
+  "topic": "SBI FASTag Issuance Growth",
+  "statement": "The bank issued 26.46 Lakh new FASTags in FY2025, bringing the total base to 60.52 Lakh.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "SBI FASTag"
+  ]
+ },
+ {
+  "source_text": "Disaster Recovery (DR): Fully automated with a third site for continuous data availability.",
+  "topic": "Disaster Recovery automation",
+  "statement": "The Disaster Recovery system is fully automated with a third site to ensure continuous data availability.",
+  "category": "digital_banking",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "Your Bank won the ‘Best Bank in Innovation 2024-25’ for its DigiGov Fund Management Solution Application.",
+  "topic": "Best Bank in Innovation award",
+  "statement": "State Bank of India won the Best Bank in Innovation 2024-25 award for its DigiGov Fund Management Solution Application.",
+  "category": "other",
+  "status": "completed",
+  "entities": [
+   "DigiGov Fund Management Solution Application"
+  ]
+ }
+]

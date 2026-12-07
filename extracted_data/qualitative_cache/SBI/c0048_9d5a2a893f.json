@@ -1,0 +1,83 @@
+[
+ {
+  "source_text": "The Company reported a net profit of ₹508.76 Crore for FY2025 as compared to ₹239.84 Crore for the same period of the previous year.",
+  "topic": "SBI General net profit",
+  "statement": "SBI General reported a net profit of ₹508.76 Crore for FY2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "SBI General"
+  ]
+ },
+ {
+  "source_text": "On Feb 26, 2025, the Company was renamed as SBI Factors Limited.",
+  "topic": "SBI Factors name change",
+  "statement": "SBI Factors Limited was renamed from erstwhile SBI Global Factors Ltd. on February 26, 2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "SBI Factors Limited",
+   "SBI Global Factors Ltd."
+  ]
+ },
+ {
+  "source_text": "The Company posted a net profit of ₹57.02 Crore for FY2025 as compared to ₹44.47 Crore for the same period in the previous year.",
+  "topic": "SBI Factors net profit",
+  "statement": "SBI Factors posted a net profit of ₹57.02 Crore for FY2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "SBI Factors Limited"
+  ]
+ },
+ {
+  "source_text": "As of March 31, 2025, the Company has achieved a market share of 25.3% in Individual New Business Premium (NBP), 22.08% in Individual Rated Premium and 20.8% in Total New Business Premium (NBP) among all private players.",
+  "topic": "SBI Life market share",
+  "statement": "SBI Life achieved a market share of 25.3% in Individual New Business Premium among private players as of March 31, 2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "SBI Life Insurance Company Limited"
+  ]
+ },
+ {
+  "source_text": "The Individual New Business Premium for the Company stands at ₹26,360 Cr, reflecting a growth of 11% compared to the previous year and Total New Business Premium stands at ₹35,577 Crore for the period ended March 31, 2025.",
+  "topic": "SBI Life premium growth",
+  "statement": "SBI Life's Individual New Business Premium stands at ₹26,360 Crore for the period ended March 31, 2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "SBI Life Insurance Company Limited"
+  ]
+ },
+ {
+  "source_text": "AUM of the Company crossed ₹4 trillion mark and recorded a growth of 15% at ₹4,48,039 Crore as on March 31, 2025 as compared to ₹3,88,923 Crore for the previous year.",
+  "topic": "SBI Life AUM",
+  "statement": "SBI Life's Assets Under Management reached ₹4,48,039 Crore as of March 31, 2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "SBI Life Insurance Company Limited"
+  ]
+ },
+ {
+  "source_text": "For FY2025, Indian Embedded Value (IEV) of the Company stands at ₹70,250 Crore with a growth of 21% and Value of New Business (VoNB) is at ₹5,954 Crore with growth of 7%. VoNB margin stood at 27.8%.",
+  "topic": "SBI Life embedded value and VoNB",
+  "statement": "SBI Life reported an Indian Embedded Value of ₹70,250 Crore and a VoNB margin of 27.8% for FY2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "SBI Life Insurance Company Limited"
+  ]
+ },
+ {
+  "source_text": "The solvency ratio stood at a healthy 1.96 as on March 31, 2025, against the regulatory requirement of 1.50 indicating strong financial position of the Company.",
+  "topic": "SBI Life solvency ratio",
+  "statement": "SBI Life's solvency ratio stood at 1.96 as of March 31, 2025 against the regulatory requirement of 1.50.",
+  "category": "risk_management",
+  "status": "completed",
+  "entities": [
+   "SBI Life Insurance Company Limited"
+  ]
+ }
+]

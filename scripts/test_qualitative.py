@@ -62,16 +62,15 @@ KEYWORDS = [
 # --------------------------------------------------
 
 Category = Literal[
-    "business_strategy",      # growth plans, products, segments, acquisitions, merger integration
-    "risk_management",        # risk framework, credit/market/operational/cyber risk, stress testing
-    "asset_quality",          # NPAs, slippages, recoveries, provisioning policy (qualitative)
-    "digital_banking",        # technology, digital channels, AI, platforms, cybersecurity investments
+    "business_strategy",      # growth plans, products, segments, digital/technology, acquisitions, merger integration
+    "risk_management",        # risk framework, credit/market/liquidity/operational/cyber risk, asset quality, NPAs, provisioning
     "governance_regulatory",  # board, committees, compliance, RBI/SEBI actions, penalties
-    "esg_csr",                # sustainability, climate, financial inclusion, CSR spend/programmes
-    "people_customers",       # employees, hiring, training, customer experience, complaints
+    "esg_people",             # sustainability, climate, financial inclusion, CSR, employees, customers, complaints
     "future_outlook",         # guidance, expectations, challenges ahead, opportunities
-    "other",                  # relevant to investors but fits nowhere above
 ]
+# results cached under the earlier nine-category schema are mapped onto the five above ("other" is dropped)
+LEAN_MAP = {"asset_quality": "risk_management", "digital_banking": "business_strategy",
+            "esg_csr": "esg_people", "people_customers": "esg_people", "other": None}
 Status = Literal["planned", "ongoing", "completed", "risk", "opportunity", "not_stated"]
 
 
@@ -187,15 +186,12 @@ Source file: {source_file}
 Section: {section}
 
 Categories:
-- business_strategy: growth plans, products, segments, acquisitions, merger integration
-- risk_management: risk framework and the risks the bank says it faces (credit, market, liquidity, operational, cyber)
-- asset_quality: NPAs, slippages, recoveries, provisioning policy (qualitative statements only)
-- digital_banking: technology, digital channels, AI, platforms, cybersecurity investments
+- business_strategy: growth plans, products and segments, digital and technology initiatives, acquisitions, merger integration
+- risk_management: risk framework and the risks the bank says it faces (credit, market, liquidity, operational, cyber), asset quality, NPAs, provisioning policy
 - governance_regulatory: board and committees, compliance, regulator actions, penalties, audit matters
-- esg_csr: sustainability, climate, financial inclusion, CSR programmes
-- people_customers: employees, hiring, training, customer experience, complaints
+- esg_people: sustainability, climate, financial inclusion, CSR programmes, employees, customers, complaints
 - future_outlook: management expectations, guidance, challenges ahead, opportunities
-- other: relevant to investors but fits none of the above
+If a passage fits none of these categories, skip it.
 
 Rules:
 1. Use only what the text explicitly states. Do not add facts, figures, dates or interpretations.
@@ -210,6 +206,27 @@ Rules:
 REPORT TEXT:
 {text}
 """
+
+
+MAX_CONSECUTIVE_FAILURES = 6     # stop the whole run after this many failed chunks in a row (quota exhausted, bad key, outage)
+RUN_STATE = {"abort": None, "fails": 0, "incomplete": [], "calls": 0, "max_calls": None}
+
+
+class DailyQuotaExceeded(Exception):
+    pass
+
+
+def retry_wait(error, attempt):
+    """Seconds to wait before retrying. Rate-limit (429) errors need a much longer pause than other errors."""
+    msg = str(error)
+    if "429" in msg or "RESOURCE_EXHAUSTED" in msg or "rate limit" in msg.lower():
+        return min(30 * attempt, 90)
+    return 2 ** attempt
+
+
+def is_daily_quota(error):
+    msg = str(error).lower()
+    return "perday" in msg or "per day" in msg or "daily" in msg
 
 
 def get_client():
@@ -243,8 +260,10 @@ def call_model(client, types, prompt):
             raise RuntimeError(f"empty response (finish reason: {reason})")
         except Exception as e:                     # rate limits, timeouts, invalid JSON
             last_error = e
-            wait = 2 ** attempt
-            print(f"    attempt {attempt}/{MAX_RETRIES} failed: {str(e)[:120]} -> retrying in {wait}s")
+            if is_daily_quota(e):
+                raise DailyQuotaExceeded(str(e)[:1200])
+            wait = retry_wait(e, attempt)
+            print(f"    attempt {attempt}/{MAX_RETRIES} failed: {str(e)[:200]} -> retrying in {wait}s")
             time.sleep(wait)
     print(f"    GAVE UP: {last_error}")
     return None
@@ -321,6 +340,10 @@ def run_company(key, cfg, client, types, args):
     if not path.exists():
         print(f"SKIPPED {key}: {path} not found")
         return []
+    if RUN_STATE["abort"]:
+        print(f"\nSKIPPED {key}: run stopped earlier ({RUN_STATE['abort']})")
+        RUN_STATE["incomplete"].append(key)
+        return []
     chunks = build_chunks(clean_markdown(path.read_text(encoding="utf-8")), args.max_chars)
     usable, skipped = [], {}
     for c in chunks:
@@ -342,7 +365,7 @@ def run_company(key, cfg, client, types, args):
 
     cache_dir = PROJECT_ROOT / "extracted_data" / "qualitative_cache" / key
     cache_dir.mkdir(parents=True, exist_ok=True)
-    records = []
+    records, failed, skipped = [], [], []
 
     def process(c):
         """returns (chunk, findings or None, origin); safe to run in a thread"""
@@ -350,10 +373,24 @@ def run_company(key, cfg, client, types, args):
         cache_file = cache_dir / f"{c['chunk_id']}_{digest}.json"
         if cache_file.exists():
             return c, json.loads(cache_file.read_text(encoding="utf-8")), "cache"
+        if RUN_STATE["abort"]:
+            return c, None, "skipped"                  # run was stopped: nothing is cached, a rerun will do it
+        if RUN_STATE["max_calls"] and RUN_STATE["calls"] >= RUN_STATE["max_calls"]:
+            RUN_STATE["abort"] = RUN_STATE["abort"] or f"reached --max-calls {RUN_STATE['max_calls']} (a deliberate stop)"
+            return c, None, "skipped"
+        RUN_STATE["calls"] += 1
         prompt = build_prompt(cfg["name"], cfg["fiscal_year"], cfg["source_file"], c["section"], c["text"])
-        result = call_model(client, types, prompt)
+        try:
+            result = call_model(client, types, prompt)
+        except DailyQuotaExceeded as e:
+            RUN_STATE["abort"] = f"daily quota exhausted: {e}"
+            result = None
         if result is None:
+            RUN_STATE["fails"] += 1
+            if RUN_STATE["fails"] >= MAX_CONSECUTIVE_FAILURES and not RUN_STATE["abort"]:
+                RUN_STATE["abort"] = f"{MAX_CONSECUTIVE_FAILURES} chunks failed in a row (see the error lines above)"
             return c, None, "failed"                   # not cached, so a rerun will retry it
+        RUN_STATE["fails"] = 0
         findings = [f.model_dump() for f in result]
         cache_file.write_text(json.dumps(findings, ensure_ascii=False, indent=1), encoding="utf-8")
         time.sleep(args.sleep)
@@ -362,10 +399,16 @@ def run_company(key, cfg, client, types, args):
     with ThreadPoolExecutor(max_workers=max(1, args.workers)) as pool:
         for n, (c, findings, origin) in enumerate(pool.map(process, usable), 1):
             if findings is None:
-                print(f"   [{n}/{len(usable)}] {c['chunk_id']} FAILED (will retry on the next run)")
+                (failed if origin == "failed" else skipped).append(c["chunk_id"])
+                if origin == "failed":
+                    print(f"   [{n}/{len(usable)}] {c['chunk_id']} FAILED (will retry on the next run)")
                 continue
             chunk_norm = norm_text(c["text"])
             for f in findings:
+                category = LEAN_MAP.get(f["category"], f["category"])
+                if category is None:                              # old 'other' findings: not investor-relevant
+                    continue
+                f = {**f, "category": category}
                 verified, repaired = quote_is_real(f["source_text"], chunk_norm), False
                 if not verified:                                  # try to rescue it by keeping only the real sentences
                     fixed = repair_quote(f["source_text"], c["text"])
@@ -379,6 +422,11 @@ def run_company(key, cfg, client, types, args):
                 })
             print(f"   [{n}/{len(usable)}] {c['chunk_id']} ({origin}): {len(findings)} findings | {c['section'][:50]}")
 
+    if failed or skipped:
+        RUN_STATE["incomplete"].append(key)
+        print(f"{key}: INCOMPLETE - {len(failed)} chunks failed, {len(skipped)} not attempted "
+              f"({len(usable) - len(failed) - len(skipped)} of {len(usable)} done). Rerun the same command to finish; "
+              f"chunks already done are cached and not repeated.")
     before = len(records)
     records = dedupe(records)
     for r in records:
@@ -398,13 +446,15 @@ if __name__ == "__main__":
     ap.add_argument("--company", choices=list(COMPANIES))
     ap.add_argument("--start", type=int, default=0, help="skip the first N chunks (the front pages are mostly cover and highlights)")
     ap.add_argument("--limit", type=int, help="process only N chunks per company (trial run)")
-    ap.add_argument("--workers", type=int, default=4, help="parallel API calls (lower this if you hit rate limits)")
+    ap.add_argument("--max-calls", type=int, help="stop after this many API calls, to stay inside a free-tier daily quota; rerun later to continue")
+    ap.add_argument("--workers", type=int, default=2, help="parallel API calls (lower this if you hit rate limits)")
     ap.add_argument("--dry-run", action="store_true", help="show the chunk plan without calling the API")
     ap.add_argument("--max-chars", type=int, default=MAX_CHARS)
     ap.add_argument("--min-hits", type=int, default=MIN_KEYWORD_HITS)
-    ap.add_argument("--sleep", type=float, default=0.5, help="seconds between API calls")
+    ap.add_argument("--sleep", type=float, default=1.0, help="seconds between API calls")
     args = ap.parse_args()
 
+    RUN_STATE["max_calls"] = args.max_calls
     client = types = None
     if not args.dry_run:
         client, types = get_client()
@@ -432,3 +482,10 @@ if __name__ == "__main__":
     print("\nFindings per company and category")
     print(df.pivot_table(index="category", columns="company", values="finding_id", aggfunc="count", fill_value=0).to_string())
     print(f"\nSaved {len(df)} findings to {out / 'qualitative_all.json'} and .csv")
+    if RUN_STATE["incomplete"]:
+        print(f"\n*** INCOMPLETE: {', '.join(sorted(set(RUN_STATE['incomplete'])))} not finished. "
+              f"{RUN_STATE['abort'] or 'Some chunks failed.'}\n"
+              f"*** These counts are partial. Fix the cause, then rerun the same command.")
+        if "quota" in str(RUN_STATE["abort"]).lower():
+            print("*** Gemini daily quotas reset at midnight Pacific time (about 1:30 PM India time in winter). "
+                  "Your limits are shown in Google AI Studio under rate limits.")

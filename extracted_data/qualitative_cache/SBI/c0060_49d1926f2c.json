@@ -1,0 +1,23 @@
+[
+ {
+  "source_text": "Mr. Ajay Kumar is a Director, nominated by the Central Government, u/s 19(f) of SBI Act, 1955, w.e.f. 14 th July 2023 till further order.",
+  "topic": "Government Nominee Director Appointment",
+  "statement": "Mr. Ajay Kumar serves as a Director nominated by the Central Government under section 19(f) of the SBI Act, 1955.",
+  "category": "governance_regulatory",
+  "status": "ongoing",
+  "entities": [
+   "Central Government",
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "I declare that all Board Members and Senior Management have affirmed compliance with the Bank’s Code of Conduct for the Financial Year 2024-25.",
+  "topic": "Code of Conduct Compliance",
+  "statement": "All Board members and senior management affirmed compliance with the bank's Code of Conduct for FY2024-25.",
+  "category": "governance_regulatory",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ }
+]

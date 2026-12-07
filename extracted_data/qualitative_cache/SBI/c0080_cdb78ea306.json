@@ -1,0 +1,43 @@
+[
+ {
+  "source_text": "Market related Funds Transfer Pricing (MRFTP) is followed under which a separate unit called Funding Centre has been created.",
+  "topic": "Funds Transfer Pricing Mechanism",
+  "statement": "The bank follows a Market related Funds Transfer Pricing framework using a dedicated Funding Centre unit.",
+  "category": "business_strategy",
+  "status": "ongoing",
+  "entities": [
+   "Funding Centre"
+  ]
+ },
+ {
+  "source_text": "Shri Challa Sreenivasulu Setty, Chairman (from 28 th August 2024)",
+  "topic": "Leadership Appointment",
+  "statement": "Shri Challa Sreenivasulu Setty assumed the role of Chairman starting August 28, 2024.",
+  "category": "governance_regulatory",
+  "status": "completed",
+  "entities": [
+   "State Bank of India",
+   "Shri Challa Sreenivasulu Setty"
+  ]
+ },
+ {
+  "source_text": "SBI Infra Management Solutions Pvt. Ltd. (under liquidation)",
+  "topic": "Subsidiary Liquidation",
+  "statement": "Subsidiary SBI Infra Management Solutions Pvt. Ltd. is currently under liquidation.",
+  "category": "business_strategy",
+  "status": "ongoing",
+  "entities": [
+   "SBI Infra Management Solutions Pvt. Ltd."
+  ]
+ },
+ {
+  "source_text": "SBI Home Finance Ltd. (fully dissolved)",
+  "topic": "Subsidiary Dissolution",
+  "statement": "SBI Home Finance Ltd. has been fully dissolved.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "SBI Home Finance Ltd."
+  ]
+ }
+]

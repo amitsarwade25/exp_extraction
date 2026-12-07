@@ -1,0 +1,113 @@
+[
+ {
+  "source_text": "Baa3/Stable/P-3 Moody’s",
+  "topic": "Moody's Bank Rating",
+  "statement": "Moody's rates the bank Baa3/Stable/P-3.",
+  "category": "other",
+  "status": "not_stated",
+  "entities": [
+   "Moody’s",
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "BBB-/Positive/A-3 S&P",
+  "topic": "S&P Bank Rating",
+  "statement": "S&P rates the bank BBB-/Positive/A-3.",
+  "category": "other",
+  "status": "not_stated",
+  "entities": [
+   "S&P",
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "BBB-/Stable/F3 Fitch Ratings",
+  "topic": "Fitch Ratings",
+  "statement": "Fitch Ratings assigns a rating of BBB-/Stable/F3 to the bank.",
+  "category": "other",
+  "status": "not_stated",
+  "entities": [
+   "Fitch Ratings",
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "AA+/Stable CRISIL, ICRA, CARE, India Ratings",
+  "topic": "AT-1 Bonds Rating",
+  "statement": "AT-1 Bonds are rated AA+/Stable by CRISIL, ICRA, CARE, and India Ratings.",
+  "category": "other",
+  "status": "not_stated",
+  "entities": [
+   "CRISIL",
+   "ICRA",
+   "CARE",
+   "India Ratings"
+  ]
+ },
+ {
+  "source_text": "AAA/Stable CRISIL, ICRA, CARE, India Ratings",
+  "topic": "Tier II Bonds Rating",
+  "statement": "Tier II Bonds carry an AAA/Stable rating from CRISIL, ICRA, CARE, and India Ratings.",
+  "category": "other",
+  "status": "not_stated",
+  "entities": [
+   "CRISIL",
+   "ICRA",
+   "CARE",
+   "India Ratings"
+  ]
+ },
+ {
+  "source_text": "State Bank of India (SBI) was named the Best Bank in India for 2024 by Global Finance Magazine at its 31 st Annual Best Bank Awards in Washington, D.C.",
+  "topic": "Best Bank Award 2024",
+  "statement": "State Bank of India was named the Best Bank in India for 2024 by Global Finance Magazine.",
+  "category": "other",
+  "status": "completed",
+  "entities": [
+   "State Bank of India",
+   "Global Finance Magazine"
+  ]
+ },
+ {
+  "source_text": "Ranked 4 th Most Trustworthy Bank Globally by Newsweek for the year 2024",
+  "topic": "Global Trustworthiness Ranking",
+  "statement": "Newsweek ranked the bank as the 4th Most Trustworthy Bank Globally for 2024.",
+  "category": "other",
+  "status": "completed",
+  "entities": [
+   "Newsweek",
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "Our flagship mobile app, YONO, extends beyond banking to offer a comprehensive suite of investment, insurance, and shopping solutions, enabling customers to transact and engage anytime, anywhere.",
+  "topic": "YONO Digital Platform",
+  "statement": "The YONO mobile app offers banking, investment, insurance, and shopping solutions.",
+  "category": "digital_banking",
+  "status": "ongoing",
+  "entities": [
+   "YONO"
+  ]
+ },
+ {
+  "source_text": "244 Overseas offices",
+  "topic": "Overseas Office Count",
+  "statement": "The bank maintains 244 overseas offices.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "International Banking Group"
+  ]
+ },
+ {
+  "source_text": "29 Countries",
+  "topic": "Global Geographic Presence",
+  "statement": "The bank operates across 29 countries.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "International Banking Group"
+  ]
+ }
+]

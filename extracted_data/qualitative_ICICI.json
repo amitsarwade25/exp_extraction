@@ -1,0 +1,446 @@
+[
+  {
+    "company": "ICICI",
+    "fiscal_year": "FY2025",
+    "source_file": "ICICI_AR_25.pdf",
+    "chunk_id": "c0006",
+    "section": "BOARD MEMBERS | KEY PERSONNEL | Audit Committee (+9 more)",
+    "source_text": "During the year, the Bank has launched DigiEase – a new digital onboarding platform for business banking customers, to provide seamless onboarding experience while enhancing capability for the organisation.",
+    "topic": "DigiEase Platform Launch",
+    "statement": "The bank launched DigiEase, a new digital onboarding platform for business banking customers.",
+    "category": "business_strategy",
+    "status": "completed",
+    "entities": [
+      "DigiEase"
+    ],
+    "source_verified": true,
+    "quote_repaired": false,
+    "finding_id": "cb26728a8357"
+  },
+  {
+    "company": "ICICI",
+    "fiscal_year": "FY2025",
+    "source_file": "ICICI_AR_25.pdf",
+    "chunk_id": "c0006",
+    "section": "BOARD MEMBERS | KEY PERSONNEL | Audit Committee (+9 more)",
+    "source_text": "The Bank has upgraded to a single enterprise level customer relationship management platform – iCRM, with holistic capabilities, enabling our teams to better understand and serve customers effectively.",
+    "topic": "iCRM Platform Upgrade",
+    "statement": "The bank upgraded to a single enterprise-level customer relationship management platform named iCRM.",
+    "category": "business_strategy",
+    "status": "completed",
+    "entities": [
+      "iCRM"
+    ],
+    "source_verified": true,
+    "quote_repaired": false,
+    "finding_id": "7971ea9190e8"
+  },
+  {
+    "company": "ICICI",
+    "fiscal_year": "FY2025",
+    "source_file": "ICICI_AR_25.pdf",
+    "chunk_id": "c0006",
+    "section": "BOARD MEMBERS | KEY PERSONNEL | Audit Committee (+9 more)",
+    "source_text": "We further enhanced the allocation towards corporate social responsibility, with efforts through the ICICI Foundation for Inclusive Growth benefitting an estimated 19 million individuals till fiscal 2025.",
+    "topic": "CSR and ICICI Foundation",
+    "statement": "Efforts through the ICICI Foundation for Inclusive Growth benefited an estimated 19 million individuals till fiscal 2025.",
+    "category": "esg_people",
+    "status": "completed",
+    "entities": [
+      "ICICI Foundation for Inclusive Growth"
+    ],
+    "source_verified": true,
+    "quote_repaired": false,
+    "finding_id": "aafb6c8ca038"
+  },
+  {
+    "company": "ICICI",
+    "fiscal_year": "FY2025",
+    "source_file": "ICICI_AR_25.pdf",
+    "chunk_id": "c0006",
+    "section": "BOARD MEMBERS | KEY PERSONNEL | Audit Committee (+9 more)",
+    "source_text": "Our continuing investments in technology including computing infrastructure and AI capabilities are designed to drive operational effectiveness and seamless customer experience.",
+    "topic": "Technology and AI Investments",
+    "statement": "The bank is continuing investments in computing infrastructure and AI capabilities to drive operational effectiveness.",
+    "category": "business_strategy",
+    "status": "ongoing",
+    "entities": [],
+    "source_verified": true,
+    "quote_repaired": false,
+    "finding_id": "1afe35230341"
+  },
+  {
+    "company": "ICICI",
+    "fiscal_year": "FY2025",
+    "source_file": "ICICI_AR_25.pdf",
+    "chunk_id": "c0006",
+    "section": "BOARD MEMBERS | KEY PERSONNEL | Audit Committee (+9 more)",
+    "source_text": "The Bank continues to foster agile risk management in a constantly evolving financial landscape with a focus on return of capital and right counterparty selection.",
+    "topic": "Risk Management and Counterparty Selection",
+    "statement": "The bank focuses on agile risk management, return of capital, and right counterparty selection.",
+    "category": "risk_management",
+    "status": "ongoing",
+    "entities": [],
+    "source_verified": true,
+    "quote_repaired": false,
+    "finding_id": "20ac8ccb153e"
+  },
+  {
+    "company": "ICICI",
+    "fiscal_year": "FY2025",
+    "source_file": "ICICI_AR_25.pdf",
+    "chunk_id": "c0006",
+    "section": "BOARD MEMBERS | KEY PERSONNEL | Audit Committee (+9 more)",
+    "source_text": "We continue to strengthen our credit policies and focus on selection of quality counterparties by leveraging data analytics and public digital infrastructure.",
+    "topic": "Credit Policies and Counterparty Quality",
+    "statement": "The bank is strengthening credit policies and selecting quality counterparties using data analytics and public digital infrastructure.",
+    "category": "risk_management",
+    "status": "ongoing",
+    "entities": [],
+    "source_verified": true,
+    "quote_repaired": false,
+    "finding_id": "402d6a6af796"
+  },
+  {
+    "company": "ICICI",
+    "fiscal_year": "FY2025",
+    "source_file": "ICICI_AR_25.pdf",
+    "chunk_id": "c0006",
+    "section": "BOARD MEMBERS | KEY PERSONNEL | Audit Committee (+9 more)",
+    "source_text": "During fiscal 2025, we further strengthened sustainability practices at the Bank through various initiatives, that eventually would converge to meet the objectives of carbon neutrality.",
+    "topic": "Sustainability and Carbon Neutrality",
+    "statement": "During fiscal 2025, the bank strengthened sustainability practices with initiatives converging toward carbon neutrality.",
+    "category": "esg_people",
+    "status": "ongoing",
+    "entities": [],
+    "source_verified": true,
+    "quote_repaired": false,
+    "finding_id": "4e96c24d4eba"
+  },
+  {
+    "company": "ICICI",
+    "fiscal_year": "FY2025",
+    "source_file": "ICICI_AR_25.pdf",
+    "chunk_id": "c0007",
+    "section": "CAPITALS | FINANCIAL CAPITAL | HUMAN CAPITAL (+18 more)",
+    "source_text": "Profit Before Tax Excluding Treasury:\n₹607.13\nbillion\nin fiscal 2025",
+    "topic": "Profit Before Tax Excluding Treasury",
+    "statement": "ICICI Bank reported a profit before tax excluding treasury of 607.13 billion rupees in fiscal 2025.",
+    "category": "business_strategy",
+    "status": "completed",
+    "entities": [
+      "ICICI Bank"
+    ],
+    "source_verified": true,
+    "quote_repaired": false,
+    "finding_id": "5e8247b4c055"
+  },
+  {
+    "company": "ICICI",
+    "fiscal_year": "FY2025",
+    "source_file": "ICICI_AR_25.pdf",
+    "chunk_id": "c0007",
+    "section": "CAPITALS | FINANCIAL CAPITAL | HUMAN CAPITAL (+18 more)",
+    "source_text": "Profit After Tax:\n₹472.27\nbillion\nin fiscal 2025",
+    "topic": "Profit After Tax",
+    "statement": "ICICI Bank achieved a profit after tax of 472.27 billion rupees in fiscal 2025.",
+    "category": "business_strategy",
+    "status": "completed",
+    "entities": [
+      "ICICI Bank"
+    ],
+    "source_verified": true,
+    "quote_repaired": false,
+    "finding_id": "c63e3209eaa2"
+  },
+  {
+    "company": "ICICI",
+    "fiscal_year": "FY2025",
+    "source_file": "ICICI_AR_25.pdf",
+    "chunk_id": "c0007",
+    "section": "CAPITALS | FINANCIAL CAPITAL | HUMAN CAPITAL (+18 more)",
+    "source_text": "Loans and Advances:\n₹13,417.66\nbillion\nat March 31, 2025",
+    "topic": "Loans and Advances",
+    "statement": "Loans and advances stood at 13,417.66 billion rupees as of March 31, 2025.",
+    "category": "risk_management",
+    "status": "completed",
+    "entities": [
+      "ICICI Bank"
+    ],
+    "source_verified": true,
+    "quote_repaired": false,
+    "finding_id": "e31033fbed32"
+  },
+  {
+    "company": "ICICI",
+    "fiscal_year": "FY2025",
+    "source_file": "ICICI_AR_25.pdf",
+    "chunk_id": "c0007",
+    "section": "CAPITALS | FINANCIAL CAPITAL | HUMAN CAPITAL (+18 more)",
+    "source_text": "Total Deposits:\n₹16,103.48\nbillion\nat March 31, 2025",
+    "topic": "Total Deposits",
+    "statement": "Total deposits reached 16,103.48 billion rupees as of March 31, 2025.",
+    "category": "business_strategy",
+    "status": "completed",
+    "entities": [
+      "ICICI Bank"
+    ],
+    "source_verified": true,
+    "quote_repaired": false,
+    "finding_id": "d9748d3db9f2"
+  },
+  {
+    "company": "ICICI",
+    "fiscal_year": "FY2025",
+    "source_file": "ICICI_AR_25.pdf",
+    "chunk_id": "c0007",
+    "section": "CAPITALS | FINANCIAL CAPITAL | HUMAN CAPITAL (+18 more)",
+    "source_text": "Participating in development efforts through the ICICI Foundation for Inclusive Growth",
+    "topic": "ICICI Foundation Development Efforts",
+    "statement": "The bank participates in development efforts through the ICICI Foundation for Inclusive Growth.",
+    "category": "esg_people",
+    "status": "ongoing",
+    "entities": [
+      "ICICI Foundation for Inclusive Growth"
+    ],
+    "source_verified": true,
+    "quote_repaired": false,
+    "finding_id": "3b3152d44742"
+  },
+  {
+    "company": "ICICI",
+    "fiscal_year": "FY2025",
+    "source_file": "ICICI_AR_25.pdf",
+    "chunk_id": "c0009",
+    "section": "OUR BUSINESS STRATEGY | I. PRINCIPLES | a. Return of Capital (+4 more)",
+    "source_text": "The Bank is focussed on the principle of ‘Return of Capital’ emphasising the need to prioritise conservation of capital.",
+    "topic": "Return of Capital Principle",
+    "statement": "The bank focuses on the principle of Return of Capital to prioritize the conservation of capital.",
+    "category": "business_strategy",
+    "status": "ongoing",
+    "entities": [
+      "ICICI Bank"
+    ],
+    "source_verified": true,
+    "quote_repaired": false,
+    "finding_id": "4460598c0b73"
+  },
+  {
+    "company": "ICICI",
+    "fiscal_year": "FY2025",
+    "source_file": "ICICI_AR_25.pdf",
+    "chunk_id": "c0009",
+    "section": "OUR BUSINESS STRATEGY | I. PRINCIPLES | a. Return of Capital (+4 more)",
+    "source_text": "The Bank focusses on growing its loan portfolio in a granular manner with a focus on risk and reward.",
+    "topic": "Granular Loan Portfolio Growth",
+    "statement": "The bank focuses on growing its loan portfolio in a granular manner while balancing risk and reward.",
+    "category": "business_strategy",
+    "status": "ongoing",
+    "entities": [
+      "ICICI Bank"
+    ],
+    "source_verified": true,
+    "quote_repaired": false,
+    "finding_id": "db73fe0ff29b"
+  },
+  {
+    "company": "ICICI",
+    "fiscal_year": "FY2025",
+    "source_file": "ICICI_AR_25.pdf",
+    "chunk_id": "c0009",
+    "section": "OUR BUSINESS STRATEGY | I. PRINCIPLES | a. Return of Capital (+4 more)",
+    "source_text": "In line with this philosophy, the Bank, over the years, has taken various initiatives such as removing and rationalising prepayment/foreclosure charges on certain products and not selling third-party products which may have adverse outcomes for customers.",
+    "topic": "Customer Charges and Product Sales",
+    "statement": "The bank removed and rationalized prepayment and foreclosure charges on certain products and restricted the sale of third-party products with potential adverse outcomes.",
+    "category": "esg_people",
+    "status": "completed",
+    "entities": [
+      "ICICI Bank"
+    ],
+    "source_verified": true,
+    "quote_repaired": false,
+    "finding_id": "da9b4c63bb61"
+  },
+  {
+    "company": "ICICI",
+    "fiscal_year": "FY2025",
+    "source_file": "ICICI_AR_25.pdf",
+    "chunk_id": "c0009",
+    "section": "OUR BUSINESS STRATEGY | I. PRINCIPLES | a. Return of Capital (+4 more)",
+    "source_text": "The Bank has realigned its organisation and compensation structure to better support its Customer-360° strategy.",
+    "topic": "Customer-360 Strategy Realignment",
+    "statement": "The bank realigned its organization and compensation structure to support its Customer-360 strategy.",
+    "category": "business_strategy",
+    "status": "completed",
+    "entities": [
+      "ICICI Bank",
+      "Customer-360"
+    ],
+    "source_verified": true,
+    "quote_repaired": false,
+    "finding_id": "9e55aef37db3"
+  },
+  {
+    "company": "ICICI",
+    "fiscal_year": "FY2025",
+    "source_file": "ICICI_AR_25.pdf",
+    "chunk_id": "c0009",
+    "section": "OUR BUSINESS STRATEGY | I. PRINCIPLES | a. Return of Capital (+4 more)",
+    "source_text": "We seek to adopt an agile risk management approach that allows us to identify, assess and mitigate risks proactively.",
+    "topic": "Agile Risk Management Approach",
+    "statement": "The bank adopts an agile risk management approach to proactively identify, assess, and mitigate risks.",
+    "category": "risk_management",
+    "status": "ongoing",
+    "entities": [
+      "ICICI Bank"
+    ],
+    "source_verified": true,
+    "quote_repaired": false,
+    "finding_id": "5db21cea5947"
+  },
+  {
+    "company": "ICICI",
+    "fiscal_year": "FY2025",
+    "source_file": "ICICI_AR_25.pdf",
+    "chunk_id": "c0009",
+    "section": "OUR BUSINESS STRATEGY | I. PRINCIPLES | a. Return of Capital (+4 more)",
+    "source_text": "The Risk and Compliance Culture Policy establishes the guiding principles and the framework for implementation of the same.",
+    "topic": "Risk and Compliance Culture Policy",
+    "statement": "The Risk and Compliance Culture Policy establishes guiding principles and an implementation framework.",
+    "category": "governance_regulatory",
+    "status": "ongoing",
+    "entities": [
+      "ICICI Bank"
+    ],
+    "source_verified": true,
+    "quote_repaired": false,
+    "finding_id": "9dd77936aec5"
+  },
+  {
+    "company": "ICICI",
+    "fiscal_year": "FY2025",
+    "source_file": "ICICI_AR_25.pdf",
+    "chunk_id": "c0011",
+    "section": "Approach to Ecosystem | d. Collaborations and Partnerships | OUR BUSINESS STRATEGY (+1 more)",
+    "source_text": "The Bank aims to provide 360° solutions to the new-to-bank customers that have been acquired through various co-branded credit cards.",
+    "topic": "Co-branded credit cards",
+    "statement": "The Bank targets providing 360-degree solutions to new-to-bank customers acquired via co-branded credit cards.",
+    "category": "business_strategy",
+    "status": "ongoing",
+    "entities": [
+      "ICICI Bank"
+    ],
+    "source_verified": true,
+    "quote_repaired": false,
+    "finding_id": "d83e473cba6a"
+  },
+  {
+    "company": "ICICI",
+    "fiscal_year": "FY2025",
+    "source_file": "ICICI_AR_25.pdf",
+    "chunk_id": "c0011",
+    "section": "Approach to Ecosystem | d. Collaborations and Partnerships | OUR BUSINESS STRATEGY (+1 more)",
+    "source_text": "The growth in credit card transactions was driven by higher activation rate through digital onboarding of customers, acquiring progressive profile customers and automated and effective portfolio management.",
+    "topic": "Credit card transaction growth",
+    "statement": "Growth in credit card transactions is driven by higher activation rates through digital onboarding, progressive customer acquisition, and automated portfolio management.",
+    "category": "business_strategy",
+    "status": "ongoing",
+    "entities": [
+      "ICICI Bank"
+    ],
+    "source_verified": true,
+    "quote_repaired": false,
+    "finding_id": "f266f021be84"
+  },
+  {
+    "company": "ICICI",
+    "fiscal_year": "FY2025",
+    "source_file": "ICICI_AR_25.pdf",
+    "chunk_id": "c0011",
+    "section": "Approach to Ecosystem | d. Collaborations and Partnerships | OUR BUSINESS STRATEGY (+1 more)",
+    "source_text": "The Bank has not only pioneered the usage of FASTag for payments at various national and state highways, toll plazas but also expanded use cases to parking payments at airports, ports and malls across the country.",
+    "topic": "FASTag and payment use cases",
+    "statement": "The Bank has expanded FASTag payment use cases from highways and toll plazas to parking payments at airports, ports, and malls.",
+    "category": "business_strategy",
+    "status": "completed",
+    "entities": [
+      "FASTag",
+      "ICICI Bank"
+    ],
+    "source_verified": true,
+    "quote_repaired": false,
+    "finding_id": "0a8b3e0979e4"
+  },
+  {
+    "company": "ICICI",
+    "fiscal_year": "FY2025",
+    "source_file": "ICICI_AR_25.pdf",
+    "chunk_id": "c0011",
+    "section": "Approach to Ecosystem | d. Collaborations and Partnerships | OUR BUSINESS STRATEGY (+1 more)",
+    "source_text": "Partnerships with technology companies and platforms with large customer bases and operational excellence offer unique opportunities for growth, enhancing service delivery and customer experience in a safe banking environment.",
+    "topic": "Technology partnerships for growth",
+    "statement": "Partnerships with technology companies and platforms provide growth opportunities and enhance service delivery and customer experience.",
+    "category": "business_strategy",
+    "status": "opportunity",
+    "entities": [
+      "ICICI Bank"
+    ],
+    "source_verified": true,
+    "quote_repaired": false,
+    "finding_id": "3b7fb88f8180"
+  },
+  {
+    "company": "ICICI",
+    "fiscal_year": "FY2025",
+    "source_file": "ICICI_AR_25.pdf",
+    "chunk_id": "c0011",
+    "section": "Approach to Ecosystem | d. Collaborations and Partnerships | OUR BUSINESS STRATEGY (+1 more)",
+    "source_text": "In alignment with this evolution, the Bank has created a platform to foster collaboration and co-create innovative solutions with startups.",
+    "topic": "Startup collaboration platform",
+    "statement": "The Bank created a platform to foster collaboration and co-create innovative solutions with startups.",
+    "category": "business_strategy",
+    "status": "completed",
+    "entities": [
+      "ICICI Bank"
+    ],
+    "source_verified": true,
+    "quote_repaired": false,
+    "finding_id": "fb4a75bb74fe"
+  },
+  {
+    "company": "ICICI",
+    "fiscal_year": "FY2025",
+    "source_file": "ICICI_AR_25.pdf",
+    "chunk_id": "c0011",
+    "section": "Approach to Ecosystem | d. Collaborations and Partnerships | OUR BUSINESS STRATEGY (+1 more)",
+    "source_text": "Collaborating with startups accelerates the adoption of evolving technologies at scale, such as artificial intelligence (AI), machine learning (ML), computer vision, and cloud computing.",
+    "topic": "Technology adoption through startups",
+    "statement": "Collaborating with startups accelerates the adoption of artificial intelligence, machine learning, computer vision, and cloud computing at scale.",
+    "category": "business_strategy",
+    "status": "ongoing",
+    "entities": [
+      "ICICI Bank"
+    ],
+    "source_verified": true,
+    "quote_repaired": false,
+    "finding_id": "7e5103087c04"
+  },
+  {
+    "company": "ICICI",
+    "fiscal_year": "FY2025",
+    "source_file": "ICICI_AR_25.pdf",
+    "chunk_id": "c0011",
+    "section": "Approach to Ecosystem | d. Collaborations and Partnerships | OUR BUSINESS STRATEGY (+1 more)",
+    "source_text": "This approach has delivered significant impact across domains such as digital onboarding solutions including video KYC (Know Your Customer), supply chain financing solution for anchor corporates, AI/ML powered Bank Guarantee (BG) processing, automated speech recognition and contextual conversation bot, real estate collateral management, leveraging satellite data to enhance collection efficiency and rural finance underwriting.",
+    "topic": "Digital transformation applications",
+    "statement": "The technology-driven approach impacts areas including video KYC, supply chain financing, AI/ML-powered bank guarantee processing, conversation bots, and satellite data for collections.",
+    "category": "business_strategy",
+    "status": "completed",
+    "entities": [
+      "ICICI Bank"
+    ],
+    "source_verified": true,
+    "quote_repaired": false,
+    "finding_id": "3ab57fde8e6c"
+  }
+]

@@ -1,0 +1,46 @@
+[
+ {
+  "source_text": "A term loan is classified as a non-performing asset if interest and / or instalment of principal remains overdue for a period of more than 90 days.",
+  "topic": "Term loan NPA classification",
+  "statement": "Term loans are classified as non-performing assets when interest or principal instalments are overdue for more than 90 days.",
+  "category": "asset_quality",
+  "status": "ongoing",
+  "entities": []
+ },
+ {
+  "source_text": "An Overdraft or Cash Credit is classified as a non-performing asset, if, the account remains \"out of order\", i.e. if the outstanding balance in the CC/OD account is less than the sanctioned limit/drawing power but there are no credits continuously for 90 days",
+  "topic": "CC/OD NPA classification",
+  "statement": "Overdraft or cash credit accounts are classified as non-performing assets if they remain out of order with no continuous credits for 90 days.",
+  "category": "asset_quality",
+  "status": "ongoing",
+  "entities": []
+ },
+ {
+  "source_text": "The bills purchased / discounted are classified as non-performing Asset if the bill remains overdue for a period of more than 90 days.",
+  "topic": "Bills discounted NPA classification",
+  "statement": "Bills purchased or discounted are classified as non-performing assets when overdue for more than 90 days.",
+  "category": "asset_quality",
+  "status": "ongoing",
+  "entities": []
+ },
+ {
+  "source_text": "In respect of foreign offices / entities, the classification of loans and advances and provisions for NPAs are made as per the local regulations or as per the norms of RBI, whichever is more stringent.",
+  "topic": "Foreign offices NPA norms",
+  "statement": "Foreign offices and entities classify loans and make NPA provisions based on local regulations or RBI norms, whichever is more stringent.",
+  "category": "risk_management",
+  "status": "ongoing",
+  "entities": [
+   "RBI"
+  ]
+ },
+ {
+  "source_text": "For restructured/ rescheduled assets, provisions are made in accordance with the guidelines issued by the RBI, which require that the difference between the fair value of the loans/ advances before and after restructuring is provided for",
+  "topic": "Restructured assets provisioning",
+  "statement": "Provisions for restructured or rescheduled assets cover the difference in fair value of loans before and after restructuring per RBI guidelines.",
+  "category": "asset_quality",
+  "status": "ongoing",
+  "entities": [
+   "RBI"
+  ]
+ }
+]

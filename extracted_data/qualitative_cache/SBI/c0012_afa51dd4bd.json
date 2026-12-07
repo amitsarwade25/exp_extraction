@@ -1,0 +1,82 @@
+[
+ {
+  "source_text": "- Entire loan portfolio qualifies under **Priority Sector Lending (PSL)** norms",
+  "topic": "Aashray Home Loan PSL qualification",
+  "statement": "The entire loan portfolio of Aashray Home Loan qualifies under Priority Sector Lending norms.",
+  "category": "business_strategy",
+  "status": "ongoing",
+  "entities": [
+   "Aashray Home Loan"
+  ]
+ },
+ {
+  "source_text": "- **18,537 RERA-approved residential projects** have been sanctioned under the BTU framework, ensuring faster processing and seamless financing for homebuyers",
+  "topic": "Builder Tie-Up RERA projects",
+  "statement": "18,537 RERA-approved residential projects have been sanctioned under the Builder Tie-Up framework.",
+  "category": "business_strategy",
+  "status": "ongoing",
+  "entities": [
+   "Builder Tie-Up"
+  ]
+ },
+ {
+  "source_text": "These initiatives drove Auto Loan growth by ₹10,557 Crore (9.06% YoY) as of 31.03.2025, with disbursements of ₹50,556 Crore and NPAs contained at 0.38%, as of 31.03.2025",
+  "topic": "Auto Loan growth and NPAs",
+  "statement": "Auto Loans grew by ₹10,557 Crore with disbursements of ₹50,556 Crore and NPAs contained at 0.38% as of March 31, 2025.",
+  "category": "asset_quality",
+  "status": "completed",
+  "entities": [
+   "Auto Loans"
+  ]
+ },
+ {
+  "source_text": "During the year, the Bank empowered 1,29,222 students with financial assistance totalling ₹14,722 Crore—of which 40.40% was extended to girl students.",
+  "topic": "Education Loan financial assistance",
+  "statement": "The bank provided financial assistance totalling ₹14,722 Crore to 129,222 students during the year.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "Education Loans"
+  ]
+ },
+ {
+  "source_text": "As of 31.03.2025, the portfolio stands at ₹3,50,138 Crore, with ₹1.51 Lakh Crore disbursed to over 22 Lakh customers in FY2025.",
+  "topic": "Personal Loan portfolio size",
+  "statement": "The personal loan portfolio reached ₹3,50,138 Crore with ₹1.51 Lakh Crore disbursed to over 22 Lakh customers in FY2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "Personal Loans"
+  ]
+ },
+ {
+  "source_text": "real-time loan document processing (e-stamping and e-signatures) through Digital Document Execution as of 31.03.2025",
+  "topic": "Digital Document Execution coverage",
+  "statement": "Real-time loan document processing through Digital Document Execution was active across 25 states as of March 31, 2025.",
+  "category": "digital_banking",
+  "status": "ongoing",
+  "entities": [
+   "Digital Document Execution"
+  ]
+ },
+ {
+  "source_text": "In FY2025, ₹31,886 Crore has been sanctioned to over 7.32 Lakh customers (as of 31.03.2025).",
+  "topic": "Pension Loan disbursements",
+  "statement": "Pension loans amounting to ₹31,886 Crore were sanctioned to over 7.32 Lakh customers in FY2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "Pension Loan Scheme"
+  ]
+ },
+ {
+  "source_text": "Your Bank remains the largest Education Loan provider in India, commanding a 32.21% market share in the loan portfolio among ASCBs as of March 2025.",
+  "topic": "Education Loan market share",
+  "statement": "The bank held a 32.21% market share in the education loan portfolio among ASCBs as of March 2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "ASCBs"
+  ]
+ }
+]

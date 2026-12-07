@@ -1,0 +1,78 @@
+[
+ {
+  "source_text": "Excess Provision amounting to ₹523.37 Crore (Previous year ₹1,122.18 Crore) on sale of NPAs to Securitisation Company (SC)/Reconstruction Company (RC) has been credited in the Profit & Loss Account.",
+  "topic": "Excess provision on sale of NPAs",
+  "statement": "An excess provision of ₹523.37 Crore on the sale of NPAs to Securitisation or Reconstruction Companies was credited to the Profit and Loss Account.",
+  "category": "asset_quality",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "During the year ended 31 st March 2025, investment made in Security Receipts (SRs) was ₹3,175.28 Crore (Previous year ₹674.18 Crore).",
+  "topic": "Investment in Security Receipts",
+  "statement": "The bank invested ₹3,175.28 Crore in Security Receipts during the financial year ended March 31, 2025.",
+  "category": "asset_quality",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "Book value of the Government guaranteed Security Receipts (backed by NPAs) as on 31 st March 2025 is ₹3,874.99 Crore.",
+  "topic": "Government guaranteed Security Receipts",
+  "statement": "The book value of Government guaranteed Security Receipts backed by NPAs stood at ₹3,874.99 Crore as of March 31, 2025.",
+  "category": "asset_quality",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "The Bank has purchased homogeneous assets from NBFCs/HFCs/MFIs which are not in default under the Direct Assignment Route covered under Transfer of Loan Exposure.",
+  "topic": "Purchase of non-default loans",
+  "statement": "The bank purchased homogeneous assets not in default from NBFCs, HFCs, and MFIs via the Direct Assignment Route.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "During the financial year ended on 31 st March 2025, the Bank reported 10,465 (Previous year 13,158) digital payment frauds amounting to ₹67.52 Crore (Previous year ₹88.91 Crore).",
+  "topic": "Digital payment frauds reported",
+  "statement": "The bank reported 10,465 digital payment frauds amounting to ₹67.52 Crore during the financial year ended March 31, 2025.",
+  "category": "risk_management",
+  "status": "risk",
+  "entities": []
+ },
+ {
+  "source_text": "The country exposure (net funded) of the Bank for any country does not exceed 1% of its total assets except on USA, hence provision for the country exposure on USA has been made.",
+  "topic": "Country exposure and USA provision",
+  "statement": "Provisions were made for country exposure on the USA as it exceeded 1% of the bank's total assets.",
+  "category": "risk_management",
+  "status": "risk",
+  "entities": []
+ },
+ {
+  "source_text": "The total factoring exposure as at 31 st March 2025 is ₹59,068.84 Crore. (Previous Year ₹48,784.96 Crore), this includes an outstanding of ₹22,334.29 Crore towards factoring undertaken on Trade Receivables Discounting System",
+  "topic": "Total factoring exposure",
+  "statement": "The total factoring exposure reached ₹59,068.84 Crore as of March 31, 2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "Trade Receivables Discounting System"
+  ]
+ },
+ {
+  "source_text": "Capital allocated for Currency Induced Credit Risk amounts to ₹574.69 Crore (Previous Year ₹533.46 Crore).",
+  "topic": "Capital allocated for currency risk",
+  "statement": "The bank allocated ₹574.69 Crore of capital for Currency Induced Credit Risk as of March 31, 2025.",
+  "category": "risk_management",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "The Bank has not exceeded the single borrower exposure & Group Borrower exposure prudential limits as prescribed by RBI.",
+  "topic": "Borrower exposure limits compliance",
+  "statement": "The bank stayed within the single borrower and group borrower exposure limits prescribed by the Reserve Bank of India.",
+  "category": "governance_regulatory",
+  "status": "completed",
+  "entities": [
+   "RBI"
+  ]
+ }
+]

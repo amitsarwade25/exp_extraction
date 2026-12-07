@@ -1,0 +1,46 @@
+[
+ {
+  "source_text": "Launched on 26 th January 2025, SBI ACE empowers employees to celebrate achievements and milestones, creating a culture of appreciation and shared success.",
+  "topic": "SBI ACE Platform Launch",
+  "statement": "State Bank of India launched the SBI ACE social networking platform for employees on January 26, 2025.",
+  "category": "people_customers",
+  "status": "completed",
+  "entities": [
+   "SBI ACE"
+  ]
+ },
+ {
+  "source_text": "Currently, 89% of employees under CDS are evaluated using objective, data-backed KRAs, applied consistently up to the Deputy Managing Director level.",
+  "topic": "Career Development System Evaluation",
+  "statement": "Eighty-nine percent of employees under the Career Development System are evaluated using objective, data-backed KRAs.",
+  "category": "people_customers",
+  "status": "ongoing",
+  "entities": [
+   "Career Development System"
+  ]
+ },
+ {
+  "source_text": "- Entry-Level Roles:\n - 2,007 Probationary Officers\n - 954 Specialist Cadre Officers\n - 3,719 Circle-Based Officers\n - 8,288 Junior Associates",
+  "topic": "FY2025 Recruitment Numbers",
+  "statement": "The bank recruited 2,007 Probationary Officers, 954 Specialist Cadre Officers, 3,719 Circle-Based Officers, and 8,288 Junior Associates in FY2025.",
+  "category": "people_customers",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "- Upcoming: 14,191 clerical vacancies (FY2026) for enhanced customer service.",
+  "topic": "Upcoming FY2026 Recruitment",
+  "statement": "State Bank of India has 14,191 upcoming clerical vacancies planned for FY2026.",
+  "category": "people_customers",
+  "status": "planned",
+  "entities": []
+ },
+ {
+  "source_text": "By hiring 68 sportspersons (in progress), your Bank: - Brings a winning mindset to the workplace",
+  "topic": "Sportsperson Hiring",
+  "statement": "The recruitment of 68 sportspersons by the bank is currently in progress.",
+  "category": "people_customers",
+  "status": "ongoing",
+  "entities": []
+ }
+]

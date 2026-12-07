@@ -1,0 +1,40 @@
+[
+ {
+  "source_text": "Provision for reward points in relation to the “Enterprise-Wide Loyalty Programme” of the Bank is being provided for on the basis of actuarial estimates.",
+  "topic": "Enterprise-Wide Loyalty Programme Provision",
+  "statement": "The Bank provides for reward points under its Enterprise-Wide Loyalty Programme using actuarial estimates.",
+  "category": "risk_management",
+  "status": "ongoing",
+  "entities": [
+   "Enterprise-Wide Loyalty Programme"
+  ]
+ },
+ {
+  "source_text": "Revenue and other Reserve include Special Reserve created under Section 36(i)(viii) of the Income Tax Act, 1961. The Board of Directors of the Bank has passed a resolution approving creation of the reserve and confirming that it has no intention to make withdrawal from the Special Reserve.",
+  "topic": "Special Reserve Creation",
+  "statement": "The Board of Directors confirmed no intention to withdraw from the Special Reserve created under Section 36(i)(viii) of the Income Tax Act, 1961.",
+  "category": "governance_regulatory",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "During the financial year 2024-25, the Bank has allotted 8,100 equity shares of ₹1/- each for cash at a premium of ₹158/- per equity share out of shares held in abeyance for resolution of dispute for title of Right Issue-2008.",
+  "topic": "Equity Shares Allotment",
+  "statement": "During FY2025, the Bank allotted 8,100 equity shares for cash out of shares held in abeyance for the Right Issue-2008 title dispute.",
+  "category": "other",
+  "status": "completed",
+  "entities": [
+   "Right Issue-2008"
+  ]
+ },
+ {
+  "source_text": "At the end of the financial year 7,85,130 shares are held in abeyance for resolution of dispute for title to the Right Issue-2008.",
+  "topic": "Shares Held in Abeyance",
+  "statement": "At the end of the financial year, 7,85,130 shares remained held in abeyance pending resolution of the Right Issue-2008 title dispute.",
+  "category": "other",
+  "status": "ongoing",
+  "entities": [
+   "Right Issue-2008"
+  ]
+ }
+]

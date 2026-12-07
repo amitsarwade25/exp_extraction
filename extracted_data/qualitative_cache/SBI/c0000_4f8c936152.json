@@ -1,0 +1,102 @@
+[
+ {
+  "source_text": "Net Profit FY2025 ₹70,901 Crore",
+  "topic": "Net Profit FY2025",
+  "statement": "State Bank of India reported a net profit of ₹70,901 Crore for FY2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "Gross NPA 1.82%",
+  "topic": "Gross NPA Rate",
+  "statement": "The bank recorded a Gross NPA of 1.82%.",
+  "category": "asset_quality",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "ROA 1.10%",
+  "topic": "Return on Assets",
+  "statement": "The bank achieved a Return on Assets of 1.10%.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "YoY Growth in Deposits 9.48%",
+  "topic": "Deposit Growth",
+  "statement": "State Bank of India achieved a year-on-year deposit growth of 9.48%.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "Market share (loan portfolio) as the largest Education Loan provider in India 32.58%",
+  "topic": "Education Loan Market Share",
+  "statement": "State Bank of India holds a 32.58% market share in the loan portfolio as the largest Education Loan provider in India.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "Home Loan Portfolio grew from ₹1 Trillion (March 2011) to ₹8.31 Trillion (March 2025).",
+  "topic": "Home Loan Portfolio Growth",
+  "statement": "The bank's home loan portfolio grew to ₹8.31 Trillion by March 2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "SME portfolio of ₹5.06 Trillion. Registered 16.86% YoY growth.",
+  "topic": "SME Portfolio Growth",
+  "statement": "The SME portfolio reached ₹5.06 Trillion with a 16.86% year-on-year growth.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "Total Corporate credit portfolio ₹12.41 Trillion.",
+  "topic": "Corporate Credit Portfolio",
+  "statement": "State Bank of India operates a total corporate credit portfolio of ₹12.41 Trillion.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "Lending in Agriculture and Allied activities surpassed ₹3.48 Trillion (March 25).",
+  "topic": "Agriculture Lending",
+  "statement": "Lending in agriculture and allied activities surpassed ₹3.48 Trillion by March 2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "Largest market share in Government Business, accounting for ~62% of turnover in Central Government sector.",
+  "topic": "Government Business Market Share",
+  "statement": "State Bank of India holds approximately 62% of turnover market share in the Central Government sector.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ }
+]

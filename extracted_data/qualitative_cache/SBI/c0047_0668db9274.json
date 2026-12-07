@@ -1,0 +1,105 @@
+[
+ {
+  "source_text": "SBI Cards and Payment Services Limited (SBICPSL/SBI Cards) is a subsidiary of State Bank of India having 68.60% shareholding in the subsidiary.",
+  "topic": "SBI Cards Subsidiary Shareholding",
+  "statement": "State Bank of India holds a 68.60% shareholding in SBI Cards and Payment Services Limited.",
+  "category": "business_strategy",
+  "status": "ongoing",
+  "entities": [
+   "SBI Cards and Payment Services Limited",
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "Second-largest credit card issuer with ₹2.08 Crore cards as on March 31, 2025. - Growing Portfolio: Cards-in-Force of ₹2.08 Crore at 10% YoY growth, Spends ₹333,480 Crore at 1% YoY growth, Receivables ₹55,840 Crore at 10% YoY growth.",
+  "topic": "SBI Cards Portfolio and Market Position",
+  "statement": "SBI Cards is the second-largest credit card issuer with 2.08 crore cards in force as of March 31, 2025, achieving 10% year-on-year growth.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "SBI Cards"
+  ]
+ },
+ {
+  "source_text": "Profitable operations: PAT ₹1,916 Cr, ROAA at 3.1%, ROAE at 14.6%",
+  "topic": "SBI Cards Profitability Ratios",
+  "statement": "SBI Cards reported a PAT of ₹1,916 crore, a return on average assets of 3.1%, and a return on average equity of 14.6% for FY2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "SBI Cards"
+  ]
+ },
+ {
+  "source_text": "Asset quality: GNPA @ 3.08%, NNPA @ 1.46%, GCL @ 9.0%(Mar’25) v/s 7.2% (Mar’24).",
+  "topic": "SBI Cards Asset Quality",
+  "statement": "As of March 2025, SBI Cards recorded a Gross NPA of 3.08% and Net NPA of 1.46%.",
+  "category": "asset_quality",
+  "status": "completed",
+  "entities": [
+   "SBI Cards"
+  ]
+ },
+ {
+  "source_text": "Liquidity: Diversified borrowings mix with adequate banking limits available. CAR @ 22.9%, T-1 @ 17.5%. LCR @ 146%.",
+  "topic": "SBI Cards Capital and Liquidity",
+  "statement": "SBI Cards reported a Capital Adequacy Ratio of 22.9% and a Liquidity Coverage Ratio of 146% as of March 31, 2025.",
+  "category": "risk_management",
+  "status": "completed",
+  "entities": [
+   "SBI Cards"
+  ]
+ },
+ {
+  "source_text": "The Company reported Profit after Tax (PAT) of ₹1,916.41 Crore for FY2025 as compared to ₹2,407.88 Crore for the same period in last financial year.",
+  "topic": "SBI Cards Annual PAT Comparison",
+  "statement": "SBI Cards reported a PAT of ₹1,916.41 crore for FY2025 compared to ₹2,407.88 crore in FY2024.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "SBI Cards"
+  ]
+ },
+ {
+  "source_text": "SBI group holds 72.17% (SBI-69.04%, SBICAPS-3.13%) share in the Company. Total balance sheet size was ₹27,430 Crore as on March 31, 2025, as against ₹23,262 Crore for the corresponding period previous year.",
+  "topic": "SBI DFHI Balance Sheet and Holding",
+  "statement": "SBI group holds a 72.17% share in SBI DFHI Limited, which had a balance sheet size of ₹27,430 crore as of March 31, 2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "SBI DFHI Limited",
+   "State Bank of India",
+   "SBICAPS"
+  ]
+ },
+ {
+  "source_text": "The Company reported a net profit of ₹330.86 Crore for FY2025 as compared to ₹180.44 Crore for the same period in the previous year.",
+  "topic": "SBI DFHI Net Profit Growth",
+  "statement": "SBI DFHI reported a net profit of ₹330.86 crore for FY2025 compared to ₹180.44 crore for FY2024.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "SBI DFHI Limited"
+  ]
+ },
+ {
+  "source_text": "In FY2025, the Company recorded a 10.64% growth in Gross Direct Premium (GDP), amounting to ₹13,890 Cr, surpassing the industry growth rate of 6.20%. The Company achieved a Gross Written Premium of ₹14,140 Cr.",
+  "topic": "SBI General Insurance Premium Growth",
+  "statement": "SBI General Insurance recorded a 10.64% growth in Gross Direct Premium to ₹13,890 crore and a Gross Written Premium of ₹14,140 crore in FY2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "SBI General Insurance Company Limited"
+  ]
+ },
+ {
+  "source_text": "SBI General has increased its private market share from 6.67% in FY2024 to 6.90% in FY2025 while amongst all players, SBI General has achieved a market share of 4.52% in FY2025 against 4.33% in FY2024.",
+  "topic": "SBI General Insurance Market Share",
+  "statement": "SBI General Insurance increased its private market share to 6.90% in FY2025 from 6.67% in FY2024.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "SBI General Insurance Company Limited"
+  ]
+ }
+]

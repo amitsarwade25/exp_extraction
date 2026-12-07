@@ -1,0 +1,84 @@
+[
+ {
+  "source_text": "On-balance sheet netting is confined to loans/advances and deposits, where the Bank have legally enforceable netting arrangements, involving specific lien with proof of documentation.",
+  "topic": "On-balance sheet netting",
+  "statement": "The bank confines on-balance sheet netting to loans, advances, and deposits with legally enforceable arrangements and specific documentation.",
+  "category": "risk_management",
+  "status": "ongoing",
+  "entities": []
+ },
+ {
+  "source_text": "The Bank has an integrated Credit Risk Management, Credit Risk Mitigation and Collateral Management Policy in place which is reviewed annually.",
+  "topic": "Collateral management policy",
+  "statement": "The bank maintains an integrated Credit Risk Management, Credit Risk Mitigation and Collateral Management Policy that is reviewed annually.",
+  "category": "risk_management",
+  "status": "ongoing",
+  "entities": []
+ },
+ {
+  "source_text": "The Policy adopts the Comprehensive Approach, which allows full offset of collateral (after appropriate haircuts), wherever applicable against exposures, by effectively reducing the exposure amount by the value ascribed to the collateral.",
+  "topic": "Comprehensive Approach for collateral",
+  "statement": "The bank adopts the Comprehensive Approach to allow full offset of collateral after appropriate haircuts against exposures.",
+  "category": "risk_management",
+  "status": "ongoing",
+  "entities": []
+ },
+ {
+  "source_text": "The Bank accepts the following entities as eligible guarantors, in line with RBI guidelines: (a) Sovereign, Sovereign entities [including Bank for International Settlements (BIS), International Monetary Fund (IMF), European Central Bank and European Community as well as Multilateral Development Banks, Export Credit & Guarantee Corporation (ECGC) and Credit Guarantee Fund Trust for Micro and Small Enterprises (CGTMSE)], Public Sector Enterprises (PSEs), Banks and Primary Dealers with a lower risk weight than the counterparty.",
+  "topic": "Eligible guarantors",
+  "statement": "The bank accepts sovereigns, multilateral development banks, public sector enterprises, banks, and primary dealers as eligible guarantors.",
+  "category": "risk_management",
+  "status": "ongoing",
+  "entities": [
+   "RBI",
+   "Bank for International Settlements",
+   "International Monetary Fund",
+   "European Central Bank",
+   "Export Credit & Guarantee Corporation",
+   "Credit Guarantee Fund Trust for Micro and Small Enterprises"
+  ]
+ },
+ {
+  "source_text": "(b) Other guarantors having an external rating of AA or better. In case the guarantor is a parent company, affiliate, or subsidiary, they should enjoy a risk weight lower than the obligor for the guarantee to be recognised by the Bank.",
+  "topic": "External rating for guarantors",
+  "statement": "Other guarantors must hold an external rating of AA or better, or a lower risk weight than the obligor if they are an affiliate, parent, or subsidiary.",
+  "category": "risk_management",
+  "status": "ongoing",
+  "entities": []
+ },
+ {
+  "source_text": "The Bank follows Standardised Method (SM) for computing capital requirement for Market Risk.",
+  "topic": "Market risk capital computation",
+  "statement": "The bank follows the Standardised Method for computing its capital requirement for market risk.",
+  "category": "risk_management",
+  "status": "ongoing",
+  "entities": []
+ },
+ {
+  "source_text": "Market Risk Management Department (MRMD) is functioning as a part of Risk Management Department of the Bank, in terms of Governance structure approved by the Board of the Bank.",
+  "topic": "Market Risk Management Department",
+  "statement": "The Market Risk Management Department operates as part of the Risk Management Department under a board-approved governance structure.",
+  "category": "governance_regulatory",
+  "status": "ongoing",
+  "entities": [
+   "Market Risk Management Department",
+   "Risk Management Department"
+  ]
+ },
+ {
+  "source_text": "Value at Risk (VaR) computation and Back-Testing of VaR number is carried out on daily basis.",
+  "topic": "Value at Risk computation",
+  "statement": "Value at Risk computation and its back-testing are performed on a daily basis.",
+  "category": "risk_management",
+  "status": "ongoing",
+  "entities": []
+ },
+ {
+  "source_text": "Market Risk Stress Testing is carried out at quarterly intervals as a complement to Value at Risk.",
+  "topic": "Market risk stress testing",
+  "statement": "Market risk stress testing is conducted at quarterly intervals as a complement to Value at Risk.",
+  "category": "risk_management",
+  "status": "ongoing",
+  "entities": []
+ }
+]

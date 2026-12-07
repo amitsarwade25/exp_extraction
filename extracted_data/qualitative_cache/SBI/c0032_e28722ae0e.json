@@ -1,0 +1,91 @@
+[
+ {
+  "source_text": "YONO 2.0 is scheduled for launch in the next financial year.",
+  "topic": "YONO 2.0 Launch",
+  "statement": "YONO 2.0 is planned for launch in the upcoming financial year.",
+  "category": "digital_banking",
+  "status": "planned",
+  "entities": [
+   "YONO"
+  ]
+ },
+ {
+  "source_text": "Launched on November 24, 2017, YONO has evolved into a comprehensive platform for banking, financial, and lifestyle needs. With 8.8 Crore registered users and a 4.2 app rating...",
+  "topic": "YONO User Base",
+  "statement": "YONO has reached 8.8 crore registered users and holds a 4.2 app rating.",
+  "category": "digital_banking",
+  "status": "ongoing",
+  "entities": [
+   "YONO"
+  ]
+ },
+ {
+  "source_text": "FY2025 saw 164 feature enhancements, including Jan Nivesh, International Fund Transfer, SBI Life e-Shield Insta, Loan Against Mutual Fund, Re-KYC, FASTag recharge, UPI QR Cash withdrawal, and Rupay Credit Card linking.",
+  "topic": "YONO Feature Enhancements",
+  "statement": "The bank implemented 164 feature enhancements on YONO during FY2025.",
+  "category": "digital_banking",
+  "status": "completed",
+  "entities": [
+   "YONO",
+   "Jan Nivesh",
+   "SBI Life e-Shield Insta",
+   "UPI",
+   "Rupay"
+  ]
+ },
+ {
+  "source_text": "WhatsApp Banking has a total of 53.96 Lakh registered users, with average daily hits exceeding 12,000.",
+  "topic": "WhatsApp Banking Metrics",
+  "statement": "WhatsApp Banking has recorded 53.96 lakh registered users with daily hits exceeding 12,000.",
+  "category": "digital_banking",
+  "status": "ongoing",
+  "entities": [
+   "WhatsApp"
+  ]
+ },
+ {
+  "source_text": "In FY2025, five Apex Training Institutes – SBIL, SBSC, SBA, SBIRD, and SBIIT – were awarded ISO 21001:2018 certification, reinforcing their commitment to excellence in learning and development.",
+  "topic": "ISO 21001:2018 Certification",
+  "statement": "Five Apex Training Institutes received ISO 21001:2018 certification in FY2025.",
+  "category": "governance_regulatory",
+  "status": "completed",
+  "entities": [
+   "SBIL",
+   "SBSC",
+   "SBA",
+   "SBIRD",
+   "SBIIT"
+  ]
+ },
+ {
+  "source_text": "The average training hours per employee during FY2025 were 60.21.",
+  "topic": "Employee Training Hours",
+  "statement": "The average employee training hours reached 60.21 in FY2025.",
+  "category": "people_customers",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "Meghdoot, Your Bank’s private cloud, hosts over 350 applications, including critical services like UPI and DBT. It uses just 8% of the data centre footprint while hosting 76% of applications...",
+  "topic": "Meghdoot Private Cloud",
+  "statement": "Meghdoot private cloud hosts over 350 applications while occupying only 8 percent of the data centre footprint.",
+  "category": "digital_banking",
+  "status": "ongoing",
+  "entities": [
+   "Meghdoot",
+   "UPI",
+   "DBT"
+  ]
+ },
+ {
+  "source_text": "EIS 2.0, built on Salesforce’s MuleSoft Anypoint platform, will feature enterprise-level orchestration, dynamic scaling, self-healing, Service Mesh, active-active setup etc.",
+  "topic": "Enterprise Integration Services 2.0",
+  "statement": "EIS 2.0 is built on Salesforce's MuleSoft Anypoint platform to provide enterprise-level orchestration and dynamic scaling.",
+  "category": "digital_banking",
+  "status": "planned",
+  "entities": [
+   "Salesforce",
+   "MuleSoft Anypoint"
+  ]
+ }
+]

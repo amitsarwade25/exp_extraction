@@ -1,0 +1,64 @@
+[
+ {
+  "source_text": "The Bank has not drawn any amount from reserves during the year ended 31 st March 2025.",
+  "topic": "Drawdown from Reserves",
+  "statement": "The bank did not draw any amount from reserves during the year ended March 31, 2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "Bank’s LCR comes to 132.26% based on daily average position of three months (Q4 FY2024-25) and remained above the minimum regulatory requirement of 100%.",
+  "topic": "Standalone Liquidity Coverage Ratio",
+  "statement": "The bank's standalone Liquidity Coverage Ratio was 132.26% for Q4 FY2024-25, remaining above the minimum regulatory requirement of 100%.",
+  "category": "risk_management",
+  "status": "completed",
+  "entities": [
+   "RBI"
+  ]
+ },
+ {
+  "source_text": "Average HQLA held during the quarter was ₹14,37,326 Crore, with 96.47% being Level 1 assets.",
+  "topic": "High-Quality Liquid Assets",
+  "statement": "Average High-Quality Liquid Assets held during the quarter were ₹14,37,326 Crore, with 96.47% comprising Level 1 assets.",
+  "category": "risk_management",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "During the quarter, LCR for USD (significant Foreign Currency constituting more than 5% of the Balance Sheet of the Bank) was at 418.77%, on an average.",
+  "topic": "USD Liquidity Coverage Ratio",
+  "statement": "The average USD Liquidity Coverage Ratio for the quarter was 418.77%.",
+  "category": "risk_management",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "SBI Group LCR comes to 132.83% as on 31 st March 2025 based on average of three months January, February and March 2025, which is above the minimum regulatory requirement of 100%.",
+  "topic": "Consolidated Liquidity Coverage Ratio",
+  "statement": "The SBI Group Liquidity Coverage Ratio was 132.83% as of March 31, 2025, exceeding the minimum regulatory requirement of 100%.",
+  "category": "risk_management",
+  "status": "completed",
+  "entities": [
+   "SBI Group"
+  ]
+ },
+ {
+  "source_text": "The entities covered in the Group LCR are SBI and Seven (7) Overseas Banking Subsidiaries - Commercial Indo Bank LLC, Moscow, Nepal SBI Bank Ltd., State Bank of India (California), SBI Canada Bank, State Bank of India (Mauritius) Ltd, PT Bank SBI Indonesia and State Bank of India (UK) Ltd and One Non-Banking Subsidiary (NBS) - SBI Cards and Payment Services Ltd.",
+  "topic": "Group LCR Covered Entities",
+  "statement": "The Group LCR covers SBI, seven overseas banking subsidiaries, and one non-banking subsidiary, SBI Cards and Payment Services Ltd.",
+  "category": "risk_management",
+  "status": "ongoing",
+  "entities": [
+   "SBI",
+   "Commercial Indo Bank LLC, Moscow",
+   "Nepal SBI Bank Ltd.",
+   "State Bank of India (California)",
+   "SBI Canada Bank",
+   "State Bank of India (Mauritius) Ltd",
+   "PT Bank SBI Indonesia",
+   "State Bank of India (UK) Ltd",
+   "SBI Cards and Payment Services Ltd."
+  ]
+ }
+]

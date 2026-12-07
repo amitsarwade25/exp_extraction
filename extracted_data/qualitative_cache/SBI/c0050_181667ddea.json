@@ -1,0 +1,78 @@
+[
+ {
+  "source_text": "SBI-SG Global Securities Services Pvt. Ltd. is a joint venture between State Bank of India and Société Générale, Paris with 65% equity holding by SBI.",
+  "topic": "SBI-SG ownership structure",
+  "statement": "State Bank of India holds a 65% equity stake in the joint venture SBI-SG Global Securities Services Pvt. Ltd.",
+  "category": "business_strategy",
+  "status": "ongoing",
+  "entities": [
+   "SBI-SG Global Securities Services Pvt. Ltd.",
+   "State Bank of India",
+   "Société Générale"
+  ]
+ },
+ {
+  "source_text": "As on March 31, 2025, the Company is managing Assets Under Custody (AUC) of ₹21,35,201 Crore and Assets Under Administration (AUA) of ₹17,60,415 Cr.",
+  "topic": "SBI-SG Assets Under Custody and Administration",
+  "statement": "As of March 31, 2025, SBI-SG managed ₹21,35,201 Crore in Assets Under Custody and ₹17,60,415 Crore in Assets Under Administration.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "SBI-SG Global Securities Services Pvt. Ltd."
+  ]
+ },
+ {
+  "source_text": "The Company has earned Net Profit of ₹137.40 Crore for FY2025 as against ₹111.76 Crore for the previous financial year 2024.",
+  "topic": "SBI-SG net profit growth",
+  "statement": "SBI-SG reported a net profit of ₹137.40 Crore for FY2025 compared to ₹111.76 Crore in the previous fiscal year.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "SBI-SG Global Securities Services Pvt. Ltd."
+  ]
+ },
+ {
+  "source_text": "State Bank Operations Support Services Pvt Ltd. (SBOSS), a wholly owned subsidiary of SBI was incorporated in July 2022 for providing operations support services across various products and segments to RUSU branches of SBI.",
+  "topic": "SBOSS subsidiary incorporation and function",
+  "statement": "State Bank Operations Support Services Pvt Ltd. is a wholly owned subsidiary incorporated in July 2022 to provide operational support to rural and semi-urban branches of SBI.",
+  "category": "business_strategy",
+  "status": "ongoing",
+  "entities": [
+   "State Bank Operations Support Services Pvt Ltd.",
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "The Company has earned Net Profit of ₹20.57 Crore for FY2025 as against ₹17.31 Crore for the corresponding period previous year.",
+  "topic": "SBOSS net profit",
+  "statement": "SBOSS earned a net profit of ₹20.57 Crore for FY2025, up from ₹17.31 Crore in the previous financial year.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "State Bank Operations Support Services Pvt Ltd."
+  ]
+ },
+ {
+  "source_text": "Shri Amit Jhingran MD & CEO of SBI Life handing over a Dividend Cheque of Rs 149.85 Cr for the financial year ended 2024-25 to Shri C S Setty Chairman SBI in presence of Shri Ashwini Kumar Tewari MD (CB & S) SBI on March 24, 2025 in Mumbai.",
+  "topic": "SBI Life dividend payment",
+  "statement": "SBI Life paid a dividend of ₹149.85 Crore to State Bank of India for the financial year 2024-25.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "SBI Life",
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "Launch of JanNivesh SIP Scheme by Shri C S Setty Chairman in presence of Smt Madhabi Puri Buch Chairperson SEBI, Shri Ashwini Kumar Tewari MD (CB&S) SBI during February 2025 at Mumbai.",
+  "topic": "JanNivesh SIP Scheme launch",
+  "statement": "The JanNivesh SIP Scheme was launched in February 2025 in Mumbai.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "JanNivesh SIP Scheme",
+   "SEBI",
+   "State Bank of India"
+  ]
+ }
+]

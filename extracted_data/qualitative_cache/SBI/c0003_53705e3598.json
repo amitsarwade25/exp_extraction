@@ -1,0 +1,102 @@
+[
+ {
+  "source_text": "Your Bank registered highest ever CET 1 ratio at 10.81%, improving by 45 bps during the year. The overall Capital Adequacy Ratio (CAR), as at the end of March 2025, stands at 14.25%, well above the minimum regulatory requirement.",
+  "topic": "Capital Adequacy Ratio",
+  "statement": "State Bank of India reported a CET 1 ratio of 10.81% and an overall Capital Adequacy Ratio of 14.25% as of March 31, 2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "I am happy to announce that the Board of Directors of your Bank has declared a dividend of ₹15.90 per equity share for the financial year ended March 31, 2025.",
+  "topic": "Dividend Declaration",
+  "statement": "The Board of Directors declared a dividend of 15.90 rupees per equity share for the financial year ended March 31, 2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "Board of Directors"
+  ]
+ },
+ {
+  "source_text": "Gross NPA of your Bank stood at 1.82%, an improvement of 42 bps (YoY) while the net NPA stood at 0.47%, an improvement of 10 bps (YoY).",
+  "topic": "Gross and Net NPA",
+  "statement": "Gross NPA stood at 1.82% and net NPA stood at 0.47% at the end of FY2025.",
+  "category": "asset_quality",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "Overall, gross NPA declined by ₹7,396 Crore to ₹76,880 Crore as at end March 2025, against ₹84,276 Crore last year.",
+  "topic": "Gross NPA Reduction",
+  "statement": "Gross NPA declined by 7,396 Crore rupees to 76,880 Crore rupees as of March 2025.",
+  "category": "asset_quality",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "The slippage ratio further improved by 7 bps to 0.55% during FY2025. The recovery and upgradations from AUCA accounts stood at ₹17,213 Crore in FY2025.",
+  "topic": "Slippage Ratio and Recoveries",
+  "statement": "The slippage ratio improved to 0.55% and recoveries and upgradations from AUCA accounts reached 17,213 Crore rupees in FY2025.",
+  "category": "asset_quality",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "The Provision Coverage Ratio (PCR) for the Bank stood at 74.42% without AUCA and at 92.08% with AUCA as of March 2025.",
+  "topic": "Provision Coverage Ratio",
+  "statement": "The Provision Coverage Ratio stood at 74.42% without AUCA and 92.08% with AUCA as of March 2025.",
+  "category": "asset_quality",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "Your Bank operates India’s largest ATM networks, with 63,791 ATMs, including 13,366 Automated Deposit cum Withdrawal Machines (ADWMs) as of March 31, 2025.",
+  "topic": "ATM Network Size",
+  "statement": "The bank operates 63,791 ATMs including 13,366 Automated Deposit cum Withdrawal Machines as of March 31, 2025.",
+  "category": "digital_banking",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "As of March 31, 2025, your Bank serves over 3 Million NRI customers across the globe, offering dedicated services through 434 Specialised NRI Branches in India, foreign offices in 29 countries, and 223 Global Correspondent Banks.",
+  "topic": "NRI Customer Base",
+  "statement": "The bank serves over 3 million NRI customers globally through 434 specialised NRI branches, foreign offices in 29 countries, and 223 global correspondent banks as of March 31, 2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "The Bank’s share of alternate channels has increased to 98.20% as on the end of March 2025.",
+  "topic": "Alternate Channels Share",
+  "statement": "The bank's share of alternate channels increased to 98.20% as of the end of March 2025.",
+  "category": "digital_banking",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "Bank’s digital banking app YONO has completed eight years long journey since its launch in 2017. Over the years, YONO has evolved into a comprehensive platform for banking, financial, and lifestyle needs. With 8.8 Crore registered users and a 4.2 app rating, YONO underwent 164 feature enhancements in FY2025",
+  "topic": "YONO App Usage and Enhancements",
+  "statement": "The YONO digital banking app reached 8.8 Crore registered users and underwent 164 feature enhancements in FY2025.",
+  "category": "digital_banking",
+  "status": "completed",
+  "entities": [
+   "YONO"
+  ]
+ }
+]

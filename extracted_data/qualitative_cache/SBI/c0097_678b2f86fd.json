@@ -1,0 +1,115 @@
+[
+ {
+  "source_text": "As per new investment guidelines applicable from 1 st April 2024, the status of Jio Payments Bank Ltd. has changed from ‘Associate’ to ‘Joint Venture’ of SBI.",
+  "topic": "Jio Payments Bank status change",
+  "statement": "Jio Payments Bank Ltd. changed status from associate to joint venture of SBI following new investment guidelines effective April 1, 2024.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "Jio Payments Bank Ltd.",
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "Consequently, the stake of SBI in Jio Payments Bank Ltd. has reduced from 22.75% to 14.96% in the said joint venture.",
+  "topic": "SBI stake in Jio Payments Bank",
+  "statement": "SBI's stake in Jio Payments Bank decreased from 22.75% to 14.96% due to non-participation in a rights issue.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "Jio Payments Bank Ltd.",
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "SBI Cards and Payment Services Limited has allotted 3,88,435 equity shares of ₹10 each during the year ended 31 st March 2025. Consequently, the stake of SBI in SBI Cards and Payment Services Limited has reduced from 68.63% to 68.60%.",
+  "topic": "SBI Cards ESOP allotment and stake",
+  "statement": "SBI Cards and Payment Services Limited allotted equity shares under an ESOP, reducing SBI's stake from 68.63% to 68.60%.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "SBI Cards and Payment Services Limited",
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "SBI Life Insurance Company Limited has allotted 6,69,618 equity shares of ₹10 each during the year ended 31 st March 2025. Consequently, the stake of SBI in SBI Life Insurance Company Limited has reduced from 55.42% to 55.38%.",
+  "topic": "SBI Life Insurance ESOP allotment",
+  "statement": "SBI Life Insurance Company Limited allotted ESOP shares, reducing SBI's stake from 55.42% to 55.38%.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "SBI Life Insurance Company Limited",
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "SBI General Insurance Company Limited has allotted 3,71,693 equity shares of ₹10 each during the year ended 31 st March 2025. Consequently, the stake of SBI in SBI General Insurance Company Limited has reduced from 69.11% to 68.99%.",
+  "topic": "SBI General Insurance ESOP allotment",
+  "statement": "SBI General Insurance Company Limited allotted ESOP shares, reducing SBI's stake from 69.11% to 68.99%.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "SBI General Insurance Company Limited",
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "On 10 th September 2024, State Bank of India, PT Bank KEB Hana Indonesia and PT Bank SBI Indonesia have signed Shareholders’ Agreement, which allows PT Bank KEB Hana Indonesia to invest in 1% share of PT Bank SBI Indonesia.",
+  "topic": "PT Bank SBI Indonesia partnership",
+  "statement": "State Bank of India signed an agreement allowing PT Bank KEB Hana Indonesia to invest a 1% share in PT Bank SBI Indonesia.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "PT Bank KEB Hana Indonesia",
+   "PT Bank SBI Indonesia",
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "On 9 th August 2024, SBI disinvested 2% of its stake in The Clearing Corporation of India Limited (CCIL), an associate company. Following this disinvestment, CCIL is no longer an associate",
+  "topic": "CCIL disinvestment",
+  "statement": "SBI disinvested a 2% stake in The Clearing Corporation of India Limited, ending its status as an associate company.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "The Clearing Corporation of India Limited",
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "Consequently, the stake of SBI in Yes Bank Limited has reduced from 26.13% to 23.97%.",
+  "topic": "SBI stake in Yes Bank",
+  "statement": "SBI's stake in Yes Bank Limited reduced from 26.13% to 23.97% following share allotments to other investors and employees.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "Yes Bank Limited",
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "SBI Funds Management Limited (subsidiary of SBI) has incorporated a wholly owned subsidiary namely SBI Funds International (IFSC) Limited on 7 th February 2024 in Gift City – Gandhinagar.",
+  "topic": "SBI Funds International incorporation",
+  "statement": "SBI Funds Management Limited incorporated a wholly owned subsidiary, SBI Funds International (IFSC) Limited, in Gift City Gandhinagar.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "SBI Funds Management Limited",
+   "SBI Funds International (IFSC) Limited",
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "The name of ‘SBICAP Ventures Limited’ a wholly owned subsidiary of SBI, has changed to ‘SBI Ventures Limited’ w.e.f. 24 th July 2024",
+  "topic": "SBICAP Ventures name change",
+  "statement": "SBICAP Ventures Limited changed its name to SBI Ventures Limited effective July 24, 2024.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "SBICAP Ventures Limited",
+   "SBI Ventures Limited",
+   "State Bank of India"
+  ]
+ }
+]

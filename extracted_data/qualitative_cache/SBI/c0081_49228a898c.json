@@ -1,0 +1,94 @@
+[
+ {
+  "source_text": "The Central Board has declared a dividend of ₹15.90 per share @1590% for the year ended 31 st March 2025.",
+  "topic": "Dividend Declaration",
+  "statement": "The Central Board declared a dividend of ₹15.90 per share for the year ended March 31, 2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "Central Board"
+  ]
+ },
+ {
+  "source_text": "Amount of lease payments recognised in the P&L Account for operating leases is ₹4,616.44 Crore (Previous year ₹4,412.43 Crore).",
+  "topic": "Operating Lease Payments",
+  "statement": "Operating lease payments recognized in the profit and loss account amounted to ₹4,616.44 Crore for the year.",
+  "category": "other",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "During the year the Bank has debited to Profit & Loss Account ₹24,843.75 Crore (Previous Year ₹22,871.63 Crore) on account of current tax.",
+  "topic": "Current Tax Expense",
+  "statement": "The bank debited ₹24,843.75 Crore to the profit and loss account for current tax during the year.",
+  "category": "governance_regulatory",
+  "status": "completed",
+  "entities": [
+   "Income Tax Act, 1961"
+  ]
+ },
+ {
+  "source_text": "The Bank has a net DTA of ₹9,229.43 Crore (Previous Year net DTA of ₹11,423.87 Crore), which comprises of DTL of ₹54.93 Crore and Deferred Tax Assets (DTA) of ₹9,284.36 Crore.",
+  "topic": "Deferred Tax Assets and Liabilities",
+  "statement": "The bank reported a net deferred tax asset of ₹9,229.43 Crore as of March 31, 2025.",
+  "category": "other",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "The Bank had exercised the option of lower tax rate permitted under Section 115BAA of the Income-tax Act, 1961 as introduced by the Taxation Laws (Amendment) Act, 2019 from the financial year 2019-20 onwards.",
+  "topic": "Lower Tax Rate Option",
+  "statement": "The bank continues to use the lower tax rate option permitted under Section 115BAA of the Income-tax Act, 1961.",
+  "category": "governance_regulatory",
+  "status": "ongoing",
+  "entities": [
+   "Income-tax Act, 1961",
+   "Taxation Laws (Amendment) Act, 2019"
+  ]
+ },
+ {
+  "source_text": "For the FY 2024-25, these foreign branches have not paid any taxes under Pillar Two legislation.",
+  "topic": "Pillar Two Legislation Taxes",
+  "statement": "Foreign branches of the bank did not pay any taxes under Pillar Two legislation for FY 2024-25.",
+  "category": "governance_regulatory",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "Investments include ₹104.89 Crore (Previous Year ₹28.06 Crore) representing Bank’s interest in the following jointly controlled entities.",
+  "topic": "Jointly Controlled Entities Investments",
+  "statement": "The bank's investments in jointly controlled entities amounted to ₹104.89 Crore.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "In the opinion of the Bank’s Management, there is no indication of impairment to the non-monetary assets during the year.",
+  "topic": "Impairment of Non-Monetary Assets",
+  "statement": "Management determined there was no indication of impairment to non-monetary assets during the year.",
+  "category": "asset_quality",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "There has been no case of delayed payments of the principal amount or interest due thereon to Micro, Small & Medium Enterprises.",
+  "topic": "MSME Payments",
+  "statement": "There were no delayed payments of principal or interest to Micro, Small & Medium Enterprises during the year.",
+  "category": "other",
+  "status": "completed",
+  "entities": [
+   "Micro, Small & Medium Enterprises Development Act, 2006"
+  ]
+ },
+ {
+  "source_text": "As per RBI letters... for the accounts covered under the provisions of Insolvency and Bankruptcy Code (IBC), the bank is holding total provision of ₹91.41 Crore (100% of total outstanding) as on 31 st March 2025",
+  "topic": "IBC Accounts Provisions",
+  "statement": "The bank holds a 100% provision totaling ₹91.41 Crore on accounts covered under the Insolvency and Bankruptcy Code as of March 31, 2025.",
+  "category": "asset_quality",
+  "status": "completed",
+  "entities": [
+   "Reserve Bank of India",
+   "Insolvency and Bankruptcy Code"
+  ]
+ }
+]

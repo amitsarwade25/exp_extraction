@@ -1,0 +1,33 @@
+[
+ {
+  "source_text": "Provision for reward points in relation to the “Enterprise-Wide Loyalty Programme” of SBI is being provided for on the basis of actuarial estimates.",
+  "topic": "Enterprise-Wide Loyalty Programme Provisions",
+  "statement": "The Bank provides for reward points under its Enterprise-Wide Loyalty Programme using actuarial estimates.",
+  "category": "risk_management",
+  "status": "ongoing",
+  "entities": [
+   "State Bank of India",
+   "Enterprise-Wide Loyalty Programme"
+  ]
+ },
+ {
+  "source_text": "The Bank imports bullion, including precious metal bars, on a consignment basis to sell to customers.",
+  "topic": "Bullion Import Transactions",
+  "statement": "The Bank imports bullion on a consignment basis for sale to customers.",
+  "category": "business_strategy",
+  "status": "ongoing",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "The Bank also accepts gold deposits and provides gold loans, which are treated as deposits and advances, respectively.",
+  "topic": "Gold Deposits and Loans",
+  "statement": "The Bank accepts gold deposits and provides gold loans, classifying them as deposits and advances respectively.",
+  "category": "business_strategy",
+  "status": "ongoing",
+  "entities": [
+   "State Bank of India"
+  ]
+ }
+]

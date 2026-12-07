@@ -1,0 +1,102 @@
+[
+ {
+  "source_text": "The Bank did not comply with the requirement of having at least half of the Board of Directors as Independent Director as required under Regulation 17(1)(b) of the Listing Regulations.",
+  "topic": "Independent Directors Board Composition",
+  "statement": "The Bank did not meet the requirement of having at least half of the Board of Directors as Independent Directors under Regulation 17(1)(b) of the Listing Regulations.",
+  "category": "governance_regulatory",
+  "status": "risk",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "Allotment of Non-Convertible, Taxable, Redeemable, Unsecured, Fully Paid-up Long-Term Bonds in the nature of debentures of ₹10,000 Crore at 7.36% on June 27, 2024.",
+  "topic": "Long-Term Bonds Allotment June 2024",
+  "statement": "The Bank allotted long-term bonds amounting to ₹10,000 Crore at 7.36% on June 27, 2024.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "Allotment of Non-Convertible, Taxable, Redeemable, Unsecured, Fully Paid-up Long-Term Bonds in the nature of debentures of ₹10,000 Crore at 7.36% on July 11, 2024.",
+  "topic": "Long-Term Bonds Allotment July 2024",
+  "statement": "The Bank allotted long-term bonds amounting to ₹10,000 Crore at 7.36% on July 11, 2024.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "Allotment of Non-convertible, Taxable, Redeemable, Subordinated, Unsecured, Fully Paid-up Basel III compliant Tier 2 Bonds of ₹7500 Crore in the nature of debentures at 7.42% on August 29, 2024.",
+  "topic": "Tier 2 Bonds Allotment August 2024",
+  "statement": "The Bank allotted Basel III compliant Tier 2 bonds worth ₹7,500 Crore at 7.42% on August 29, 2024.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "Allotment of Non-Convertible, Taxable, Redeemable, Subordinated, Unsecured, Fully Paid-up Basel III compliant Tier 2 Bonds, in the nature of debentures of ₹7500 Crore at 7.33% on September 20, 2024.",
+  "topic": "Tier 2 Bonds Allotment September 2024",
+  "statement": "The Bank allotted Basel III compliant Tier 2 bonds worth ₹7,500 Crore at 7.33% on September 20, 2024.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "Allotment of Non-Convertible, Taxable, Perpetual, Unsecured, Subordinated, Fully Paid-up Basel III compliant Additional Tier 1 Bonds of ₹5,000 Crore in the nature of debentures at 7.98% on October 24, 2024.",
+  "topic": "AT1 Bonds Allotment October 2024",
+  "statement": "The Bank allotted Basel III compliant Additional Tier 1 bonds amounting to ₹5,000 Crore at 7.98% on October 24, 2024.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "Allotment of Non-Convertible, Taxable, Redeemable, Unsecured, Fully Paid-up Long-Term Bonds in the nature of debentures of ₹10,000 Crore at 7.23% on November 19, 2024.",
+  "topic": "Long-Term Bonds Allotment November 2024",
+  "statement": "The Bank allotted long-term bonds amounting to ₹10,000 Crore at 7.23% on November 19, 2024.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "Redemption of Non-convertible, Redeemable, Unsecured Basel III compliant Tier 2 Bonds in the nature of debenture of ₹5000 Crore on June 28, 2024 due to exercise of call option.",
+  "topic": "Tier 2 Bonds Redemption June 2024",
+  "statement": "The Bank redeemed Tier 2 bonds worth ₹5,000 Crore on June 28, 2024, through a call option.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "Redemption of Non-Convertible, Taxable, Perpetual, Unsecured, Subordinated, Fully Paid-up Basel III compliant Additional Tier 1 Bonds of ₹3,104.80 Crore on August 30, 2024 due to exercise of call option.",
+  "topic": "AT1 Bonds Redemption August 2024",
+  "statement": "The Bank redeemed Additional Tier 1 bonds worth ₹3,104.80 Crore on August 30, 2024, via a call option.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "Redemption of Non-Convertible, Taxable, Perpetual, Unsecured, Subordinated, Fully Paid-up Basel III compliant Additional Tier 1 Bonds ₹3,813.60 Crore on November 22, 2024 due to exercise of call option.",
+  "topic": "AT1 Bonds Redemption November 2024",
+  "statement": "The Bank redeemed Additional Tier 1 bonds worth ₹3,813.60 Crore on November 22, 2024, via a call option.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ }
+]

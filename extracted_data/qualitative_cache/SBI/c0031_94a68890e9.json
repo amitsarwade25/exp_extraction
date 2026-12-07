@@ -1,0 +1,60 @@
+[
+ {
+  "source_text": "A total of 1,445 officials received training this year.",
+  "topic": "Transition To Retirement Programme",
+  "statement": "A total of 1,445 retiring officials received training through the Transition To Retirement Programme in FY2025.",
+  "category": "people_customers",
+  "status": "completed",
+  "entities": [
+   "Transition To Retirement Programme"
+  ]
+ },
+ {
+  "source_text": "75 research studies initiated in FY2025\n- 56 research studies completed with final reports submitted.\n- 34 research studies received an excellent/very good rating.",
+  "topic": "Research Studies",
+  "statement": "State Bank of India initiated 75 research studies and completed 56 in FY2025.",
+  "category": "people_customers",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "Since Nov 2020, your Bank has hosted 93 MOOCs on edX, with 118K+ enrolments as of 31.03.2025.\n- Revenue receivable: USD 28,663.91 (Oct 2020-Sep 2024), adjusted against membership fees.",
+  "topic": "SBI Courses on edX",
+  "statement": "State Bank of India hosted 93 MOOCs on edX with over 118,000 enrolments as of March 31, 2025.",
+  "category": "digital_banking",
+  "status": "completed",
+  "entities": [
+   "edX"
+  ]
+ },
+ {
+  "source_text": "The platform, branded as “SPARK – SBI Platform for Adaptive Reskilling & Knowledge,” will integrate all Learning & Development activities into a single, unified system.",
+  "topic": "SPARK Learning Management System",
+  "statement": "State Bank of India soft-launched the SPARK Learning Management System for CUG users on March 29, 2025, with a full-scale rollout targeted for Q2 of FY2026.",
+  "category": "digital_banking",
+  "status": "planned",
+  "entities": [
+   "SPARK – SBI Platform for Adaptive Reskilling & Knowledge"
+  ]
+ },
+ {
+  "source_text": "Of 279 branches identified, 277 have been audited (as of Mar 31, 2025), with 252 upgraded, 15 maintaining ratings, and 10 downgraded.",
+  "topic": "Sarthak Coaching Initiative Audits",
+  "statement": "Under the Sarthak coaching initiative, 277 out of 279 identified branches were audited by March 31, 2025, resulting in 252 upgrades.",
+  "category": "risk_management",
+  "status": "completed",
+  "entities": [
+   "Sarthak"
+  ]
+ },
+ {
+  "source_text": "The CSP Udan 2.0 online workshop trained 13,480 CSP Kiosk Operators on FI & Digital Products, covering social security schemes, compliance, risk, and grievance handling.",
+  "topic": "CSP Udan 2.0 Workshop",
+  "statement": "The CSP Udan 2.0 online workshop trained 13,480 CSP Kiosk Operators on financial inclusion and digital products.",
+  "category": "people_customers",
+  "status": "completed",
+  "entities": [
+   "CSP Udan 2.0"
+  ]
+ }
+]

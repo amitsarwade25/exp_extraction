@@ -1,0 +1,83 @@
+[
+ {
+  "source_text": "Your Bank’s Gold Loan portfolio recorded a strong year-to-date growth of 53.05%, reaching ₹50,011 Crore as of 31.03.2025, and empowering 19.54 Lakh customers to unlock the value of their idle gold for personal and financial needs.",
+  "topic": "Gold Loan portfolio growth",
+  "statement": "The Gold Loan portfolio reached 50,011 Crore with a year-to-date growth of 53.05% as of March 31, 2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "Gold Loan"
+  ]
+ },
+ {
+  "source_text": "Proactive monitoring and follow-up helped contain NPAs in the Personal Gold Loan segment to ₹82 Crore, representing just 0.16% of the portfolio—the lowest level in the past five years.",
+  "topic": "Personal Gold Loan NPAs",
+  "statement": "NPAs in the Personal Gold Loan segment were contained at 82 Crore, representing 0.16% of the portfolio.",
+  "category": "asset_quality",
+  "status": "completed",
+  "entities": [
+   "Personal Gold Loan"
+  ]
+ },
+ {
+  "source_text": "- e2e Digital Loan Against MF Units, covering 16+ AMCs beyond SBI MF (₹315 Crore has been disbursed to customers since inception in June 2024)",
+  "topic": "Digital Loan Against MF Units",
+  "statement": "Disbursements for the digital loan against mutual fund units reached 315 Crore since inception in June 2024.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "SBI MF",
+   "AMCs"
+  ]
+ },
+ {
+  "source_text": "- 4,05,689 digital loans sanctioned, totalling ₹13,023 Crore in FY2025",
+  "topic": "Digital loans sanction volume",
+  "statement": "The bank sanctioned 405,689 digital loans totalling 13,023 Crore in FY2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "Following the RBI’s discontinuation of the Medium- and Long-Term Government Deposit components of the Gold Monetisation Scheme (GMS) from March 26, 2025, your Bank now accepts gold deposits exclusively under the Short-Term Bank Deposit (STBD) category under GMS.",
+  "topic": "Gold Monetisation Scheme modification",
+  "statement": "Following RBI discontinuation of medium and long-term components, the bank accepts gold deposits exclusively under the Short-Term Bank Deposit category of GMS.",
+  "category": "governance_regulatory",
+  "status": "completed",
+  "entities": [
+   "RBI",
+   "Gold Monetisation Scheme",
+   "Short-Term Bank Deposit"
+  ]
+ },
+ {
+  "source_text": "During FY2025, your Bank mobilised 9,263 kg of gold under the Revamped Gold Deposit Scheme.",
+  "topic": "Gold Deposit Scheme mobilisation",
+  "statement": "The bank mobilised 9,263 kg of gold under the Revamped Gold Deposit Scheme during FY2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "Revamped Gold Deposit Scheme"
+  ]
+ },
+ {
+  "source_text": "In FY2025, your Bank granted Metal Gold Loans amounting to 11,945 kg.",
+  "topic": "Metal Gold Loans disbursement",
+  "statement": "The bank granted 11,945 kg of Metal Gold Loans in FY2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "Metal Gold Loan"
+  ]
+ },
+ {
+  "source_text": "Your Bank is a leading lender under the PM Surya Ghar Muft Bijli Yojana, holding a 41.43% market share in financing solar rooftop installations for individual households. As of March 31, 2025, your Bank has financed 94,509 customers, building a portfolio of ₹1,516 Crore",
+  "topic": "PM Surya Ghar loan portfolio",
+  "statement": "The bank holds a 41.43% market share under PM Surya Ghar Muft Bijli Yojana with a portfolio of 1,516 Crore from financing 94,509 customers.",
+  "category": "esg_csr",
+  "status": "completed",
+  "entities": [
+   "PM Surya Ghar Muft Bijli Yojana"
+  ]
+ }
+]

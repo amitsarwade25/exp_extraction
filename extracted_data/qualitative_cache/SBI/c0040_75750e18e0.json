@@ -1,0 +1,52 @@
+[
+ {
+  "source_text": "Achieved IGBC Green Building ratings for 16 additional buildings in FY2024-25, taking the total to 61 certified buildings across the country.",
+  "topic": "Green Building Certification",
+  "statement": "State Bank of India achieved IGBC Green Building ratings for 16 additional buildings in FY2024-25, bringing the total to 61 certified buildings.",
+  "category": "esg_csr",
+  "status": "completed",
+  "entities": [
+   "Indian Green Building Council",
+   "IGBC"
+  ]
+ },
+ {
+  "source_text": "Shifted 41 more buildings to green power this year, totalling 59 buildings now operating on renewable energy. This transition offsets approximately 2.77 Crore units of electricity annually.",
+  "topic": "Green Power Procurement",
+  "statement": "The bank shifted 41 more buildings to green power, totaling 59 buildings operating on renewable energy and offsetting approximately 2.77 crore units of electricity annually.",
+  "category": "esg_csr",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "In line with DFS guidelines, rooftop solar panels have been installed in 798 out of 801 feasible owned buildings, with a cumulative capacity of 23.40 MWp. SBI ranks #1 among all PSU banks and financial institutions in rooftop solar adoption.",
+  "topic": "Rooftop Solar Installation",
+  "statement": "SBI installed rooftop solar panels in 798 out of 801 feasible owned buildings with a cumulative capacity of 23.40 MWp, ranking first among PSU banks and financial institutions.",
+  "category": "esg_csr",
+  "status": "completed",
+  "entities": [
+   "DFS"
+  ]
+ },
+ {
+  "source_text": "Additionally, your Bank is formulating policies to implement the Digital Personal Data Protection Act, 2023.",
+  "topic": "Digital Personal Data Protection Act Policy",
+  "statement": "The bank is currently formulating policies to implement the Digital Personal Data Protection Act, 2023.",
+  "category": "governance_regulatory",
+  "status": "planned",
+  "entities": [
+   "Digital Personal Data Protection Act, 2023"
+  ]
+ },
+ {
+  "source_text": "Rigorous compliance testing is undertaken across Corporate Centre, branches, and processing units to ensure alignment with RBI directives and internal policies.",
+  "topic": "Compliance Testing",
+  "statement": "Rigorous compliance testing is conducted across the Corporate Centre, branches, and processing units to align with RBI directives and internal policies.",
+  "category": "governance_regulatory",
+  "status": "ongoing",
+  "entities": [
+   "Reserve Bank of India",
+   "RBI"
+  ]
+ }
+]

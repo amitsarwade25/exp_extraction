@@ -1,0 +1,65 @@
+[
+ {
+  "source_text": "SRs guaranteed by the Government of India are valued at face value or Net Asset Value (NAV) declared by the ARC whichever is lower.",
+  "topic": "Government-guaranteed SR valuation",
+  "statement": "Security Receipts guaranteed by the Government of India are valued at face value or Net Asset Value declared by the ARC, whichever is lower.",
+  "category": "asset_quality",
+  "status": "ongoing",
+  "entities": [
+   "Government of India"
+  ]
+ },
+ {
+  "source_text": "Debt instruments such as bonds or debentures are recognised as NPIs where interest/instalment (including maturity proceeds) is due and remains unpaid for more than 90 days.",
+  "topic": "Debt instrument NPI classification",
+  "statement": "Debt instruments like bonds or debentures are recognized as non-performing investments if payments remain unpaid for more than 90 days.",
+  "category": "asset_quality",
+  "status": "ongoing",
+  "entities": []
+ },
+ {
+  "source_text": "In the event the investment in equity shares of any company is valued at ₹1 per company on account of non-availability of the latest balance sheet or the same is more than 18 months old, those equity shares would be reckoned as NPI.",
+  "topic": "Equity share NPI valuation rule",
+  "statement": "Equity shares valued at one rupee due to missing or outdated balance sheets exceeding 18 months are treated as non-performing investments.",
+  "category": "asset_quality",
+  "status": "ongoing",
+  "entities": []
+ },
+ {
+  "source_text": "Income on non-performing investments is recognised only on realisation of the same. MTM appreciation if any in these NPI securities is ignored.",
+  "topic": "NPI income recognition policy",
+  "statement": "Income on non-performing investments is recognized only upon realization, and any mark-to-market appreciation is ignored.",
+  "category": "asset_quality",
+  "status": "ongoing",
+  "entities": []
+ },
+ {
+  "source_text": "In respect of foreign offices / entities, classification and provisions for non-performing investments (NPIs) are made as per the local regulations or as per the norms of RBI, whichever are more prudent.",
+  "topic": "Foreign office NPI provisioning",
+  "statement": "Foreign offices and entities classify and provision for non-performing investments based on local regulations or RBI norms, whichever is more prudent.",
+  "category": "risk_management",
+  "status": "ongoing",
+  "entities": [
+   "RBI"
+  ]
+ },
+ {
+  "source_text": "Transactions with RBI under Liquidity Adjustment Facility (LAF) are accounted for as Collateralised Lending and Borrowing transactions.",
+  "topic": "LAF transaction accounting",
+  "statement": "Transactions with the RBI under the Liquidity Adjustment Facility are accounted for as collateralized lending and borrowing transactions.",
+  "category": "business_strategy",
+  "status": "ongoing",
+  "entities": [
+   "RBI",
+   "Liquidity Adjustment Facility"
+  ]
+ },
+ {
+  "source_text": "Balance in Repo Account is classified under Schedule 4 (Borrowings).",
+  "topic": "Repo account classification",
+  "statement": "Balances in the Repo Account are classified under Schedule 4 for borrowings.",
+  "category": "business_strategy",
+  "status": "ongoing",
+  "entities": []
+ }
+]

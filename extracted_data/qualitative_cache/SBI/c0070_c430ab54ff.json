@@ -1,0 +1,26 @@
+[
+ {
+  "source_text": "Assets costing less than ₹1,000 each are charged off in the year of purchase.",
+  "topic": "Fixed Assets Accounting Policy",
+  "statement": "Assets costing less than one thousand rupees are charged off in the year of purchase.",
+  "category": "other",
+  "status": "ongoing",
+  "entities": []
+ },
+ {
+  "source_text": "The Bank revalue freehold immovable assets at every three years.",
+  "topic": "Freehold Immovable Assets Revaluation",
+  "statement": "The Bank revalues freehold immovable assets every three years.",
+  "category": "asset_quality",
+  "status": "ongoing",
+  "entities": []
+ },
+ {
+  "source_text": "Foreign Branches of the Bank and Offshore Banking Units (OBU) have been classified as Non-integral Operations and Representative Offices have been classified as Integral Operations.",
+  "topic": "Foreign Operations Classification",
+  "statement": "Foreign branches and offshore banking units are classified as non-integral operations while representative offices are classified as integral operations.",
+  "category": "other",
+  "status": "ongoing",
+  "entities": []
+ }
+]

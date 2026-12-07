@@ -1,0 +1,80 @@
+[
+ {
+  "source_text": "Your Bank is the first among PSBs to register as a financier on the TReDS platform on all three platforms—RXIL, M1 Exchange, and Invoicemart. In FY2025, your Bank has surpassed ₹22,332 Crore in financing, achieving a YoY growth of 118.71% and a market share of 29%.",
+  "topic": "TReDS Platform Financing",
+  "statement": "State Bank of India achieved a market share of 29% and financing of over ₹22,332 Crore on TReDS platforms in FY2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "RXIL",
+   "M1 Exchange",
+   "Invoicemart",
+   "TReDS"
+  ]
+ },
+ {
+  "source_text": "Your Bank’s lending in Agriculture and Allied activities has surpassed ₹3,50,000 Crore this financial year, the highest in India, with a growth of over ₹45,600 Crore (15% YoY).",
+  "topic": "Agriculture Advances Growth",
+  "statement": "Agricultural lending surpassed ₹3,50,000 Crore with a 15% year-over-year growth in FY2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "Agriculture Advances"
+  ]
+ },
+ {
+  "source_text": "Despite global headwinds, SME export credit grew 7.50% YTD to ₹19,609 Crore (as of Mar’25). Your Bank is enhancing digital journeys for Export/Import LC, remittances and e-BG—rolled out in 25 states/UTs via YONO Business.",
+  "topic": "SME Export Credit and Digital Journeys",
+  "statement": "SME export credit reached ₹19,609 Crore as of March 2025 while digital export journeys were rolled out via YONO Business.",
+  "category": "digital_banking",
+  "status": "ongoing",
+  "entities": [
+   "YONO Business"
+  ]
+ },
+ {
+  "source_text": "To support MSMEs with limited access to formal credit, your Bank has partnered with nine NBFCs under a Co-lending agreement, sanctioning 1,908 accounts totalling ₹879 Crore in FY2025.",
+  "topic": "MSME Co-lending Partnerships",
+  "statement": "The bank partnered with nine NBFCs under co-lending agreements to sanction ₹879 Crore to MSMEs in FY2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "Your Bank is the market leader in Self-Help Group (SHG) loans, with a portfolio exceeding ₹59,800 Crore, benefitting over one Crore women members.",
+  "topic": "Self-Help Group Loans",
+  "statement": "The bank holds a self-help group loan portfolio exceeding ₹59,800 Crore that benefits over one crore women members.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "Self-Help Group"
+  ]
+ },
+ {
+  "source_text": "Strategically managing the agricultural portfolio has helped keep the Gross NPA (%) in single digits this financial year.",
+  "topic": "Agricultural Portfolio NPA",
+  "statement": "Strategic management of the agricultural portfolio kept the Gross NPA percentage in single digits.",
+  "category": "asset_quality",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "To enhance access for unserved and underserved populations, your Bank has partnered with 25 NBFCs and HFCs under a co-lending model, sanctioning loans to over 4 Lakh borrowers, totalling roughly ₹4,200 Crore",
+  "topic": "Co-lending for Underserved Populations",
+  "statement": "The bank partnered with 25 NBFCs and HFCs under a co-lending model to sanction roughly ₹4,200 Crore to over four lakh borrowers.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "Additionally, the Bank has launched an end-to-end digital journey for Kisan Credit Card (KCC) loans up to ₹1.60 Lakh in Karnataka via the Jan Samarth portal, with plans to expand to five more states",
+  "topic": "Digital Kisan Credit Card Launch",
+  "statement": "The bank launched an end-to-end digital journey for Kisan Credit Card loans in Karnataka with plans to expand to five additional states.",
+  "category": "digital_banking",
+  "status": "ongoing",
+  "entities": [
+   "Jan Samarth portal",
+   "Kisan Credit Card"
+  ]
+ }
+]

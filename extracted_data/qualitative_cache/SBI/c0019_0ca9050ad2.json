@@ -1,0 +1,85 @@
+[
+ {
+  "source_text": "SBI leads in servicing: PPF: 94.03 Lakh accounts, SSA: 31.77 Lakh, SCSS: 16.29 Lakh, Mahila Samman: 2.09 Lakh. New accounts added in FY2025: 4.92 Lakh PPF, 2.95 Lakh SSA, 2.90 Lakh SCSS",
+  "topic": "Small Savings Schemes Growth",
+  "statement": "State Bank of India added new accounts for PPF, SSA, and SCSS during FY2025 and leads in servicing multiple small savings schemes.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "PPF",
+   "SSA",
+   "SCSS",
+   "Mahila Samman"
+  ]
+ },
+ {
+  "source_text": "Launched new current account variants: Shubharambh Premium, Escrow, No Lien, Import Export Traders CA and Digital CA targeting niche markets",
+  "topic": "New Current Account Variants",
+  "statement": "The bank launched several new current account variants targeting niche markets.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "Shubharambh Premium",
+   "Escrow",
+   "No Lien",
+   "Import Export Traders CA",
+   "Digital CA"
+  ]
+ },
+ {
+  "source_text": "Enabled end-to-end digital current account opening for sole proprietorships via video KYC",
+  "topic": "Digital Current Account Opening",
+  "statement": "End-to-end digital current account opening for sole proprietorships via video KYC was enabled by the bank.",
+  "category": "digital_banking",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "Operating 42 Transaction Banking Hubs and 58 Liability Hubs in key business centres, staffed by dedicated Relationship Managers offering integrated solutions",
+  "topic": "Transaction and Liability Hubs",
+  "statement": "The bank operates 42 Transaction Banking Hubs and 58 Liability Hubs in key business centres.",
+  "category": "business_strategy",
+  "status": "ongoing",
+  "entities": []
+ },
+ {
+  "source_text": "During the year, the platform processed 86.07 Crore transactions (51.90 Crore in collections and 34.17 Crore in payments) with an aggregate turnover of ₹130.90 Lakh Crore.",
+  "topic": "Cash Management Platform Turnover",
+  "statement": "The Cash Management Products platform processed 86.07 Crore transactions with an aggregate turnover of ₹130.90 Lakh Crore during the year.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "CMP"
+  ]
+ },
+ {
+  "source_text": "Furthermore, your Bank is revamping CMP to launch CMP NextGen, a future-ready, agile and robust solution tailored to the needs of corporates, institutions and other customers.",
+  "topic": "CMP NextGen Revamp",
+  "statement": "The bank is revamping its Cash Management Products platform to launch CMP NextGen.",
+  "category": "digital_banking",
+  "status": "planned",
+  "entities": [
+   "CMP NextGen"
+  ]
+ },
+ {
+  "source_text": "As of March 31, 2025: Total credit portfolio of ₹7.79 Lakh Crore (fund-based ₹5.58 Lakh Crore, non-fund-based ₹2.25 Lakh Crore).",
+  "topic": "Corporate Credit Portfolio",
+  "statement": "As of March 31, 2025, the total credit portfolio stood at ₹7.79 Lakh Crore.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "Corporate Accounts Group"
+  ]
+ },
+ {
+  "source_text": "As of March 31, 2024: Total credit portfolio of ₹7.44 Lakh Crore (fund-based ₹5.46 Lakh Crore, non-fund-based ₹2.06 Lakh Crore).",
+  "topic": "Prior Year Corporate Credit Portfolio",
+  "statement": "As of March 31, 2024, the total credit portfolio was ₹7.44 Lakh Crore.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "Corporate Accounts Group"
+  ]
+ }
+]

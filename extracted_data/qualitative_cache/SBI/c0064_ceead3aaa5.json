@@ -1,0 +1,64 @@
+[
+ {
+  "source_text": "Integration and Development Fund (maintained under Section 36 of the State Bank of India Act, 1955)",
+  "topic": "Integration and Development Fund",
+  "statement": "The bank maintains an Integration and Development Fund under Section 36 of the State Bank of India Act, 1955 amounting to ₹ 5,00,00 thousand.",
+  "category": "business_strategy",
+  "status": "ongoing",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "Special Reserve under Section 36(1)(viii) of the Income Tax Act, 1961 ₹ 21064,32,76 thousand (Previous Year ₹ 19527,05,76 thousand)",
+  "topic": "Special Reserve",
+  "statement": "Special Reserve under Section 36(1)(viii) of the Income Tax Act, 1961 stands at ₹ 21064,32,76 thousand.",
+  "category": "governance_regulatory",
+  "status": "ongoing",
+  "entities": []
+ },
+ {
+  "source_text": "Investment Reserve Current Year Nil (Previous Year ₹ 3142,84,35 thousand)",
+  "topic": "Investment Reserve",
+  "statement": "The Investment Reserve for the current year is nil compared to ₹ 3142,84,35 thousand in the previous year.",
+  "category": "asset_quality",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "Deposits include lien marked deposits of ₹ 447427,89,09 thousand (Previous Year ₹ 420734,09,91 thousand)",
+  "topic": "Lien Marked Deposits",
+  "statement": "Lien marked deposits are ₹ 447427,89,09 thousand for the current year.",
+  "category": "risk_management",
+  "status": "ongoing",
+  "entities": []
+ },
+ {
+  "source_text": "Includes prudential provision for Standard Assets ₹ 24423,64,33 thousand (Previous Year ₹ 24112,56,90 thousand)",
+  "topic": "Prudential Provision for Standard Assets",
+  "statement": "The prudential provision for Standard Assets is ₹ 24423,64,33 thousand.",
+  "category": "risk_management",
+  "status": "ongoing",
+  "entities": []
+ },
+ {
+  "source_text": "Includes Deposits placed with NABARD/SIDBI/NHB amounting to ₹ 262916,23,60 thousand (Previous Year ₹ 270995,47,35 thousand)",
+  "topic": "Deposits with NABARD, SIDBI, and NHB",
+  "statement": "Deposits placed with NABARD, SIDBI, and NHB amount to ₹ 262916,23,60 thousand.",
+  "category": "business_strategy",
+  "status": "ongoing",
+  "entities": [
+   "NABARD",
+   "SIDBI",
+   "NHB"
+  ]
+ },
+ {
+  "source_text": "Miscellaneous Income includes Recoveries made in written-off accounts ₹ 8002,29,22 thousand (Previous year ₹ 6933,56,32 thousand).",
+  "topic": "Recoveries in Written-off Accounts",
+  "statement": "Recoveries made in written-off accounts included in miscellaneous income total ₹ 8002,29,22 thousand.",
+  "category": "asset_quality",
+  "status": "completed",
+  "entities": []
+ }
+]

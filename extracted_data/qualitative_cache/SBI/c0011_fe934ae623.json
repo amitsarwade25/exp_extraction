@@ -1,0 +1,74 @@
+[
+ {
+  "source_text": "Deposits rose by 9.48% and stood at ₹53,82,190 Crore as on March 31, 2025 against ₹49,16,077 Crore as on March 31, 2024. Borrowings decreased by 5.69% to ₹5,63,573 Crore as at the end of March 2025 from ₹5,97,561 Crore as at the end of March 2024.",
+  "topic": "Deposit and Borrowing Growth",
+  "statement": "Deposits increased by 9.48% to reach ₹5,382,190 Crore while borrowings decreased by 5.69% to ₹563,573 Crore as of March 31, 2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "Your Bank has declared a dividend of ₹15.90 per share @ 1590% for the year ended March 31, 2025.",
+  "topic": "Dividend Declaration",
+  "statement": "The bank declared a dividend of ₹15.90 per share at 1590% for the year ended March 31, 2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "Accordingly, your Bank is preparing and submitting the RBI Proforma Ind AS financial statements every half year after getting approval of the Steering Committee headed by MD (R, C & SARG) formed for monitoring of implementation of Ind AS in the Bank.",
+  "topic": "Ind AS Implementation",
+  "statement": "The bank prepares and submits Proforma Ind AS financial statements semi-annually under the monitoring of a dedicated Steering Committee.",
+  "category": "governance_regulatory",
+  "status": "ongoing",
+  "entities": [
+   "RBI",
+   "Steering Committee"
+  ]
+ },
+ {
+  "source_text": "Loan amount starts from ₹10,00,001 with maximum limit of ₹5,00,00,000\n- Collateral-free loan under CGTMSE scheme\n- SBI will identify top women entrepreneurs across India and provide them with entrepreneurial and management training",
+  "topic": "SBI Asmita Loan Scheme",
+  "statement": "The bank offers collateral-free loans ranging from ₹10,00,001 to ₹5,00,00,000 under the CGTMSE scheme named SBI Asmita for women entrepreneurs.",
+  "category": "business_strategy",
+  "status": "ongoing",
+  "entities": [
+   "CGTMSE",
+   "SBI Asmita"
+  ]
+ },
+ {
+  "source_text": "Retail Banking is the largest segment of your Bank, accounting for 99.48% of branches and 95.01% of the workforce. Operating through five key verticals (Personal Banking & Real Estate; Agri & SME; OPS-CM; Transaction Banking & New Initiatives; Chief Operating Officer), it manages 87.68% of total deposits and 55.32% of loans & advances, supported by a vast 22,937-branch network across 17 circles.",
+  "topic": "Retail Banking Segment",
+  "statement": "Retail Banking operates across 22,937 branches, managing 87.68% of total deposits and 55.32% of loans and advances.",
+  "category": "business_strategy",
+  "status": "ongoing",
+  "entities": []
+ },
+ {
+  "source_text": "Your Bank’s strategic efforts have propelled its Real Estate AUM to ₹8.31 Trillion (as of March 2025), marking a 14.46% YoY growth.",
+  "topic": "Real Estate AUM Growth",
+  "statement": "The bank's Real Estate AUM grew by 14.46% year-on-year to reach ₹8.31 Trillion as of March 2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "Your Bank has been continuously outpacing the growth curve, garnering a market share of almost 27.31% among ASCBs (Feb’25). The Home Loan market share of SBI at whole industry level is 20.30% as of Dec’2024.",
+  "topic": "Market Share",
+  "statement": "The bank held a market share of 27.31% among ASCBs as of February 2025 and a 20.30% home loan market share as of December 2024.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "ASCBs"
+  ]
+ },
+ {
+  "source_text": "Your Bank’s constant proactive monitoring and follow up, soft reach-out calls to customers resulted in restricting gross NPA in Home loans to 0.72% as of Mar’2025.",
+  "topic": "Home Loan Asset Quality",
+  "statement": "Proactive monitoring and customer outreach helped restrict the gross NPA in home loans to 0.72% as of March 2025.",
+  "category": "asset_quality",
+  "status": "completed",
+  "entities": []
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "source_text": "An amount of ₹89.65 Crore (Previous Year ₹64.17 Crore) is contributed towards the Provident Fund Scheme by the group",
+  "topic": "Provident Fund Contribution",
+  "statement": "The group contributed ₹89.65 Crore towards the Provident Fund Scheme during the year.",
+  "category": "people_customers",
+  "status": "completed",
+  "entities": [
+   "SBI Employees Provident Fund"
+  ]
+ },
+ {
+  "source_text": "During F.Y. 2024-25, SBI contributed ₹1,797.66 Crore (Previous Year ₹1,552.41 Crore).",
+  "topic": "Defined Contribution Pension Scheme",
+  "statement": "SBI contributed ₹1,797.66 Crore to the Defined Contribution Pension Scheme during F.Y. 2024-25.",
+  "category": "people_customers",
+  "status": "completed",
+  "entities": [
+   "NPS Trust",
+   "Pension Fund Regulatory and Development Authority",
+   "National Securities Depository Limited"
+  ]
+ },
+ {
+  "source_text": "An amount of ₹79.15 Crore (Previous Year ₹62.56 Crore) is provided by the group towards Privilege Leave (Encashment)",
+  "topic": "Privilege Leave Provision",
+  "statement": "The group provided ₹79.15 Crore towards Privilege Leave including leave encashment at retirement.",
+  "category": "people_customers",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "Amount of ₹94.40 Crore (Previous Year ₹198.87 Crore) is provided by the group towards Other Long Term Employee Benefits",
+  "topic": "Other Long Term Employee Benefits",
+  "statement": "The group provided ₹94.40 Crore towards other long term employee benefits.",
+  "category": "people_customers",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "As per RBI Circular DOR. AUT.REC.12/22.01.001/2022-23 dated 7 th April 2022, for the purpose of disclosure under Accounting Standard 17 - Segment Reporting “Digital Banking” has been identified as a sub-segment under the “Retail Banking Segment”.",
+  "topic": "Digital Banking Sub-Segment",
+  "statement": "Digital Banking is identified as a sub-segment under the Retail Banking Segment as per RBI guidelines.",
+  "category": "digital_banking",
+  "status": "completed",
+  "entities": [
+   "Reserve Bank of India"
+  ]
+ }
+]

@@ -1,0 +1,26 @@
+[
+ {
+  "source_text": "There are no observations or comments on financial transactions or matters which have any adverse effect on the functioning of the Bank.",
+  "topic": "Absence of adverse financial observations",
+  "statement": "The statutory auditors reported no observations or comments on financial transactions having an adverse effect on the bank's functioning.",
+  "category": "governance_regulatory",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "There are no qualifications, reservations or adverse remarks relating to the maintenance of accounts and other matters connected therewith.",
+  "topic": "Clean audit report on accounts",
+  "statement": "The statutory auditors issued an audit report with no qualifications, reservations, or adverse remarks regarding the maintenance of accounts.",
+  "category": "governance_regulatory",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "Our Audit report on the adequacy and operating effectiveness of the Bank’s Internal Financial Controls Over Financial Reporting with reference to standalone financial statements is given in **Annexure – A** to this report expressing an unmodified opinion on the Bank’s Internal Financial Control over Financial Reporting with reference to the Standalone Financial Statements as at 31 st March, 2025.",
+  "topic": "Internal financial controls opinion",
+  "statement": "The auditors expressed an unmodified opinion on the adequacy and operating effectiveness of the bank's internal financial controls over financial reporting as of March 31, 2025.",
+  "category": "governance_regulatory",
+  "status": "completed",
+  "entities": []
+ }
+]

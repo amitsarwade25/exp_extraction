@@ -1,0 +1,103 @@
+[
+ {
+  "source_text": "The Company’s Net Worth increased to ₹16,981 Crore for FY2025 as compared to ₹14,906 Crore for the corresponding period of previous year with growth of 14% YoY. SBI Life achieved a PAT of ₹2,413.30 Crore in FY2025 against ₹1,893.78 Crore in FY2024 with a YoY growth of 27.43%.",
+  "topic": "SBI Life financial performance FY2025",
+  "statement": "SBI Life achieved a net profit of ₹2,413.30 Crore in FY2025, representing a 27.43% year-on-year growth.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "SBI Life"
+  ]
+ },
+ {
+  "source_text": "SBI Funds Management Limited, the Asset Management Company of SBI Mutual Fund, is one of the fastest growing AMCs with an absolute growth of over ₹1.58 Lakh Crore in Average AUM (AAUM) during the year.",
+  "topic": "SBI Funds Management AAUM growth",
+  "statement": "SBI Funds Management Limited recorded an absolute growth of over ₹1.58 Lakh Crore in Average AUM during the year.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "SBI Funds Management Limited",
+   "SBI Mutual Fund"
+  ]
+ },
+ {
+  "source_text": "The AMC has been market leader since Q4 of FY2020 with AAUM of ₹10,72,949 Crore and market share of 15.91% as on March 31, 2025, as against AAUM of ₹914,365 Crore with a market share of 16.89% during the corresponding period the previous year.",
+  "topic": "SBI Funds Management market position",
+  "statement": "SBI Funds Management Limited held an Average AUM of ₹10,72,949 Crore and a market share of 15.91% as of March 31, 2025.",
+  "category": "business_strategy",
+  "status": "ongoing",
+  "entities": [
+   "SBI Funds Management Limited"
+  ]
+ },
+ {
+  "source_text": "SBIFML has the largest investor base of 189.48 Lakh investor Folios with about 62.56 Lakh new investor Folios added in the FY ended March 2025.",
+  "topic": "SBI Funds Management investor base",
+  "statement": "SBI Funds Management Limited reached a total of 189.48 Lakh investor folios after adding 62.56 Lakh new folios in FY2025.",
+  "category": "people_customers",
+  "status": "completed",
+  "entities": [
+   "SBI Funds Management Limited"
+  ]
+ },
+ {
+  "source_text": "SBIFML has maintained its top leadership position as ETF manager in the country with a market share of 39.40%.",
+  "topic": "SBI Funds Management ETF market share",
+  "statement": "SBI Funds Management Limited maintained its leadership position as an ETF manager with a 39.40% market share.",
+  "category": "business_strategy",
+  "status": "ongoing",
+  "entities": [
+   "SBI Funds Management Limited"
+  ]
+ },
+ {
+  "source_text": "SBIFML posted a PAT of ₹2,531.46 Crore for FY2025 as against ₹2,062.95 Crore earned during the same period in the previous year.",
+  "topic": "SBI Funds Management PAT FY2025",
+  "statement": "SBI Funds Management Limited posted a profit after tax of ₹2,531.46 Crore for FY2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "SBI Funds Management Limited"
+  ]
+ },
+ {
+  "source_text": "The total Assets Under Management (AUM) of the Company as on March 31, 2025, is ₹5,14,753 Cr. The Company maintains leadership position among 11 PFMs in terms of AUM with a market share of 35.63%.",
+  "topic": "SBI Pension Funds AUM and market share",
+  "statement": "SBI Pension Funds Private Limited reported total Assets Under Management of ₹5,14,753 Crore and a market share of 35.63% as of March 31, 2025.",
+  "category": "business_strategy",
+  "status": "ongoing",
+  "entities": [
+   "SBI Pension Funds Private Limited"
+  ]
+ },
+ {
+  "source_text": "SBIPFPL is also default PFM for Unified Pension Scheme with effect from April 01, 2025.",
+  "topic": "SBI Pension Funds Unified Pension Scheme",
+  "statement": "SBI Pension Funds Private Limited became the default PFM for the Unified Pension Scheme effective April 1, 2025.",
+  "category": "business_strategy",
+  "status": "planned",
+  "entities": [
+   "SBI Pension Funds Private Limited"
+  ]
+ },
+ {
+  "source_text": "The Company has earned net profit of ₹71.71 Crore for FY2025 as against ₹62.76 Crore in the previous financial year 2024.",
+  "topic": "SBI Pension Funds net profit FY2025",
+  "statement": "SBI Pension Funds Private Limited earned a net profit of ₹71.71 Crore for FY2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "SBI Pension Funds Private Limited"
+  ]
+ },
+ {
+  "source_text": "SBI Payments continues to be one of the largest acquirers in the country with more than 37.12 Lakh Merchant Payment Acceptance Touch Points as on March 31, 2025, including 16.06 Lakh PoS machines, deployed across geographies (Tier 1 to Tier 6).",
+  "topic": "SBI Payments merchant touch points",
+  "statement": "SBI Payments operated over 37.12 Lakh Merchant Payment Acceptance Touch Points, including 16.06 Lakh PoS machines, as of March 31, 2025.",
+  "category": "digital_banking",
+  "status": "ongoing",
+  "entities": [
+   "SBI Payment Services Private Limited"
+  ]
+ }
+]

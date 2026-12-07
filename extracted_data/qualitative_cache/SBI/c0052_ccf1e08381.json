@@ -1,0 +1,52 @@
+[
+ {
+  "source_text": "During the year 2024-25, sixteen meetings of the Central Board were held.",
+  "topic": "Central Board Meetings",
+  "statement": "The Central Board held sixteen meetings during the financial year 2024-25.",
+  "category": "governance_regulatory",
+  "status": "completed",
+  "entities": [
+   "Central Board"
+  ]
+ },
+ {
+  "source_text": "During the year 2024-25, fifty-two meetings of the ECCB were held.",
+  "topic": "ECCB Meetings",
+  "statement": "The Executive Committee of the Central Board held fifty-two meetings during the financial year 2024-25.",
+  "category": "governance_regulatory",
+  "status": "completed",
+  "entities": [
+   "Executive Committee of the Central Board",
+   "ECCB"
+  ]
+ },
+ {
+  "source_text": "As on 31.03.2025, there are seven Non-Executive Directors on the Board who are eminent professionals representing Banking, Finance, Economics, Technology, Accountancy, Academics, etc.",
+  "topic": "Non-Executive Directors Composition",
+  "statement": "As of March 31, 2025, the Board has seven Non-Executive Directors representing various professional fields.",
+  "category": "governance_regulatory",
+  "status": "ongoing",
+  "entities": [
+   "Central Board"
+  ]
+ },
+ {
+  "source_text": "In terms of the provisions of SBI Act and General Regulations, 1955 and Govt./ RBI/SEBI guidelines, the Central Board has constituted nine other Board Level Committees viz. Audit Committee of the Board (ACB), Risk Management Committee of the Board (RMCB), Stakeholders Relationship Committee cum Customer Service Committee of the Board (SRC cum CSCB), Special Committee of the Board for Monitoring and Follow-up of Cases of Frauds (SCBMF), IT Strategy Committee of the Board (ITSC), Corporate Social Responsibility Committee of the Board (CSRC), Nomination & Remuneration Committee of the Board (NRC), Board Committee to Monitor Recovery (BCMR) and Review Committee for Identification of Wilful Defaulters (RCIWD).",
+  "topic": "Board Level Committees",
+  "statement": "The Central Board has constituted nine specific Board Level Committees to oversee key functional areas.",
+  "category": "governance_regulatory",
+  "status": "ongoing",
+  "entities": [
+   "Central Board",
+   "Audit Committee of the Board",
+   "Risk Management Committee of the Board",
+   "Stakeholders Relationship Committee cum Customer Service Committee of the Board",
+   "Special Committee of the Board for Monitoring and Follow-up of Cases of Frauds",
+   "IT Strategy Committee of the Board",
+   "Corporate Social Responsibility Committee of the Board",
+   "Nomination & Remuneration Committee of the Board",
+   "Board Committee to Monitor Recovery",
+   "Review Committee for Identification of Wilful Defaulters"
+  ]
+ }
+]

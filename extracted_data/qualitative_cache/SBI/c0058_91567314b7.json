@@ -1,0 +1,54 @@
+[
+ {
+  "source_text": "During FY2025 the Bank did not raise capital through Preferential Allotment or Qualified Institutional Placement. Therefore, a Nil statement of deviation/ variation in utilisation of funds raised was filed with the Stock Exchanges under Regulation 32(1) of SEBI (LODR), Regulations, 2015.",
+  "topic": "Capital raising status",
+  "statement": "The bank did not raise capital via Preferential Allotment or Qualified Institutional Placement during FY2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "Stock Exchanges"
+  ]
+ },
+ {
+  "source_text": "Total fees paid to existing Statutory Central Auditors (SCAs) during FY2024-25 is ₹6,21,24,665.85 only.",
+  "topic": "Statutory central auditors fees",
+  "statement": "Total fees paid to existing Statutory Central Auditors during FY2024-25 amounted to ₹6,21,24,665.85.",
+  "category": "governance_regulatory",
+  "status": "completed",
+  "entities": [
+   "Statutory Central Auditors"
+  ]
+ },
+ {
+  "source_text": "Book value per share ₹435.95 as on 31.03.2025",
+  "topic": "Book value per share",
+  "statement": "The book value per share of the bank was ₹435.95 as of March 31, 2025.",
+  "category": "other",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "Where the Board had not accepted any recommendation of any committee of the board which is mandatorily required, in the FY2024-25 - NIL",
+  "topic": "Board committee recommendations",
+  "statement": "The Board accepted all mandatory recommendations of board committees during FY2024-25.",
+  "category": "governance_regulatory",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "All pecuniary relationship or transactions of the Non-Executive Directors vis-à-vis the listed entity – NIL",
+  "topic": "Non-executive directors pecuniary relationship",
+  "statement": "Non-executive directors had no pecuniary relationships or transactions with the bank.",
+  "category": "governance_regulatory",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "The Bank has obtained certificate under Regulation 34 and Schedule V of Listing Regulations and none of the Directors of the Bank have been debarred or disqualified from being appointed by any statutory authority.",
+  "topic": "Director disqualification status",
+  "statement": "None of the bank's directors have been debarred or disqualified from appointment by any statutory authority.",
+  "category": "governance_regulatory",
+  "status": "completed",
+  "entities": []
+ }
+]

@@ -1,0 +1,96 @@
+[
+ {
+  "source_text": "MarTech Project: Phase 1 live across SMS, WhatsApp, and Email, with full rollout by October 2025",
+  "topic": "MarTech Project Rollout",
+  "statement": "The MarTech Project Phase 1 is live across SMS, WhatsApp, and Email, with a full rollout scheduled for October 2025.",
+  "category": "digital_banking",
+  "status": "planned",
+  "entities": [
+   "MarTech Project"
+  ]
+ },
+ {
+  "source_text": "Data Lakehouse Project: AI/ML-enabled platform for real-time analytics and decision-making, to be completed by September 2026",
+  "topic": "Data Lakehouse Project",
+  "statement": "The AI/ML-enabled Data Lakehouse Project for real-time analytics and decision-making is scheduled for completion by September 2026.",
+  "category": "digital_banking",
+  "status": "planned",
+  "entities": [
+   "Data Lakehouse Project"
+  ]
+ },
+ {
+  "source_text": "Trade Financial Back Office Centralisation: Automating Trade Finance operations across 18 foreign offices through digitisation, with Phase 1 rollout by June 30, 2025.",
+  "topic": "Trade Financial Back Office Centralisation",
+  "statement": "Trade Finance operations across 18 foreign offices are being automated through digitisation, with Phase 1 rollout planned by June 30, 2025.",
+  "category": "digital_banking",
+  "status": "planned",
+  "entities": []
+ },
+ {
+  "source_text": "I4C Integration with NCRP for real-time fraud tracking and recovery",
+  "topic": "I4C Integration for Fraud Tracking",
+  "statement": "The bank integrated I4C with NCRP to enable real-time fraud tracking and recovery.",
+  "category": "risk_management",
+  "status": "completed",
+  "entities": [
+   "I4C",
+   "NCRP"
+  ]
+ },
+ {
+  "source_text": "The Bank received the TransUnion CIBIL Award for Highest DQI Improvement in the PSU Consumer Segment for FY2025.",
+  "topic": "TransUnion CIBIL Award",
+  "statement": "The Bank received the TransUnion CIBIL Award for achieving the Highest DQI Improvement in the PSU Consumer Segment for FY2025.",
+  "category": "governance_regulatory",
+  "status": "completed",
+  "entities": [
+   "TransUnion CIBIL"
+  ]
+ },
+ {
+  "source_text": "Phase 2, active from July 2024, focuses on pre-emptive resiliency with 9 initiatives, engineering excellence, and alternate pathways to ensure robust operations.",
+  "topic": "Tech Resiliency Phase 2",
+  "statement": "Phase 2 of the Tech Resiliency programme became active in July 2024 with a focus on pre-emptive resiliency and 9 initiatives.",
+  "category": "digital_banking",
+  "status": "ongoing",
+  "entities": []
+ },
+ {
+  "source_text": "YONO Global: Expanded to 14 overseas offices, including Singapore, with ~300,000 customers.",
+  "topic": "YONO Global Expansion",
+  "statement": "YONO Global expanded to 14 overseas offices, including Singapore, serving approximately 300,000 customers.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "YONO Global",
+   "Singapore"
+  ]
+ },
+ {
+  "source_text": "PCI DSS Compliance: Seventh consecutive year; first Indian PSB to achieve PCI DSS v4.0.",
+  "topic": "PCI DSS Compliance",
+  "statement": "The bank achieved PCI DSS compliance for the seventh consecutive year, becoming the first Indian public sector bank to reach PCI DSS v4.0.",
+  "category": "governance_regulatory",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "ATM Network: 63,791 ATMs/ADWMs serving 24.07 Crore active debit card users, as on March 31, 2025, processing ~1 Crore transactions daily.",
+  "topic": "ATM Network Scale",
+  "statement": "As of March 31, 2025, the ATM network consisted of 63,791 ATMs/ADWMs serving 24.07 crore active debit card users and processing approximately 1 crore transactions daily.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "SWIFT: 47.20 Lakh messages, fully SWIFT-compliant with all 25 mandatory and 7 advisory controls of the SWIFT Customer Security Compliance Framework",
+  "topic": "SWIFT Compliance",
+  "statement": "The bank processed 47.20 lakh SWIFT messages and is fully compliant with all 25 mandatory and 7 advisory controls of the SWIFT Customer Security Compliance Framework.",
+  "category": "risk_management",
+  "status": "completed",
+  "entities": [
+   "SWIFT"
+  ]
+ }
+]

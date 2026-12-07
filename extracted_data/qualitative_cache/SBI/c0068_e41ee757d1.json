@@ -1,0 +1,97 @@
+[
+ {
+  "source_text": "Balance in Repo Account is classified under Schedule 4 ‘Borrowings’.",
+  "topic": "Repo Account Classification",
+  "statement": "The bank classifies balances in the Repo Account under Schedule 4 Borrowings.",
+  "category": "asset_quality",
+  "status": "ongoing",
+  "entities": [
+   "Schedule 4 Borrowings"
+  ]
+ },
+ {
+  "source_text": "All type of Reverse Repos with RBI including those under Liquidity Adjustment Facility are presented under sub item (ii) ‘In Other Accounts’ of item (II) Balances with RBI under Schedule 6 ‘Cash and balances with RBI’.",
+  "topic": "RBI Reverse Repo Presentation",
+  "statement": "Reverse repos with the RBI are presented under Balances with RBI in Schedule 6.",
+  "category": "asset_quality",
+  "status": "ongoing",
+  "entities": [
+   "RBI",
+   "Schedule 6 Cash and balances with RBI"
+  ]
+ },
+ {
+  "source_text": "A term loan is classified as a non-performing asset if interest and / or instalment of principal remains overdue for a period of more than 90 days.",
+  "topic": "Term Loan NPA Classification",
+  "statement": "Term loans are classified as non-performing assets when interest or principal installments are overdue for more than 90 days.",
+  "category": "asset_quality",
+  "status": "ongoing",
+  "entities": []
+ },
+ {
+  "source_text": "An Overdraft or Cash Credit is classified as a non-performing asset, if, the account remains “out of order”, i.e. if the outstanding balance in the CC/OD account is less than the sanctioned limit/drawing power but there are no credits continuously for 90 days",
+  "topic": "CC and OD NPA Classification",
+  "statement": "Overdrafts and cash credit accounts are classified as NPAs if they remain out of order with no continuous credits for 90 days.",
+  "category": "asset_quality",
+  "status": "ongoing",
+  "entities": []
+ },
+ {
+  "source_text": "In respect of foreign offices, the classification of loans and advances and provisions for NPAs are made as per the local regulations or as per the norms of RBI, whichever is more stringent.",
+  "topic": "Foreign Offices NPA Norms",
+  "statement": "Foreign office loans and provisions are classified using local regulations or RBI norms, whichever is more stringent.",
+  "category": "risk_management",
+  "status": "ongoing",
+  "entities": [
+   "RBI"
+  ]
+ },
+ {
+  "source_text": "For restructured/ rescheduled assets, provisions are made in accordance with the guidelines issued by the RBI, which require that the difference between the fair value of the loans/ advances before and after restructuring is provided for",
+  "topic": "Restructured Assets Provisioning",
+  "statement": "Provisions for restructured assets cover the difference in loan fair value before and after restructuring per RBI guidelines.",
+  "category": "asset_quality",
+  "status": "ongoing",
+  "entities": [
+   "RBI"
+  ]
+ },
+ {
+  "source_text": "Amounts recovered against debts written off in earlier years are recognised as revenue in the year of recovery.",
+  "topic": "Written Off Debt Recovery",
+  "statement": "Recoveries from debts written off in prior years are recognized as revenue during the year of recovery.",
+  "category": "asset_quality",
+  "status": "ongoing",
+  "entities": []
+ },
+ {
+  "source_text": "In addition to the provision on NPAs, provisions are also made for standard assets as per extant RBI Guidelines. These provisions are reflected in Schedule 5 of the Balance Sheet under the head “Other Liabilities & Provisions – Others”",
+  "topic": "Standard Assets Provisions",
+  "statement": "Provisions for standard assets are maintained in Schedule 5 under Other Liabilities and Provisions.",
+  "category": "asset_quality",
+  "status": "ongoing",
+  "entities": [
+   "RBI",
+   "Schedule 5"
+  ]
+ },
+ {
+  "source_text": "The Bank also makes additional provisions on specific non-performing assets.",
+  "topic": "Additional NPA Provisions",
+  "statement": "The bank maintains additional provisions on specific non-performing assets.",
+  "category": "asset_quality",
+  "status": "ongoing",
+  "entities": []
+ },
+ {
+  "source_text": "However, in Compromise and Resolution/ Settlement through National Company Law Tribunal (NCLT) cases, the recoveries are appropriated as per the terms of respective compromise/ resolution/ settlement.",
+  "topic": "NCLT Recovery Appropriation",
+  "statement": "Recoveries from NCLT compromise and resolution settlements are appropriated according to the settlement terms.",
+  "category": "asset_quality",
+  "status": "ongoing",
+  "entities": [
+   "National Company Law Tribunal",
+   "NCLT"
+  ]
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "source_text": "With implementation of GRAS application, it brought accuracy in calculation of accrued Govt commission and actual commission claimed and received.",
+  "topic": "GRAS Application Implementation",
+  "statement": "The bank implemented the GRAS application to bring accuracy in the calculation of accrued and actual government commissions.",
+  "category": "digital_banking",
+  "status": "completed",
+  "entities": [
+   "GAD Reporting and Accounting System",
+   "GRAS"
+  ]
+ },
+ {
+  "source_text": "Automated Reporting: Implemented for money mule data to RBI under Risk-Based Approach.",
+  "topic": "Automated Money Mule Reporting",
+  "statement": "The bank implemented automated reporting for money mule data to the RBI under a Risk-Based Approach.",
+  "category": "governance_regulatory",
+  "status": "completed",
+  "entities": [
+   "RBI"
+  ]
+ },
+ {
+  "source_text": "Your Bank has launched Video KYC facility to facilitate contactless updation of KYC using this process, customers can update their KYC without visiting any Branch.",
+  "topic": "Video KYC Facility Launch",
+  "statement": "The bank launched a Video KYC facility for contactless KYC updates without visiting a branch.",
+  "category": "digital_banking",
+  "status": "completed",
+  "entities": [
+   "KYC"
+  ]
+ },
+ {
+  "source_text": "BASE (Bharat Enabler Aadhaar seeding) Version 1.0 has been rolled out on 28.02.2025.",
+  "topic": "BASE Version 1.0 Rollout",
+  "statement": "BASE Version 1.0 was rolled out on February 28, 2025, enabling customers to manage their Aadhaar seeding independently.",
+  "category": "digital_banking",
+  "status": "completed",
+  "entities": [
+   "BASE",
+   "Bharat Enabler Aadhaar seeding"
+  ]
+ },
+ {
+  "source_text": "The Bank has rolled out API Integration with the National Cybercrime Reporting Portal wef 12.02.2025 which is handling approx. 75% of the complaints within a short span of 5 minutes",
+  "topic": "National Cybercrime Portal API Integration",
+  "statement": "The bank rolled out API integration with the National Cybercrime Reporting Portal on February 12, 2025.",
+  "category": "digital_banking",
+  "status": "completed",
+  "entities": [
+   "National Cybercrime Reporting Portal"
+  ]
+ },
+ {
+  "source_text": "Your Bank is managing 50% of the total Currency Chests in India. It ensures availability of Re-issuable currency notes across the length & breadth of India by following RBI’s Clean Note Policy.",
+  "topic": "Currency Chest Management",
+  "statement": "The bank manages 50% of the total currency chests in India and follows the RBI Clean Note Policy.",
+  "category": "business_strategy",
+  "status": "ongoing",
+  "entities": [
+   "RBI"
+  ]
+ },
+ {
+  "source_text": "Your Bank has 99.46% of total Branches under ‘A’ and ‘B’ category wherein ‘A’ signifies lowest risk and ‘B’ denotes next lowest risk.",
+  "topic": "Branch Risk Categories",
+  "statement": "The bank has 99.46% of its total branches classified under the low-risk 'A' and 'B' categories.",
+  "category": "risk_management",
+  "status": "ongoing",
+  "entities": []
+ }
+]

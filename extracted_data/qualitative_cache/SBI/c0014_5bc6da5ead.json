@@ -1,0 +1,84 @@
+[
+ {
+  "source_text": "As of March 31, 2025, the Bank serves 184.13 Lakh salary account customers, with 5.69 Lakh new accounts opened during FY2025.",
+  "topic": "Salary Package Accounts Growth",
+  "statement": "State Bank of India served 184.13 lakh salary account customers with 5.69 lakh new accounts opened in FY2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "3,541 new corporate tie-ups established in FY2025 to drive salary account growth",
+  "topic": "Corporate Salary Package Tie-ups",
+  "statement": "The bank established 3,541 new corporate tie-ups in FY2025 to drive salary account growth.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "NRI deposit base stands at US$33.10 billion as of March 2025, with FCNR(B) deposits crossing US$8.3 billion",
+  "topic": "NRI Deposit Base",
+  "statement": "The NRI deposit base reached US$33.10 billion as of March 2025, with FCNR(B) deposits crossing US$8.3 billion.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "State Bank of India",
+   "FCNR(B)"
+  ]
+ },
+ {
+  "source_text": "NRI deposit market share of 20.54% as of January 2025",
+  "topic": "NRI Deposit Market Share",
+  "statement": "The bank held an NRI deposit market share of 20.54% as of January 2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "investment AUM rose to ₹58,821 Crore, active investment customers to 1.36 Lakh, total customers to 3.87 Lakh and overall AUM to ₹2.83 Lakh Crore.",
+  "topic": "Wealth Management AUM Growth",
+  "statement": "SBI Wealth investment AUM rose to ₹58,821 crore and overall AUM reached ₹2.83 lakh crore in FY2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "SBI Wealth",
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "As of March 31, 2025, your Bank serves over 3 Million NRI customers across the globe, offering dedicated services through 434 Specialised NRI Branches in India",
+  "topic": "NRI Customer Base",
+  "statement": "The bank served over 3 million NRI customers globally through 434 specialised NRI branches in India as of March 31, 2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "Increased cash withdrawal limit at non-home branches from ₹25,000 to ₹10 Lakh for customer convenience",
+  "topic": "Non-home Branch Withdrawal Limit",
+  "statement": "The cash withdrawal limit at non-home branches was increased from ₹25,000 to ₹10 lakh.",
+  "category": "people_customers",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "Increased claim settlement limits for deceased depositor heirs from ₹5 Lakh to ₹15 Lakh, including claims based on un-probated wills",
+  "topic": "Deceased Depositor Claim Limits",
+  "statement": "The claim settlement limit for deceased depositor heirs was increased from ₹5 lakh to ₹15 lakh.",
+  "category": "people_customers",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ }
+]

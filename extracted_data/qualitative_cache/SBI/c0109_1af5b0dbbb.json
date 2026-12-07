@@ -1,0 +1,78 @@
+[
+ {
+  "source_text": "Basic Indicator Approach with capital charge of 15% of average gross income for previous 3 years is applied for Operational Risk, except Insurance Companies, for the year ended 31 st March 2025.",
+  "topic": "Operational Risk Capital",
+  "statement": "The bank applies the Basic Indicator Approach with a capital charge of 15% of average gross income for operational risk for the year ended March 31, 2025.",
+  "category": "risk_management",
+  "status": "ongoing",
+  "entities": [
+   "Insurance Companies"
+  ]
+ },
+ {
+  "source_text": "RBI has issued Master Guidelines on 26 th June 2023 for implementation of revised Basel III Standardised Approach (SA) and proposed to replace all existing approaches for calculating Operational Risk capital.",
+  "topic": "Revised Basel III Standardised Approach",
+  "statement": "The RBI issued master guidelines to replace existing operational risk capital approaches with the revised Basel III Standardised Approach.",
+  "category": "governance_regulatory",
+  "status": "planned",
+  "entities": [
+   "RBI"
+  ]
+ },
+ {
+  "source_text": "The Asset-Liability Management Committee (ALCO) is responsible for evolving appropriate systems and procedures for ongoing identification and analysis of Balance Sheet risks and laying down parameters for efficient management of these risks through ALM Policy of the Bank.",
+  "topic": "ALCO Risk Management",
+  "statement": "The Asset-Liability Management Committee is responsible for identifying balance sheet risks and establishing parameters for their management through the ALM Policy.",
+  "category": "governance_regulatory",
+  "status": "ongoing",
+  "entities": [
+   "Asset-Liability Management Committee",
+   "ALCO"
+  ]
+ },
+ {
+  "source_text": "The Risk Management Committee of the Board of Directors (RMCB) oversees the implementation of the system for ALM and reviews its functioning periodically and provides direction.",
+  "topic": "RMCB Oversight of ALM",
+  "statement": "The Risk Management Committee of the Board of Directors oversees asset-liability management implementation, periodically reviews its functioning, and provides direction.",
+  "category": "governance_regulatory",
+  "status": "ongoing",
+  "entities": [
+   "Risk Management Committee of the Board of Directors",
+   "RMCB"
+  ]
+ },
+ {
+  "source_text": "RBI has stipulated monitoring of Interest Rate Risk at monthly intervals through a Statement of Interest Rate Sensitivity under Traditional Gap Analysis (IRS-TGA).",
+  "topic": "Interest Rate Sensitivity IRS-TGA",
+  "statement": "The bank monitors interest rate risk monthly via a Statement of Interest Rate Sensitivity under Traditional Gap Analysis as stipulated by the RBI.",
+  "category": "risk_management",
+  "status": "ongoing",
+  "entities": [
+   "RBI",
+   "Statement of Interest Rate Sensitivity under Traditional Gap Analysis",
+   "IRS-TGA"
+  ]
+ },
+ {
+  "source_text": "RBI has also stipulated to estimate the impact of change in interest rates on economic value of Bank’s assets and liabilities through Interest Rate Sensitivity under Duration Gap Analysis (IRS-DGA), which Bank carries out on monthly basis.",
+  "topic": "Interest Rate Sensitivity IRS-DGA",
+  "statement": "The bank carries out monthly estimations of the impact of interest rate changes on the economic value of assets and liabilities using Duration Gap Analysis.",
+  "category": "risk_management",
+  "status": "ongoing",
+  "entities": [
+   "RBI",
+   "Interest Rate Sensitivity under Duration Gap Analysis",
+   "IRS-DGA"
+  ]
+ },
+ {
+  "source_text": "In order to effectively monitor and manage IRRBB, the ALM Policy stipulates separate MVE limits for overall Bank and Banking Book.",
+  "topic": "MVE Limits for IRRBB",
+  "statement": "The ALM Policy establishes separate Market Value of Equity limits for the overall bank and the banking book to manage interest rate risk in the banking book.",
+  "category": "risk_management",
+  "status": "ongoing",
+  "entities": [
+   "ALM Policy"
+  ]
+ }
+]

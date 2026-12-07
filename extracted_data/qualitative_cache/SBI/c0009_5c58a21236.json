@@ -1,0 +1,48 @@
+[
+ {
+  "source_text": "Basis the IMF World Economic Outlook (April 2025), global growth is projected to drop to 2.8% in 2025 and 3.0% in 2026—much below the historical (2000–19) average of 3.7%.",
+  "topic": "Global Growth Projections",
+  "statement": "Global economic growth is projected by the IMF to drop to 2.8% in 2025 and 3.0% in 2026.",
+  "category": "future_outlook",
+  "status": "risk",
+  "entities": [
+   "IMF"
+  ]
+ },
+ {
+  "source_text": "Global headline inflation, mirroring the embedded fault lines, is expected to decline at a pace that is slightly slower than what was expected in January, reaching 4.3% in 2025 and 3.6% in 2026",
+  "topic": "Global Inflation Outlook",
+  "statement": "Global headline inflation is expected to reach 4.3% in 2025 and 3.6% in 2026.",
+  "category": "future_outlook",
+  "status": "risk",
+  "entities": []
+ },
+ {
+  "source_text": "India’s GDP grew by 6.2% in Q3 FY2025 after a 7-quarter low growth of 5.6% in Q2FY2025 though the economic growth is expected to recover, supported by prudent fiscal and monetary policy measures.",
+  "topic": "India GDP Growth",
+  "statement": "India's GDP grew by 6.2% in Q3 FY2025 following a 5.6% growth in Q2 FY2025.",
+  "category": "future_outlook",
+  "status": "ongoing",
+  "entities": []
+ },
+ {
+  "source_text": "GDP growth is forecasted at 6.5% in FY2025 (NSO’s Second Advance Estimates) though some moderation can be seen due to the adverse impacts of tariff and other related barriers on trade front.",
+  "topic": "FY2025 GDP Forecast",
+  "statement": "India's GDP growth is forecasted at 6.5% in FY2025 according to NSO's Second Advance Estimates.",
+  "category": "future_outlook",
+  "status": "planned",
+  "entities": [
+   "NSO"
+  ]
+ },
+ {
+  "source_text": "During 2024-25, ASCB’s credit growth (YoY) moderated to 11.0% compared to last year growth of 20.2%, on account of unfavourable base effect, which offset the positive momentum.",
+  "topic": "Commercial Bank Credit Growth",
+  "statement": "Scheduled commercial banks year-on-year credit growth moderated to 11.0% during 2024-25 compared to 20.2% in the previous year.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "ASCB"
+  ]
+ }
+]

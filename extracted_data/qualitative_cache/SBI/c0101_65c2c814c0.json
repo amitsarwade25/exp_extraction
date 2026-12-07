@@ -1,0 +1,52 @@
+[
+ {
+  "source_text": "During the year, ₹464.15 Crore has been credited to Profit and Loss Account (Previous Year ₹2,269.31 Crore) on account of deferred tax.",
+  "topic": "Deferred tax credit",
+  "statement": "State Bank of India credited ₹464.15 Crore to its Profit and Loss Account on account of deferred tax for the year.",
+  "category": "other",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "SBI had exercised the option of lower tax rate permitted under Section 115BAA of the Income-tax Act, 1961 as introduced by the Taxation Laws (Amendment) Act, 2019 from the financial year 2019-20 onwards.",
+  "topic": "Lower tax rate option",
+  "statement": "State Bank of India exercised the option for a lower tax rate under Section 115BAA of the Income-tax Act, 1961.",
+  "category": "governance_regulatory",
+  "status": "completed",
+  "entities": [
+   "State Bank of India",
+   "Income-tax Act, 1961"
+  ]
+ },
+ {
+  "source_text": "In the opinion of the Management, there is no impairment to the non-monetary assets during the year.",
+  "topic": "Asset impairment",
+  "statement": "Management reported no impairment to non-monetary assets during the year.",
+  "category": "asset_quality",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "No disclosure on divergence in asset classification and provisioning for NPAs is required by SBI with respect to RBI’s supervisory process for the year ended 31 st March 2024, based on the conditions mentioned in RBI circular No. DOR.ACC.REC.No.74/21.04.018/2022-23 dated 11 th October 2022.",
+  "topic": "NPA divergence disclosure",
+  "statement": "No disclosure on asset classification divergence and NPA provisioning was required for State Bank of India regarding RBI's supervisory process for the year ended March 31, 2024.",
+  "category": "asset_quality",
+  "status": "completed",
+  "entities": [
+   "State Bank of India",
+   "Reserve Bank of India"
+  ]
+ },
+ {
+  "source_text": "The Central Board of SBI has declared a dividend of ₹15.90 per share @ 1590% for the year ended 31 st March 2025.",
+  "topic": "Dividend declaration",
+  "statement": "The Central Board of State Bank of India declared a dividend of ₹15.90 per share for the year ended March 31, 2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ }
+]

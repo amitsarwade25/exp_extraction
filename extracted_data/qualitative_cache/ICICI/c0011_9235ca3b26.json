@@ -1,0 +1,73 @@
+[
+ {
+  "source_text": "The Bank aims to provide 360° solutions to the new-to-bank customers that have been acquired through various co-branded credit cards.",
+  "topic": "Co-branded credit cards",
+  "statement": "The Bank targets providing 360-degree solutions to new-to-bank customers acquired via co-branded credit cards.",
+  "category": "business_strategy",
+  "status": "ongoing",
+  "entities": [
+   "ICICI Bank"
+  ]
+ },
+ {
+  "source_text": "The growth in credit card transactions was driven by higher activation rate through digital onboarding of customers, acquiring progressive profile customers and automated and effective portfolio management.",
+  "topic": "Credit card transaction growth",
+  "statement": "Growth in credit card transactions is driven by higher activation rates through digital onboarding, progressive customer acquisition, and automated portfolio management.",
+  "category": "business_strategy",
+  "status": "ongoing",
+  "entities": [
+   "ICICI Bank"
+  ]
+ },
+ {
+  "source_text": "The Bank has not only pioneered the usage of FASTag for payments at various national and state highways, toll plazas but also expanded use cases to parking payments at airports, ports and malls across the country.",
+  "topic": "FASTag and payment use cases",
+  "statement": "The Bank has expanded FASTag payment use cases from highways and toll plazas to parking payments at airports, ports, and malls.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "FASTag",
+   "ICICI Bank"
+  ]
+ },
+ {
+  "source_text": "Partnerships with technology companies and platforms with large customer bases and operational excellence offer unique opportunities for growth, enhancing service delivery and customer experience in a safe banking environment.",
+  "topic": "Technology partnerships for growth",
+  "statement": "Partnerships with technology companies and platforms provide growth opportunities and enhance service delivery and customer experience.",
+  "category": "business_strategy",
+  "status": "opportunity",
+  "entities": [
+   "ICICI Bank"
+  ]
+ },
+ {
+  "source_text": "In alignment with this evolution, the Bank has created a platform to foster collaboration and co-create innovative solutions with startups.",
+  "topic": "Startup collaboration platform",
+  "statement": "The Bank created a platform to foster collaboration and co-create innovative solutions with startups.",
+  "category": "digital_banking",
+  "status": "completed",
+  "entities": [
+   "ICICI Bank"
+  ]
+ },
+ {
+  "source_text": "Collaborating with startups accelerates the adoption of evolving technologies at scale, such as artificial intelligence (AI), machine learning (ML), computer vision, and cloud computing.",
+  "topic": "Technology adoption through startups",
+  "statement": "Collaborating with startups accelerates the adoption of artificial intelligence, machine learning, computer vision, and cloud computing at scale.",
+  "category": "digital_banking",
+  "status": "ongoing",
+  "entities": [
+   "ICICI Bank"
+  ]
+ },
+ {
+  "source_text": "This approach has delivered significant impact across domains such as digital onboarding solutions including video KYC (Know Your Customer), supply chain financing solution for anchor corporates, AI/ML powered Bank Guarantee (BG) processing, automated speech recognition and contextual conversation bot, real estate collateral management, leveraging satellite data to enhance collection efficiency and rural finance underwriting.",
+  "topic": "Digital transformation applications",
+  "statement": "The technology-driven approach impacts areas including video KYC, supply chain financing, AI/ML-powered bank guarantee processing, conversation bots, and satellite data for collections.",
+  "category": "digital_banking",
+  "status": "completed",
+  "entities": [
+   "ICICI Bank"
+  ]
+ }
+]

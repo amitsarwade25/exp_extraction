@@ -1,0 +1,44 @@
+[
+ {
+  "source_text": "The expected contribution to the Pension and Gratuity Fund for the next year is ₹3,045.99 Crore and ₹1,347.52 Crore respectively.",
+  "topic": "Pension and Gratuity Fund contribution",
+  "statement": "The expected contribution to the Pension and Gratuity Fund for the next year is ₹3,045.99 Crore and ₹1,347.52 Crore respectively.",
+  "category": "people_customers",
+  "status": "planned",
+  "entities": [
+   "Pension Fund",
+   "Gratuity Fund"
+  ]
+ },
+ {
+  "source_text": "Actuarial valuation carried out in respect of interest shortfall in the Provident Fund Trust of the Bank, as per Deterministic Approach shows “Nil” liability, hence no provision is made in FY 2024-25.",
+  "topic": "Provident Fund Trust liability",
+  "statement": "Actuarial valuation for interest shortfall in the Provident Fund Trust showed nil liability, resulting in no provision for FY 2024-25.",
+  "category": "people_customers",
+  "status": "completed",
+  "entities": [
+   "Provident Fund Trust"
+  ]
+ },
+ {
+  "source_text": "During F.Y. 2024-25, the Bank contributed ₹1,797.66 Crore (Previous Year ₹1,552.41 Crore).",
+  "topic": "Defined Contribution Pension Scheme contribution",
+  "statement": "The Bank contributed ₹1,797.66 Crore to the Defined Contribution Pension Scheme during F.Y. 2024-25.",
+  "category": "people_customers",
+  "status": "completed",
+  "entities": [
+   "Defined Contribution Pension Scheme",
+   "NPS Trust",
+   "Pension Fund Regulatory and Development Authority",
+   "National Securities Depository Limited"
+  ]
+ },
+ {
+  "source_text": "Amount of ₹86.32 Crore (Previous Year ₹193.85 Crore) is provided as per the actuarial valuation by the independent Actuary appointed by the Bank towards Other Long-Term Employee Benefits",
+  "topic": "Other Long-Term Employee Benefits provision",
+  "statement": "An amount of ₹86.32 Crore was provided towards Other Long-Term Employee Benefits based on actuarial valuation.",
+  "category": "people_customers",
+  "status": "completed",
+  "entities": []
+ }
+]

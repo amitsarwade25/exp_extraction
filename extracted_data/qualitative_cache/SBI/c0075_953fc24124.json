@@ -1,0 +1,54 @@
+[
+ {
+  "source_text": "On 1 st April 2024, the Bank has reclassified the investment portfolio, as per the directions laid down in Chapter III of these Directions and migrated to the revised framework. The adjustments made in terms of revised framework on the transition are: * ₹1,331.38 Crore the net loss (net of tax) on reclassification of portfolio debited to the General Reserve * ₹3,869.44 Crore the net gain (net of tax) on reclassification of portfolio credited to the AFS Reserve.",
+  "topic": "Investment Portfolio Reclassification",
+  "statement": "The bank reclassified its investment portfolio on 1st April 2024 resulting in a net loss of ₹1,331.38 Crore debited to the General Reserve and a net gain of ₹3,869.44 Crore credited to the AFS Reserve.",
+  "category": "asset_quality",
+  "status": "completed",
+  "entities": [
+   "Reserve Bank of India"
+  ]
+ },
+ {
+  "source_text": "On 9 th August 2024 the Bank divested 2% of its stake in Clearing Corporation of India Limited (CCIL), then associate company. Profit on sale of stake amounting to ₹111.80 Crore is recognised in Profit & Loss Account. Following this divestment, CCIL is no longer an associate, and investment therein has been reclassified as FVTPL - Non-HFT.",
+  "topic": "Divestment of CCIL Stake",
+  "statement": "The bank divested a 2% stake in Clearing Corporation of India Limited on 9th August 2024, recognizing a profit of ₹111.80 Crore.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "Clearing Corporation of India Limited"
+  ]
+ },
+ {
+  "source_text": "Securities of a face value of ₹1,48,965.70 Crore (Previous Year ₹1,97,965.23 Crore) are kept as margin with Clearing Corporation of India Limited (CCIL/NSCCL/MCX/NSEIL/BSE towards Securities Settlement.",
+  "topic": "Securities Kept as Margin",
+  "statement": "Securities with a face value of ₹1,48,965.70 Crore are kept as margin with clearing corporations for securities settlement.",
+  "category": "risk_management",
+  "status": "ongoing",
+  "entities": [
+   "Clearing Corporation of India Limited",
+   "NSCCL",
+   "MCX",
+   "NSEIL",
+   "BSE"
+  ]
+ },
+ {
+  "source_text": "AUCA represents accounts to the extent fully provided and transferred to a separate head called Advance Under Collection Account amounting to ₹1,71,433.33 Crore with a clear purpose of cleaning the Balance Sheet.",
+  "topic": "Advance Under Collection Account",
+  "statement": "The bank holds ₹1,71,433.33 Crore in the Advance Under Collection Account for fully provided accounts to clean the balance sheet.",
+  "category": "asset_quality",
+  "status": "ongoing",
+  "entities": [
+   "Advance Under Collection Account"
+  ]
+ },
+ {
+  "source_text": "$ Excludes additional provision held ₹4,562.00 Crore on Restructured Standard Assets over and above regulatory requirement.",
+  "topic": "Restructured Standard Assets Provisions",
+  "statement": "The bank holds an additional provision of ₹4,562.00 Crore on Restructured Standard Assets above the regulatory requirement.",
+  "category": "asset_quality",
+  "status": "ongoing",
+  "entities": []
+ }
+]

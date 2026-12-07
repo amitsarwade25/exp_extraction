@@ -1,0 +1,71 @@
+[
+ {
+  "source_text": "Processing an annual turnover of ₹120 Lakh Crore, CMP delivers both fee and float income. The newly launched CMP NextGen platform integrates all services, with Payments, Mandate Management, Collections, and Receivables Management modules already operational.",
+  "topic": "Cash Management Product Turnover",
+  "statement": "The Cash Management Product processes an annual turnover of 120 Lakh Crore and has launched the CMP NextGen platform.",
+  "category": "business_strategy",
+  "status": "ongoing",
+  "entities": [
+   "CMP NextGen"
+  ]
+ },
+ {
+  "source_text": "Your Bank's Payment Aggregator Solution, a PCIDSS 4.0 and ISO27001:2022 certified Payment Aggregator, added 555 new merchants in FY2025, including key additions of prestigious Bombay High Court e-project, IIT Bombay and IIM Calcutta, High Court of Calcutta and Telangana, AP CM Relief Fund, UP Subordinate SSC, and RRB Bhubaneswar. As on 31.03.2025, 3,146 merchants are integrated with SBlePay.",
+  "topic": "SBlePay Merchant Growth",
+  "statement": "SBlePay added 555 new merchants in FY2025 to reach a total of 3,146 integrated merchants.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "SBlePay",
+   "Bombay High Court",
+   "IIT Bombay",
+   "IIM Calcutta"
+  ]
+ },
+ {
+  "source_text": "SBIPG onboarded 15,383 sub-merchants in FY2025, totalling 22,667 sub-merchants and 18 aggregators integrated with the platform.",
+  "topic": "SBIPG Sub-merchant Onboarding",
+  "statement": "SBIPG onboarded 15,383 sub-merchants in FY2025 for a total of 22,667 sub-merchants.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "SBIPG"
+  ]
+ },
+ {
+  "source_text": "Your Bank's YONO Business serves 48 Lakh corporate users, from MSMEs to MNCs.",
+  "topic": "YONO Business User Base",
+  "statement": "YONO Business serves 48 Lakh corporate users ranging from MSMEs to MNCs.",
+  "category": "business_strategy",
+  "status": "ongoing",
+  "entities": [
+   "YONO Business"
+  ]
+ },
+ {
+  "source_text": "Your Bank processes on an average 220 Million financial and 110 Million non-financial UPI transactions daily, holding 27% of the total UPI volume and supporting over 767 Million Virtual Payment Addresses (VPAs) in FY2025.",
+  "topic": "UPI Transaction Volume",
+  "statement": "The bank processes an average of 220 Million financial and 110 Million non-financial UPI transactions daily, holding 27% of total volume.",
+  "category": "business_strategy",
+  "status": "ongoing",
+  "entities": [
+   "UPI"
+  ]
+ },
+ {
+  "source_text": "Your Bank's Internet Banking offers a seamless online experience to 1387 Lakh Retail Users.",
+  "topic": "Internet Banking Retail Users",
+  "statement": "Internet banking provides service to 1387 Lakh retail users.",
+  "category": "digital_banking",
+  "status": "ongoing",
+  "entities": []
+ },
+ {
+  "source_text": "Your Bank’s CBS customer base has crossed 520 Million.",
+  "topic": "Core Banking Customer Base",
+  "statement": "The Core Banking Solution customer base has crossed 520 Million.",
+  "category": "business_strategy",
+  "status": "ongoing",
+  "entities": []
+ }
+]

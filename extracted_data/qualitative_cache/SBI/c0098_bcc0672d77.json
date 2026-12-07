@@ -1,0 +1,76 @@
+[
+ {
+  "source_text": "With effect from 1 st April 2024, the Bank adopted the revised framework of classification and valuation of investments issued by RBI vide Master Direction No. RBI/DOR/2023-24/104 DOR.MRG.36/21.04.141/2023-24 on Classification, Valuation and Operation of Investment Portfolio of Commercial Banks (Directions), 2023 dated 12 th September 2023.",
+  "topic": "Revised RBI investment framework adoption",
+  "statement": "The Bank adopted the revised RBI framework for classification and valuation of investments starting April 1, 2024.",
+  "category": "governance_regulatory",
+  "status": "completed",
+  "entities": [
+   "Reserve Bank of India",
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "For the purpose of consolidation, all the subsidiaries and joint ventures of the Bank have followed the revised investment framework except SBI Life Insurance Company Ltd. and SBI General Insurance Company Ltd., (the subsidiaries regulated by IRDA) which continue to follow IRDAI guidelines.",
+  "topic": "Subsidiaries investment framework compliance",
+  "statement": "Subsidiaries and joint ventures followed the revised investment framework except for SBI Life Insurance Company Ltd. and SBI General Insurance Company Ltd. which followed IRDAI guidelines.",
+  "category": "governance_regulatory",
+  "status": "ongoing",
+  "entities": [
+   "SBI Life Insurance Company Ltd.",
+   "SBI General Insurance Company Ltd.",
+   "IRDAI"
+  ]
+ },
+ {
+  "source_text": "In terms of the transition guidelines of the revised framework, on 1 st April 2024 the Group has debited net loss of ₹714.93 Crore (net of tax) to the General Reserve & Balance in P&L account and credited net gain of ₹4,428.65 Crore (net of tax) to the AFS Reserve.",
+  "topic": "Transition impact of investment framework",
+  "statement": "On April 1, 2024, the Group debited a net loss of ₹714.93 Crore to reserves and credited a net gain of ₹4,428.65 Crore to the AFS Reserve.",
+  "category": "asset_quality",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "As a result, the income / profit or loss from investments for quarter and year ended 31 st March 2025 are not comparable to figures reported for quarter and year ended 31 st March 2024.",
+  "topic": "Comparability of investment income",
+  "statement": "Income and profit or loss figures from investments for the year ended March 31, 2025 are not comparable to the previous financial year due to the revised framework.",
+  "category": "other",
+  "status": "not_stated",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "The Bank has carried SRs guaranteed by Government of India at face value or Net Asset Value (NAV) declared by the ARC, whichever is lower by crediting to the Profit and Loss Account ₹3,874.99 Crore, being the lower of face value or NAV pertaining to 19 Trust accounts managed by National Asset Reconstruction Company Ltd. (NARCL).",
+  "topic": "Government-guaranteed Security Receipts valuation",
+  "statement": "The Bank credited ₹3,874.99 Crore to the Profit and Loss Account regarding Government-guaranteed Security Receipts managed by NARCL.",
+  "category": "asset_quality",
+  "status": "completed",
+  "entities": [
+   "National Asset Reconstruction Company Ltd.",
+   "Government of India"
+  ]
+ },
+ {
+  "source_text": "The expected contribution to the Pension and Gratuity fund for the next year is ₹3,045.99 Crore and ₹1,400.71 Crore respectively.",
+  "topic": "Expected pension and gratuity contribution",
+  "statement": "The expected contribution to the Pension and Gratuity fund for the next year is ₹3,045.99 Crore and ₹1,400.71 Crore respectively.",
+  "category": "people_customers",
+  "status": "planned",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "Actuarial valuation carried out in respect of interest shortfall in Provident Fund Trust shows “Nil” liability, hence no provision is made in F.Y. 2024-25.",
+  "topic": "Provident Fund interest shortfall liability",
+  "statement": "The actuarial valuation for interest shortfall in the Provident Fund Trust showed nil liability for financial year 2024-2025.",
+  "category": "people_customers",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ }
+]

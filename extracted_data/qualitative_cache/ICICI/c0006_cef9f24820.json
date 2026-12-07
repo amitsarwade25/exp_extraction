@@ -1,0 +1,64 @@
+[
+ {
+  "source_text": "During the year, the Bank has launched DigiEase – a new digital onboarding platform for business banking customers, to provide seamless onboarding experience while enhancing capability for the organisation.",
+  "topic": "DigiEase Platform Launch",
+  "statement": "The bank launched DigiEase, a new digital onboarding platform for business banking customers.",
+  "category": "digital_banking",
+  "status": "completed",
+  "entities": [
+   "DigiEase"
+  ]
+ },
+ {
+  "source_text": "The Bank has upgraded to a single enterprise level customer relationship management platform – iCRM, with holistic capabilities, enabling our teams to better understand and serve customers effectively.",
+  "topic": "iCRM Platform Upgrade",
+  "statement": "The bank upgraded to a single enterprise-level customer relationship management platform named iCRM.",
+  "category": "digital_banking",
+  "status": "completed",
+  "entities": [
+   "iCRM"
+  ]
+ },
+ {
+  "source_text": "We further enhanced the allocation towards corporate social responsibility, with efforts through the ICICI Foundation for Inclusive Growth benefitting an estimated 19 million individuals till fiscal 2025.",
+  "topic": "CSR and ICICI Foundation",
+  "statement": "Efforts through the ICICI Foundation for Inclusive Growth benefited an estimated 19 million individuals till fiscal 2025.",
+  "category": "esg_csr",
+  "status": "completed",
+  "entities": [
+   "ICICI Foundation for Inclusive Growth"
+  ]
+ },
+ {
+  "source_text": "Our continuing investments in technology including computing infrastructure and AI capabilities are designed to drive operational effectiveness and seamless customer experience.",
+  "topic": "Technology and AI Investments",
+  "statement": "The bank is continuing investments in computing infrastructure and AI capabilities to drive operational effectiveness.",
+  "category": "digital_banking",
+  "status": "ongoing",
+  "entities": []
+ },
+ {
+  "source_text": "The Bank continues to foster agile risk management in a constantly evolving financial landscape with a focus on return of capital and right counterparty selection.",
+  "topic": "Risk Management and Counterparty Selection",
+  "statement": "The bank focuses on agile risk management, return of capital, and right counterparty selection.",
+  "category": "risk_management",
+  "status": "ongoing",
+  "entities": []
+ },
+ {
+  "source_text": "We continue to strengthen our credit policies and focus on selection of quality counterparties by leveraging data analytics and public digital infrastructure.",
+  "topic": "Credit Policies and Counterparty Quality",
+  "statement": "The bank is strengthening credit policies and selecting quality counterparties using data analytics and public digital infrastructure.",
+  "category": "risk_management",
+  "status": "ongoing",
+  "entities": []
+ },
+ {
+  "source_text": "During fiscal 2025, we further strengthened sustainability practices at the Bank through various initiatives, that eventually would converge to meet the objectives of carbon neutrality.",
+  "topic": "Sustainability and Carbon Neutrality",
+  "statement": "During fiscal 2025, the bank strengthened sustainability practices with initiatives converging toward carbon neutrality.",
+  "category": "esg_csr",
+  "status": "ongoing",
+  "entities": []
+ }
+]

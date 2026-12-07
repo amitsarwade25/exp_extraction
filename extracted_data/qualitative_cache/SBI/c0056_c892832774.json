@@ -1,0 +1,75 @@
+[
+ {
+  "source_text": "The Bank has not entered into any materially significant related party transactions with its Promoters, Directors or Management, their subsidiaries or relatives, etc., that may have potential conflict with the interest of the Bank at large.",
+  "topic": "Related party transactions",
+  "statement": "The bank did not enter into any materially significant related party transactions with promoters, directors, management, subsidiaries, or relatives that could create a conflict of interest.",
+  "category": "governance_regulatory",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "The Bank has complied with applicable mandatory requirements as provided in SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015. The extent of implementation of non-mandatory requirements is also given in this report. No penalties or strictures have been imposed by them on the Bank.",
+  "topic": "SEBI regulations compliance",
+  "statement": "The bank complied with mandatory requirements of SEBI LODR Regulations 2015 and faced no penalties or strictures.",
+  "category": "governance_regulatory",
+  "status": "completed",
+  "entities": [
+   "SEBI"
+  ]
+ },
+ {
+  "source_text": "Whistle Blower Policy was introduced in your Bank vide GoI circular dated 4 th November 2011 on Public Interest Disclosure & Protection of Informer (PIDPI). The said policy is reviewed from time to time.",
+  "topic": "Whistle Blower Policy",
+  "statement": "The bank maintains a Whistle Blower Policy originally introduced via a government circular in November 2011, which is reviewed periodically.",
+  "category": "governance_regulatory",
+  "status": "ongoing",
+  "entities": [
+   "GoI"
+  ]
+ },
+ {
+  "source_text": "No personnel were denied access to the Audit Committee of the Board in terms of Whistle Blower Policy.",
+  "topic": "Whistle blower access to audit committee",
+  "statement": "No personnel were denied access to the Audit Committee of the Board under the Whistle Blower Policy.",
+  "category": "governance_regulatory",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "In terms of Regulation 25(9) of SEBI (LODR) Regulations, 2015 the Central Board at its meeting held on 25 th April 2024 has taken on record the Declaration and Confirmation received from Independent Directors under Regulation 25(8) of SEBI (LODR) Regulations, 2015 and Independent Directors fulfill the conditions specified under Regulation 16(1)(b) of SEBI (LODR) Regulations and are independent of the management.",
+  "topic": "Independent directors confirmation",
+  "statement": "The Central Board noted declarations confirming that all Independent Directors fulfill the necessary independence conditions on 25th April 2024.",
+  "category": "governance_regulatory",
+  "status": "completed",
+  "entities": [
+   "SEBI"
+  ]
+ },
+ {
+  "source_text": "(iii) The Bank has submitted a declaration with the stock exchanges that the Statutory Auditors of the Bank have issued Audit Report on Audited Financial Results (Standalone and Consolidated) for year ended 31 st March 2025 with unmodified opinion.",
+  "topic": "Auditor report unmodified opinion",
+  "statement": "Statutory auditors issued an unmodified opinion on the standalone and consolidated financial results for the year ended 31st March 2025.",
+  "category": "governance_regulatory",
+  "status": "completed",
+  "entities": [
+   "BSE",
+   "NSE"
+  ]
+ },
+ {
+  "source_text": "(iv) The Bank has separate Internal Audit Department which periodically submits its report directly to the Audit Committee of the Bank.",
+  "topic": "Internal audit department",
+  "statement": "The bank operates a separate Internal Audit Department that submits periodic reports directly to the Audit Committee.",
+  "category": "governance_regulatory",
+  "status": "ongoing",
+  "entities": []
+ },
+ {
+  "source_text": "The securities of the Bank were not suspended from trading during the Financial Year 2024 – 25.",
+  "topic": "Trading suspension status",
+  "statement": "The bank's securities were not suspended from trading during financial year 2024-25.",
+  "category": "governance_regulatory",
+  "status": "completed",
+  "entities": []
+ }
+]

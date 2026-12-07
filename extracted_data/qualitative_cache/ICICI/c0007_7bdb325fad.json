@@ -1,0 +1,52 @@
+[
+ {
+  "source_text": "Profit Before Tax Excluding Treasury:\n₹607.13\nbillion\nin fiscal 2025",
+  "topic": "Profit Before Tax Excluding Treasury",
+  "statement": "ICICI Bank reported a profit before tax excluding treasury of 607.13 billion rupees in fiscal 2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "ICICI Bank"
+  ]
+ },
+ {
+  "source_text": "Profit After Tax:\n₹472.27\nbillion\nin fiscal 2025",
+  "topic": "Profit After Tax",
+  "statement": "ICICI Bank achieved a profit after tax of 472.27 billion rupees in fiscal 2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "ICICI Bank"
+  ]
+ },
+ {
+  "source_text": "Loans and Advances:\n₹13,417.66\nbillion\nat March 31, 2025",
+  "topic": "Loans and Advances",
+  "statement": "Loans and advances stood at 13,417.66 billion rupees as of March 31, 2025.",
+  "category": "asset_quality",
+  "status": "completed",
+  "entities": [
+   "ICICI Bank"
+  ]
+ },
+ {
+  "source_text": "Total Deposits:\n₹16,103.48\nbillion\nat March 31, 2025",
+  "topic": "Total Deposits",
+  "statement": "Total deposits reached 16,103.48 billion rupees as of March 31, 2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "ICICI Bank"
+  ]
+ },
+ {
+  "source_text": "Participating in development efforts through the ICICI Foundation for Inclusive Growth",
+  "topic": "ICICI Foundation Development Efforts",
+  "statement": "The bank participates in development efforts through the ICICI Foundation for Inclusive Growth.",
+  "category": "esg_csr",
+  "status": "ongoing",
+  "entities": [
+   "ICICI Foundation for Inclusive Growth"
+  ]
+ }
+]

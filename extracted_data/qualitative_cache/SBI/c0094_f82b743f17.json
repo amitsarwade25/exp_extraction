@@ -1,0 +1,26 @@
+[
+ {
+  "source_text": "Assets costing less than ₹1,000 each are charged off in the year of purchase.",
+  "topic": "Fixed asset capitalization threshold",
+  "statement": "Fixed assets costing less than one thousand rupees are fully expensed in the year of purchase.",
+  "category": "other",
+  "status": "ongoing",
+  "entities": []
+ },
+ {
+  "source_text": "The Bank revalue freehold immovable assets at every three years.",
+  "topic": "Freehold asset revaluation",
+  "statement": "The bank revalues its freehold immovable assets every three years.",
+  "category": "other",
+  "status": "ongoing",
+  "entities": []
+ },
+ {
+  "source_text": "The asset classification and provisioning norms applicable to advances, as laid down in Para 3 above, are applied to financial leases also.",
+  "topic": "Financial lease provisioning norms",
+  "statement": "Provisioning and asset classification rules for advances apply directly to financial leases.",
+  "category": "asset_quality",
+  "status": "ongoing",
+  "entities": []
+ }
+]

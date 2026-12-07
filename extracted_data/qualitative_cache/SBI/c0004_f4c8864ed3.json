@@ -1,0 +1,81 @@
+[
+ {
+  "source_text": "It has facilitated over 151 Million PMJDY accounts with deposits of ~₹660 billion and processes ~3.2 Million transactions daily.",
+  "topic": "PMJDY Accounts and Deposits",
+  "statement": "The bank has facilitated over 151 million PMJDY accounts with approximately ₹660 billion in deposits.",
+  "category": "esg_csr",
+  "status": "ongoing",
+  "entities": [
+   "PMJDY"
+  ]
+ },
+ {
+  "source_text": "Your Bank holds a dominant market share of 47% in PMJJBY, 40% in PMSBY and drives every third enrolment under APY.",
+  "topic": "Insurance and Pension Market Share",
+  "statement": "The bank holds market shares of 47% in PMJJBY and 40% in PMSBY, and drives every third enrolment under APY.",
+  "category": "business_strategy",
+  "status": "ongoing",
+  "entities": [
+   "PMJJBY",
+   "PMSBY",
+   "APY"
+  ]
+ },
+ {
+  "source_text": "Your Bank has also increased the cash withdrawal limit at non-home branches from ₹25,000 to ₹10 Lakh for enhanced customer convenience while also introducing a nomination status enquiry through the Contact Centre via IVR.",
+  "topic": "Non-Home Branch Cash Withdrawal Limit",
+  "statement": "The cash withdrawal limit at non-home branches has been increased from ₹25,000 to ₹10 Lakh.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "Your Bank has increased claim settlement limits for deceased depositors’ heirs from ₹5 Lakh to ₹15 Lakh, including claims based on un-probated will.",
+  "topic": "Deceased Depositors Claim Settlement Limit",
+  "statement": "The claim settlement limit for heirs of deceased depositors has been increased from ₹5 Lakh to ₹15 Lakh.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "Your Bank is the first Public Sector Bank to offer dedicated wealth management services, catering to affluent customers through a wide range of investment products (MF/Insurance/PMS/Bonds and AIFs, etc), duly aligned with individual risk profiles. Backed by 1,068 Relationship Managers and a tiered RM structure, SBI Wealth ensures personalised service through 247 wealth hubs across 107 centres.",
+  "topic": "SBI Wealth Management Services",
+  "statement": "SBI Wealth operates 247 wealth hubs across 107 centres, supported by 1,068 Relationship Managers.",
+  "category": "business_strategy",
+  "status": "ongoing",
+  "entities": [
+   "SBI Wealth"
+  ]
+ },
+ {
+  "source_text": "Your bank has launched SBI EV-Mitra, financing EV charging infra, tying up with marquee enterprises, as also start-ups in this promising and sustainable endeavour.",
+  "topic": "SBI EV-Mitra Financing",
+  "statement": "The bank launched SBI EV-Mitra to finance electric vehicle charging infrastructure.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "SBI EV-Mitra"
+  ]
+ },
+ {
+  "source_text": "Your Bank has launched SBI Asmita in line with GoI initiative to support women entrepreneurs, with loan amounts ranging from ₹10 Lakh to ₹5 Crore.",
+  "topic": "SBI Asmita Women Entrepreneur Loans",
+  "statement": "The bank launched SBI Asmita to support women entrepreneurs with loan amounts ranging from ₹10 Lakh to ₹5 Crore.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "SBI Asmita",
+   "GoI"
+  ]
+ },
+ {
+  "source_text": "For FY2025, an amount of ₹610.77 Crore has been allocated for undertaking CSR activities by your Bank. Your Bank has undertaken 339 CSR initiatives in 94 Aspirational Districts during FY2025 with SBI Foundation funding 180 projects, valued at ₹485.83 Crore during FY2025 under the CSR programme.",
+  "topic": "CSR Allocation and Initiatives",
+  "statement": "An amount of ₹610.77 Crore was allocated for CSR activities in FY2025, with 339 initiatives undertaken in 94 Aspirational Districts.",
+  "category": "esg_csr",
+  "status": "completed",
+  "entities": [
+   "SBI Foundation"
+  ]
+ }
+]

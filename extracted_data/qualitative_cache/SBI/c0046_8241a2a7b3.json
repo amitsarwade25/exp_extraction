@@ -1,0 +1,73 @@
+[
+ {
+  "source_text": "SBICAPS has achieved PAT of ₹590.70 Crore for FY2025 as compared to ₹1336.31 Crore in previous year.",
+  "topic": "SBICAPS Financial Performance",
+  "statement": "SBICAPS reported a PAT of ₹590.70 Crore for FY2025 compared to ₹1336.31 Crore in the previous year.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "SBICAPS"
+  ]
+ },
+ {
+  "source_text": "In Retail Trading, SSL’s market share has increased from 1.04% in FY2024 to 1.20 % in FY2025.",
+  "topic": "SSL Retail Trading Market Share",
+  "statement": "SSL increased its retail trading market share to 1.20% in FY2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "SSL"
+  ]
+ },
+ {
+  "source_text": "Retail Asset (Home Loan and Auto Loan) business sourced for Bank (disbursed amount) has grown by 23% in FY2025 with total disbursal of ₹1,30,758 Crore in FY2025 as against ₹1,06,317 Crore in the corresponding period last year.",
+  "topic": "Retail Asset Sourcing Growth",
+  "statement": "Retail asset business sourced for the bank grew by 23% with total disbursal of ₹1,30,758 Crore in FY2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "State Bank of India",
+   "SSL"
+  ]
+ },
+ {
+  "source_text": "SSL has achieved gross income of ₹2329.01 Crore for FY2025 as compared to ₹1805.88 Crore in previous year with YoY growth of 28.97%. SSL reported PAT of ₹595.00 Crore for FY2025 as against ₹453.00 Crore in the previous year.",
+  "topic": "SSL Financial Results",
+  "statement": "SSL achieved a gross income of ₹2329.01 Crore and a PAT of ₹595.00 Crore for FY2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "SSL"
+  ]
+ },
+ {
+  "source_text": "STCL has registered Gross Income of ₹69.17 Crore and PAT of ₹36.49 Crore for FY2025 as against Gross Income of ₹60.79 Crore and PAT of ₹29.95 Crore for the corresponding period previous year.",
+  "topic": "STCL Financial Results",
+  "statement": "STCL registered a gross income of ₹69.17 Crore and a PAT of ₹36.49 Crore for FY2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "STCL"
+  ]
+ },
+ {
+  "source_text": "The fund has disbursed ₹8,557 Crore, where the committed amount is ₹12,842 Crore in 127 projects.",
+  "topic": "SWAMIH Fund Disbursals",
+  "statement": "SWAMIH fund has disbursed ₹8,557 Crore across 127 projects.",
+  "category": "business_strategy",
+  "status": "ongoing",
+  "entities": [
+   "SWAMIH Investment Fund I"
+  ]
+ },
+ {
+  "source_text": "SVL has earned a gross revenue of ₹123.52 Crore and PAT of ₹41.76 Crore for FY2025 vis-a-vis ₹127.13 Crore and PAT of ₹43.17 Crore for the previous financial year.",
+  "topic": "SVL Financial Results",
+  "statement": "SVL reported a gross revenue of ₹123.52 Crore and PAT of ₹41.76 Crore for FY2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "SVL"
+  ]
+ }
+]

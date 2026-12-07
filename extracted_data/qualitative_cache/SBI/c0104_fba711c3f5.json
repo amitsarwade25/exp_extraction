@@ -1,0 +1,32 @@
+[
+ {
+  "source_text": "There are no observations or comments on financial transactions or matters which have any adverse effect on the functioning of the Bank.",
+  "topic": "Financial Transactions Audit Findings",
+  "statement": "The auditors reported no observations or comments on financial transactions that adversely affect the functioning of the bank.",
+  "category": "governance_regulatory",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "There are no qualifications, reservations or adverse remarks relating to the maintenance of accounts and other matters connected therewith.",
+  "topic": "Account Maintenance Audit Remarks",
+  "statement": "The statutory report contains no qualifications, reservations, or adverse remarks regarding the maintenance of accounts.",
+  "category": "governance_regulatory",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "State Bank of India is the parent company to which the Basel III Framework applies.",
+  "topic": "Basel III Framework Application",
+  "statement": "State Bank of India serves as the parent company subject to the Basel III Framework.",
+  "category": "risk_management",
+  "status": "ongoing",
+  "entities": [
+   "State Bank of India"
+  ]
+ }
+]

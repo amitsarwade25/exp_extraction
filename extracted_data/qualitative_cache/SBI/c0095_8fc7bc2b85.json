@@ -1,0 +1,47 @@
+[
+ {
+  "source_text": "SBI operates a Provident Fund scheme. All eligible employees are entitled to receive benefits under the Bank’s Provident Fund scheme. SBI contributes to the fund at 10% of employee’s basic pay plus eligible allowance monthly.",
+  "topic": "Provident Fund Scheme Contributions",
+  "statement": "State Bank of India contributes 10% of eligible employees' basic pay plus eligible allowance monthly to its Provident Fund scheme.",
+  "category": "people_customers",
+  "status": "ongoing",
+  "entities": [
+   "State Bank of India",
+   "Provident Fund"
+  ]
+ },
+ {
+  "source_text": "SBI Life Insurance Company Limited makes contribution towards provident fund, a defined benefit retirement plan. The provident fund is administered by the trustees of the SBI Life Insurance Company Limited Employees PF Trust.",
+  "topic": "SBI Life Provident Fund",
+  "statement": "SBI Life Insurance Company Limited contributes to a defined benefit provident fund administered by its employees PF trust.",
+  "category": "people_customers",
+  "status": "ongoing",
+  "entities": [
+   "SBI Life Insurance Company Limited",
+   "SBI Life Insurance Company Limited Employees PF Trust"
+  ]
+ },
+ {
+  "source_text": "SBI makes monthly contribution to the Pension Fund at 10% of salary in terms of SBI Employees’ Pension Fund Regulations.",
+  "topic": "Pension Fund Monthly Contribution",
+  "statement": "State Bank of India makes monthly contributions to its Pension Fund at 10% of salary according to pension regulations.",
+  "category": "people_customers",
+  "status": "ongoing",
+  "entities": [
+   "State Bank of India",
+   "SBI Employees’ Pension Fund"
+  ]
+ },
+ {
+  "source_text": "The defined contribution plan i.e. a New Pension Scheme (NPS) is applicable from for all officers/ employees joining the Bank on or after 1 st August 2010. As per the scheme, these employees contribute 10% of their basic pay plus dearness allowance to the scheme together with Bank's contribution at 14% of basic pay plus dearness allowance.",
+  "topic": "New Pension Scheme Contributions",
+  "statement": "For employees joining on or after August 1, 2010, State Bank of India contributes 14% of basic pay plus dearness allowance to the New Pension Scheme.",
+  "category": "people_customers",
+  "status": "ongoing",
+  "entities": [
+   "State Bank of India",
+   "New Pension Scheme",
+   "NPS Trust"
+  ]
+ }
+]

@@ -1,0 +1,75 @@
+[
+ {
+  "source_text": "Set a goal of 7.5% green portfolio of domestic advances by 2030",
+  "topic": "Green portfolio target",
+  "statement": "The bank has set a goal to achieve a 7.5% green portfolio of domestic advances by 2030.",
+  "category": "esg_csr",
+  "status": "planned",
+  "entities": []
+ },
+ {
+  "source_text": "Raised US$1 Billion for small farmers and US$1,050 Million in green bonds",
+  "topic": "Sustainable financing funds raised",
+  "statement": "The bank raised US$1 billion for small farmers and US$1,050 million in green bonds.",
+  "category": "esg_csr",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "₹128.31 Crore raised under Green Deposit products for EV loans",
+  "topic": "Green Deposit products",
+  "statement": "The bank raised ₹128.31 crore under green deposit products dedicated to EV loans.",
+  "category": "esg_csr",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "Signed up for PCAF to align with global reporting standards",
+  "topic": "PCAF alignment",
+  "statement": "The bank signed up for PCAF to align with global reporting standards.",
+  "category": "esg_csr",
+  "status": "completed",
+  "entities": [
+   "PCAF"
+  ]
+ },
+ {
+  "source_text": "Launched SBI-Green for green financial products, digital applications and ESG governance",
+  "topic": "Green Finance Digital Platform",
+  "statement": "The bank launched the SBI-Green platform for green financial products, digital applications, and ESG governance.",
+  "category": "digital_banking",
+  "status": "completed",
+  "entities": [
+   "SBI-Green"
+  ]
+ },
+ {
+  "source_text": "Improved MSCI (BBB to A) and DJSI (37 to 49) scores",
+  "topic": "Sustainability ratings improvement",
+  "statement": "The bank improved its MSCI score from BBB to A and its DJSI score from 37 to 49.",
+  "category": "esg_csr",
+  "status": "completed",
+  "entities": [
+   "MSCI",
+   "DJSI"
+  ]
+ },
+ {
+  "source_text": "Roadmap to Carbon Neutrality by 2030",
+  "topic": "Carbon neutrality roadmap",
+  "statement": "The bank has established a roadmap to achieve carbon neutrality by 2030.",
+  "category": "esg_csr",
+  "status": "planned",
+  "entities": []
+ },
+ {
+  "source_text": "A total of 1,208 cases (Whole Bank) were referred to the NCLT as on March 31,, 2025 out of which 983 cases have been admitted.",
+  "topic": "NCLT case referrals",
+  "statement": "As of March 31, 2025, 1,208 whole bank cases were referred to the NCLT, with 983 cases admitted.",
+  "category": "asset_quality",
+  "status": "completed",
+  "entities": [
+   "NCLT"
+  ]
+ }
+]

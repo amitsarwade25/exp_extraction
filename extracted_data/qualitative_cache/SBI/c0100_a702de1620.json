@@ -1,0 +1,48 @@
+[
+ {
+  "source_text": "Market related Funds Transfer Pricing (MRFTP) is followed under which a separate unit called Funding Centre has been created.",
+  "topic": "Funds Transfer Pricing",
+  "statement": "State Bank of India uses Market related Funds Transfer Pricing managed through a dedicated Funding Centre.",
+  "category": "business_strategy",
+  "status": "ongoing",
+  "entities": [
+   "Funding Centre"
+  ]
+ },
+ {
+  "source_text": "Amount of lease payments recognised in the Profit & Loss Account for the year is ₹4,961.16 Crore (Previous Year ₹4,720.64 Crore).",
+  "topic": "Operating Lease Payments",
+  "statement": "The lease payments recognized in the Profit and Loss Account for the year amounted to 4,961.16 Crore rupees.",
+  "category": "other",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "Shri Challa Sreenivasulu Setty, Chairman (from 28 th August 2024)",
+  "topic": "Chairman Appointment",
+  "statement": "Shri Challa Sreenivasulu Setty assumed the role of Chairman starting from August 28, 2024.",
+  "category": "governance_regulatory",
+  "status": "completed",
+  "entities": [
+   "Shri Challa Sreenivasulu Setty"
+  ]
+ },
+ {
+  "source_text": "Shri Dinesh Kumar Khara, Chairman (up to 27 th August 2024)",
+  "topic": "Chairman Tenureship",
+  "statement": "Shri Dinesh Kumar Khara served as Chairman up to August 27, 2024.",
+  "category": "governance_regulatory",
+  "status": "completed",
+  "entities": [
+   "Shri Dinesh Kumar Khara"
+  ]
+ },
+ {
+  "source_text": "There are no materially significant related party transactions during the year.",
+  "topic": "Related Party Transactions",
+  "statement": "There were no materially significant related party transactions during the financial year.",
+  "category": "governance_regulatory",
+  "status": "completed",
+  "entities": []
+ }
+]

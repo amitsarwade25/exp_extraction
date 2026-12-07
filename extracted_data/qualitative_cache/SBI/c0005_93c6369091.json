@@ -1,0 +1,104 @@
+[
+ {
+  "source_text": "SBI Capital Markets Limited (SBICAPS) as a group has posted a Profit After Tax (PAT) of ₹1,205 Crore for the year ended March 31, 2025.",
+  "topic": "SBICAPS Group Profit After Tax",
+  "statement": "SBI Capital Markets Limited posted a group Profit After Tax of ₹1,205 Crore for the year ended March 31, 2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "SBI Capital Markets Limited",
+   "SBICAPS"
+  ]
+ },
+ {
+  "source_text": "SBI General Insurance Company Limited ... recorded 11% growth in Gross Written Premium (₹14,140 Crore) for FY2025, and the total AUM increased to ₹21,562 Crore from ₹17,942 crore.",
+  "topic": "SBI General Insurance Performance",
+  "statement": "SBI General Insurance recorded 11% growth in Gross Written Premium reaching ₹14,140 Crore and an AUM increase to ₹21,562 Crore in FY2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "SBI General Insurance Company Limited"
+  ]
+ },
+ {
+  "source_text": "SBI Life Insurance Company Limited, with a 20.8% market share in total New Business Premium (NBP) among private players, reported an NBP of ₹35,577 Crore for the period ended March 31, 2025.",
+  "topic": "SBI Life Insurance NBP and Market Share",
+  "statement": "SBI Life Insurance reported a New Business Premium of ₹35,577 Crore and a 20.8% market share among private players for the period ended March 31, 2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "SBI Life Insurance Company Limited"
+  ]
+ },
+ {
+  "source_text": "SBI Cards and Payment Services Limited, No. 2 player in Cards and No. 3 in Spends registered PAT of ₹1,916 Crore in FY2025.",
+  "topic": "SBI Cards Profit After Tax",
+  "statement": "SBI Cards and Payment Services Limited registered a Profit After Tax of ₹1,916 Crore in FY2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "SBI Cards and Payment Services Limited"
+  ]
+ },
+ {
+  "source_text": "As on Mar 2025, SBIMF has a quarterly Average AUM of ₹10.73 Lakh Crore with a market share of 15.91%. The Company posted a PAT of ₹2,531 Crore for FY2025 as against ₹2,063 Crore in FY2024.",
+  "topic": "SBI Funds Management AUM and PAT",
+  "statement": "SBI Funds Management Limited reported a quarterly Average AUM of ₹10.73 Lakh Crore and a PAT of ₹2,531 Crore for FY2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "SBI Funds Management Limited",
+   "SBIMF"
+  ]
+ },
+ {
+  "source_text": "SBI Factors Limited (erstwhile SBI Global Factors Limited), a leading NBFC specialising in factoring services for domestic and international trade, registered a turnover of ₹10,828 Crore for FY2025",
+  "topic": "SBI Factors Turnover",
+  "statement": "SBI Factors Limited registered a turnover of ₹10,828 Crore for FY2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "SBI Factors Limited",
+   "SBI Global Factors Limited"
+  ]
+ },
+ {
+  "source_text": "As of March 31, 2025, SBI Pension Funds Private Limited leads among 11 Pension Fund Managers (PFMs) with ₹5,14,753 Crore in Assets Under Management (AUM), with annual growth of 19%.",
+  "topic": "SBI Pension Funds AUM and Growth",
+  "statement": "SBI Pension Funds Private Limited reached ₹5,14,753 Crore in Assets Under Management with an annual growth of 19% as of March 31, 2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "SBI Pension Funds Private Limited"
+  ]
+ },
+ {
+  "source_text": "As of March 31, 2025, SBI Payments remains one of India’s largest acquirers, with 37.12 Lakh Merchant Payment Acceptance Touch Points, including 16.06 Lakh PoS machines deployed across Tier 1 to Tier 6 locations.",
+  "topic": "SBI Payments Merchant Touch Points",
+  "statement": "SBI Payments deployed 37.12 Lakh Merchant Payment Acceptance Touch Points including 16.06 Lakh PoS machines as of March 31, 2025.",
+  "category": "digital_banking",
+  "status": "completed",
+  "entities": [
+   "SBI Payments",
+   "SBI Payment Services Private Limited"
+  ]
+ },
+ {
+  "source_text": "To achieve sustainable, risk-adjusted growth, we are leveraging advanced analytics for credit underwriting, portfolio monitoring, and early warning detection.",
+  "topic": "Advanced Analytics for Risk Management",
+  "statement": "The bank is leveraging advanced analytics for credit underwriting, portfolio monitoring, and early warning detection to achieve risk-adjusted growth.",
+  "category": "risk_management",
+  "status": "ongoing",
+  "entities": []
+ },
+ {
+  "source_text": "Our sector-specific risk frameworks are designed to strengthen asset quality and support responsible lending in priority areas including MSMEs and infrastructure.",
+  "topic": "Sector-Specific Risk Frameworks",
+  "statement": "Sector-specific risk frameworks are implemented to strengthen asset quality and support responsible lending in priority areas such as MSMEs and infrastructure.",
+  "category": "asset_quality",
+  "status": "ongoing",
+  "entities": [
+   "MSMEs"
+  ]
+ }
+]

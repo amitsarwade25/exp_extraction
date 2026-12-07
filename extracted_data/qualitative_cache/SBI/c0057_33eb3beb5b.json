@@ -1,0 +1,70 @@
+[
+ {
+  "source_text": "No equity capital was raised during FY2024-25.",
+  "topic": "Equity Capital Raised",
+  "statement": "The bank did not raise any equity capital during the financial year 2024-25.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "The Bank had 79,78,747 GDRs as on 31 st March 2025 representing 7,97,87,470 equity shares.",
+  "topic": "Global Depository Receipts",
+  "statement": "State Bank of India held 7,978,747 Global Depository Receipts representing 79,787,470 equity shares as of March 31, 2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "GDR"
+  ]
+ },
+ {
+  "source_text": "The voting rights on such unclaimed shares shall remain frozen till the rightful owner of such shares claims the shares.",
+  "topic": "Unclaimed Share Voting Rights",
+  "statement": "Voting rights on unclaimed shares remain frozen until claimed by the rightful owners.",
+  "category": "governance_regulatory",
+  "status": "ongoing",
+  "entities": []
+ },
+ {
+  "source_text": "The Bank, at present, deals in over the counter (OTC) derivatives to hedge against interest rate and currency risks. It also deals Currency Futures and Currency Options.",
+  "topic": "Derivative Transactions",
+  "statement": "The bank deals in over-the-counter derivatives, currency futures, and currency options to hedge against interest rate and currency risks.",
+  "category": "risk_management",
+  "status": "ongoing",
+  "entities": []
+ },
+ {
+  "source_text": "The Bank has a Dividend Distribution Policy approved by the Central Board. The Policy is available on the Bank’s website under “Codes & Policies” section",
+  "topic": "Dividend Distribution Policy",
+  "statement": "The bank operates under a Dividend Distribution Policy approved by its Central Board.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "The voting facility to all the shareholders. In terms of Regulation 44 (6) of SEBI (LODR) Regulations, 2015 the Bank provides one way live webcast of the proceedings of the AGM.",
+  "topic": "AGM Webcast and Voting",
+  "statement": "The bank provides an e-voting facility and a one-way live webcast for its Annual General Meeting in compliance with SEBI LODR Regulations.",
+  "category": "governance_regulatory",
+  "status": "planned",
+  "entities": [
+   "SEBI"
+  ]
+ },
+ {
+  "source_text": "Derivative transactions carry market risk i.e., the probable loss the Bank may incur caused by adverse movements in interest rates and / or exchange rates.",
+  "topic": "Derivative Market Risk",
+  "statement": "Derivative transactions carry market risk from adverse movements in interest rates and exchange rates.",
+  "category": "risk_management",
+  "status": "risk",
+  "entities": []
+ },
+ {
+  "source_text": "A derivative position also carries credit risk i.e., the probable loss the Bank may incur if the counterparties fail to meet their obligations.",
+  "topic": "Derivative Credit Risk",
+  "statement": "Derivative positions carry credit risk if counterparties fail to meet their obligations.",
+  "category": "risk_management",
+  "status": "risk",
+  "entities": []
+ }
+]

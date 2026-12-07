@@ -1,0 +1,20 @@
+[
+ {
+  "source_text": "Our opinion on the Consolidated Financial Statements does not cover the other information and Pillar 3 disclosures under the Basel III and we do not and will not express any form of assurance or conclusion thereon.",
+  "topic": "Pillar 3 Disclosures",
+  "statement": "The auditor's opinion on the Consolidated Financial Statements does not cover Pillar 3 disclosures under Basel III.",
+  "category": "governance_regulatory",
+  "status": "not_stated",
+  "entities": [
+   "Basel III"
+  ]
+ },
+ {
+  "source_text": "If, based on the work we have performed, we conclude that there is a material misstatement of this Other Information, we are required to report that fact. We have nothing to report in this regard.",
+  "topic": "Material Misstatement Audit",
+  "statement": "The auditors reported having nothing to report regarding any material misstatement of the other information.",
+  "category": "governance_regulatory",
+  "status": "completed",
+  "entities": []
+ }
+]

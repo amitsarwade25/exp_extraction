@@ -1,0 +1,58 @@
+[
+ {
+  "source_text": "The Bank and its Subsidiaries undertake the Internal Capital Adequacy Assessment Process (ICAAP) on an annual basis. The ICAAP details the capital planning process and carries out an assessment covering measurement, monitoring, internal controls, reporting, capital requirement and stress testing of the following Risks: - Credit Risk - Operational Risk - Liquidity Risk - Compliance Risk - Pension Fund Obligation Risk - Reputation Risk - Residual Risk from Credit Risk Mitigants - Talent Risk - Any other applicable Risk - Market Risk - Credit Concentration Risk - Interest Rate Risk in the Banking Book - Country Risk - Strategic Risk - Model Risk - Contagion Risk - Cyber Risk - Underwriting Risk",
+  "topic": "ICAAP Risk Assessment Scope",
+  "statement": "The Bank and its subsidiaries conduct the Internal Capital Adequacy Assessment Process annually to assess capital requirements and stress-test multiple specified risks.",
+  "category": "risk_management",
+  "status": "ongoing",
+  "entities": [
+   "SBI Group"
+  ]
+ },
+ {
+  "source_text": "Sensitivity Analysis is conducted annually or more frequently as required, on the movement of Capital Adequacy Ratio (CAR) in the medium horizon of 3 to 5 years, considering the projected investment in Subsidiaries / Joint Ventures by SBI and growth in Advances by SBI and its Subsidiaries (Domestic / Foreign).",
+  "topic": "Capital Adequacy Ratio Sensitivity Analysis",
+  "statement": "Sensitivity analysis on the movement of the Capital Adequacy Ratio is conducted at least annually over a medium horizon of 3 to 5 years.",
+  "category": "risk_management",
+  "status": "ongoing",
+  "entities": [
+   "SBI"
+  ]
+ },
+ {
+  "source_text": "CRAR of the Bank and for the Group as a whole is estimated to be well above the Regulatory CAR in the medium horizon of 3 to 5 years.",
+  "topic": "CRAR Medium-Term Projections",
+  "statement": "The Capital to Risk-Weighted Assets Ratio for the Bank and the Group is estimated to remain well above the regulatory requirement over the medium horizon of 3 to 5 years.",
+  "category": "future_outlook",
+  "status": "opportunity",
+  "entities": [
+   "SBI"
+  ]
+ },
+ {
+  "source_text": "However, to maintain adequate capital, the Bank has options to augment its capital resources by raising Subordinated Debt, Perpetual Cumulative Preference Shares (PCPS), Redeemable Non-Cumulative Preference Shares (RNCPS), Redeemable Cumulative Preference Shares (RCPS), Perpetual Debt Instruments (PDIs) and Perpetual Non-Cumulative Preference Shares (PNCPS) besides Equity as and when required.",
+  "topic": "Capital Augmentation Instruments",
+  "statement": "The Bank retains the option to augment its capital resources through various instruments including subordinated debt, preference shares, perpetual debt instruments, and equity.",
+  "category": "business_strategy",
+  "status": "planned",
+  "entities": [
+   "SBI"
+  ]
+ },
+ {
+  "source_text": "Strategic Capital Plan for the Foreign Subsidiaries covers an assessment of capital requirement for growth of assets and the capital required complying with various local regulatory requirements and prudential norms.",
+  "topic": "Foreign Subsidiaries Strategic Capital Plan",
+  "statement": "A strategic capital plan for foreign subsidiaries assesses asset growth and local regulatory capital compliance requirements.",
+  "category": "business_strategy",
+  "status": "ongoing",
+  "entities": []
+ },
+ {
+  "source_text": "As from 31 st March 2006, a non-performing Asset (NPA) is an advance were (i) Interest and/or instalment of principal remain ‘overdue’ for a period of more than 90 days in respect of a Term Loan.",
+  "topic": "Non-Performing Asset Definition Term Loans",
+  "statement": "A term loan advance is classified as a non-performing asset when interest or principal installments remain overdue for more than 90 days.",
+  "category": "asset_quality",
+  "status": "ongoing",
+  "entities": []
+ }
+]

@@ -1,0 +1,38 @@
+[
+ {
+  "source_text": "State Bank of India Group ('SBI Group' or 'the Group') consists of SBI, 27 Subsidiaries, 8 Joint ventures and 18 Associates.",
+  "topic": "SBI Group structure",
+  "statement": "The SBI Group consists of the parent bank along with 27 subsidiaries, 8 joint ventures, and 18 associates.",
+  "category": "business_strategy",
+  "status": "ongoing",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "The Bank is governed by the Banking Regulation Act, 1949 and the State Bank of India Act, 1955.",
+  "topic": "Governing legislation",
+  "statement": "State Bank of India is governed by the Banking Regulation Act, 1949 and the State Bank of India Act, 1955.",
+  "category": "governance_regulatory",
+  "status": "ongoing",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "Income from Non-Performing Assets (NPAs) including Non-Performing investments is recognised in the Profit and Loss Account on realisation basis.",
+  "topic": "NPA income recognition",
+  "statement": "Income from Non-Performing Assets and Non-Performing investments is recognized on a realization basis.",
+  "category": "asset_quality",
+  "status": "ongoing",
+  "entities": []
+ },
+ {
+  "source_text": "The Bank derecognises its financial assets upon sale to Securitisation Company (SC)/ Reconstruction Company (RC), and accounts for the transaction as under",
+  "topic": "Financial asset derecognition",
+  "statement": "The Bank derecognizes its financial assets upon sale to a Securitisation Company or Reconstruction Company.",
+  "category": "business_strategy",
+  "status": "ongoing",
+  "entities": []
+ }
+]

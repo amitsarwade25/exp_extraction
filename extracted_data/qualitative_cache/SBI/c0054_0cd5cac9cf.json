@@ -1,0 +1,44 @@
+[
+ {
+  "source_text": "Number of Shareholders’ complaints received during the year: 314\nNumber not solved to the satisfaction of shareholders: Nil\nNumber of Pending Complaints (Complaints which are sub-judice): Nil",
+  "topic": "Shareholder Complaints FY2024-25",
+  "statement": "The bank received 314 shareholder complaints during the year with zero pending or unresolved complaints.",
+  "category": "people_customers",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "The name of Special Committee of the Board for Monitoring of Large Value Frauds was changed to Special Committee of the Board for Monitoring and Follow-up of Cases of Frauds during the year by the Central Board in its meeting held on 27.11.2024 to comply with RBI direction.",
+  "topic": "SCBMF Committee Renaming",
+  "statement": "The Special Committee of the Board for Monitoring of Large Value Frauds was renamed to comply with RBI directions.",
+  "category": "governance_regulatory",
+  "status": "completed",
+  "entities": [
+   "RBI",
+   "Central Board",
+   "Special Committee of the Board for Monitoring and Follow-up of Cases of Frauds"
+  ]
+ },
+ {
+  "source_text": "The Technology Committee has been renamed as IT Strategy Committee of the Board w.e.f. 24 th October 2011. The Committee has played a strategic role in the Bank’s technology domain.",
+  "topic": "IT Strategy Committee",
+  "statement": "The bank maintains an IT Strategy Committee of the Board to oversee its technology domain and strategy.",
+  "category": "digital_banking",
+  "status": "ongoing",
+  "entities": [
+   "IT Strategy Committee of the Board"
+  ]
+ },
+ {
+  "source_text": "RBI vide its Master Direction DBR. Appt. No: 9/29.67.001/2019-20 dated 02.08.2019, and Government of India vide its Letter No. F. No. 16/19/2019-BO.I dated 30.08.2019 have directed the Bank to constitute a single Nomination and Remuneration Committee (NRC) and accordingly a single NRC was constituted w.e.f. 25.10.2019.",
+  "topic": "Nomination and Remuneration Committee",
+  "statement": "The bank constituted a single Nomination and Remuneration Committee following directives from the RBI and Government of India.",
+  "category": "governance_regulatory",
+  "status": "completed",
+  "entities": [
+   "RBI",
+   "Government of India",
+   "Nomination and Remuneration Committee"
+  ]
+ }
+]

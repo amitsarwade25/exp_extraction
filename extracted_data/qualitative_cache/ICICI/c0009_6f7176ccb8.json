@@ -1,0 +1,63 @@
+[
+ {
+  "source_text": "The Bank is focussed on the principle of ‘Return of Capital’ emphasising the need to prioritise conservation of capital.",
+  "topic": "Return of Capital Principle",
+  "statement": "The bank focuses on the principle of Return of Capital to prioritize the conservation of capital.",
+  "category": "business_strategy",
+  "status": "ongoing",
+  "entities": [
+   "ICICI Bank"
+  ]
+ },
+ {
+  "source_text": "The Bank focusses on growing its loan portfolio in a granular manner with a focus on risk and reward.",
+  "topic": "Granular Loan Portfolio Growth",
+  "statement": "The bank focuses on growing its loan portfolio in a granular manner while balancing risk and reward.",
+  "category": "business_strategy",
+  "status": "ongoing",
+  "entities": [
+   "ICICI Bank"
+  ]
+ },
+ {
+  "source_text": "In line with this philosophy, the Bank, over the years, has taken various initiatives such as removing and rationalising prepayment/foreclosure charges on certain products and not selling third-party products which may have adverse outcomes for customers.",
+  "topic": "Customer Charges and Product Sales",
+  "statement": "The bank removed and rationalized prepayment and foreclosure charges on certain products and restricted the sale of third-party products with potential adverse outcomes.",
+  "category": "people_customers",
+  "status": "completed",
+  "entities": [
+   "ICICI Bank"
+  ]
+ },
+ {
+  "source_text": "The Bank has realigned its organisation and compensation structure to better support its Customer-360° strategy.",
+  "topic": "Customer-360 Strategy Realignment",
+  "statement": "The bank realigned its organization and compensation structure to support its Customer-360 strategy.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "ICICI Bank",
+   "Customer-360"
+  ]
+ },
+ {
+  "source_text": "We seek to adopt an agile risk management approach that allows us to identify, assess and mitigate risks proactively.",
+  "topic": "Agile Risk Management Approach",
+  "statement": "The bank adopts an agile risk management approach to proactively identify, assess, and mitigate risks.",
+  "category": "risk_management",
+  "status": "ongoing",
+  "entities": [
+   "ICICI Bank"
+  ]
+ },
+ {
+  "source_text": "The Risk and Compliance Culture Policy establishes the guiding principles and the framework for implementation of the same.",
+  "topic": "Risk and Compliance Culture Policy",
+  "statement": "The Risk and Compliance Culture Policy establishes guiding principles and an implementation framework.",
+  "category": "governance_regulatory",
+  "status": "ongoing",
+  "entities": [
+   "ICICI Bank"
+  ]
+ }
+]

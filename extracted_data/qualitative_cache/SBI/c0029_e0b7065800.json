@@ -1,0 +1,106 @@
+[
+ {
+  "source_text": "In February 2025, your Bank launched a flagship mass engagement training initiative—SuPer SBI: Great to Greater—designed to celebrate the Bank’s legacy and inspire employees to contribute meaningfully to its continued success.",
+  "topic": "SuPer SBI Training Initiative",
+  "statement": "State Bank of India launched a flagship mass engagement training initiative called SuPer SBI: Great to Greater in February 2025.",
+  "category": "people_customers",
+  "status": "completed",
+  "entities": [
+   "State Bank of India",
+   "SuPer SBI: Great to Greater"
+  ]
+ },
+ {
+  "source_text": "Inaugurated by the Chairman on 3 rd February 2025 and concluded on March 31, 2025, the initiative successfully trained 1,74,441 employees across 608 centres nationwide, delivered in 10 batches.",
+  "topic": "SuPer SBI Employee Participation",
+  "statement": "The SuPer SBI training initiative successfully trained 1,74,441 employees across 608 centres nationwide between February 3, 2025, and March 31, 2025.",
+  "category": "people_customers",
+  "status": "completed",
+  "entities": [
+   "SuPer SBI: Great to Greater"
+  ]
+ },
+ {
+  "source_text": "AI/ML Faculty Training: Online training for 16 ATI faculty members in cutting-edge AI/ML techniques, in collaboration with IIT Mumbai.",
+  "topic": "AI/ML Faculty Training Programme",
+  "statement": "State Bank of India conducted online AI/ML training for 16 ATI faculty members in collaboration with IIT Mumbai.",
+  "category": "digital_banking",
+  "status": "completed",
+  "entities": [
+   "IIT Mumbai"
+  ]
+ },
+ {
+  "source_text": "A 4-day classroom programme on financial analysis of renewables, storage, and hydrogen for 28 officials from CCG/CAG/ESG/SME/PFS&SBU at State Bank Academy, Gurugram.",
+  "topic": "Renewable Energy Financial Analysis",
+  "statement": "State Bank of India held a 4-day classroom programme on the financial analysis of renewables, storage, and hydrogen for 28 officials at State Bank Academy, Gurugram.",
+  "category": "esg_csr",
+  "status": "completed",
+  "entities": [
+   "State Bank Academy, Gurugram"
+  ]
+ },
+ {
+  "source_text": "Sankalp: Performance Improvement Plan: A transformative initiative for employees with performance gaps, enhancing skills, motivation, and growth mindset. 772 employees covered in FY2025.",
+  "topic": "Sankalp Performance Improvement Plan",
+  "statement": "State Bank of India covered 772 employees under its Sankalp Performance Improvement Plan during FY2025.",
+  "category": "people_customers",
+  "status": "completed",
+  "entities": [
+   "Sankalp"
+  ]
+ },
+ {
+  "source_text": "Specialised Training arranged to empower and sensitise visual/hearing impaired employees in collaboration with SBI Foundation. 122 VI and 27 HI employees were covered in FY2025 across your Bank's Circles.",
+  "topic": "Sensitisation Training for Impaired Employees",
+  "statement": "State Bank of India collaborated with SBI Foundation to cover 122 visually impaired and 27 hearing-impaired employees under specialised sensitisation training in FY2025.",
+  "category": "people_customers",
+  "status": "completed",
+  "entities": [
+   "SBI Foundation"
+  ]
+ },
+ {
+  "source_text": "Specialised Training Programme (STP): 642 GMs and DGMs were trained in five domains — High-Value Credit & Risk, Digital Banking & IT, International Banking & Global Markets, HR, and Retail Business — at ISB, IIM Bangalore, and SBIL Kolkata.",
+  "topic": "Specialised Training Programme for Senior Executives",
+  "statement": "642 General Managers and Deputy General Managers were trained across five domains under the Specialised Training Programme at ISB, IIM Bangalore, and SBIL Kolkata.",
+  "category": "people_customers",
+  "status": "completed",
+  "entities": [
+   "ISB",
+   "IIM Bangalore",
+   "SBIL Kolkata"
+  ]
+ },
+ {
+  "source_text": "Design Thinking Programme: A 5-day workshop at Haas School of Business, Berkeley, followed by a three-month hand-holding exercise for 19 officials from various departments to develop Minimum Viable Products.",
+  "topic": "Design Thinking Programme at Berkeley",
+  "statement": "State Bank of India sent 19 officials to a Design Thinking Programme at Haas School of Business, Berkeley, followed by a three-month exercise to develop Minimum Viable Products.",
+  "category": "digital_banking",
+  "status": "completed",
+  "entities": [
+   "Haas School of Business, Berkeley"
+  ]
+ },
+ {
+  "source_text": "Women Leadership Development: Conducted at SBIL Kolkata with the Centre for Creative Leadership (CCL) to enhance decision-making, negotiation, and leadership skills for 99 officials.",
+  "topic": "Women Leadership Development Programme",
+  "statement": "State Bank of India conducted a Women Leadership Development programme at SBIL Kolkata with the Centre for Creative Leadership for 99 officials.",
+  "category": "people_customers",
+  "status": "completed",
+  "entities": [
+   "SBIL Kolkata",
+   "Centre for Creative Leadership"
+  ]
+ },
+ {
+  "source_text": "Hogan Assessments: Leadership and personality assessments, followed by one-on-one debriefing session of 60-75 minutes each during FY2025, for TEGSS-I (with 2 years of service left) and TEGS-VII (with 3 years left). (154 officials assessed—37 CGMs, 117 GMs)",
+  "topic": "Hogan Leadership Assessments",
+  "statement": "State Bank of India conducted Hogan leadership and personality assessments for 154 officials during FY2025.",
+  "category": "people_customers",
+  "status": "completed",
+  "entities": [
+   "Hogan"
+  ]
+ }
+]

@@ -1,0 +1,56 @@
+[
+ {
+  "source_text": "The Bank has an integrated Credit Risk Management, Credit Risk Mitigation and Collateral Management Policy in place which is reviewed annually.",
+  "topic": "Credit Risk Management Policy",
+  "statement": "The bank maintains an integrated Credit Risk Management, Credit Risk Mitigation and Collateral Management Policy that is reviewed annually.",
+  "category": "risk_management",
+  "status": "ongoing",
+  "entities": []
+ },
+ {
+  "source_text": "Credit Risk Stress Tests are conducted at half yearly interval to identify vulnerable areas for initiating corrective action, where necessary.",
+  "topic": "Credit Risk Stress Tests",
+  "statement": "The bank conducts credit risk stress tests at half-yearly intervals to identify vulnerable areas.",
+  "category": "risk_management",
+  "status": "ongoing",
+  "entities": []
+ },
+ {
+  "source_text": "The Bank also has a system of Credit Audit with the aims of achieving continuous improvement in the quality of the credit portfolio with exposure of ₹20 cr. and above.",
+  "topic": "Credit Audit System",
+  "statement": "The bank operates a credit audit system for credit portfolios with exposures of twenty crore rupees and above.",
+  "category": "risk_management",
+  "status": "ongoing",
+  "entities": []
+ },
+ {
+  "source_text": "As per RBI Guidelines, the Bank has identified CARE, CRISIL, ICRA, India Rating, ,Brickwork*,ACUITE Ratings and Research and INFORMERICs (Domestic Credit Rating Agencies) and FITCH, Moody’s and S&P (International Rating Agencies) as approved Rating Agencies",
+  "topic": "Approved Credit Rating Agencies",
+  "statement": "The bank has identified specific domestic and international credit rating agencies for rating exposures to compute risk-weighted assets and capital charge.",
+  "category": "risk_management",
+  "status": "ongoing",
+  "entities": [
+   "CARE",
+   "CRISIL",
+   "ICRA",
+   "India Rating",
+   "Brickwork",
+   "ACUITE Ratings and Research",
+   "INFORMERICs",
+   "FITCH",
+   "Moody's",
+   "S&P"
+  ]
+ },
+ {
+  "source_text": "Banks are hereby permitted to use the ratings of the CRA (Brickwork) for risk weighting their claims for capital adequacy purposes, subject to certain conditions.",
+  "topic": "Brickwork Ratings Usage",
+  "statement": "Banks are permitted to use Brickwork ratings for risk weighting claims for capital adequacy purposes under specific conditions outlined by RBI guidelines.",
+  "category": "governance_regulatory",
+  "status": "ongoing",
+  "entities": [
+   "Brickwork",
+   "RBI"
+  ]
+ }
+]

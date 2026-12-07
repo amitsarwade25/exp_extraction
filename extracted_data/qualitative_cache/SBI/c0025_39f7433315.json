@@ -1,0 +1,96 @@
+[
+ {
+  "source_text": "With constitution of Four (4) SAM Regional Offices (SAMROs) at Hyderabad, Kolkata, Mumbai & New Delhi on 1 st August, 2022, SARG covers the entire geographical area of the country.",
+  "topic": "Stressed Assets Management Regional Offices",
+  "statement": "State Bank of India established four SAM Regional Offices to cover the country's geographical area for stressed asset management.",
+  "category": "asset_quality",
+  "status": "completed",
+  "entities": [
+   "SARG",
+   "SAMRO"
+  ]
+ },
+ {
+  "source_text": "15 Stressed Assets Management Branches (SAMBs) and 46 Stressed Assets Recovery Branches (SARBs) across the country are handling 41.37% of Bank’s NPAs and 84.54% of AUC Accounts of your Bank.",
+  "topic": "Stressed Assets Branches Portfolio",
+  "statement": "The bank operates 15 SAMBs and 46 SARBs handling a specific share of NPAs and AUC accounts.",
+  "category": "asset_quality",
+  "status": "ongoing",
+  "entities": [
+   "SAMB",
+   "SARB"
+  ]
+ },
+ {
+  "source_text": "The transfer of eligible assets to NARCL/ARC is also being monitored by SARG and the requisite enablers are in place to ensure smooth migration of identified assets.",
+  "topic": "Asset Transfer to NARCL/ARC",
+  "statement": "SARG monitors the transfer of eligible assets to NARCL or ARCs with necessary enablers in place.",
+  "category": "asset_quality",
+  "status": "ongoing",
+  "entities": [
+   "NARCL",
+   "ARC",
+   "SARG"
+  ]
+ },
+ {
+  "source_text": "Robust IT initiatives have been rolled out, including LITMAS (Litigation Management System), to monitor legal recourse undertaken in the Stressed Accounts for expediting resolution.",
+  "topic": "Litigation Management System IT Initiative",
+  "statement": "The bank rolled out LITMAS to monitor legal recourse for stressed accounts and expedite resolution.",
+  "category": "digital_banking",
+  "status": "completed",
+  "entities": [
+   "LITMAS"
+  ]
+ },
+ {
+  "source_text": "Wilful Defaulter Management System (WDMS) Application has also been developed for digitalisation of Wilful Default examination process for better monitoring and achieving operational excellence.",
+  "topic": "Wilful Defaulter Management System",
+  "statement": "The Wilful Defaulter Management System application was developed to digitalise the wilful default examination process.",
+  "category": "digital_banking",
+  "status": "completed",
+  "entities": [
+   "WDMS"
+  ]
+ },
+ {
+  "source_text": "92% of the branches have been made accessible to Divyangjans as on 31.03.2025.",
+  "topic": "Divyangjan Accessibility at Branches",
+  "statement": "As of March 31, 2025, 92 percent of the bank branches were made accessible to Divyangjans.",
+  "category": "people_customers",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "To enhance branch experience for customers, Queue Management System (QMS) is being implemented at approx. 10,000 branches, mainly covering Metro, Urban and Semi-Urban branches, under IBA's Enhanced Access and Service Excellence (EASE - 7.0)",
+  "topic": "Queue Management System Implementation",
+  "statement": "The Queue Management System is being implemented at approximately 10,000 branches under EASE 7.0.",
+  "category": "digital_banking",
+  "status": "ongoing",
+  "entities": [
+   "QMS",
+   "EASE - 7.0",
+   "IBA"
+  ]
+ },
+ {
+  "source_text": "Your Bank has now fully migrated to image-based second scrutiny process at Liability Centralised Processing Cells (LCPC) for individual and non-individual accounts for new and existing customers",
+  "topic": "Image-Based Scrutiny Process Migration",
+  "statement": "The bank fully migrated to an image-based second scrutiny process at Liability Centralised Processing Cells.",
+  "category": "digital_banking",
+  "status": "completed",
+  "entities": [
+   "LCPC"
+  ]
+ },
+ {
+  "source_text": "Process has led to reduced TAT (Turn Around Time) to less than one day for account activation as compared to physical documents-based approval by LCPC",
+  "topic": "Reduced Turn Around Time for Account Activation",
+  "statement": "The migration to image-based scrutiny reduced account activation turnaround time to less than one day.",
+  "category": "people_customers",
+  "status": "completed",
+  "entities": [
+   "LCPC"
+  ]
+ }
+]

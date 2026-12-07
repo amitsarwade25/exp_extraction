@@ -1,0 +1,64 @@
+[
+ {
+  "source_text": "Video KYC-based customer identification facility has been extended for customers in the following segments:\n\n- Savings Bank accounts for Corporate Salary Package (CSP)\n- Current Account for Proprietorship Firm/s\n- KYC updation",
+  "topic": "Video KYC Extension",
+  "statement": "State Bank of India extended Video KYC-based customer identification for Corporate Salary Package savings accounts, proprietorship current accounts, and KYC updation.",
+  "category": "digital_banking",
+  "status": "completed",
+  "entities": [
+   "Corporate Salary Package"
+  ]
+ },
+ {
+  "source_text": "AOFs, HL and SME documents integrated with DIGI Vault to provide document access to Internal Auditors for RFIA and branch functionaries on ‘need-to-know’ basis",
+  "topic": "DIGI Vault Integration",
+  "statement": "AOFs, home loan, and SME documents have been integrated with SBI DIGI Vault to provide document access to internal auditors and branch functionaries.",
+  "category": "digital_banking",
+  "status": "completed",
+  "entities": [
+   "SBI DIGI Vault"
+  ]
+ },
+ {
+  "source_text": "As a result of its best-in-class engagement and welfare practices, the Bank has consistently maintained an attrition rate below 2% annually.",
+  "topic": "Annual Attrition Rate",
+  "statement": "State Bank of India has maintained an annual employee attrition rate of below 2%.",
+  "category": "people_customers",
+  "status": "ongoing",
+  "entities": []
+ },
+ {
+  "source_text": "Additionally, your Bank successfully manages large-scale promotions and transfers—comparable to the total workforce of major companies—each year in Q1, ensuring operational stability and enabling focused business efforts throughout the year.",
+  "topic": "Staff Promotions and Transfers",
+  "statement": "State Bank of India manages large-scale promotions and transfers annually in the first quarter to ensure operational stability.",
+  "category": "people_customers",
+  "status": "ongoing",
+  "entities": []
+ },
+ {
+  "source_text": "In the 2 nd phase, for Current Account opening, your Bank is working on automation of the debit freeze marking when welcome letter is returned undelivered, as also its removal post compliance",
+  "topic": "Current Account Automation",
+  "statement": "State Bank of India is working on the second phase of current account opening automation to handle debit freeze marking for undelivered welcome letters.",
+  "category": "digital_banking",
+  "status": "planned",
+  "entities": []
+ },
+ {
+  "source_text": "Project initiated by your Bank to enable account opening using digitally generated AOF, eliminate manual Account Opening Forms (AOFs) and standardise the account opening process",
+  "topic": "Digitally Printed AOFs",
+  "statement": "State Bank of India initiated a project to use digitally generated Account Opening Forms to standardize the process and eliminate manual forms.",
+  "category": "digital_banking",
+  "status": "planned",
+  "entities": []
+ },
+ {
+  "source_text": "To enhance efficiency, Project LEAD was undertaken to rationalise roles at administrative offices by merging, redesigning or discontinuing functions, allowing redeployment of staff to revenue-generating roles.",
+  "topic": "Project LEAD Workforce Optimization",
+  "statement": "Project LEAD was undertaken to rationalize administrative roles and redeploy staff to revenue-generating functions.",
+  "category": "people_customers",
+  "status": "completed",
+  "entities": [
+   "Project LEAD"
+  ]
+ }
+]

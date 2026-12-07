@@ -1,0 +1,82 @@
+[
+ {
+  "source_text": "Net profit increased by 16.08% to ₹70,901 Crore in FY2025 from ₹61,077 Crore in FY2024. The Operating Profit of your Bank for FY2025 increased by 17.89% to ₹1,10,579 Crore from ₹93,797 Crore in FY2024",
+  "topic": "Net Profit and Operating Profit",
+  "statement": "State Bank of India reported an increase in net profit to ₹70,901 Crore and operating profit to ₹1,10,579 Crore in FY2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "Net interest income increased by 4.43% to ₹1,66,965 Crore in FY2025 from ₹1,59,876 Crore in FY2024.",
+  "topic": "Net Interest Income",
+  "statement": "Net interest income grew by 4.43% to reach ₹1,66,965 Crore in FY2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "Other income increased by 19.35% to ₹61,683 Crore in FY2025 from ₹51,682 Crore in FY2024.",
+  "topic": "Other Income Growth",
+  "statement": "Other income increased by 19.35% to ₹61,683 Crore in FY2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "Total provision and contingency increased by 54.87% from ₹25,621 Crore in FY2024 to ₹39,679 Crore in FY2025.",
+  "topic": "Provisions and Contingencies",
+  "statement": "Total provisions and contingencies rose by 54.87% to ₹39,679 Crore in FY2025.",
+  "category": "risk_management",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "The Provisioning to Gross Non-Performing Assets ratio (including AUCA) of the Bank as on March 31, 2025 is 92.08% (Previous Year 91.89%).",
+  "topic": "Provision Coverage Ratio",
+  "statement": "The Provisioning to Gross Non-Performing Assets ratio including AUCA stood at 92.08% as of March 31, 2025.",
+  "category": "asset_quality",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "Total assets of your Bank have increased by 8.03% to ₹66,76,053 Crore as at the end of March 2025 from ₹61,79,694 Crore at the end of March 2024.",
+  "topic": "Total Assets Growth",
+  "statement": "Total assets increased by 8.03% to reach ₹66,76,053 Crore at the end of March 2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "Net loan portfolio increased by 12.40% to ₹41,63,312 Crore as at the end of March 2025 from ₹37,03,971 Crore as at the end of March 2024.",
+  "topic": "Net Loan Portfolio Growth",
+  "statement": "Net loan portfolio grew by 12.40% to ₹41,63,312 Crore as of March 31, 2025.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "With the continued demand for credit, and our comfortable CD ratio, we expect to grow in double digits in both deposits and advances with latter growing faster than deposits.",
+  "topic": "Credit and Deposit Growth Outlook",
+  "statement": "The bank expects double-digit growth in both deposits and advances for FY2026, with advances projected to grow faster.",
+  "category": "future_outlook",
+  "status": "opportunity",
+  "entities": [
+   "State Bank of India"
+  ]
+ }
+]

@@ -1,0 +1,112 @@
+[
+ {
+  "source_text": "Your Bank continues to lead in digital banking and transformation, with ₹254 trillion in payment transactions via Yono Business/CINB and 5.73 Lakh new digital customer onboardings.",
+  "topic": "YONO Digital Transactions",
+  "statement": "State Bank of India achieved ₹254 trillion in payment transactions via Yono Business and CINB alongside 5.73 lakh new digital customer onboardings.",
+  "category": "digital_banking",
+  "status": "completed",
+  "entities": [
+   "Yono Business",
+   "CINB"
+  ]
+ },
+ {
+  "source_text": "The YB Mobile App now has 16.15 Lakh registered corporates, a 4.5+ rating, and improved features like biometric login and CRM integration.",
+  "topic": "YB Mobile App Adoption",
+  "statement": "The YB Mobile App registered 16.15 lakh corporates and achieved a 4.5+ rating.",
+  "category": "digital_banking",
+  "status": "completed",
+  "entities": [
+   "YB Mobile App"
+  ]
+ },
+ {
+  "source_text": "API Banking adoption has grown with 160+ APIs, 1,250+ corporates onboarded, and ₹2,932+ Crore in transactions.",
+  "topic": "API Banking Growth",
+  "statement": "API Banking adoption expanded to over 160 APIs, 1,250 onboarded corporates, and ₹2,932+ crore in transactions.",
+  "category": "digital_banking",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "The e-Trade platform has achieved over 70% digitalization across trade products.",
+  "topic": "e-Trade Platform Digitalization",
+  "statement": "The e-Trade platform achieved over 70% digitalization across trade products.",
+  "category": "digital_banking",
+  "status": "completed",
+  "entities": [
+   "e-Trade"
+  ]
+ },
+ {
+  "source_text": "Upcoming offerings include OTP-based login, Yono B Cash, Digi Sugam, TAB-based onboarding, and OD against TD.",
+  "topic": "Upcoming Digital Offerings",
+  "statement": "Upcoming digital products include OTP-based login, Yono B Cash, Digi Sugam, TAB-based onboarding, and OD against TD.",
+  "category": "digital_banking",
+  "status": "planned",
+  "entities": [
+   "Yono B Cash",
+   "Digi Sugam"
+  ]
+ },
+ {
+  "source_text": "The in-house Analytics team, with 45+ data scientists and 145+ live models, has driven business worth ₹1.24 Lakh Crore.",
+  "topic": "Analytics-Driven Business Value",
+  "statement": "The in-house Analytics team drove ₹1.24 lakh crore in business using 45+ data scientists and 145+ live models.",
+  "category": "digital_banking",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "Your Bank achieved 1 st Rank in promotion of Doorstep Banking Services for the campaigns promoted by PSB Alliance Private Limited:",
+  "topic": "Doorstep Banking Ranking",
+  "statement": "State Bank of India secured the 1st rank in promoting Doorstep Banking Services in campaigns by PSB Alliance Private Limited.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": [
+   "PSB Alliance Private Limited"
+  ]
+ },
+ {
+  "source_text": "As a measure to improve customer experience, Bank has developed and launched a revamped end-to-end digitised process for Claim Settlement for deposit accounts of deceased constituents.",
+  "topic": "Digitised Deceased Claim Settlement",
+  "statement": "The bank launched a revamped end-to-end digitized claim settlement process for deposit accounts of deceased constituents.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "Centralised Claim Settlement Centres (CCSCs) have been formed at all Local Head Offices (LHOs) of the Bank to timely scrutinise, process and sanction the deceased claims based on the uploaded documents.",
+  "topic": "Centralised Claim Settlement Centres",
+  "statement": "Centralised Claim Settlement Centres were formed at all Local Head Offices to process deceased claims.",
+  "category": "business_strategy",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "To enhance customer convenience, **13 additional languages** have been integrated into the **Customer Request and Complaint Form (CRCF) portal**, complementing the existing Hindi and English options.",
+  "topic": "Multilingual Support in CRCF",
+  "statement": "Thirteen additional languages were added to the Customer Request and Complaint Form portal alongside Hindi and English.",
+  "category": "people_customers",
+  "status": "completed",
+  "entities": [
+   "Customer Request and Complaint Form"
+  ]
+ },
+ {
+  "source_text": "To assess service quality, an external agency conducted **incognito visits across 3,100+ branches**. The findings and suggestions of the Agency have been analysed and suitable remedial actions have been initiated",
+  "topic": "Branch Incognito Quality Audits",
+  "statement": "An external agency conducted incognito visits across over 3,100 branches to assess service quality and drive remedial actions.",
+  "category": "people_customers",
+  "status": "completed",
+  "entities": []
+ },
+ {
+  "source_text": "To enhance feedback collection, your Bank has introduced a **QR code-based feedback system** at branches and cells. This allows both **customers and non-customers** to instantly share their feedback",
+  "topic": "QR Code Feedback System",
+  "statement": "A QR code-based feedback system was introduced at branches for customers and non-customers to share feedback instantly.",
+  "category": "people_customers",
+  "status": "completed",
+  "entities": []
+ }
+]

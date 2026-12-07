@@ -1,0 +1,53 @@
+[
+ {
+  "source_text": "Bank’s NSFR comes to 121.76% as at the end of Q4 FY 2024-25 and is above the minimum regulatory requirement of 100% stipulated in the RBI guidelines effective from 01 st October 2021.",
+  "topic": "Standalone Net Stable Funding Ratio",
+  "statement": "The standalone Net Stable Funding Ratio of the bank was 121.76% as at the end of Q4 FY 2024-25.",
+  "category": "risk_management",
+  "status": "completed",
+  "entities": [
+   "RBI",
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "As on 31 st March 2025, the position of Available Stable Funding (ASF) stood at ₹48,58,729 Crore and Required Stable Funding (RSF) stood at ₹39,90,382 Crore.",
+  "topic": "Available and Required Stable Funding",
+  "statement": "Available Stable Funding stood at ₹48,58,729 Crore and Required Stable Funding at ₹39,90,382 Crore as on 31st March 2025.",
+  "category": "risk_management",
+  "status": "completed",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "SBI Group NSFR comes to 122.02% as on 31 st March 2025 which is above the minimum regulatory requirement of 100%.",
+  "topic": "Consolidated Net Stable Funding Ratio",
+  "statement": "The SBI Group Net Stable Funding Ratio was 122.02% as on 31st March 2025.",
+  "category": "risk_management",
+  "status": "completed",
+  "entities": [
+   "SBI Group"
+  ]
+ },
+ {
+  "source_text": "The Bank has been maintaining HQLA mainly in the form of SLR investments over and above the mandatory requirements.",
+  "topic": "High Quality Liquid Assets",
+  "statement": "The bank maintains High Quality Liquid Assets mainly in the form of SLR investments exceeding mandatory requirements.",
+  "category": "risk_management",
+  "status": "ongoing",
+  "entities": [
+   "State Bank of India"
+  ]
+ },
+ {
+  "source_text": "Retail deposits constitute major portion of total funding sources, which are well diversified.",
+  "topic": "Funding Sources Composition",
+  "statement": "Retail deposits form a major and well-diversified portion of the bank's total funding sources.",
+  "category": "business_strategy",
+  "status": "ongoing",
+  "entities": [
+   "State Bank of India"
+  ]
+ }
+]
