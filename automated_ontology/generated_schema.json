@@ -1,0 +1,176 @@
+{
+  "node_types": [
+    {
+      "label": "Bank",
+      "description": "",
+      "properties": [
+        {
+          "name": "name",
+          "type": "STRING",
+          "description": "",
+          "required": false
+        },
+        {
+          "name": "balance_sheet_growth",
+          "type": "FLOAT",
+          "description": "",
+          "required": false
+        },
+        {
+          "name": "deposit_growth",
+          "type": "FLOAT",
+          "description": "",
+          "required": false
+        },
+        {
+          "name": "advance_growth",
+          "type": "FLOAT",
+          "description": "",
+          "required": false
+        },
+        {
+          "name": "branch_count",
+          "type": "INTEGER",
+          "description": "",
+          "required": false
+        },
+        {
+          "name": "profit_after_tax_growth",
+          "type": "FLOAT",
+          "description": "",
+          "required": false
+        },
+        {
+          "name": "gnpa",
+          "type": "FLOAT",
+          "description": "",
+          "required": false
+        },
+        {
+          "name": "net_interest_margin",
+          "type": "FLOAT",
+          "description": "",
+          "required": false
+        },
+        {
+          "name": "capital_adequacy_ratio",
+          "type": "FLOAT",
+          "description": "",
+          "required": false
+        },
+        {
+          "name": "provision_coverage_ratio",
+          "type": "FLOAT",
+          "description": "",
+          "required": false
+        },
+        {
+          "name": "roe",
+          "type": "FLOAT",
+          "description": "",
+          "required": false
+        },
+        {
+          "name": "eps",
+          "type": "FLOAT",
+          "description": "",
+          "required": false
+        },
+        {
+          "name": "eps_growth",
+          "type": "FLOAT",
+          "description": "",
+          "required": false
+        },
+        {
+          "name": "dividend_per_share",
+          "type": "FLOAT",
+          "description": "",
+          "required": false
+        },
+        {
+          "name": "dividend_per_share_growth",
+          "type": "FLOAT",
+          "description": "",
+          "required": false
+        }
+      ],
+      "additional_properties": false
+    },
+    {
+      "label": "FinancialYear",
+      "description": "",
+      "properties": [
+        {
+          "name": "year",
+          "type": "STRING",
+          "description": "",
+          "required": false
+        },
+        {
+          "name": "cost_to_income_ratio",
+          "type": "FLOAT",
+          "description": "",
+          "required": false
+        }
+      ],
+      "additional_properties": false
+    }
+  ],
+  "relationship_types": [
+    {
+      "label": "OPERATES_IN",
+      "description": "",
+      "properties": [],
+      "additional_properties": true
+    }
+  ],
+  "patterns": [
+    {
+      "source": "Bank",
+      "relationship": "OPERATES_IN",
+      "target": "FinancialYear"
+    }
+  ],
+  "constraints": [
+    {
+      "type": "UNIQUENESS",
+      "property_name": "name",
+      "property_names": [
+        "name"
+      ],
+      "node_type": "Bank",
+      "relationship_type": null
+    },
+    {
+      "type": "UNIQUENESS",
+      "property_name": "year",
+      "property_names": [
+        "year"
+      ],
+      "node_type": "FinancialYear",
+      "relationship_type": null
+    },
+    {
+      "type": "EXISTENCE",
+      "property_name": "name",
+      "property_names": [
+        "name"
+      ],
+      "node_type": "Bank",
+      "relationship_type": null
+    },
+    {
+      "type": "EXISTENCE",
+      "property_name": "year",
+      "property_names": [
+        "year"
+      ],
+      "node_type": "FinancialYear",
+      "relationship_type": null
+    }
+  ],
+  "additional_node_types": false,
+  "additional_relationship_types": false,
+  "additional_patterns": false
+}
