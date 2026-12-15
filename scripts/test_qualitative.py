@@ -472,11 +472,28 @@ if __name__ == "__main__":
 
     out = PROJECT_ROOT / "extracted_data"
     out.mkdir(exist_ok=True)
-    (out / "qualitative_all.json").write_text(json.dumps(all_records, indent=2, ensure_ascii=False), encoding="utf-8")
-    df = pd.DataFrame(all_records)
+
+# per-company JSON: add this run's findings to what is already there, never shrink the file
+    by_company = {}
+    for r in all_records:
+        by_company.setdefault(r["company"], []).append(r)
+    for company, recs in by_company.items():
+        p = out / f"qualitative_{company}.json"
+        old = json.loads(p.read_text(encoding="utf-8")) if p.exists() else []
+        have = {r["finding_id"] for r in recs}
+        recs = recs + [r for r in old if r.get("finding_id") not in have]
+        p.write_text(json.dumps(recs, indent=2, ensure_ascii=False), encoding="utf-8")
+
+# rebuild qualitative_all.json (and .csv) from every per-company file
+    try:
+        from scripts.merge_qualitative import main as merge_all
+    except ModuleNotFoundError:
+        from merge_qualitative import main as merge_all
+    merge_all()
+
+    df = pd.DataFrame(all_records)          # used by the summary printed below
     df["entities"] = df["entities"].apply(lambda e: "; ".join(e))
-    df.to_csv(out / "qualitative_all.csv", index=False, encoding="utf-8-sig")
-    for company, g in df.groupby("company"):                      # per-company copies, so trial runs do not overwrite each other
+    for company, g in df.groupby("company"):
         g.to_csv(out / f"qualitative_{company}.csv", index=False, encoding="utf-8-sig")
 
     print("\nFindings per company and category")

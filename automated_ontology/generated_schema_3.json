@@ -1,0 +1,89 @@
+{
+  "node_types": [
+    {
+      "label": "Bank",
+      "description": "",
+      "properties": [
+        {
+          "name": "name",
+          "type": "STRING",
+          "description": "",
+          "required": false
+        }
+      ],
+      "additional_properties": false
+    },
+    {
+      "label": "FinancialMetric",
+      "description": "",
+      "properties": [
+        {
+          "name": "metric_name",
+          "type": "STRING",
+          "description": "",
+          "required": false
+        },
+        {
+          "name": "value",
+          "type": "FLOAT",
+          "description": "",
+          "required": false
+        }
+      ],
+      "additional_properties": false
+    },
+    {
+      "label": "FiscalYear",
+      "description": "",
+      "properties": [
+        {
+          "name": "year",
+          "type": "STRING",
+          "description": "",
+          "required": false
+        }
+      ],
+      "additional_properties": false
+    }
+  ],
+  "relationship_types": [
+    {
+      "label": "HAS_METRIC",
+      "description": "",
+      "properties": [],
+      "additional_properties": true
+    },
+    {
+      "label": "APPLIES_TO",
+      "description": "",
+      "properties": [],
+      "additional_properties": true
+    }
+  ],
+  "patterns": [
+    {
+      "source": "Bank",
+      "relationship": "HAS_METRIC",
+      "target": "FinancialMetric"
+    },
+    {
+      "source": "FinancialMetric",
+      "relationship": "APPLIES_TO",
+      "target": "FiscalYear"
+    }
+  ],
+  "constraints": [
+    {
+      "type": "UNIQUENESS",
+      "property_name": "name",
+      "property_names": [
+        "name"
+      ],
+      "node_type": "Bank",
+      "relationship_type": null
+    }
+  ],
+  "additional_node_types": false,
+  "additional_relationship_types": false,
+  "additional_patterns": false
+}

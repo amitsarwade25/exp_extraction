@@ -1,0 +1,2314 @@
+@prefix bk: <http://bankkg.local/onto#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+bk:25thJune a owl:Class ;
+    rdfs:label "25th june" ;
+    bk:frequency 2 ;
+    bk:mainCategory "governance_regulatory" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0881 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "25th june" .
+
+bk:31st a owl:Class ;
+    rdfs:label "31st" ;
+    bk:frequency 2 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0446 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "31st" .
+
+bk:ActuarialValuation a owl:Class ;
+    rdfs:label "actuarial valuation" ;
+    bk:frequency 3 ;
+    bk:mainCategory "esg_people" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.1286 ;
+    bk:show bk:NilLiability ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "actuarial valuation" .
+
+bk:AdditionalProvision a owl:Class ;
+    rdfs:label "additional provision" ;
+    bk:frequency 2 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.2244 ;
+    rdfs:subClassOf bk:Provision ;
+    skos:prefLabel "additional provision" .
+
+bk:Adequacy a owl:Class ;
+    rdfs:label "adequacy" ;
+    bk:frequency 2 ;
+    bk:mainCategory "governance_regulatory" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.3296 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "adequacy" .
+
+bk:AdverseRemark a owl:Class ;
+    rdfs:label "adverse remark" ;
+    bk:frequency 2 ;
+    bk:mainCategory "governance_regulatory" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.1164 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "adverse remark" .
+
+bk:AfsReserve a owl:Class ;
+    rdfs:label "afs reserve" ;
+    bk:frequency 2 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.2397 ;
+    rdfs:subClassOf bk:Reserve ;
+    skos:prefLabel "afs reserve" .
+
+bk:AlmPolicy a owl:Class ;
+    rdfs:label "alm policy" ;
+    bk:frequency 2 ;
+    bk:mainCategory "governance_regulatory" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0782 ;
+    rdfs:subClassOf bk:Policy ;
+    skos:prefLabel "alm policy" .
+
+bk:ApexTrainingInstitute a owl:Class ;
+    rdfs:label "apex training institute" ;
+    bk:frequency 2 ;
+    bk:mainCategory "esg_people" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0738 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "apex training institute" .
+
+bk:Application a owl:Class ;
+    rdfs:label "application" ;
+    bk:frequency 4 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.1376 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "application" .
+
+bk:Apy a owl:Class ;
+    rdfs:label "apy" ;
+    bk:frequency 2 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0873 ;
+    rdfs:subClassOf bk:Entity ;
+    skos:prefLabel "apy" .
+
+bk:Arc a owl:Class ;
+    rdfs:label "arc" ;
+    bk:frequency 2 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0764 ;
+    rdfs:subClassOf bk:Entity ;
+    skos:prefLabel "arc" .
+
+bk:Ascb a owl:Class ;
+    rdfs:label "ascb" ;
+    bk:frequency 2 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0593 ;
+    rdfs:subClassOf bk:Entity ;
+    skos:prefLabel "ascb" .
+
+bk:Associate a owl:Class ;
+    rdfs:label "associate" ;
+    bk:frequency 2 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0678 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "associate" .
+
+bk:Auca a owl:Class ;
+    rdfs:label "auca" ;
+    bk:frequency 3 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.3605 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "auca" .
+
+bk:AuditCommittee a owl:Class ;
+    rdfs:label "audit committee" ;
+    bk:frequency 4 ;
+    bk:mainCategory "governance_regulatory" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.4806 ;
+    rdfs:subClassOf bk:Entity ;
+    skos:prefLabel "audit committee" .
+
+bk:AverageAum a owl:Class ;
+    rdfs:label "average aum" ;
+    bk:frequency 2 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.2183 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "average aum" .
+
+bk:Balance a owl:Class ;
+    rdfs:label "balance" ;
+    bk:frequency 3 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.3571 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "balance" .
+
+bk:BalanceSheet a owl:Class ;
+    rdfs:label "balance sheet" ;
+    bk:frequency 4 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.3215 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "balance sheet" .
+
+bk:BalanceSheetSize a owl:Class ;
+    rdfs:label "balance sheet size" ;
+    bk:frequency 2 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.171 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "balance sheet size" .
+
+bk:BankCode a owl:Class ;
+    rdfs:label "bank code" ;
+    bk:frequency 2 ;
+    bk:mainCategory "governance_regulatory" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.2455 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "bank code" .
+
+bk:BankOntology a owl:Ontology ;
+    rdfs:comment "Learned from C:\\Users\\STUDENT\\exp-extraction\\extracted_data\\qualitative_all.json (companies: SBI) with ontology_learn.py" .
+
+bk:BankingBook a owl:Class ;
+    rdfs:label "banking book" ;
+    bk:frequency 2 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.3613 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "banking book" .
+
+bk:BankingRegulationAct a owl:Class ;
+    rdfs:label "banking regulation act" ;
+    bk:frequency 2 ;
+    bk:mainCategory "governance_regulatory" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.1981 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "banking regulation act" .
+
+bk:Beneficiary a owl:Class ;
+    rdfs:label "beneficiary" ;
+    bk:frequency 2 ;
+    bk:mainCategory "esg_people" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0442 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "beneficiary" .
+
+bk:BoardCommittee a owl:Class ;
+    rdfs:label "board committee" ;
+    bk:frequency 2 ;
+    bk:mainCategory "governance_regulatory" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.3681 ;
+    rdfs:subClassOf bk:Entity ;
+    skos:prefLabel "board committee" .
+
+bk:BoardMember a owl:Class ;
+    rdfs:label "board member" ;
+    bk:frequency 2 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.2396 ;
+    rdfs:subClassOf bk:Member ;
+    skos:prefLabel "board member" .
+
+bk:Borrowing a owl:Class ;
+    rdfs:label "borrowing" ;
+    bk:frequency 2 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.3469 ;
+    rdfs:subClassOf bk:Metric ;
+    skos:prefLabel "borrowing" .
+
+bk:BranchAuditor a owl:Class ;
+    rdfs:label "branch auditor" ;
+    bk:frequency 2 ;
+    bk:mainCategory "governance_regulatory" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.2534 ;
+    rdfs:subClassOf bk:Auditor ;
+    skos:prefLabel "branch auditor" .
+
+bk:Building a owl:Class ;
+    rdfs:label "building" ;
+    bk:frequency 2 ;
+    bk:mainCategory "esg_people" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0157 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "building" .
+
+bk:CapitalAdequacyRatio a owl:Class ;
+    rdfs:label "capital adequacy ratio" ;
+    bk:frequency 2 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.3586 ;
+    rdfs:subClassOf bk:Metric ;
+    skos:prefLabel "capital adequacy ratio" .
+
+bk:CapitalCharge a owl:Class ;
+    rdfs:label "capital charge" ;
+    bk:frequency 2 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.2211 ;
+    rdfs:subClassOf bk:Metric ;
+    skos:prefLabel "capital charge" .
+
+bk:CapitalRequirement a owl:Class ;
+    rdfs:label "capital requirement" ;
+    bk:frequency 2 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.2318 ;
+    rdfs:subClassOf bk:Metric ;
+    skos:prefLabel "capital requirement" .
+
+bk:CarbonNeutrality a owl:Class ;
+    rdfs:label "carbon neutrality" ;
+    bk:frequency 2 ;
+    bk:mainCategory "esg_people" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0605 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "carbon neutrality" .
+
+bk:CashCreditAccount a owl:Class ;
+    rdfs:label "cash credit account" ;
+    bk:frequency 2 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.2055 ;
+    rdfs:subClassOf bk:Account ;
+    skos:prefLabel "cash credit account" .
+
+bk:CashManagementProductPlatform a owl:Class ;
+    rdfs:label "cash management product platform" ;
+    bk:frequency 2 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0826 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "cash management product platform" .
+
+bk:CashWithdrawalLimit a owl:Class ;
+    rdfs:label "cash withdrawal limit" ;
+    bk:frequency 2 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0764 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "cash withdrawal limit" .
+
+bk:Category a owl:Class ;
+    rdfs:label "Category" .
+
+bk:CentralBoard a owl:Class ;
+    rdfs:label "central board" ;
+    bk:frequency 7 ;
+    bk:mainCategory "governance_regulatory" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.4509 ;
+    rdfs:subClassOf bk:Board ;
+    skos:prefLabel "central board" .
+
+bk:CentralGovernment a owl:Class ;
+    rdfs:label "central government" ;
+    bk:associatedWith bk:Director ;
+    bk:frequency 3 ;
+    bk:mainCategory "governance_regulatory" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.1146 ;
+    rdfs:subClassOf bk:Government ;
+    skos:prefLabel "central government" .
+
+bk:Chairman a owl:Class ;
+    rdfs:label "chairman" ;
+    bk:frequency 3 ;
+    bk:mainCategory "governance_regulatory" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.1115 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "chairman" .
+
+bk:ClaimSettlementLimit a owl:Class ;
+    rdfs:label "claim settlement limit" ;
+    bk:frequency 2 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0784 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "claim settlement limit" .
+
+bk:ClearingCorporation a owl:Class ;
+    rdfs:label "clearing corporation" ;
+    bk:frequency 2 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0794 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "clearing corporation" .
+
+bk:Collaboration a owl:Class ;
+    rdfs:label "collaboration" ;
+    bk:frequency 3 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.1251 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "collaboration" .
+
+bk:Comment a owl:Class ;
+    rdfs:label "comment" ;
+    bk:frequency 2 ;
+    bk:mainCategory "governance_regulatory" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0751 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "comment" .
+
+bk:Conduct a owl:Class ;
+    rdfs:label "conduct" ;
+    bk:frequency 2 ;
+    bk:mainCategory "governance_regulatory" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0791 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "conduct" .
+
+bk:ContinuousCredit a owl:Class ;
+    rdfs:label "continuous credit" ;
+    bk:frequency 2 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.2445 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "continuous credit" .
+
+bk:CountercyclicalProvisioningBuffer a owl:Class ;
+    rdfs:label "countercyclical provisioning buffer" ;
+    bk:frequency 2 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.1362 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "countercyclical provisioning buffer" .
+
+bk:Country a owl:Class ;
+    rdfs:label "country" ;
+    bk:frequency 2 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.047 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "country" .
+
+bk:CreativeLeadership a owl:Class ;
+    rdfs:label "creative leadership" ;
+    bk:frequency 2 ;
+    bk:mainCategory "esg_people" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0936 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "creative leadership" .
+
+bk:CreditRisk a owl:Class ;
+    rdfs:label "credit risk" ;
+    bk:frequency 3 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.4338 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "credit risk" .
+
+bk:CsrSpend a owl:Class ;
+    rdfs:label "csr spend" ;
+    bk:frequency 3 ;
+    bk:mainCategory "esg_people" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.2759 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "csr spend" .
+
+bk:DigitalLoan a owl:Class ;
+    rdfs:label "digital loan" ;
+    bk:frequency 2 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.3771 ;
+    rdfs:subClassOf bk:Loan ;
+    skos:prefLabel "digital loan" .
+
+bk:Disbursement a owl:Class ;
+    rdfs:label "disbursement" ;
+    bk:frequency 3 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.102 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "disbursement" .
+
+bk:Dividend a owl:Class ;
+    rdfs:label "dividend" ;
+    bk:frequency 4 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.4357 ;
+    rdfs:subClassOf bk:Metric ;
+    skos:prefLabel "dividend" .
+
+bk:DomesticAdvance a owl:Class ;
+    rdfs:label "domestic advance" ;
+    bk:frequency 2 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.2154 ;
+    rdfs:subClassOf bk:Advance ;
+    skos:prefLabel "domestic advance" .
+
+bk:EligibleAllowance a owl:Class ;
+    rdfs:label "eligible allowance" ;
+    bk:frequency 2 ;
+    bk:mainCategory "esg_people" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0877 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "eligible allowance" .
+
+bk:Employee a owl:Class ;
+    rdfs:label "employee" ;
+    bk:frequency 10 ;
+    bk:mainCategory "esg_people" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.3358 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "employee" .
+
+bk:Enrolment a owl:Class ;
+    rdfs:label "enrolment" ;
+    bk:frequency 3 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.1154 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "enrolment" .
+
+bk:Entity_ a owl:Class ;
+    rdfs:label "entity" ;
+    bk:frequency 2 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0854 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "entity" .
+
+bk:Equity a owl:Class ;
+    rdfs:label "equity" ;
+    bk:frequency 2 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.3396 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "equity" .
+
+bk:EquityShare a owl:Class ;
+    rdfs:label "equity share" ;
+    bk:frequency 3 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.4315 ;
+    rdfs:subClassOf bk:Metric ;
+    skos:prefLabel "equity share" .
+
+bk:EsopShare a owl:Class ;
+    rdfs:label "esop share" ;
+    bk:frequency 2 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.2464 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "esop share" .
+
+bk:Exposure a owl:Class ;
+    rdfs:label "exposure" ;
+    bk:frequency 2 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0301 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "exposure" .
+
+bk:FaceValue a owl:Class ;
+    rdfs:label "face value" ;
+    bk:frequency 3 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.283 ;
+    rdfs:subClassOf bk:Value ;
+    skos:prefLabel "face value" .
+
+bk:FactorLimited a owl:Class ;
+    rdfs:label "factor limited" ;
+    bk:frequency 2 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.059 ;
+    rdfs:subClassOf bk:Entity ;
+    skos:prefLabel "factor limited" .
+
+bk:FeatureEnhancement a owl:Class ;
+    rdfs:label "feature enhancement" ;
+    bk:frequency 2 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0831 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "feature enhancement" .
+
+bk:FinancialStatement a owl:Class ;
+    rdfs:label "financial statement" ;
+    bk:frequency 2 ;
+    bk:mainCategory "governance_regulatory" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0653 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "financial statement" .
+
+bk:FinancialTransaction a owl:Class ;
+    rdfs:label "financial transaction" ;
+    bk:frequency 2 ;
+    bk:mainCategory "governance_regulatory" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0934 ;
+    rdfs:subClassOf bk:Transaction ;
+    skos:prefLabel "financial transaction" .
+
+bk:Finding a owl:Class ;
+    rdfs:label "Finding" .
+
+bk:FiscalYear a owl:Class ;
+    rdfs:label "FiscalYear" .
+
+bk:FloatingProvision a owl:Class ;
+    rdfs:label "floating provision" ;
+    bk:frequency 3 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.3089 ;
+    rdfs:subClassOf bk:Provision ;
+    skos:prefLabel "floating provision" .
+
+bk:ForeignOffice a owl:Class ;
+    rdfs:label "foreign office" ;
+    bk:frequency 5 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.2446 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "foreign office" .
+
+bk:Functioning a owl:Class ;
+    rdfs:label "functioning" ;
+    bk:frequency 2 ;
+    bk:mainCategory "governance_regulatory" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0626 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "functioning" .
+
+bk:FundManagementLimited a owl:Class ;
+    rdfs:label "fund management limited" ;
+    bk:frequency 7 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.4768 ;
+    rdfs:subClassOf bk:Entity ;
+    skos:prefLabel "fund management limited" .
+
+bk:GeneralInsurance a owl:Class ;
+    rdfs:label "general insurance" ;
+    bk:frequency 3 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.1349 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "general insurance" .
+
+bk:GeneralPurpose a owl:Class ;
+    rdfs:label "general purpose" ;
+    bk:frequency 2 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.1218 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "general purpose" .
+
+bk:GovernmentGuaranteedSecurityReceipt a owl:Class ;
+    rdfs:label "government guaranteed security receipt" ;
+    bk:frequency 2 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.1868 ;
+    rdfs:subClassOf bk:SecurityReceipt ;
+    skos:prefLabel "government guaranteed security receipt" .
+
+bk:GreenBond a owl:Class ;
+    rdfs:label "green bond" ;
+    bk:frequency 2 ;
+    bk:mainCategory "esg_people" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.2142 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "green bond" .
+
+bk:GreenDeposit a owl:Class ;
+    rdfs:label "green deposit" ;
+    bk:frequency 2 ;
+    bk:mainCategory "esg_people" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.191 ;
+    rdfs:subClassOf bk:Deposit ;
+    skos:prefLabel "green deposit" .
+
+bk:GrossIncome a owl:Class ;
+    rdfs:label "gross income" ;
+    bk:frequency 2 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.3671 ;
+    rdfs:subClassOf bk:Income ;
+    skos:prefLabel "gross income" .
+
+bk:GrossNpa a owl:Class ;
+    rdfs:label "gross npa" ;
+    bk:frequency 5 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.5164 ;
+    rdfs:subClassOf bk:Npa ;
+    skos:prefLabel "gross npa" .
+
+bk:Hfc a owl:Class ;
+    rdfs:label "hfc" ;
+    bk:frequency 2 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0652 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "hfc" .
+
+bk:HomeLoan a owl:Class ;
+    rdfs:label "home loan" ;
+    bk:frequency 2 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.202 ;
+    rdfs:subClassOf bk:Loan ;
+    skos:prefLabel "home loan" .
+
+bk:House a owl:Class ;
+    rdfs:label "house" ;
+    bk:frequency 2 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0485 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "house" .
+
+bk:Impairment a owl:Class ;
+    rdfs:label "impairment" ;
+    bk:frequency 2 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0736 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "impairment" .
+
+bk:Implementation a owl:Class ;
+    rdfs:label "implementation" ;
+    bk:frequency 2 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0409 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "implementation" .
+
+bk:IncomeTaxAct a owl:Class ;
+    rdfs:label "income tax act" ;
+    bk:frequency 4 ;
+    bk:mainCategory "governance_regulatory" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.3137 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "income tax act" .
+
+bk:IndiaLimited a owl:Class ;
+    rdfs:label "india limited" ;
+    bk:frequency 2 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0809 ;
+    rdfs:subClassOf bk:Entity ;
+    skos:prefLabel "india limited" .
+
+bk:Infrastructure a owl:Class ;
+    rdfs:label "infrastructure" ;
+    bk:frequency 5 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.1813 ;
+    rdfs:subClassOf bk:Asset ;
+    skos:prefLabel "infrastructure" .
+
+bk:Initiative a owl:Class ;
+    rdfs:label "initiative" ;
+    bk:frequency 2 ;
+    bk:mainCategory "esg_people" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0279 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "initiative" .
+
+bk:Interest a owl:Class ;
+    rdfs:label "interest" ;
+    bk:frequency 3 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.4015 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "interest" .
+
+bk:InterestRate a owl:Class ;
+    rdfs:label "interest rate" ;
+    bk:frequency 2 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.1951 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "interest rate" .
+
+bk:InterestRateRisk a owl:Class ;
+    rdfs:label "interest rate risk" ;
+    bk:frequency 2 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.2899 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "interest rate risk" .
+
+bk:InterestShortfall a owl:Class ;
+    rdfs:label "interest shortfall" ;
+    bk:frequency 2 ;
+    bk:mainCategory "esg_people" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.2452 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "interest shortfall" .
+
+bk:JioPaymentBank a owl:Class ;
+    rdfs:label "jio payment bank" ;
+    bk:frequency 2 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.201 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "jio payment bank" .
+
+bk:JointVenture a owl:Class ;
+    rdfs:label "joint venture" ;
+    bk:frequency 4 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.1951 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "joint venture" .
+
+bk:Kerala a owl:Class ;
+    rdfs:label "kerala" ;
+    bk:frequency 2 ;
+    bk:mainCategory "esg_people" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0529 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "kerala" .
+
+bk:Lesson a owl:Class ;
+    rdfs:label "lesson" ;
+    bk:frequency 2 ;
+    bk:mainCategory "esg_people" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0407 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "lesson" .
+
+bk:LifeInsuranceCompanyLimited a owl:Class ;
+    rdfs:label "life insurance company limited" ;
+    bk:frequency 2 ;
+    bk:mainCategory "esg_people" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.1033 ;
+    rdfs:subClassOf bk:Entity ;
+    skos:prefLabel "life insurance company limited" .
+
+bk:LocalRegulation a owl:Class ;
+    rdfs:label "local regulation" ;
+    bk:associatedWith bk:RbiNorm ;
+    bk:frequency 3 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.1619 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "local regulation" .
+
+bk:LongTermEmployeeBenefit a owl:Class ;
+    rdfs:label "long term employee benefit" ;
+    bk:frequency 2 ;
+    bk:mainCategory "esg_people" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0988 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "long term employee benefit" .
+
+bk:Maintenance a owl:Class ;
+    rdfs:label "maintenance" ;
+    bk:frequency 2 ;
+    bk:mainCategory "governance_regulatory" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.1002 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "maintenance" .
+
+bk:ManagingDirector a owl:Class ;
+    rdfs:label "managing director" ;
+    bk:frequency 2 ;
+    bk:mainCategory "governance_regulatory" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0806 ;
+    rdfs:subClassOf bk:Director ;
+    skos:prefLabel "managing director" .
+
+bk:MandatoryRequirement a owl:Class ;
+    rdfs:label "mandatory requirement" ;
+    bk:frequency 2 ;
+    bk:mainCategory "governance_regulatory" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0697 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "mandatory requirement" .
+
+bk:MarketRisk a owl:Class ;
+    rdfs:label "market risk" ;
+    bk:frequency 4 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.4789 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "market risk" .
+
+bk:MedicalEquipment a owl:Class ;
+    rdfs:label "medical equipment" ;
+    bk:frequency 2 ;
+    bk:mainCategory "esg_people" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0795 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "medical equipment" .
+
+bk:MediumHorizon a owl:Class ;
+    rdfs:label "medium horizon" ;
+    bk:frequency 2 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0871 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "medium horizon" .
+
+bk:Meeting a owl:Class ;
+    rdfs:label "meeting" ;
+    bk:frequency 4 ;
+    bk:mainCategory "governance_regulatory" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.1248 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "meeting" .
+
+bk:Merchant a owl:Class ;
+    rdfs:label "merchant" ;
+    bk:frequency 2 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.02 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "merchant" .
+
+bk:MinimumRegulatoryRequirement a owl:Class ;
+    rdfs:label "minimum regulatory requirement" ;
+    bk:frequency 2 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.1709 ;
+    rdfs:subClassOf bk:RegulatoryRequirement ;
+    skos:prefLabel "minimum regulatory requirement" .
+
+bk:Monitoring a owl:Class ;
+    rdfs:label "monitoring" ;
+    bk:frequency 3 ;
+    bk:mainCategory "governance_regulatory" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0829 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "monitoring" .
+
+bk:Msme a owl:Class ;
+    rdfs:label "msme" ;
+    bk:frequency 3 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0884 ;
+    rdfs:subClassOf bk:Asset ;
+    skos:prefLabel "msme" .
+
+bk:Mudra a owl:Class ;
+    rdfs:label "mudra" ;
+    bk:frequency 2 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0831 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "mudra" .
+
+bk:Narcl a owl:Class ;
+    rdfs:label "narcl" ;
+    bk:frequency 2 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0723 ;
+    rdfs:subClassOf bk:Entity ;
+    skos:prefLabel "narcl" .
+
+bk:NcltCompromise a owl:Class ;
+    rdfs:label "nclt compromise" ;
+    bk:frequency 2 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0881 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "nclt compromise" .
+
+bk:NetGain a owl:Class ;
+    rdfs:label "net gain" ;
+    bk:frequency 2 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.2404 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "net gain" .
+
+bk:NetInterestIncome a owl:Class ;
+    rdfs:label "net interest income" ;
+    bk:frequency 2 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.3768 ;
+    rdfs:subClassOf bk:Income ;
+    skos:prefLabel "net interest income" .
+
+bk:NetLoss a owl:Class ;
+    rdfs:label "net loss" ;
+    bk:frequency 2 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.2411 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "net loss" .
+
+bk:NetNpa a owl:Class ;
+    rdfs:label "net npa" ;
+    bk:frequency 2 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.3915 ;
+    rdfs:subClassOf bk:Npa ;
+    skos:prefLabel "net npa" .
+
+bk:NetProfit a owl:Class ;
+    rdfs:label "net profit" ;
+    bk:frequency 9 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.6719 ;
+    rdfs:subClassOf bk:Profit ;
+    skos:prefLabel "net profit" .
+
+bk:NonExecutiveDirector a owl:Class ;
+    rdfs:label "non executive director" ;
+    bk:frequency 4 ;
+    bk:mainCategory "governance_regulatory" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.3058 ;
+    rdfs:subClassOf bk:Director ;
+    skos:prefLabel "non executive director" .
+
+bk:NonExecutiveIndependentDirector a owl:Class ;
+    rdfs:label "non executive independent director" ;
+    bk:frequency 2 ;
+    bk:mainCategory "governance_regulatory" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.1826 ;
+    rdfs:subClassOf bk:IndependentDirector ;
+    skos:prefLabel "non executive independent director" .
+
+bk:NonHomeBranch a owl:Class ;
+    rdfs:label "non home branch" ;
+    bk:frequency 2 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.2782 ;
+    rdfs:subClassOf bk:Branch ;
+    skos:prefLabel "non home branch" .
+
+bk:NonMonetaryAsset a owl:Class ;
+    rdfs:label "non monetary asset" ;
+    bk:frequency 2 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.3011 ;
+    rdfs:subClassOf bk:Asset ;
+    skos:prefLabel "non monetary asset" .
+
+bk:NonPerformingAsset a owl:Class ;
+    rdfs:label "non performing asset" ;
+    bk:frequency 6 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.6012 ;
+    rdfs:subClassOf bk:Asset ;
+    skos:prefLabel "non performing asset" .
+
+bk:NonPerformingInvestment a owl:Class ;
+    rdfs:label "non performing investment" ;
+    bk:frequency 5 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.5745 ;
+    rdfs:subClassOf bk:Investment ;
+    skos:prefLabel "non performing investment" .
+
+bk:Observation a owl:Class ;
+    rdfs:label "Observation" .
+
+bk:Observation_ a owl:Class ;
+    rdfs:label "observation" ;
+    bk:frequency 2 ;
+    bk:mainCategory "governance_regulatory" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0756 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "observation" .
+
+bk:Official a owl:Class ;
+    rdfs:label "official" ;
+    bk:frequency 4 ;
+    bk:mainCategory "esg_people" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.1423 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "official" .
+
+bk:OperationalRisk a owl:Class ;
+    rdfs:label "operational risk" ;
+    bk:frequency 3 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.3045 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "operational risk" .
+
+bk:Overdraft a owl:Class ;
+    rdfs:label "overdraft" ;
+    bk:frequency 2 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0772 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "overdraft" .
+
+bk:OverseasOffice a owl:Class ;
+    rdfs:label "overseas office" ;
+    bk:frequency 2 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0727 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "overseas office" .
+
+bk:OwnedSubsidiary a owl:Class ;
+    rdfs:label "owned subsidiary" ;
+    bk:frequency 2 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.224 ;
+    rdfs:subClassOf bk:Subsidiary ;
+    skos:prefLabel "owned subsidiary" .
+
+bk:PaymentServiceLimited a owl:Class ;
+    rdfs:label "payment service limited" ;
+    bk:frequency 2 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.1063 ;
+    rdfs:subClassOf bk:Entity ;
+    skos:prefLabel "payment service limited" .
+
+bk:Penalty a owl:Class ;
+    rdfs:label "penalty" ;
+    bk:frequency 3 ;
+    bk:mainCategory "governance_regulatory" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.3722 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "penalty" .
+
+bk:PensionFund a owl:Class ;
+    rdfs:label "pension fund" ;
+    bk:frequency 2 ;
+    bk:mainCategory "esg_people" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.1726 ;
+    rdfs:subClassOf bk:Entity ;
+    skos:prefLabel "pension fund" .
+
+bk:PensionFundPrivateLimited a owl:Class ;
+    rdfs:label "pension fund private limited" ;
+    bk:frequency 4 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.2964 ;
+    rdfs:subClassOf bk:Entity ;
+    skos:prefLabel "pension fund private limited" .
+
+bk:Pensioner a owl:Class ;
+    rdfs:label "pensioner" ;
+    bk:frequency 2 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0379 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "pensioner" .
+
+bk:Period a owl:Class ;
+    rdfs:label "period" ;
+    bk:frequency 3 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.1021 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "period" .
+
+bk:Place a owl:Class ;
+    rdfs:label "place" ;
+    bk:frequency 2 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0526 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "place" .
+
+bk:Pmjjby a owl:Class ;
+    rdfs:label "pmjjby" ;
+    bk:frequency 2 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0891 ;
+    rdfs:subClassOf bk:Entity ;
+    skos:prefLabel "pmjjby" .
+
+bk:Pmsby a owl:Class ;
+    rdfs:label "pmsby" ;
+    bk:frequency 2 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0882 ;
+    rdfs:subClassOf bk:Entity ;
+    skos:prefLabel "pmsby" .
+
+bk:PrimaryHealthCentre a owl:Class ;
+    rdfs:label "primary health centre" ;
+    bk:frequency 2 ;
+    bk:mainCategory "esg_people" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0944 ;
+    rdfs:subClassOf bk:Centre ;
+    skos:prefLabel "primary health centre" .
+
+bk:PrincipalInstallment a owl:Class ;
+    rdfs:label "principal installment" ;
+    bk:frequency 2 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0998 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "principal installment" .
+
+bk:PrivatePlayer a owl:Class ;
+    rdfs:label "private player" ;
+    bk:frequency 2 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0856 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "private player" .
+
+bk:Process a owl:Class ;
+    rdfs:label "process" ;
+    bk:frequency 2 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0502 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "process" .
+
+bk:ProfitAndLossAccount a owl:Class ;
+    rdfs:label "profit and loss account" ;
+    bk:frequency 4 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.3191 ;
+    rdfs:subClassOf bk:Account ;
+    skos:prefLabel "profit and loss account" .
+
+bk:ProformaInd a owl:Class ;
+    rdfs:label "proforma ind" ;
+    bk:frequency 2 ;
+    bk:mainCategory "governance_regulatory" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0878 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "proforma ind" .
+
+bk:Project a owl:Class ;
+    rdfs:label "project" ;
+    bk:frequency 3 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0969 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "project" .
+
+bk:ProvidentFundTrust a owl:Class ;
+    rdfs:label "provident fund trust" ;
+    bk:frequency 2 ;
+    bk:mainCategory "esg_people" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.209 ;
+    rdfs:subClassOf bk:Entity ;
+    skos:prefLabel "provident fund trust" .
+
+bk:Provisioning a owl:Class ;
+    rdfs:label "provisioning" ;
+    bk:frequency 4 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.124 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "provisioning" .
+
+bk:Qualification a owl:Class ;
+    rdfs:label "qualification" ;
+    bk:frequency 2 ;
+    bk:mainCategory "governance_regulatory" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.1011 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "qualification" .
+
+bk:Rbi a owl:Class ;
+    rdfs:label "rbi" ;
+    bk:frequency 11 ;
+    bk:mainCategory "governance_regulatory" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.661 ;
+    rdfs:subClassOf bk:Regulator ;
+    skos:prefLabel "rbi" .
+
+bk:RbiGuideline a owl:Class ;
+    rdfs:label "rbi guideline" ;
+    bk:frequency 5 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.3892 ;
+    rdfs:subClassOf bk:Regulator ;
+    skos:prefLabel "rbi guideline" .
+
+bk:Recovery a owl:Class ;
+    rdfs:label "recovery" ;
+    bk:frequency 7 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.2185 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "recovery" .
+
+bk:RepoAccount a owl:Class ;
+    rdfs:label "repo account" ;
+    bk:frequency 2 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0742 ;
+    rdfs:subClassOf bk:Account ;
+    skos:prefLabel "repo account" .
+
+bk:Report a owl:Class ;
+    rdfs:label "Report" .
+
+bk:ReportingBank a owl:Class ;
+    rdfs:label "reporting bank" ;
+    bk:accept bk:GoldDeposit ;
+    bk:allot bk:LongTermBond ;
+    bk:contributeTo bk:ProvidentFundScheme ;
+    bk:facilitate bk:PmjdyAccount ;
+    bk:frequency 229 ;
+    bk:hold bk:MarketShare ;
+    bk:issue bk:Letter ;
+    bk:mainCategory "business_strategy" ;
+    bk:maintain bk:Policy ;
+    bk:partnerWith bk:Nbfc ;
+    bk:raise bk:Capital ;
+    bk:redeem bk:AdditionalTier1Bond ;
+    bk:redeemVia bk:Option ;
+    bk:reportedBy "SBI" ;
+    bk:score 1.0 ;
+    bk:serve bk:NriCustomer ;
+    bk:serveThrough bk:SpecialisedNriBranch ;
+    rdfs:subClassOf bk:Company ;
+    skos:prefLabel "reporting bank" .
+
+bk:Reservation a owl:Class ;
+    rdfs:label "reservation" ;
+    bk:frequency 2 ;
+    bk:mainCategory "governance_regulatory" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0856 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "reservation" .
+
+bk:Return a owl:Class ;
+    rdfs:label "return" ;
+    bk:frequency 4 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.4116 ;
+    rdfs:subClassOf bk:Metric ;
+    skos:prefLabel "return" .
+
+bk:Revenue a owl:Class ;
+    rdfs:label "revenue" ;
+    bk:frequency 2 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.3645 ;
+    rdfs:subClassOf bk:Metric ;
+    skos:prefLabel "revenue" .
+
+bk:Salary a owl:Class ;
+    rdfs:label "salary" ;
+    bk:frequency 2 ;
+    bk:mainCategory "esg_people" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0373 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "salary" .
+
+bk:Sale a owl:Class ;
+    rdfs:label "sale" ;
+    bk:frequency 3 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.1002 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "sale" .
+
+bk:SbiAct a owl:Class ;
+    rdfs:label "sbi act" ;
+    bk:frequency 4 ;
+    bk:mainCategory "governance_regulatory" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.198 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "sbi act" .
+
+bk:SbiAsmita a owl:Class ;
+    rdfs:label "sbi asmita" ;
+    bk:frequency 2 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0754 ;
+    rdfs:subClassOf bk:Entity ;
+    skos:prefLabel "sbi asmita" .
+
+bk:SbiCard a owl:Class ;
+    rdfs:label "sbi card" ;
+    bk:frequency 8 ;
+    bk:mainCategory "business_strategy" ;
+    bk:report bk:Pat ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.3702 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "sbi card" .
+
+bk:SbiFoundation a owl:Class ;
+    rdfs:label "sbi foundation" ;
+    bk:frequency 2 ;
+    bk:mainCategory "esg_people" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0826 ;
+    rdfs:subClassOf bk:Entity ;
+    skos:prefLabel "sbi foundation" .
+
+bk:SbiGroup a owl:Class ;
+    rdfs:label "sbi group" ;
+    bk:frequency 2 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0832 ;
+    rdfs:subClassOf bk:Group ;
+    skos:prefLabel "sbi group" .
+
+bk:SbiLife a owl:Class ;
+    rdfs:label "sbi life" ;
+    bk:frequency 4 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.1817 ;
+    rdfs:subClassOf bk:Entity ;
+    skos:prefLabel "sbi life" .
+
+bk:SbiPayment a owl:Class ;
+    rdfs:label "sbi payment" ;
+    bk:frequency 2 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0584 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "sbi payment" .
+
+bk:SbiSg a owl:Class ;
+    rdfs:label "sbi sg" ;
+    bk:frequency 2 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0796 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "sbi sg" .
+
+bk:SbiStake a owl:Class ;
+    rdfs:label "sbi stake" ;
+    bk:frequency 5 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.2327 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "sbi stake" .
+
+bk:SebiLodrRegulation a owl:Class ;
+    rdfs:label "sebi lodr regulation" ;
+    bk:frequency 2 ;
+    bk:mainCategory "governance_regulatory" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.1864 ;
+    rdfs:subClassOf bk:Regulator ;
+    skos:prefLabel "sebi lodr regulation" .
+
+bk:SeniorManagement a owl:Class ;
+    rdfs:label "senior management" ;
+    bk:affirm bk:Compliance ;
+    bk:frequency 2 ;
+    bk:mainCategory "governance_regulatory" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.097 ;
+    rdfs:subClassOf bk:Management ;
+    skos:prefLabel "senior management" .
+
+bk:Share a owl:Class ;
+    rdfs:label "share" ;
+    bk:frequency 2 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.3489 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "share" .
+
+bk:Shareholder a owl:Class ;
+    rdfs:label "shareholder" ;
+    bk:frequency 2 ;
+    bk:mainCategory "governance_regulatory" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.3566 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "shareholder" .
+
+bk:ShriChallaSreenivasuluSetty a owl:Class ;
+    rdfs:label "shri challa sreenivasulu setty" ;
+    bk:frequency 2 ;
+    bk:mainCategory "governance_regulatory" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.1147 ;
+    rdfs:subClassOf bk:Entity ;
+    skos:prefLabel "shri challa sreenivasulu setty" .
+
+bk:SignificantRelatedPartyTransaction a owl:Class ;
+    rdfs:label "significant related party transaction" ;
+    bk:frequency 2 ;
+    bk:mainCategory "governance_regulatory" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.1025 ;
+    rdfs:subClassOf bk:Transaction ;
+    skos:prefLabel "significant related party transaction" .
+
+bk:SmePortfolio a owl:Class ;
+    rdfs:label "sme portfolio" ;
+    bk:frequency 2 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.2096 ;
+    rdfs:subClassOf bk:Portfolio ;
+    skos:prefLabel "sme portfolio" .
+
+bk:SpecialReserve a owl:Class ;
+    rdfs:label "special reserve" ;
+    bk:frequency 2 ;
+    bk:mainCategory "governance_regulatory" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.2499 ;
+    rdfs:subClassOf bk:Reserve ;
+    skos:prefLabel "special reserve" .
+
+bk:Ssl a owl:Class ;
+    rdfs:label "ssl" ;
+    bk:frequency 2 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0561 ;
+    rdfs:subClassOf bk:Entity ;
+    skos:prefLabel "ssl" .
+
+bk:StaffMember a owl:Class ;
+    rdfs:label "staff member" ;
+    bk:frequency 2 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0884 ;
+    rdfs:subClassOf bk:Member ;
+    skos:prefLabel "staff member" .
+
+bk:StandardAsset a owl:Class ;
+    rdfs:label "standard asset" ;
+    bk:frequency 3 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.4226 ;
+    rdfs:subClassOf bk:Asset ;
+    skos:prefLabel "standard asset" .
+
+bk:State a owl:Class ;
+    rdfs:label "state" ;
+    bk:frequency 2 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0342 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "state" .
+
+bk:Status a owl:Class ;
+    rdfs:label "status" ;
+    bk:frequency 2 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0673 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "status" .
+
+bk:StatutoryAuditor a owl:Class ;
+    rdfs:label "statutory auditor" ;
+    bk:frequency 3 ;
+    bk:mainCategory "governance_regulatory" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.1386 ;
+    rdfs:subClassOf bk:Auditor ;
+    skos:prefLabel "statutory auditor" .
+
+bk:Strategy a owl:Class ;
+    rdfs:label "strategy" ;
+    bk:frequency 2 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.3721 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "strategy" .
+
+bk:Student a owl:Class ;
+    rdfs:label "student" ;
+    bk:frequency 2 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0472 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "student" .
+
+bk:Sub a owl:Class ;
+    rdfs:label "sub" ;
+    bk:frequency 2 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0351 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "sub" .
+
+bk:Tax a owl:Class ;
+    rdfs:label "tax" ;
+    bk:frequency 3 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0778 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "tax" .
+
+bk:TotalAsset a owl:Class ;
+    rdfs:label "total asset" ;
+    bk:frequency 4 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.4882 ;
+    rdfs:subClassOf bk:Asset ;
+    skos:prefLabel "total asset" .
+
+bk:TotalCreditPortfolio a owl:Class ;
+    rdfs:label "total credit portfolio" ;
+    bk:frequency 2 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.3739 ;
+    rdfs:subClassOf bk:Portfolio ;
+    skos:prefLabel "total credit portfolio" .
+
+bk:TotalDeposit a owl:Class ;
+    rdfs:label "total deposit" ;
+    bk:frequency 2 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.3736 ;
+    rdfs:subClassOf bk:Deposit ;
+    skos:prefLabel "total deposit" .
+
+bk:TotalFundedAsset a owl:Class ;
+    rdfs:label "total funded asset" ;
+    bk:frequency 2 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.3036 ;
+    rdfs:subClassOf bk:Asset ;
+    skos:prefLabel "total funded asset" .
+
+bk:Transfer a owl:Class ;
+    rdfs:label "transfer" ;
+    bk:frequency 2 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0531 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "transfer" .
+
+bk:Turnover a owl:Class ;
+    rdfs:label "turnover" ;
+    bk:frequency 2 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0284 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "turnover" .
+
+bk:Unit a owl:Class ;
+    rdfs:label "unit" ;
+    bk:frequency 2 ;
+    bk:mainCategory "governance_regulatory" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0514 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "unit" .
+
+bk:UnmodifiedOpinion a owl:Class ;
+    rdfs:label "unmodified opinion" ;
+    bk:frequency 2 ;
+    bk:mainCategory "governance_regulatory" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0741 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "unmodified opinion" .
+
+bk:WhistleBlowerPolicy a owl:Class ;
+    rdfs:label "whistle blower policy" ;
+    bk:frequency 2 ;
+    bk:mainCategory "governance_regulatory" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.088 ;
+    rdfs:subClassOf bk:Policy ;
+    skos:prefLabel "whistle blower policy" .
+
+bk:WomanEntrepreneur a owl:Class ;
+    rdfs:label "woman entrepreneur" ;
+    bk:frequency 2 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0732 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "woman entrepreneur" .
+
+bk:Yono a owl:Class ;
+    rdfs:label "yono" ;
+    bk:frequency 3 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0971 ;
+    rdfs:subClassOf bk:Entity ;
+    skos:prefLabel "yono" .
+
+bk:YonoBusiness a owl:Class ;
+    rdfs:label "yono business" ;
+    bk:frequency 3 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.1529 ;
+    rdfs:subClassOf bk:Business ;
+    skos:prefLabel "yono business" .
+
+bk:accept a owl:ObjectProperty ;
+    rdfs:label "accept" .
+
+bk:affirm a owl:ObjectProperty ;
+    rdfs:label "affirm" .
+
+bk:allot a owl:ObjectProperty ;
+    rdfs:label "allot" .
+
+bk:associatedWith a owl:ObjectProperty ;
+    rdfs:label "associatedWith" .
+
+bk:contributeTo a owl:ObjectProperty ;
+    rdfs:label "contribute to" .
+
+bk:facilitate a owl:ObjectProperty ;
+    rdfs:label "facilitate" .
+
+bk:hold a owl:ObjectProperty ;
+    rdfs:label "hold" .
+
+bk:issue a owl:ObjectProperty ;
+    rdfs:label "issue" .
+
+bk:maintain a owl:ObjectProperty ;
+    rdfs:label "maintain" .
+
+bk:partnerWith a owl:ObjectProperty ;
+    rdfs:label "partner with" .
+
+bk:raise a owl:ObjectProperty ;
+    rdfs:label "raise" .
+
+bk:redeem a owl:ObjectProperty ;
+    rdfs:label "redeem" .
+
+bk:redeemVia a owl:ObjectProperty ;
+    rdfs:label "redeem via" .
+
+bk:report a owl:ObjectProperty ;
+    rdfs:label "report" .
+
+bk:serve a owl:ObjectProperty ;
+    rdfs:label "serve" .
+
+bk:serveThrough a owl:ObjectProperty ;
+    rdfs:label "serve through" .
+
+bk:show a owl:ObjectProperty ;
+    rdfs:label "show" .
+
+bk:AdditionalTier1Bond a owl:Class ;
+    rdfs:label "additional tier 1 bond" ;
+    bk:frequency 2 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.2647 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "additional tier 1 bond" .
+
+bk:Advance a owl:Class ;
+    rdfs:label "advance" ;
+    bk:associatedWith bk:Deposit ;
+    bk:frequency 12 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.7329 ;
+    rdfs:subClassOf bk:Metric ;
+    skos:prefLabel "advance" .
+
+bk:Board a owl:Class ;
+    rdfs:label "board" ;
+    bk:associatedWith bk:Director,
+        bk:RiskManagementCommittee ;
+    bk:frequency 19 ;
+    bk:mainCategory "governance_regulatory" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.9727 ;
+    rdfs:subClassOf bk:Entity ;
+    skos:prefLabel "board" .
+
+bk:Business a owl:Class ;
+    rdfs:label "business" ;
+    bk:frequency 2 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.044 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "business" .
+
+bk:Capital a owl:Class ;
+    rdfs:label "capital" ;
+    bk:frequency 3 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.394 ;
+    rdfs:subClassOf bk:Metric ;
+    skos:prefLabel "capital" .
+
+bk:Centre a owl:Class ;
+    rdfs:label "centre" ;
+    bk:frequency 4 ;
+    bk:mainCategory "esg_people" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.1278 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "centre" .
+
+bk:Company a owl:Class ;
+    rdfs:label "Company" .
+
+bk:Compliance a owl:Class ;
+    rdfs:label "compliance" ;
+    bk:frequency 3 ;
+    bk:mainCategory "governance_regulatory" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.3911 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "compliance" .
+
+bk:Customer a owl:Class ;
+    rdfs:label "customer" ;
+    bk:frequency 8 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.5423 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "customer" .
+
+bk:GoldDeposit a owl:Class ;
+    rdfs:label "gold deposit" ;
+    bk:frequency 2 ;
+    bk:mainCategory "governance_regulatory" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.198 ;
+    rdfs:subClassOf bk:Deposit ;
+    skos:prefLabel "gold deposit" .
+
+bk:Government a owl:Class ;
+    rdfs:label "government" ;
+    bk:frequency 3 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0873 ;
+    rdfs:subClassOf bk:Regulator ;
+    skos:prefLabel "government" .
+
+bk:Group a owl:Class ;
+    rdfs:label "group" ;
+    bk:frequency 5 ;
+    bk:mainCategory "esg_people" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.175 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "group" .
+
+bk:IndependentDirector a owl:Class ;
+    rdfs:label "independent director" ;
+    bk:frequency 2 ;
+    bk:mainCategory "governance_regulatory" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0341 ;
+    rdfs:subClassOf bk:Director ;
+    skos:prefLabel "independent director" .
+
+bk:Investment a owl:Class ;
+    rdfs:label "investment" ;
+    bk:frequency 4 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.4552 ;
+    rdfs:subClassOf bk:Metric ;
+    skos:prefLabel "investment" .
+
+bk:Letter a owl:Class ;
+    rdfs:label "letter" ;
+    bk:frequency 3 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.1051 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "letter" .
+
+bk:LongTermBond a owl:Class ;
+    rdfs:label "long term bond" ;
+    bk:frequency 3 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.2747 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "long term bond" .
+
+bk:Management a owl:Class ;
+    rdfs:label "management" ;
+    bk:frequency 9 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.3101 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "management" .
+
+bk:MarketShare a owl:Class ;
+    rdfs:label "market share" ;
+    bk:frequency 5 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.5121 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "market share" .
+
+bk:Nbfc a owl:Class ;
+    rdfs:label "nbfc" ;
+    bk:frequency 3 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0967 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "nbfc" .
+
+bk:NilLiability a owl:Class ;
+    rdfs:label "nil liability" ;
+    bk:frequency 2 ;
+    bk:mainCategory "esg_people" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.2474 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "nil liability" .
+
+bk:NriCustomer a owl:Class ;
+    rdfs:label "nri customer" ;
+    bk:frequency 2 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.2342 ;
+    rdfs:subClassOf bk:Customer ;
+    skos:prefLabel "nri customer" .
+
+bk:Option a owl:Class ;
+    rdfs:label "option" ;
+    bk:frequency 5 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.1673 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "option" .
+
+bk:Pat a owl:Class ;
+    rdfs:label "pat" ;
+    bk:frequency 7 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.2469 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "pat" .
+
+bk:PmjdyAccount a owl:Class ;
+    rdfs:label "pmjdy account" ;
+    bk:frequency 2 ;
+    bk:mainCategory "esg_people" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.088 ;
+    rdfs:subClassOf bk:Account ;
+    skos:prefLabel "pmjdy account" .
+
+bk:Profit a owl:Class ;
+    rdfs:label "profit" ;
+    bk:frequency 4 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.3885 ;
+    rdfs:subClassOf bk:Metric ;
+    skos:prefLabel "profit" .
+
+bk:ProvidentFundScheme a owl:Class ;
+    rdfs:label "provident fund scheme" ;
+    bk:frequency 3 ;
+    bk:mainCategory "esg_people" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.2509 ;
+    rdfs:subClassOf bk:Scheme ;
+    skos:prefLabel "provident fund scheme" .
+
+bk:RbiNorm a owl:Class ;
+    rdfs:label "rbi norm" ;
+    bk:frequency 3 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.3087 ;
+    rdfs:subClassOf bk:Regulator ;
+    skos:prefLabel "rbi norm" .
+
+bk:RegulatoryRequirement a owl:Class ;
+    rdfs:label "regulatory requirement" ;
+    bk:frequency 3 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.2351 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "regulatory requirement" .
+
+bk:RiskManagementCommittee a owl:Class ;
+    rdfs:label "risk management committee" ;
+    bk:frequency 4 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.4182 ;
+    rdfs:subClassOf bk:Entity ;
+    skos:prefLabel "risk management committee" .
+
+bk:Scheme a owl:Class ;
+    rdfs:label "Scheme" ;
+    rdfs:subClassOf bk:Entity .
+
+bk:SecurityReceipt a owl:Class ;
+    rdfs:label "security receipt" ;
+    bk:frequency 3 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.2379 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "security receipt" .
+
+bk:SpecialisedNriBranch a owl:Class ;
+    rdfs:label "specialised nri branch" ;
+    bk:frequency 2 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.1973 ;
+    rdfs:subClassOf bk:Branch ;
+    skos:prefLabel "specialised nri branch" .
+
+bk:Subsidiary a owl:Class ;
+    rdfs:label "subsidiary" ;
+    bk:frequency 5 ;
+    bk:mainCategory "governance_regulatory" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.4767 ;
+    rdfs:subClassOf bk:Entity ;
+    skos:prefLabel "subsidiary" .
+
+bk:Value a owl:Class ;
+    rdfs:label "value" ;
+    bk:frequency 2 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.3257 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "value" .
+
+bk:Auditor a owl:Class ;
+    rdfs:label "auditor" ;
+    bk:frequency 3 ;
+    bk:mainCategory "governance_regulatory" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0671 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "auditor" .
+
+bk:Branch a owl:Class ;
+    rdfs:label "branch" ;
+    bk:frequency 10 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.6641 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "branch" .
+
+bk:Income a owl:Class ;
+    rdfs:label "income" ;
+    bk:frequency 4 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.4259 ;
+    rdfs:subClassOf bk:Metric ;
+    skos:prefLabel "income" .
+
+bk:Loan a owl:Class ;
+    rdfs:label "loan" ;
+    bk:frequency 4 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.4397 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "loan" .
+
+bk:Member a owl:Class ;
+    rdfs:label "member" ;
+    bk:frequency 2 ;
+    bk:mainCategory "governance_regulatory" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0471 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "member" .
+
+bk:Npa a owl:Class ;
+    rdfs:label "npa" ;
+    bk:frequency 6 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.4993 ;
+    rdfs:subClassOf bk:Metric ;
+    skos:prefLabel "npa" .
+
+bk:Portfolio a owl:Class ;
+    rdfs:label "portfolio" ;
+    bk:frequency 2 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.3466 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "portfolio" .
+
+bk:Provision a owl:Class ;
+    rdfs:label "provision" ;
+    bk:frequency 8 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.562 ;
+    rdfs:subClassOf bk:Metric ;
+    skos:prefLabel "provision" .
+
+bk:Reserve a owl:Class ;
+    rdfs:label "reserve" ;
+    bk:frequency 2 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.3423 ;
+    rdfs:subClassOf bk:Metric ;
+    skos:prefLabel "reserve" .
+
+bk:Transaction a owl:Class ;
+    rdfs:label "transaction" ;
+    bk:frequency 3 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.0826 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "transaction" .
+
+bk:Policy a owl:Class ;
+    rdfs:label "policy" ;
+    bk:frequency 4 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.1658 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "policy" .
+
+bk:Account a owl:Class ;
+    rdfs:label "account" ;
+    bk:frequency 4 ;
+    bk:mainCategory "risk_management" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.1591 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "account" .
+
+bk:Deposit a owl:Class ;
+    rdfs:label "deposit" ;
+    bk:frequency 10 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.6483 ;
+    rdfs:subClassOf bk:Metric ;
+    skos:prefLabel "deposit" .
+
+bk:Director a owl:Class ;
+    rdfs:label "director" ;
+    bk:frequency 14 ;
+    bk:mainCategory "governance_regulatory" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.4872 ;
+    rdfs:subClassOf bk:Concept ;
+    skos:prefLabel "director" .
+
+bk:Regulator a owl:Class ;
+    rdfs:label "Regulator" ;
+    rdfs:subClassOf bk:Entity .
+
+bk:Asset a owl:Class ;
+    rdfs:label "asset" ;
+    bk:frequency 6 ;
+    bk:mainCategory "business_strategy" ;
+    bk:reportedBy "SBI" ;
+    bk:score 0.4857 ;
+    rdfs:subClassOf bk:Metric ;
+    skos:prefLabel "asset" .
+
+bk:Metric a owl:Class ;
+    rdfs:label "Metric" ;
+    rdfs:subClassOf bk:Concept .
+
+bk:Entity a owl:Class ;
+    rdfs:label "Entity" ;
+    rdfs:subClassOf bk:Concept .
+
+bk:Concept a owl:Class ;
+    rdfs:label "Concept" .
+

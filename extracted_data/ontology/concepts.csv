@@ -1,0 +1,245 @@
+﻿term,score,freq,nc,seed,cooc,lsa,parent,upper_class,main_category,banks
+board,0.9727,19,1.0,1.0,1.0,0.818,,Entity,governance_regulatory,SBI
+advance,0.7329,12,0.541,1.0,0.75,0.624,,Metric,risk_management,SBI
+net profit,0.6719,9,0.613,1.0,0.083,0.937,profit,,business_strategy,SBI
+branch,0.6641,10,0.476,1.0,0.361,0.836,,Concept,business_strategy,SBI
+rbi,0.661,11,0.528,1.0,0.278,0.803,,Regulator,governance_regulatory,SBI
+deposit,0.6483,10,0.436,1.0,0.417,0.749,,Metric,business_strategy,SBI
+non performing asset,0.6012,6,0.438,1.0,0.389,0.468,asset,,risk_management,SBI
+non performing investment,0.5745,5,0.458,1.0,0.25,0.429,investment,,risk_management,SBI
+provision,0.562,8,0.312,1.0,0.444,0.427,,Metric,risk_management,SBI
+customer,0.5423,8,0.319,1.0,0.167,0.65,,Concept,business_strategy,SBI
+gross npa,0.5164,5,0.294,1.0,0.111,0.608,npa,,risk_management,SBI
+market share,0.5121,5,0.282,1.0,0.25,0.423,,Concept,business_strategy,SBI
+npa,0.4993,6,0.207,1.0,0.25,0.511,,Metric,risk_management,SBI
+total asset,0.4882,4,0.278,1.0,0.139,0.421,asset,,business_strategy,SBI
+director,0.4872,14,0.651,0.0,0.778,0.693,,Concept,governance_regulatory,SBI
+asset,0.4857,6,0.207,1.0,0.111,0.607,,Metric,business_strategy,SBI
+audit committee,0.4806,4,0.286,1.0,0.167,0.314,,Entity,governance_regulatory,SBI
+market risk,0.4789,4,0.221,1.0,0.278,0.307,,Concept,risk_management,SBI
+fund management limited,0.4768,7,0.677,0.333,0.194,0.673,,Entity,business_strategy,SBI
+subsidiary,0.4767,5,0.169,1.0,0.25,0.45,,Entity,governance_regulatory,SBI
+investment,0.4552,4,0.111,1.0,0.278,0.405,,Metric,risk_management,SBI
+central board,0.4509,7,0.466,0.5,0.167,0.696,board,,governance_regulatory,SBI
+loan,0.4397,4,0.13,1.0,0.333,0.184,,Concept,risk_management,SBI
+dividend,0.4357,4,0.135,1.0,0.194,0.33,,Metric,business_strategy,SBI
+credit risk,0.4338,3,0.145,1.0,0.222,0.258,,Concept,risk_management,SBI
+equity share,0.4315,3,0.208,1.0,0.111,0.243,,Metric,business_strategy,SBI
+income,0.4259,4,0.096,1.0,0.083,0.505,,Metric,business_strategy,SBI
+standard asset,0.4226,3,0.133,1.0,0.028,0.471,asset,,risk_management,SBI
+risk management committee,0.4182,4,0.329,0.667,0.389,0.167,,Entity,risk_management,SBI
+return,0.4116,4,0.175,1.0,0.111,0.187,,Metric,business_strategy,SBI
+interest,0.4015,3,0.064,1.0,0.222,0.232,,Concept,risk_management,SBI
+capital,0.394,3,0.073,1.0,0.083,0.345,,Metric,business_strategy,SBI
+net npa,0.3915,2,0.126,1.0,0.083,0.204,npa,,risk_management,SBI
+compliance,0.3911,3,0.089,1.0,0.222,0.104,,Concept,governance_regulatory,SBI
+rbi guideline,0.3892,5,0.347,0.5,0.083,0.674,,Regulator,risk_management,SBI
+profit,0.3885,4,0.012,1.0,0.25,0.229,,Metric,business_strategy,SBI
+digital loan,0.3771,2,0.139,1.0,0.028,0.153,loan,,business_strategy,SBI
+net interest income,0.3768,2,0.159,1.0,0.0,0.14,income,,business_strategy,SBI
+total credit portfolio,0.3739,2,0.165,1.0,0.0,0.108,portfolio,,business_strategy,SBI
+total deposit,0.3736,2,0.126,1.0,0.083,0.084,deposit,,business_strategy,SBI
+penalty,0.3722,3,0.084,1.0,0.111,0.138,,Concept,governance_regulatory,SBI
+strategy,0.3721,2,0.043,1.0,0.194,0.121,,Concept,risk_management,SBI
+sbi card,0.3702,8,0.605,0.0,0.278,0.686,,Concept,business_strategy,SBI
+board committee,0.3681,2,0.135,1.0,0.028,0.103,,Entity,governance_regulatory,SBI
+gross income,0.3671,2,0.066,1.0,0.083,0.182,income,,business_strategy,SBI
+revenue,0.3645,2,0.041,1.0,0.167,0.111,,Metric,risk_management,SBI
+banking book,0.3613,2,0.137,1.0,0.056,0.016,,Concept,risk_management,SBI
+auca,0.3605,3,0.085,1.0,0.028,0.168,,Concept,risk_management,SBI
+capital adequacy ratio,0.3586,2,0.085,1.0,0.056,0.119,,Metric,risk_management,SBI
+balance,0.3571,3,0.042,1.0,0.111,0.134,,Concept,risk_management,SBI
+shareholder,0.3566,2,0.041,1.0,0.111,0.134,,Concept,governance_regulatory,SBI
+share,0.3489,2,0.017,1.0,0.083,0.176,,Concept,business_strategy,SBI
+borrowing,0.3469,2,0.042,1.0,0.083,0.104,,Metric,business_strategy,SBI
+portfolio,0.3466,2,0.036,1.0,0.056,0.154,,Concept,risk_management,SBI
+reserve,0.3423,2,0.025,1.0,0.111,0.076,,Metric,business_strategy,SBI
+equity,0.3396,2,0.021,1.0,0.056,0.141,,Concept,business_strategy,SBI
+employee,0.3358,10,0.483,0.0,0.083,1.0,,Concept,esg_people,SBI
+adequacy,0.3296,2,0.029,1.0,0.056,0.055,,Concept,governance_regulatory,SBI
+value,0.3257,2,0.032,1.0,0.0,0.097,,Concept,risk_management,SBI
+balance sheet,0.3215,4,0.196,0.5,0.111,0.538,,Concept,risk_management,SBI
+profit and loss account,0.3191,4,0.407,0.25,0.111,0.53,account,,risk_management,SBI
+income tax act,0.3137,4,0.335,0.333,0.139,0.459,,Concept,governance_regulatory,SBI
+management,0.3101,9,0.372,0.0,0.389,0.681,,Concept,business_strategy,SBI
+floating provision,0.3089,3,0.199,0.5,0.306,0.188,provision,,risk_management,SBI
+rbi norm,0.3087,3,0.196,0.5,0.306,0.194,,Regulator,risk_management,SBI
+non executive director,0.3058,4,0.356,0.333,0.139,0.357,director,,governance_regulatory,SBI
+operational risk,0.3045,3,0.202,0.5,0.25,0.225,,Concept,risk_management,SBI
+total funded asset,0.3036,2,0.159,0.667,0.056,0.245,asset,,risk_management,SBI
+non monetary asset,0.3011,2,0.162,0.667,0.111,0.148,asset,,risk_management,SBI
+pension fund private limited,0.2964,4,0.407,0.25,0.139,0.342,,Entity,business_strategy,SBI
+interest rate risk,0.2899,2,0.173,0.667,0.083,0.085,,Concept,risk_management,SBI
+face value,0.283,3,0.205,0.5,0.139,0.223,value,,risk_management,SBI
+non home branch,0.2782,2,0.165,0.667,0.056,0.063,branch,,business_strategy,SBI
+csr spend,0.2759,3,0.205,0.5,0.111,0.212,,Concept,esg_people,SBI
+long term bond,0.2747,3,0.247,0.333,0.0,0.588,,Concept,business_strategy,SBI
+additional tier 1 bond,0.2647,2,0.191,0.5,0.056,0.244,,Concept,business_strategy,SBI
+branch auditor,0.2534,2,0.135,0.5,0.194,0.116,auditor,,governance_regulatory,SBI
+provident fund scheme,0.2509,3,0.251,0.333,0.083,0.309,,Scheme,esg_people,SBI
+special reserve,0.2499,2,0.131,0.5,0.111,0.214,reserve,,governance_regulatory,SBI
+nil liability,0.2474,2,0.137,0.5,0.194,0.071,,Concept,esg_people,SBI
+pat,0.2469,7,0.302,0.0,0.194,0.682,,Concept,business_strategy,SBI
+esop share,0.2464,2,0.135,0.5,0.083,0.217,,Concept,business_strategy,SBI
+bank code,0.2455,2,0.131,0.5,0.194,0.073,,Concept,governance_regulatory,SBI
+interest shortfall,0.2452,2,0.131,0.5,0.194,0.071,,Concept,esg_people,SBI
+foreign office,0.2446,5,0.302,0.0,0.333,0.481,,Concept,risk_management,SBI
+continuous credit,0.2445,2,0.131,0.5,0.167,0.103,,Concept,risk_management,SBI
+net loss,0.2411,2,0.133,0.5,0.167,0.076,,Concept,risk_management,SBI
+net gain,0.2404,2,0.131,0.5,0.167,0.076,,Concept,risk_management,SBI
+afs reserve,0.2397,2,0.128,0.5,0.167,0.076,reserve,,risk_management,SBI
+board member,0.2396,2,0.131,0.5,0.139,0.107,member,,business_strategy,SBI
+security receipt,0.2379,3,0.068,0.5,0.139,0.241,,Concept,risk_management,SBI
+regulatory requirement,0.2351,3,0.067,0.5,0.111,0.262,,Concept,risk_management,SBI
+nri customer,0.2342,2,0.133,0.5,0.111,0.104,customer,,business_strategy,SBI
+sbi stake,0.2327,5,0.347,0.0,0.139,0.557,,Concept,business_strategy,SBI
+capital requirement,0.2318,2,0.139,0.5,0.056,0.148,,Metric,risk_management,SBI
+additional provision,0.2244,2,0.135,0.5,0.028,0.145,provision,,risk_management,SBI
+owned subsidiary,0.224,2,0.139,0.5,0.028,0.132,subsidiary,,business_strategy,SBI
+capital charge,0.2211,2,0.135,0.5,0.028,0.123,,Metric,risk_management,SBI
+recovery,0.2185,7,0.271,0.0,0.083,0.715,,Concept,risk_management,SBI
+average aum,0.2183,2,0.068,0.5,0.083,0.185,,Concept,business_strategy,SBI
+domestic advance,0.2154,2,0.133,0.5,0.0,0.127,advance,,business_strategy,SBI
+green bond,0.2142,2,0.133,0.5,0.028,0.081,,Concept,esg_people,SBI
+sme portfolio,0.2096,2,0.128,0.5,0.0,0.098,portfolio,,business_strategy,SBI
+provident fund trust,0.209,2,0.17,0.333,0.194,0.071,,Entity,esg_people,SBI
+cash credit account,0.2055,2,0.162,0.333,0.167,0.103,account,,risk_management,SBI
+home loan,0.202,2,0.066,0.5,0.028,0.155,loan,,risk_management,SBI
+jio payment bank,0.201,2,0.167,0.333,0.111,0.135,,Concept,business_strategy,SBI
+banking regulation act,0.1981,2,0.165,0.333,0.083,0.159,,Concept,governance_regulatory,SBI
+sbi act,0.198,4,0.282,0.0,0.083,0.551,,Concept,governance_regulatory,SBI
+gold deposit,0.198,2,0.067,0.5,0.056,0.089,deposit,,governance_regulatory,SBI
+specialised nri branch,0.1973,2,0.17,0.333,0.111,0.104,branch,,business_strategy,SBI
+joint venture,0.1951,4,0.29,0.0,0.194,0.365,,Concept,business_strategy,SBI
+interest rate,0.1951,2,0.047,0.5,0.028,0.154,,Concept,risk_management,SBI
+green deposit,0.191,2,0.066,0.5,0.028,0.081,deposit,,esg_people,SBI
+government guaranteed security receipt,0.1868,2,0.2,0.25,0.111,0.13,security receipt,,risk_management,SBI
+sebi lodr regulation,0.1864,2,0.17,0.333,0.083,0.068,,Regulator,governance_regulatory,SBI
+non executive independent director,0.1826,2,0.185,0.25,0.139,0.1,independent director,,governance_regulatory,SBI
+sbi life,0.1817,4,0.278,0.0,0.111,0.416,,Entity,business_strategy,SBI
+infrastructure,0.1813,5,0.222,0.0,0.167,0.468,asset,,business_strategy,SBI
+group,0.175,5,0.166,0.0,0.25,0.445,,Concept,esg_people,SBI
+pension fund,0.1726,2,0.0,0.5,0.056,0.077,,Entity,esg_people,SBI
+balance sheet size,0.171,2,0.162,0.333,0.028,0.058,,Concept,business_strategy,SBI
+minimum regulatory requirement,0.1709,2,0.167,0.333,0.0,0.082,regulatory requirement,,risk_management,SBI
+option,0.1673,5,0.175,0.0,0.111,0.558,,Concept,business_strategy,SBI
+policy,0.1658,4,0.12,0.0,0.444,0.232,,Concept,risk_management,SBI
+local regulation,0.1619,3,0.205,0.0,0.306,0.194,,Concept,risk_management,SBI
+account,0.1591,4,0.115,0.0,0.25,0.46,,Concept,risk_management,SBI
+yono business,0.1529,3,0.211,0.0,0.028,0.489,business,,business_strategy,SBI
+official,0.1423,4,0.139,0.0,0.083,0.513,,Concept,esg_people,SBI
+statutory auditor,0.1386,3,0.202,0.0,0.25,0.119,auditor,,governance_regulatory,SBI
+application,0.1376,4,0.131,0.0,0.056,0.537,,Concept,business_strategy,SBI
+countercyclical provisioning buffer,0.1362,2,0.167,0.0,0.278,0.147,,Concept,risk_management,SBI
+general insurance,0.1349,3,0.133,0.0,0.0,0.59,,Concept,business_strategy,SBI
+actuarial valuation,0.1286,3,0.199,0.0,0.222,0.097,,Concept,esg_people,SBI
+centre,0.1278,4,0.133,0.0,0.111,0.393,,Concept,esg_people,SBI
+collaboration,0.1251,3,0.135,0.0,0.028,0.482,,Concept,business_strategy,SBI
+meeting,0.1248,4,0.129,0.0,0.167,0.308,,Concept,governance_regulatory,SBI
+provisioning,0.124,4,0.106,0.0,0.111,0.43,,Concept,risk_management,SBI
+general purpose,0.1218,2,0.126,0.0,0.278,0.147,,Concept,risk_management,SBI
+adverse remark,0.1164,2,0.128,0.0,0.25,0.143,,Concept,governance_regulatory,SBI
+enrolment,0.1154,3,0.125,0.0,0.194,0.217,,Concept,business_strategy,SBI
+shri challa sreenivasulu setty,0.1147,2,0.191,0.0,0.083,0.207,,Entity,governance_regulatory,SBI
+central government,0.1146,3,0.135,0.0,0.111,0.301,government,,governance_regulatory,SBI
+chairman,0.1115,3,0.133,0.0,0.083,0.321,,Concept,governance_regulatory,SBI
+payment service limited,0.1063,2,0.167,0.0,0.111,0.17,,Entity,business_strategy,SBI
+letter,0.1051,3,0.084,0.0,0.056,0.432,,Concept,risk_management,SBI
+life insurance company limited,0.1033,2,0.194,0.0,0.083,0.125,,Entity,esg_people,SBI
+significant related party transaction,0.1025,2,0.191,0.0,0.111,0.089,transaction,,governance_regulatory,SBI
+period,0.1021,3,0.133,0.0,0.083,0.258,,Concept,business_strategy,SBI
+disbursement,0.102,3,0.125,0.0,0.056,0.313,,Concept,business_strategy,SBI
+qualification,0.1011,2,0.085,0.0,0.25,0.143,,Concept,governance_regulatory,SBI
+sale,0.1002,3,0.133,0.0,0.083,0.246,,Concept,business_strategy,SBI
+maintenance,0.1002,2,0.082,0.0,0.25,0.143,,Concept,governance_regulatory,SBI
+principal installment,0.0998,2,0.131,0.0,0.111,0.213,,Concept,risk_management,SBI
+long term employee benefit,0.0988,2,0.194,0.0,0.056,0.131,,Concept,esg_people,SBI
+yono,0.0971,3,0.064,0.0,0.028,0.461,,Entity,business_strategy,SBI
+senior management,0.097,2,0.135,0.0,0.194,0.073,management,,governance_regulatory,SBI
+project,0.0969,3,0.089,0.0,0.056,0.365,,Concept,business_strategy,SBI
+nbfc,0.0967,3,0.127,0.0,0.083,0.236,,Concept,business_strategy,SBI
+primary health centre,0.0944,2,0.175,0.0,0.083,0.109,centre,,esg_people,SBI
+creative leadership,0.0936,2,0.133,0.0,0.083,0.204,,Concept,esg_people,SBI
+financial transaction,0.0934,2,0.135,0.0,0.194,0.049,transaction,,governance_regulatory,SBI
+pmjjby,0.0891,2,0.085,0.0,0.194,0.137,,Entity,business_strategy,SBI
+msme,0.0884,3,0.089,0.0,0.083,0.271,asset,,business_strategy,SBI
+staff member,0.0884,2,0.128,0.0,0.056,0.216,member,,business_strategy,SBI
+pmsby,0.0882,2,0.082,0.0,0.194,0.137,,Entity,business_strategy,SBI
+25th june,0.0881,2,0.131,0.0,0.111,0.134,,Concept,governance_regulatory,SBI
+nclt compromise,0.0881,2,0.133,0.0,0.056,0.204,,Concept,risk_management,SBI
+pmjdy account,0.088,2,0.135,0.0,0.056,0.198,account,,esg_people,SBI
+whistle blower policy,0.088,2,0.17,0.0,0.056,0.116,policy,,governance_regulatory,SBI
+proforma ind,0.0878,2,0.133,0.0,0.139,0.091,,Concept,governance_regulatory,SBI
+eligible allowance,0.0877,2,0.133,0.0,0.056,0.201,,Concept,esg_people,SBI
+government,0.0873,3,0.065,0.0,0.167,0.209,,Regulator,risk_management,SBI
+apy,0.0873,2,0.08,0.0,0.194,0.137,,Entity,business_strategy,SBI
+medium horizon,0.0871,2,0.133,0.0,0.111,0.123,,Concept,risk_management,SBI
+private player,0.0856,2,0.137,0.0,0.083,0.141,,Concept,business_strategy,SBI
+reservation,0.0856,2,0.041,0.0,0.25,0.143,,Concept,governance_regulatory,SBI
+entity,0.0854,2,0.042,0.0,0.25,0.137,,Concept,risk_management,SBI
+sbi group,0.0832,2,0.128,0.0,0.111,0.107,group,,business_strategy,SBI
+feature enhancement,0.0831,2,0.137,0.0,0.028,0.198,,Concept,business_strategy,SBI
+mudra,0.0831,2,0.086,0.0,0.056,0.279,,Concept,risk_management,SBI
+monitoring,0.0829,3,0.089,0.0,0.083,0.234,,Concept,governance_regulatory,SBI
+transaction,0.0826,3,0.071,0.0,0.056,0.312,,Concept,business_strategy,SBI
+cash management product platform,0.0826,2,0.2,0.0,0.0,0.083,,Concept,business_strategy,SBI
+sbi foundation,0.0826,2,0.139,0.0,0.028,0.189,,Entity,esg_people,SBI
+india limited,0.0809,2,0.135,0.0,0.111,0.077,,Entity,business_strategy,SBI
+managing director,0.0806,2,0.128,0.0,0.056,0.163,director,,governance_regulatory,SBI
+sbi sg,0.0796,2,0.133,0.0,0.056,0.147,,Concept,business_strategy,SBI
+medical equipment,0.0795,2,0.133,0.0,0.083,0.11,,Concept,esg_people,SBI
+clearing corporation,0.0794,2,0.131,0.0,0.111,0.077,,Concept,business_strategy,SBI
+conduct,0.0791,2,0.084,0.0,0.194,0.073,,Concept,governance_regulatory,SBI
+claim settlement limit,0.0784,2,0.165,0.0,0.0,0.139,,Concept,business_strategy,SBI
+alm policy,0.0782,2,0.133,0.0,0.083,0.101,policy,,governance_regulatory,SBI
+tax,0.0778,3,0.051,0.0,0.139,0.215,,Concept,business_strategy,SBI
+overdraft,0.0772,2,0.081,0.0,0.167,0.103,,Concept,risk_management,SBI
+arc,0.0764,2,0.086,0.0,0.167,0.086,,Entity,risk_management,SBI
+cash withdrawal limit,0.0764,2,0.159,0.0,0.056,0.063,,Concept,business_strategy,SBI
+observation,0.0756,2,0.084,0.0,0.194,0.049,,Concept,governance_regulatory,SBI
+sbi asmita,0.0754,2,0.141,0.0,0.056,0.1,,Entity,business_strategy,SBI
+comment,0.0751,2,0.082,0.0,0.194,0.049,,Concept,governance_regulatory,SBI
+repo account,0.0742,2,0.133,0.0,0.083,0.074,account,,risk_management,SBI
+unmodified opinion,0.0741,2,0.137,0.0,0.083,0.064,,Concept,governance_regulatory,SBI
+apex training institute,0.0738,2,0.17,0.0,0.0,0.096,,Concept,esg_people,SBI
+impairment,0.0736,2,0.084,0.0,0.111,0.148,,Concept,risk_management,SBI
+woman entrepreneur,0.0732,2,0.135,0.0,0.056,0.1,,Concept,business_strategy,SBI
+overseas office,0.0727,2,0.137,0.0,0.028,0.129,,Concept,business_strategy,SBI
+narcl,0.0723,2,0.085,0.0,0.139,0.099,,Entity,risk_management,SBI
+mandatory requirement,0.0697,2,0.139,0.0,0.056,0.067,,Concept,governance_regulatory,SBI
+associate,0.0678,2,0.042,0.0,0.167,0.132,,Concept,business_strategy,SBI
+status,0.0673,2,0.085,0.0,0.139,0.065,,Concept,business_strategy,SBI
+auditor,0.0671,3,0.059,0.0,0.167,0.086,,Concept,governance_regulatory,SBI
+financial statement,0.0653,2,0.068,0.0,0.139,0.091,,Concept,governance_regulatory,SBI
+hfc,0.0652,2,0.084,0.0,0.056,0.166,,Concept,business_strategy,SBI
+functioning,0.0626,2,0.043,0.0,0.194,0.057,,Concept,governance_regulatory,SBI
+carbon neutrality,0.0605,2,0.133,0.0,0.0,0.094,,Concept,esg_people,SBI
+ascb,0.0593,2,0.084,0.0,0.028,0.163,,Entity,business_strategy,SBI
+factor limited,0.059,2,0.131,0.0,0.028,0.052,,Entity,business_strategy,SBI
+sbi payment,0.0584,2,0.131,0.0,0.0,0.084,,Concept,business_strategy,SBI
+ssl,0.0561,2,0.084,0.0,0.056,0.105,,Entity,business_strategy,SBI
+transfer,0.0531,2,0.088,0.0,0.083,0.038,,Concept,risk_management,SBI
+kerala,0.0529,2,0.082,0.0,0.028,0.124,,Concept,esg_people,SBI
+place,0.0526,2,0.086,0.0,0.083,0.038,,Concept,risk_management,SBI
+unit,0.0514,2,0.042,0.0,0.056,0.171,,Concept,governance_regulatory,SBI
+process,0.0502,2,0.044,0.0,0.028,0.195,,Concept,business_strategy,SBI
+house,0.0485,2,0.086,0.0,0.056,0.048,,Concept,business_strategy,SBI
+student,0.0472,2,0.084,0.0,0.0,0.119,,Concept,business_strategy,SBI
+member,0.0471,2,0.014,0.0,0.139,0.096,,Concept,governance_regulatory,SBI
+country,0.047,2,0.042,0.0,0.083,0.103,,Concept,business_strategy,SBI
+31st,0.0446,2,0.082,0.0,0.0,0.105,,Concept,risk_management,SBI
+beneficiary,0.0442,2,0.084,0.0,0.0,0.099,,Concept,esg_people,SBI
+business,0.044,2,0.035,0.0,0.056,0.139,,Concept,business_strategy,SBI
+implementation,0.0409,2,0.041,0.0,0.083,0.066,,Concept,business_strategy,SBI
+lesson,0.0407,2,0.085,0.0,0.028,0.036,,Concept,esg_people,SBI
+pensioner,0.0379,2,0.043,0.0,0.0,0.152,,Concept,business_strategy,SBI
+salary,0.0373,2,0.042,0.0,0.056,0.077,,Concept,esg_people,SBI
+sub,0.0351,2,0.084,0.0,0.028,0.002,,Concept,business_strategy,SBI
+state,0.0342,2,0.043,0.0,0.0,0.127,,Concept,business_strategy,SBI
+independent director,0.0341,2,0.0,0.0,0.083,0.117,director,,governance_regulatory,SBI
+exposure,0.0301,2,0.042,0.0,0.0,0.102,,Concept,risk_management,SBI
+turnover,0.0284,2,0.043,0.0,0.028,0.051,,Concept,business_strategy,SBI
+initiative,0.0279,2,0.042,0.0,0.0,0.087,,Concept,esg_people,SBI
+merchant,0.02,2,0.041,0.0,0.028,0.002,,Concept,business_strategy,SBI
+building,0.0157,2,0.044,0.0,0.0,0.002,,Concept,esg_people,SBI
+reporting bank,1.0,229,0,0,0,0,,Company,business_strategy,SBI

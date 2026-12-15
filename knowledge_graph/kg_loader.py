@@ -43,7 +43,7 @@ def load_json(path):
 
 def create_constraints(session):
 
-    constraints = [ # class , unique
+    constraints = [ # class , unique id
         ("Company", "code"),
         ("FiscalYear", "name"),
         ("Report", "file"),

@@ -41,7 +41,7 @@ async def main():
     schema = await schema_extractor.run(text=text)
 
     # Save generated schema
-    schema.save(str(BASE_DIR / "generated_schema.json"))
+    schema.save(str(BASE_DIR / "generated_schema_5.json"))
 
     # Display schema
     print(schema.model_dump_json(indent=2))
