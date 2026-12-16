@@ -1,0 +1,1002 @@
+﻿term,score,freq,nc,seed,cooc,lsa,parent,upper_class,main_category,banks
+customer,0.9523,342,1.0,1.0,0.761,1.0,stakeholder,,,HDFC;ICICI;SBI
+board,0.8852,308,0.784,1.0,1.0,0.737,,Entity,,HDFC;ICICI;SBI
+risk,0.712,209,0.522,1.0,0.624,0.696,group,,,HDFC;ICICI;SBI
+rbi,0.6215,162,0.379,1.0,0.455,0.653,,Regulator,,HDFC;ICICI;SBI
+employee,0.5986,310,0.879,0.0,0.712,0.991,ecosystem; stakeholder,,,HDFC;ICICI;SBI
+compliance,0.5623,124,0.279,1.0,0.451,0.498,group,,,HDFC;ICICI;SBI
+investment,0.5613,122,0.281,1.0,0.405,0.546,,Metric,,HDFC;ICICI;SBI
+provision,0.5577,125,0.279,1.0,0.436,0.485,,Metric,,HDFC;ICICI;SBI
+subsidiary,0.4874,88,0.188,1.0,0.236,0.497,,Entity,,HDFC;ICICI;SBI
+branch,0.4835,83,0.186,1.0,0.143,0.598,,Concept,,HDFC;ICICI;SBI
+sebi,0.4688,77,0.162,1.0,0.238,0.43,,Regulator,,HDFC;ICICI;SBI
+growth,0.4681,73,0.161,1.0,0.15,0.545,,Concept,,HDFC;ICICI;SBI
+liability,0.4644,73,0.155,1.0,0.196,0.472,datum,,,HDFC;ICICI;SBI
+audit,0.4597,86,0.177,1.0,0.318,0.227,,Concept,,HDFC;ICICI;SBI
+asset,0.45,79,0.17,1.0,0.224,0.305,,Metric,,HDFC;ICICI;SBI
+loan,0.4485,66,0.14,1.0,0.215,0.376,service,,,HDFC;ICICI;SBI
+committee,0.4472,64,0.129,1.0,0.171,0.451,,Entity,,HDFC;ICICI;SBI
+security,0.4449,72,0.153,1.0,0.191,0.354,,Concept,,HDFC;ICICI;SBI
+cost,0.4361,58,0.12,1.0,0.138,0.444,,Concept,,HDFC;ICICI;SBI
+technology,0.4322,62,0.135,1.0,0.18,0.326,group; programme,,,HDFC;ICICI;SBI
+profit,0.4209,58,0.106,1.0,0.202,0.289,,Metric,,HDFC;ICICI;SBI
+advance,0.4171,62,0.127,1.0,0.207,0.208,,Metric,,HDFC;ICICI;SBI
+deposit,0.4083,57,0.121,1.0,0.161,0.225,service,,,HDFC;ICICI;SBI
+interest,0.4067,60,0.124,1.0,0.204,0.15,,Concept,,HDFC;ICICI;SBI
+value,0.4044,60,0.125,1.0,0.213,0.119,,Concept,,HDFC;ICICI;SBI
+income,0.3967,53,0.107,1.0,0.148,0.198,tax,,,HDFC;ICICI;SBI
+npa,0.3938,52,0.105,1.0,0.152,0.176,,Metric,,HDFC;ICICI;SBI
+equity share,0.3893,44,0.139,1.0,0.14,0.083,,Metric,,HDFC;ICICI;SBI
+market,0.3803,41,0.082,1.0,0.097,0.214,risk,,,HDFC;ICICI;SBI
+shareholder,0.3774,43,0.087,1.0,0.162,0.099,stakeholder,,,HDFC;ICICI;SBI
+fund,0.3754,42,0.084,1.0,0.121,0.145,,Concept,,HDFC;ICICI;SBI
+governance,0.3661,39,0.078,1.0,0.123,0.095,,Concept,,HDFC;ICICI;SBI
+credit,0.3643,41,0.083,1.0,0.132,0.059,risk,,,HDFC;ICICI;SBI
+corporate governance,0.3639,29,0.09,1.0,0.118,0.06,governance,,,HDFC;ICICI;SBI
+sustainability,0.3599,36,0.072,1.0,0.094,0.105,,Concept,,HDFC;ICICI;SBI
+expense,0.3579,34,0.067,1.0,0.128,0.059,,Metric,,HDFC;ICICI;SBI
+audit committee,0.3567,27,0.088,1.0,0.09,0.054,committee,,,HDFC;ICICI;SBI
+strategy,0.3553,35,0.072,1.0,0.095,0.074,,Concept,,HDFC;ICICI;SBI
+merger,0.3512,30,0.059,1.0,0.049,0.138,,Concept,,HDFC;ICICI;SBI
+share,0.3507,35,0.067,1.0,0.074,0.083,,Concept,,HDFC;ICICI;SBI
+regulator,0.3501,30,0.061,1.0,0.112,0.043,stakeholder,,,HDFC;ICICI;SBI
+capital,0.3472,30,0.059,1.0,0.089,0.059,,Metric,,HDFC;ICICI;SBI
+credit risk,0.3448,23,0.07,1.0,0.074,0.036,risk,,,HDFC;ICICI;SBI
+portfolio,0.3443,30,0.059,1.0,0.06,0.077,,Concept,,HDFC;ICICI;SBI
+investor,0.3425,24,0.047,1.0,0.098,0.043,stakeholder,,,HDFC;ICICI;SBI
+net,0.3424,27,0.052,1.0,0.089,0.044,,Concept,,HDFC;ICICI;SBI
+non performing asset,0.3399,17,0.06,1.0,0.068,0.034,asset,,,HDFC;ICICI;SBI
+csr,0.3392,24,0.043,1.0,0.089,0.043,,Concept,,HDFC;ICICI
+equity,0.3392,22,0.039,1.0,0.1,0.036,,Concept,,HDFC;ICICI;SBI
+standard,0.334,18,0.033,1.0,0.085,0.037,,Concept,,HDFC;ICICI;SBI
+inclusion,0.3312,20,0.035,1.0,0.077,0.025,,Concept,,HDFC;ICICI;SBI
+regulatory compliance,0.3312,17,0.05,1.0,0.051,0.022,compliance; context; policy,,,HDFC;ICICI;SBI
+esg committee,0.3312,14,0.041,1.0,0.053,0.041,committee,,,HDFC
+market value,0.3312,14,0.041,1.0,0.058,0.034,value,,,HDFC;SBI
+revenue,0.3306,20,0.038,1.0,0.059,0.036,service,,,HDFC;ICICI;SBI
+esg,0.3299,19,0.035,1.0,0.057,0.041,,Concept,,HDFC;ICICI
+acquisition,0.329,16,0.028,1.0,0.063,0.045,practice,,,HDFC;ICICI;SBI
+banking,0.3269,21,0.039,1.0,0.042,0.031,,Concept,,HDFC;ICICI;SBI
+balance,0.3269,20,0.034,1.0,0.055,0.026,,Concept,,HDFC;ICICI;SBI
+dividend,0.3265,19,0.036,1.0,0.049,0.028,,Metric,,HDFC;ICICI;SBI
+acquisition cost,0.3256,13,0.038,1.0,0.036,0.034,cost,,,HDFC;ICICI;SBI
+return,0.3232,15,0.028,1.0,0.04,0.036,,Metric,,HDFC;ICICI;SBI
+liquidity,0.323,14,0.024,1.0,0.057,0.02,risk,,,HDFC;ICICI
+cyber security,0.323,12,0.034,1.0,0.031,0.032,measure; policy; security,,,HDFC;ICICI;SBI
+market risk,0.323,12,0.034,1.0,0.044,0.016,risk,,,HDFC;ICICI;SBI
+borrowing,0.3226,13,0.023,1.0,0.044,0.039,,Metric,,HDFC;ICICI;SBI
+market share,0.3208,13,0.038,1.0,0.019,0.025,,Concept,,HDFC;SBI
+non performing investment,0.3208,8,0.032,1.0,0.034,0.02,investment,,,HDFC;ICICI;SBI
+adequacy,0.3206,10,0.016,1.0,0.053,0.03,,Concept,,HDFC;ICICI;SBI
+non performing advance,0.3202,8,0.028,1.0,0.036,0.021,advance,,,HDFC;ICICI
+reserve,0.3201,14,0.024,1.0,0.036,0.031,,Metric,,HDFC;ICICI;SBI
+penalty,0.3198,14,0.026,1.0,0.029,0.033,,Concept,,HDFC;ICICI;SBI
+bank board,0.3178,8,0.025,1.0,0.013,0.042,board,,,HDFC;ICICI;SBI
+risk committee,0.3176,8,0.025,1.0,0.027,0.023,committee,,,ICICI
+nsfr,0.316,11,0.022,1.0,0.022,0.025,,Metric,,HDFC;SBI
+bond,0.3155,11,0.02,1.0,0.035,0.011,instrument; life,,,HDFC;ICICI;SBI
+climate risk,0.3154,8,0.021,1.0,0.027,0.017,risk,,,HDFC;ICICI
+total asset,0.3153,7,0.022,1.0,0.021,0.024,asset,,,HDFC;ICICI
+net asset value,0.3152,6,0.02,1.0,0.024,0.023,value,,,HDFC;ICICI;SBI
+net interest income,0.315,7,0.024,1.0,0.023,0.013,interest income,,,HDFC;ICICI;SBI
+coverage,0.3149,11,0.02,1.0,0.025,0.02,policy,,,HDFC;ICICI
+lcr,0.3147,13,0.024,1.0,0.021,0.015,,Metric,,HDFC;ICICI;SBI
+liquidity risk,0.3145,7,0.019,1.0,0.026,0.017,risk,,,HDFC;ICICI;SBI
+non performing loan,0.314,6,0.024,1.0,0.017,0.015,loan,,,ICICI
+standard asset,0.3139,7,0.022,1.0,0.013,0.024,asset,,,HDFC;ICICI;SBI
+interest income,0.3138,9,0.016,1.0,0.028,0.018,income,,,HDFC;ICICI;SBI
+corporate,0.3136,12,0.02,1.0,0.022,0.013,group; service,,,HDFC;ICICI;SBI
+ratio,0.3134,9,0.015,1.0,0.03,0.014,,Concept,,HDFC;ICICI;SBI
+retail banking,0.3134,7,0.017,1.0,0.026,0.016,banking; financial service; function,,,HDFC;ICICI;SBI
+net interest margin,0.313,6,0.024,1.0,0.013,0.014,,Metric,,HDFC;ICICI;SBI
+investment portfolio,0.3127,6,0.019,1.0,0.02,0.014,portfolio,,,HDFC;ICICI;SBI
+loan asset,0.3127,5,0.016,1.0,0.017,0.026,asset,,,HDFC;SBI
+loan portfolio,0.3118,7,0.018,1.0,0.014,0.018,portfolio,,,HDFC;ICICI;SBI
+board governance,0.3118,5,0.013,1.0,0.021,0.022,governance,,,HDFC;ICICI
+net profit,0.3115,7,0.016,1.0,0.02,0.014,profit,,,HDFC;ICICI;SBI
+bank asset,0.3113,5,0.016,1.0,0.021,0.011,asset,,,HDFC;SBI
+funding,0.3111,9,0.016,1.0,0.02,0.012,,Concept,,HDFC;SBI
+regulatory standard,0.311,6,0.019,1.0,0.014,0.011,standard,,,HDFC;ICICI;SBI
+credit growth,0.3106,6,0.016,1.0,0.011,0.019,growth,,,HDFC;ICICI;SBI
+board committee,0.3105,5,0.016,1.0,0.019,0.008,committee,,,HDFC;ICICI;SBI
+csr fund,0.3105,5,0.016,1.0,0.016,0.012,fund,,,HDFC;ICICI
+net worth,0.3104,5,0.016,1.0,0.016,0.011,,Metric,,HDFC;ICICI;SBI
+bank branch,0.3103,6,0.019,1.0,0.007,0.015,branch,,,HDFC;ICICI
+interest expense,0.3102,5,0.013,1.0,0.02,0.012,expense,,,HDFC;ICICI;SBI
+book,0.3101,6,0.009,1.0,0.019,0.021,,Concept,,HDFC;ICICI;SBI
+surplus,0.31,7,0.012,1.0,0.021,0.012,,Concept,,HDFC;ICICI
+bank customer,0.31,5,0.016,1.0,0.011,0.015,customer,,,HDFC;ICICI;SBI
+banking book,0.3099,6,0.016,1.0,0.013,0.012,book,,,HDFC;ICICI;SBI
+corporate banking,0.3099,6,0.016,1.0,0.016,0.008,banking,,,HDFC;ICICI;SBI
+digital banking,0.3098,6,0.014,1.0,0.014,0.013,banking,,,HDFC;ICICI;SBI
+capital adequacy ratio,0.3095,5,0.016,1.0,0.007,0.016,ratio,,,HDFC;ICICI;SBI
+total deposit,0.3091,5,0.016,1.0,0.008,0.013,deposit,,,HDFC;SBI
+lending,0.3089,6,0.009,1.0,0.016,0.017,category,,,HDFC;ICICI;SBI
+retail customer,0.3089,6,0.016,1.0,0.013,0.005,customer,,,HDFC;SBI
+advances,0.3079,5,0.007,1.0,0.02,0.009,,Concept,,HDFC;ICICI;SBI
+retail loan,0.307,5,0.008,1.0,0.015,0.009,loan,,,HDFC;ICICI
+lending portfolio,0.3059,5,0.013,1.0,0.006,0.002,portfolio,,,HDFC;ICICI
+deposit growth,0.3057,5,0.013,1.0,0.004,0.004,growth,,,HDFC;ICICI
+rbi guideline,0.2916,57,0.176,0.5,0.17,0.306,guideline,,,HDFC;ICICI;SBI
+accordance,0.2785,128,0.292,0.0,0.505,0.501,,Concept,,HDFC;ICICI;SBI
+service,0.2699,135,0.311,0.0,0.342,0.618,tax,,,HDFC;ICICI;SBI
+fair value,0.2698,57,0.186,0.5,0.171,0.136,value,,,HDFC;ICICI;SBI
+cent,0.2694,147,0.34,0.0,0.129,0.829,,Concept,,HDFC;SBI
+policy,0.2561,119,0.272,0.0,0.353,0.602,,Concept,,HDFC;ICICI;SBI
+asset liability management committee,0.2451,8,0.037,0.75,0.027,0.012,committee,,,ICICI;SBI
+period,0.2443,112,0.246,0.0,0.325,0.622,,Concept,,HDFC;ICICI;SBI
+customer experience,0.2368,44,0.142,0.5,0.093,0.123,experience,,,HDFC;ICICI;SBI
+directors,0.2306,113,0.231,0.0,0.418,0.441,,Concept,,HDFC;ICICI;SBI
+initiative,0.227,106,0.245,0.0,0.196,0.681,,Concept,,HDFC;ICICI;SBI
+operation,0.225,103,0.239,0.0,0.305,0.536,,Concept,,HDFC;ICICI;SBI
+climate related risk,0.2237,8,0.032,0.667,0.024,0.051,matter; risk,,,HDFC
+interest rate risk,0.2232,10,0.04,0.667,0.036,0.013,risk,,,HDFC;ICICI;SBI
+profit and loss account,0.2198,48,0.227,0.25,0.129,0.263,loss account,,,HDFC;ICICI;SBI
+risk management committee,0.2189,8,0.022,0.667,0.038,0.024,committee,,,SBI
+balance sheet,0.2182,35,0.102,0.5,0.094,0.092,,Concept,,HDFC;ICICI;SBI
+customer service committee,0.2156,6,0.024,0.667,0.018,0.025,committee,,,HDFC;ICICI
+process,0.2143,98,0.22,0.0,0.287,0.533,,Concept,,HDFC;ICICI;SBI
+business,0.212,94,0.213,0.0,0.265,0.562,group; senior management,,,HDFC;ICICI;SBI
+product,0.2106,96,0.218,0.0,0.259,0.551,touchpoint,,,HDFC;ICICI;SBI
+central board,0.2097,29,0.093,0.5,0.076,0.08,board,,,HDFC;SBI
+climate risk assessment,0.2088,5,0.016,0.667,0.008,0.01,risk assessment,,,HDFC;ICICI
+non slr security,0.208,5,0.02,0.667,0.005,0.001,security,,,HDFC;SBI
+consolidated profit,0.205,23,0.073,0.5,0.084,0.084,profit,,,HDFC;ICICI;SBI
+company,0.2046,96,0.217,0.0,0.222,0.563,,Concept,,HDFC;ICICI;SBI
+risk management,0.2021,29,0.089,0.5,0.081,0.031,management,,,HDFC;ICICI;SBI
+audit evidence,0.1962,19,0.056,0.5,0.094,0.052,,Concept,,HDFC;ICICI;SBI
+climate change,0.1939,23,0.071,0.5,0.05,0.06,change,,,HDFC;ICICI
+overseas branch,0.1932,20,0.061,0.5,0.057,0.07,branch; investment,,,HDFC;ICICI
+digital channel,0.1907,21,0.064,0.5,0.058,0.044,channel; multiple channel,,,HDFC;ICICI;SBI
+interest rate,0.1907,21,0.062,0.5,0.065,0.042,rate,,,HDFC;ICICI;SBI
+group,0.187,87,0.193,0.0,0.229,0.491,,Concept,,HDFC;ICICI;SBI
+customer service,0.185,19,0.058,0.5,0.059,0.02,group; service,,,HDFC;ICICI;SBI
+asset classification,0.1842,17,0.048,0.5,0.06,0.037,classification,,,HDFC;ICICI;SBI
+financial inclusion,0.1834,18,0.055,0.5,0.051,0.028,inclusion,,,HDFC;ICICI;SBI
+csr activity,0.1826,17,0.055,0.5,0.045,0.03,activity,,,HDFC;ICICI;SBI
+bank website,0.1822,17,0.051,0.5,0.036,0.048,website,,,HDFC;ICICI;SBI
+date,0.1798,91,0.196,0.0,0.28,0.368,,Concept,,HDFC;ICICI;SBI
+face value,0.1798,15,0.044,0.5,0.051,0.026,value,,,HDFC;ICICI;SBI
+digital platform,0.1796,17,0.052,0.5,0.034,0.031,platform,,,HDFC;ICICI
+operational risk,0.1793,15,0.043,0.5,0.053,0.024,risk,,,HDFC;ICICI;SBI
+customer engagement,0.1772,16,0.046,0.5,0.037,0.023,engagement,,,HDFC;ICICI;SBI
+regulatory guideline,0.1768,14,0.041,0.5,0.038,0.032,guideline,,,HDFC;ICICI;SBI
+afs reserve,0.1767,11,0.035,0.5,0.044,0.038,reserve,,,HDFC;ICICI;SBI
+framework,0.1757,73,0.16,0.0,0.179,0.559,,Concept,,HDFC;ICICI;SBI
+regulatory requirement,0.1747,14,0.038,0.5,0.034,0.031,requirement,,,HDFC;ICICI;SBI
+government security,0.1743,12,0.035,0.5,0.047,0.019,debt security; security,,,HDFC;ICICI;SBI
+mutual fund,0.1741,14,0.039,0.5,0.037,0.02,fund; product,,,HDFC;ICICI;SBI
+high standard,0.1733,11,0.035,0.5,0.023,0.043,standard,,,HDFC;ICICI
+information security,0.1729,12,0.033,0.5,0.045,0.016,policy; security,,,HDFC;ICICI
+csr policy,0.1721,12,0.038,0.5,0.028,0.021,policy,,,HDFC;ICICI
+corporate affairs,0.172,10,0.028,0.5,0.05,0.015,,Concept,,HDFC;ICICI;SBI
+specific provision,0.1719,10,0.032,0.5,0.037,0.022,provision,,,HDFC;ICICI
+banking service,0.1713,13,0.039,0.5,0.023,0.02,service,,,HDFC;ICICI;SBI
+customer segment,0.1712,12,0.034,0.5,0.023,0.031,segment,,,HDFC;ICICI
+fixed asset,0.171,11,0.035,0.5,0.034,0.014,asset,,,HDFC;ICICI;SBI
+asset quality,0.1701,13,0.038,0.5,0.019,0.022,quality,,,HDFC;SBI
+place,0.1696,69,0.147,0.0,0.205,0.515,,Concept,,HDFC;ICICI;SBI
+insurance subsidiary,0.1695,10,0.028,0.5,0.033,0.02,subsidiary,,,HDFC;ICICI
+debt security,0.1693,8,0.02,0.5,0.051,0.014,security,,,HDFC;ICICI;SBI
+bank commitment,0.1689,11,0.032,0.5,0.026,0.016,commitment,,,HDFC;ICICI;SBI
+credit card,0.1688,10,0.028,0.5,0.028,0.023,card,,,HDFC;ICICI;SBI
+floating provision,0.1684,9,0.028,0.5,0.024,0.024,provision,,,HDFC;ICICI
+customer journey,0.1682,10,0.029,0.5,0.024,0.022,journey,,,HDFC;ICICI
+board member,0.1678,9,0.028,0.5,0.024,0.02,member,,,HDFC;ICICI
+general reserve,0.1678,9,0.028,0.5,0.022,0.022,reserve,,,HDFC;ICICI;SBI
+inclusive growth,0.1676,11,0.03,0.5,0.022,0.017,growth,,,HDFC;ICICI
+preference share,0.1676,8,0.022,0.5,0.037,0.015,,Concept,,HDFC;SBI
+board meeting,0.1675,9,0.025,0.5,0.026,0.023,meeting,,,HDFC
+customer need,0.1671,10,0.029,0.5,0.019,0.022,need,,,HDFC;ICICI;SBI
+closing price,0.167,9,0.021,0.5,0.03,0.026,price,,,HDFC;ICICI;SBI
+cyber threat,0.167,9,0.028,0.5,0.017,0.024,,Concept,,HDFC;ICICI
+digital transformation,0.1667,10,0.028,0.5,0.02,0.021,employee; transformation,,,HDFC;ICICI;SBI
+customer centricity,0.1663,8,0.025,0.5,0.024,0.017,,Concept,,HDFC;ICICI;SBI
+financial asset,0.1659,9,0.025,0.5,0.022,0.018,asset,,,HDFC;ICICI;SBI
+value chain,0.1658,10,0.021,0.5,0.025,0.022,,Concept,,HDFC;ICICI
+customer feedback,0.1657,8,0.022,0.5,0.025,0.019,feedback,,,HDFC;ICICI
+excess provision,0.1657,7,0.022,0.5,0.022,0.023,provision,,,HDFC;ICICI;SBI
+outstanding balance,0.1656,8,0.019,0.5,0.026,0.025,balance,,,HDFC;SBI
+banking regulation act,0.1655,26,0.104,0.333,0.094,0.067,act,,,HDFC;ICICI;SBI
+provident fund,0.1654,9,0.023,0.5,0.022,0.02,fund,,,HDFC;ICICI;SBI
+group risk management committee,0.1653,6,0.028,0.5,0.022,0.008,risk management committee,,,HDFC;ICICI
+csr initiative,0.1651,9,0.025,0.5,0.021,0.014,initiative,,,HDFC;ICICI;SBI
+owned subsidiary,0.1651,9,0.025,0.5,0.019,0.017,subsidiary,,,HDFC;ICICI;SBI
+csr rule,0.1651,8,0.022,0.5,0.027,0.013,rule,,,HDFC;ICICI
+subsidiary company,0.165,8,0.022,0.5,0.024,0.016,company,,,HDFC
+respective shareholder,0.1649,5,0.016,0.5,0.032,0.02,shareholder,,,ICICI
+bank policy,0.1648,7,0.022,0.5,0.022,0.018,policy,,,HDFC;ICICI
+additional provision,0.1645,7,0.022,0.5,0.022,0.016,provision,,,HDFC;ICICI;SBI
+gold loan,0.1644,8,0.022,0.5,0.018,0.022,loan; product,,,HDFC;ICICI;SBI
+core value,0.1643,8,0.025,0.5,0.012,0.02,value,,,HDFC;ICICI
+bank approach,0.164,9,0.025,0.5,0.014,0.015,approach,,,HDFC;ICICI;SBI
+audit procedure,0.164,5,0.016,0.5,0.03,0.017,procedure,,,ICICI;SBI
+digital journey,0.1637,8,0.022,0.5,0.017,0.018,journey,,,HDFC;ICICI
+sustainable growth,0.1636,8,0.022,0.5,0.018,0.015,growth,,,HDFC;ICICI;SBI
+governance framework,0.1627,7,0.019,0.5,0.02,0.015,framework,,,HDFC;ICICI
+risk category,0.1627,7,0.019,0.5,0.018,0.017,category,,,HDFC;ICICI
+economic growth,0.1626,8,0.022,0.5,0.012,0.016,growth,,,HDFC;SBI
+bank endeavour,0.1626,7,0.022,0.5,0.015,0.012,,Concept,,HDFC;ICICI
+banking product,0.1626,7,0.019,0.5,0.014,0.021,product,,,HDFC;ICICI
+historical cost,0.1626,6,0.013,0.5,0.032,0.013,cost,,,HDFC;ICICI
+business strategy,0.1625,7,0.019,0.5,0.021,0.012,strategy,,,HDFC;ICICI
+customer base,0.1625,7,0.018,0.5,0.016,0.021,,Concept,,HDFC;SBI
+audit opinion,0.1625,6,0.016,0.5,0.022,0.017,opinion,,,HDFC;ICICI;SBI
+accrued interest,0.1624,6,0.019,0.5,0.009,0.026,balance; interest; market,,,HDFC;ICICI
+human capital,0.1622,8,0.022,0.5,0.009,0.017,capital,,,HDFC;ICICI;SBI
+branch network,0.1621,9,0.023,0.5,0.011,0.012,,Concept,,HDFC;ICICI;SBI
+risk appetite,0.162,8,0.021,0.5,0.015,0.012,,Concept,,HDFC;ICICI
+customer datum,0.1618,7,0.019,0.5,0.015,0.014,datum,,,HDFC;ICICI
+information technology,0.1617,7,0.019,0.5,0.018,0.01,technology,,,HDFC;ICICI;SBI
+bank employee,0.1617,6,0.019,0.5,0.016,0.013,employee,,,HDFC;ICICI
+credit facility,0.1617,6,0.015,0.5,0.022,0.013,facility,,,HDFC;ICICI;SBI
+superannuation fund,0.1617,6,0.016,0.5,0.015,0.021,fund,,,ICICI
+customer relationship,0.1614,7,0.019,0.5,0.006,0.024,relationship,,,HDFC;ICICI
+regulatory expectation,0.1614,6,0.016,0.5,0.019,0.014,,Concept,,HDFC;ICICI
+risk and compliance culture,0.1614,5,0.023,0.5,0.011,0.007,culture,,,ICICI
+bank operation,0.1613,7,0.019,0.5,0.018,0.007,operation,,,HDFC;ICICI
+home loan,0.1613,6,0.016,0.5,0.017,0.017,loan,,,HDFC;ICICI;SBI
+digital tool,0.1612,5,0.016,0.5,0.019,0.013,tool,,,HDFC;ICICI
+standing committee,0.161,5,0.016,0.5,0.018,0.013,committee,,,HDFC;ICICI
+customer focus,0.1609,6,0.019,0.5,0.013,0.011,focus,,,HDFC
+digital offering,0.1608,7,0.019,0.5,0.01,0.014,offering,,,HDFC;SBI
+customer satisfaction,0.1608,6,0.015,0.5,0.018,0.013,,Concept,,HDFC;SBI
+value proposition,0.1608,6,0.016,0.5,0.018,0.011,,Concept,,HDFC;ICICI;SBI
+bank account,0.1608,5,0.016,0.5,0.015,0.015,account,,,HDFC;ICICI;SBI
+rural customer,0.1607,5,0.016,0.5,0.011,0.02,customer,,,HDFC
+esg risk management framework,0.1605,5,0.023,0.5,0.007,0.007,risk management framework,,,HDFC
+premium income,0.1605,5,0.016,0.5,0.011,0.018,income,,,ICICI;SBI
+banking sector,0.1604,8,0.022,0.5,0.007,0.009,sector,,,HDFC;SBI
+digital innovation,0.1602,6,0.019,0.5,0.011,0.009,innovation,,,HDFC;ICICI;SBI
+internet banking,0.1602,6,0.016,0.5,0.013,0.014,banking; channel; service,,,ICICI
+fee income,0.1601,6,0.016,0.5,0.012,0.015,income,,,HDFC;ICICI;SBI
+regulatory framework,0.1601,5,0.013,0.5,0.017,0.015,framework,,,HDFC
+interest payment,0.16,8,0.022,0.5,0.01,0.002,payment,,,HDFC;ICICI
+international banking,0.1599,5,0.011,0.5,0.008,0.029,banking,,,SBI
+material risk,0.1597,8,0.005,0.5,0.03,0.014,risk,,,HDFC;ICICI
+global growth,0.1594,6,0.016,0.5,0.007,0.017,growth,,,HDFC;SBI
+risk assessment,0.1594,6,0.014,0.5,0.015,0.009,assessment,,,HDFC;ICICI;SBI
+wallet share,0.1594,5,0.016,0.5,0.009,0.013,,Concept,,HDFC;ICICI
+customer delight,0.1593,5,0.016,0.5,0.013,0.008,,Concept,,HDFC;ICICI
+hdfc capital,0.1591,6,0.016,0.5,0.01,0.01,capital,,,HDFC
+climate resilience,0.1591,5,0.016,0.5,0.012,0.008,resilience,,,HDFC
+customer complaint,0.1591,5,0.013,0.5,0.013,0.013,complaint,,,HDFC;ICICI
+entity,0.1587,68,0.143,0.0,0.212,0.44,,Concept,,HDFC;ICICI;SBI
+security receipt,0.1587,5,0.013,0.5,0.017,0.006,receipt,,,ICICI
+digital adoption,0.1585,5,0.013,0.5,0.012,0.011,adoption,,,HDFC
+sustainability goal,0.1585,5,0.016,0.5,0.012,0.003,goal,,,HDFC;ICICI
+fund manager,0.1583,5,0.013,0.5,0.01,0.012,,Concept,,HDFC
+market leader,0.1583,5,0.016,0.5,0.004,0.014,,Concept,,HDFC;SBI
+strategic investment,0.1583,5,0.016,0.5,0.01,0.005,investment,,,HDFC;SBI
+customer expectation,0.158,5,0.016,0.5,0.008,0.005,,Concept,,HDFC;ICICI;SBI
+private investment,0.158,5,0.012,0.5,0.007,0.015,investment,,,HDFC;SBI
+private equity,0.1577,5,0.013,0.5,0.007,0.012,equity,,,HDFC;ICICI;SBI
+customer trust,0.1575,5,0.016,0.5,0.007,0.005,trust,,,HDFC;ICICI
+internal audit,0.1575,5,0.009,0.5,0.015,0.01,audit,,,HDFC;ICICI;SBI
+regulatory body,0.1573,5,0.009,0.5,0.01,0.013,source,,,HDFC
+future growth,0.1569,5,0.013,0.5,0.006,0.009,growth,,,HDFC;ICICI
+account,0.1567,67,0.145,0.0,0.202,0.437,,Concept,,HDFC;ICICI;SBI
+secretarial audit,0.1565,8,0.0,0.5,0.021,0.016,audit,,,HDFC;ICICI;SBI
+management,0.156,84,0.182,0.0,0.297,0.219,skill,,,HDFC;ICICI;SBI
+customer convenience,0.1557,5,0.013,0.5,0.003,0.005,convenience,,,HDFC;SBI
+country,0.1556,66,0.141,0.0,0.102,0.573,,Concept,,HDFC;ICICI;SBI
+audit function,0.1556,5,0.006,0.5,0.012,0.006,function,,,HDFC;ICICI;SBI
+stakeholder,0.1527,65,0.138,0.0,0.18,0.456,,Concept,,HDFC;ICICI;SBI
+balance sheet date,0.1522,23,0.093,0.333,0.062,0.048,date,,,HDFC;ICICI;SBI
+icici security limited,0.1486,21,0.08,0.333,0.065,0.05,,Entity,,ICICI
+effect,0.1443,59,0.125,0.0,0.154,0.464,,Concept,,HDFC;ICICI;SBI
+information,0.142,71,0.15,0.0,0.185,0.349,,Concept,,HDFC;ICICI;SBI
+platform,0.1407,58,0.126,0.0,0.115,0.492,,Concept,,HDFC;ICICI;SBI
+sebi listing regulations,0.1405,15,0.06,0.333,0.077,0.028,listing regulations,,,HDFC;ICICI
+focus,0.139,56,0.117,0.0,0.116,0.499,,Concept,,HDFC;ICICI;SBI
+opportunity,0.1372,57,0.124,0.0,0.147,0.431,,Concept,,HDFC;ICICI;SBI
+non executive directors,0.1355,14,0.056,0.333,0.051,0.037,directors,,,HDFC;ICICI;SBI
+transaction,0.1338,63,0.133,0.0,0.178,0.344,,Concept,,HDFC;ICICI;SBI
+director,0.1307,55,0.11,0.0,0.175,0.381,employee,,,HDFC;ICICI;SBI
+icici bank limited,0.1301,11,0.044,0.333,0.056,0.023,,Entity,,ICICI
+material risk takers,0.1297,12,0.048,0.333,0.049,0.021,employee,,,HDFC
+share linked instrument,0.1291,13,0.052,0.333,0.038,0.022,instrument,,,HDFC;ICICI
+detail,0.1279,52,0.107,0.0,0.125,0.435,,Concept,,HDFC;ICICI;SBI
+value chain partner,0.1263,13,0.049,0.333,0.035,0.016,partner,,,HDFC;ICICI
+consolidated balance sheet,0.1233,9,0.036,0.333,0.036,0.024,balance sheet,,,HDFC;ICICI;SBI
+risk management framework,0.123,12,0.041,0.333,0.029,0.019,aspect; framework,,,HDFC;ICICI
+extant rbi guideline,0.1226,9,0.036,0.333,0.025,0.034,rbi guideline,,,HDFC;ICICI
+risk management group,0.1224,12,0.039,0.333,0.027,0.022,group,,,HDFC;ICICI
+and domestic subsidiary,0.1218,9,0.036,0.333,0.032,0.02,subsidiary,,,ICICI
+secretarial audit report,0.1217,9,0.036,0.333,0.026,0.027,report,,,HDFC;ICICI;SBI
+responsibility,0.121,57,0.119,0.0,0.2,0.262,,Concept,,HDFC;ICICI;SBI
+liquidity adjustment facility,0.1204,8,0.032,0.333,0.02,0.036,facility,,,ICICI;SBI
+regulation,0.1202,60,0.121,0.0,0.262,0.17,,Concept,,HDFC;ICICI;SBI
+intrinsic value method,0.1202,8,0.032,0.333,0.013,0.043,method,,,HDFC;ICICI
+core banking system,0.1193,8,0.032,0.333,0.025,0.021,system,,,HDFC;ICICI
+long term value,0.1185,9,0.028,0.333,0.024,0.026,value,,,HDFC;ICICI;SBI
+net promoter score,0.1184,9,0.032,0.333,0.025,0.014,,Concept,,HDFC;ICICI;SBI
+board level committees,0.1172,7,0.028,0.333,0.024,0.017,committees,,,SBI
+normal banking business,0.1155,5,0.02,0.333,0.027,0.021,business,,,HDFC;ICICI
+corporate social responsibility,0.1151,8,0.025,0.333,0.022,0.014,responsibility,,,HDFC;ICICI;SBI
+identified sustainability information,0.115,6,0.024,0.333,0.022,0.015,information,,,ICICI
+enhanced customer experience,0.1136,6,0.024,0.333,0.014,0.016,customer experience,,,HDFC;ICICI;SBI
+prudent risk management,0.1134,6,0.024,0.333,0.013,0.016,risk management,,,HDFC;ICICI;SBI
+hdfc bank parivartan,0.1133,8,0.028,0.333,0.014,0.005,parivartan,,,HDFC
+balance sheet size,0.1125,6,0.024,0.333,0.012,0.012,size,,,HDFC;ICICI
+late balance sheet,0.1123,5,0.016,0.333,0.017,0.023,balance sheet,,,HDFC;ICICI;SBI
+deferred tax asset,0.1122,5,0.02,0.333,0.01,0.022,asset,,,ICICI;SBI
+internal audit function,0.1118,5,0.02,0.333,0.019,0.007,audit function,,,HDFC;ICICI;SBI
+ifsc banking unit,0.1117,5,0.02,0.333,0.017,0.01,unit,,,HDFC;ICICI
+offshore banking unit,0.1113,5,0.02,0.333,0.01,0.016,unit,,,HDFC;ICICI
+unspent csr account,0.111,7,0.028,0.333,0.006,0.001,account,,,ICICI
+digital public infrastructure,0.1109,5,0.02,0.333,0.013,0.009,infrastructure,,,ICICI
+risk management policy,0.1106,5,0.015,0.333,0.019,0.011,policy,,,HDFC;ICICI
+information security group,0.1101,6,0.02,0.333,0.01,0.007,group,,,HDFC;ICICI
+non executive director,0.1096,5,0.016,0.333,0.015,0.007,executive director,,,HDFC;ICICI
+risk management practice,0.1095,5,0.016,0.333,0.014,0.007,practice,,,HDFC;SBI
+total variable pay,0.1094,5,0.02,0.333,0.01,0.003,variable pay,,,HDFC;ICICI
+prudent risk taking,0.1084,5,0.02,0.333,0.005,0.004,,Concept,,HDFC;ICICI
+effective risk management,0.1078,5,0.02,0.333,0.001,0.005,risk management,,,HDFC
+effort,0.1077,39,0.081,0.0,0.062,0.446,,Concept,,HDFC;ICICI;SBI
+meeting,0.1075,60,0.122,0.0,0.209,0.153,,Concept,,HDFC;ICICI;SBI
+loss,0.107,54,0.106,0.0,0.15,0.267,,Concept,,HDFC;ICICI;SBI
+performance,0.1067,55,0.116,0.0,0.155,0.233,,Concept,,HDFC;ICICI;SBI
+interest rate derivative,0.1061,5,0.016,0.333,0.002,0.001,derivative,,,ICICI;SBI
+chief risk officer,0.1058,5,0.0,0.333,0.017,0.016,,Concept,,HDFC;ICICI
+consolidated financial statement,0.1049,38,0.156,0.0,0.169,0.11,financial statement,,,HDFC;ICICI;SBI
+member,0.1042,54,0.11,0.0,0.194,0.18,,Concept,,HDFC;ICICI;SBI
+government,0.104,47,0.098,0.0,0.117,0.31,customer,,,HDFC;ICICI;SBI
+change,0.1023,58,0.121,0.0,0.207,0.124,,Concept,,HDFC;ICICI;SBI
+report,0.102,52,0.107,0.0,0.152,0.228,,Concept,,HDFC;ICICI;SBI
+nomination and remuneration committee,0.0998,9,0.042,0.25,0.036,0.019,committee,,,HDFC;SBI
+option,0.099,52,0.105,0.0,0.14,0.228,,Concept,,HDFC;ICICI;SBI
+opinion,0.0986,48,0.093,0.0,0.214,0.155,,Concept,,HDFC;ICICI;SBI
+scheme,0.0952,53,0.109,0.0,0.143,0.19,,Scheme,,HDFC;ICICI;SBI
+procedure,0.0951,51,0.104,0.0,0.191,0.137,,Concept,,HDFC;ICICI;SBI
+reference,0.0927,43,0.084,0.0,0.23,0.115,,Concept,,HDFC;ICICI;SBI
+projected unit credit method,0.0905,6,0.028,0.25,0.018,0.015,method,,,HDFC;ICICI;SBI
+gross premium valuation method,0.0897,5,0.023,0.25,0.01,0.031,method,,,HDFC
+group chief risk officer,0.0892,6,0.028,0.25,0.013,0.013,chief risk officer,,,HDFC;SBI
+standalone financial statement,0.0872,31,0.122,0.0,0.159,0.085,financial statement,,,HDFC;ICICI;SBI
+system,0.0864,52,0.109,0.0,0.162,0.106,aspect,,,HDFC;ICICI;SBI
+premium,0.085,48,0.096,0.0,0.178,0.106,,Concept,,HDFC;ICICI;SBI
+implementation,0.0793,46,0.096,0.0,0.129,0.132,,Concept,,HDFC;ICICI;SBI
+nrc,0.079,45,0.09,0.0,0.152,0.113,,Concept,,HDFC;SBI
+impact,0.0788,47,0.097,0.0,0.132,0.122,,Concept,,HDFC;ICICI;SBI
+unit,0.0764,45,0.091,0.0,0.132,0.12,,Concept,,HDFC;ICICI;SBI
+commitment,0.0764,41,0.084,0.0,0.081,0.204,,Concept,,HDFC;ICICI;SBI
+purpose,0.0753,44,0.09,0.0,0.146,0.097,,Concept,,HDFC;ICICI;SBI
+sale,0.0741,44,0.09,0.0,0.142,0.095,,Concept,,HDFC;ICICI;SBI
+grant,0.0739,40,0.077,0.0,0.114,0.161,,Concept,,HDFC;ICICI
+principle,0.0731,38,0.077,0.0,0.093,0.183,,Concept,,HDFC;ICICI;SBI
+act,0.0722,38,0.068,0.0,0.186,0.074,,Concept,,HDFC;ICICI;SBI
+exposure,0.0711,46,0.095,0.0,0.099,0.12,,Concept,,HDFC;ICICI;SBI
+segment,0.0703,38,0.077,0.0,0.076,0.188,,Concept,,HDFC;ICICI;SBI
+loss account,0.0683,49,0.003,0.0,0.172,0.219,account,,,HDFC;ICICI;SBI
+nature,0.0677,39,0.079,0.0,0.114,0.115,,Concept,,HDFC;ICICI;SBI
+approval,0.0666,38,0.076,0.0,0.142,0.077,business,,,HDFC;ICICI;SBI
+approach,0.0664,38,0.077,0.0,0.087,0.147,,Concept,,HDFC;ICICI;SBI
+independent directors,0.0648,29,0.089,0.0,0.119,0.067,director; directors; members; non executive director,,,HDFC;ICICI;SBI
+resilience,0.0647,40,0.083,0.0,0.097,0.109,,Concept,,HDFC;ICICI;SBI
+assessment,0.0646,38,0.078,0.0,0.126,0.081,,Concept,,HDFC;ICICI;SBI
+variable pay,0.0643,36,0.111,0.0,0.08,0.063,remuneration,,,HDFC;ICICI
+access,0.0634,39,0.081,0.0,0.088,0.117,,Concept,,HDFC;ICICI;SBI
+contribution,0.062,38,0.074,0.0,0.113,0.089,,Concept,,HDFC;ICICI;SBI
+objective,0.0617,37,0.075,0.0,0.108,0.092,,Concept,,HDFC;ICICI;SBI
+payment,0.0615,39,0.081,0.0,0.104,0.083,service,,,HDFC;ICICI;SBI
+need,0.0609,39,0.08,0.0,0.101,0.084,,Concept,,HDFC;ICICI;SBI
+control,0.0605,33,0.065,0.0,0.147,0.056,,Concept,,HDFC;ICICI;SBI
+internal financial control,0.06,23,0.077,0.0,0.105,0.081,control,,,HDFC;ICICI;SBI
+fraud,0.0596,33,0.065,0.0,0.138,0.062,,Concept,,HDFC;ICICI;SBI
+companies act,0.0562,25,0.077,0.0,0.112,0.046,act,,,HDFC;ICICI
+appointment,0.0559,30,0.06,0.0,0.128,0.063,,Concept,,HDFC;ICICI;SBI
+matter,0.0553,36,0.072,0.0,0.087,0.086,,Concept,,HDFC;ICICI;SBI
+project,0.0553,34,0.069,0.0,0.055,0.134,,Concept,,HDFC;ICICI;SBI
+guideline,0.0553,32,0.058,0.0,0.106,0.093,framework,,,HDFC;ICICI;SBI
+development,0.0548,32,0.065,0.0,0.09,0.095,,Concept,,HDFC;ICICI;SBI
+applicable law,0.0546,23,0.074,0.0,0.099,0.059,law,,,HDFC;ICICI;SBI
+review,0.0533,33,0.066,0.0,0.108,0.058,,Concept,,HDFC;ICICI;SBI
+activity,0.053,34,0.069,0.0,0.107,0.051,,Concept,,HDFC;ICICI;SBI
+business centre,0.053,28,0.089,0.0,0.065,0.06,centre; multiple channel; necessary action; stakeholder,,,ICICI
+eligible employee,0.0529,26,0.084,0.0,0.07,0.063,employee,,,HDFC;ICICI;SBI
+team,0.0528,35,0.071,0.0,0.092,0.064,,Concept,,HDFC;ICICI;SBI
+listing regulations,0.0519,25,0.032,0.0,0.104,0.133,regulations,,,HDFC;ICICI;SBI
+material misstatement,0.0518,20,0.063,0.0,0.111,0.05,,Concept,,HDFC;ICICI;SBI
+trust,0.051,32,0.063,0.0,0.095,0.066,,Entity,,HDFC;ICICI;SBI
+community,0.0508,32,0.065,0.0,0.093,0.064,,Concept,,HDFC;ICICI;SBI
+chairman,0.0507,32,0.064,0.0,0.079,0.085,board,,,HDFC;ICICI;SBI
+requirement,0.0507,29,0.056,0.0,0.103,0.069,,Concept,,HDFC;ICICI;SBI
+committees,0.0502,29,0.055,0.0,0.107,0.065,,Concept,,HDFC;ICICI;SBI
+office,0.0493,31,0.061,0.0,0.084,0.073,,Concept,,HDFC;ICICI;SBI
+straight line basis,0.0492,19,0.076,0.0,0.09,0.031,,Concept,,HDFC;ICICI;SBI
+event,0.0491,31,0.061,0.0,0.112,0.035,,Concept,,HDFC;ICICI;SBI
+standalone financial statements,0.049,20,0.081,0.0,0.069,0.045,,Concept,,HDFC;SBI
+experience,0.048,31,0.061,0.0,0.108,0.035,,Concept,,HDFC;ICICI;SBI
+category,0.0476,32,0.065,0.0,0.092,0.045,,Concept,,HDFC;ICICI;SBI
+engagement,0.0475,30,0.059,0.0,0.076,0.078,,Concept,,HDFC;ICICI;SBI
+compensation policy,0.0472,23,0.071,0.0,0.064,0.063,policy,,,HDFC;ICICI;SBI
+monitoring,0.047,30,0.06,0.0,0.102,0.038,activity,,,HDFC;ICICI;SBI
+culture,0.0464,32,0.064,0.0,0.086,0.045,,Concept,,HDFC;ICICI;SBI
+senior management,0.0463,22,0.067,0.0,0.086,0.038,employee; management,,,HDFC;ICICI
+code,0.0462,28,0.055,0.0,0.089,0.062,,Concept,,HDFC;ICICI;SBI
+internal control,0.0461,20,0.06,0.0,0.087,0.051,control,,,HDFC;ICICI;SBI
+role,0.0455,30,0.059,0.0,0.079,0.06,factor,,,HDFC;ICICI;SBI
+disclosure,0.0455,28,0.054,0.0,0.088,0.06,consolidated financial statements; standalone financial statement; standalone financial statements,,,HDFC;ICICI;SBI
+reasonable assurance,0.0453,18,0.051,0.0,0.107,0.042,assurance,,,HDFC;ICICI;SBI
+support,0.0449,30,0.06,0.0,0.08,0.054,business line,,,HDFC;ICICI;SBI
+environment,0.0449,28,0.056,0.0,0.089,0.051,,Concept,,HDFC;ICICI;SBI
+associate,0.0436,19,0.035,0.0,0.07,0.116,,Concept,,HDFC;ICICI;SBI
+valuation,0.0427,25,0.044,0.0,0.082,0.071,,Concept,,HDFC;ICICI;SBI
+tax,0.0423,23,0.044,0.0,0.088,0.063,,Concept,,HDFC;ICICI;SBI
+journey,0.0414,28,0.055,0.0,0.051,0.079,,Concept,,HDFC;ICICI
+discount,0.0413,19,0.036,0.0,0.118,0.034,,Concept,,HDFC;ICICI;SBI
+borrower,0.0412,26,0.051,0.0,0.065,0.07,,Concept,,HDFC;ICICI;SBI
+rule,0.0405,21,0.039,0.0,0.098,0.048,,Concept,,HDFC;ICICI;SBI
+datum,0.0401,28,0.055,0.0,0.067,0.048,aspect,,,HDFC;ICICI;SBI
+complaint,0.0399,27,0.052,0.0,0.074,0.045,,Concept,,HDFC;ICICI;SBI
+executive director,0.0399,23,0.065,0.0,0.063,0.031,director,,,HDFC;ICICI;SBI
+increase,0.0395,28,0.055,0.0,0.066,0.047,,Concept,,HDFC;ICICI;SBI
+waste,0.0394,29,0.056,0.0,0.044,0.072,,Concept,,HDFC;ICICI;SBI
+letter,0.0394,26,0.05,0.0,0.073,0.048,,Concept,,HDFC;ICICI;SBI
+error,0.0394,17,0.034,0.0,0.106,0.044,,Concept,,ICICI;SBI
+guidance note,0.0391,14,0.041,0.0,0.096,0.037,note,,,HDFC;ICICI;SBI
+function,0.039,25,0.049,0.0,0.086,0.032,,Concept,,HDFC;ICICI;SBI
+individual,0.0388,26,0.051,0.0,0.063,0.055,customer base,,,HDFC;ICICI;SBI
+scope,0.0388,25,0.046,0.0,0.085,0.039,,Concept,,HDFC;ICICI;SBI
+time directors,0.0388,19,0.055,0.0,0.073,0.034,directors; employee,,,HDFC;SBI
+contract,0.0387,26,0.048,0.0,0.069,0.053,,Concept,,HDFC;ICICI;SBI
+inception,0.0384,24,0.047,0.0,0.08,0.039,,Concept,,HDFC;ICICI;SBI
+wide range,0.0384,20,0.058,0.0,0.061,0.038,range,,,HDFC;ICICI;SBI
+transparency,0.0383,25,0.05,0.0,0.08,0.033,,Concept,,HDFC;ICICI;SBI
+effectiveness,0.0382,24,0.044,0.0,0.083,0.04,,Concept,,HDFC;ICICI;SBI
+criterion,0.038,21,0.04,0.0,0.095,0.033,,Concept,,HDFC;ICICI;SBI
+regulations,0.0379,18,0.025,0.0,0.094,0.069,,Concept,,HDFC;ICICI;SBI
+inter alia,0.0379,16,0.048,0.0,0.089,0.021,,Concept,,HDFC;ICICI;SBI
+operational efficiency,0.0377,19,0.062,0.0,0.038,0.056,efficiency,,,HDFC;ICICI;SBI
+adherence,0.0376,24,0.047,0.0,0.071,0.045,,Concept,,HDFC;ICICI;SBI
+recovery,0.0374,23,0.045,0.0,0.065,0.058,,Concept,,HDFC;ICICI;SBI
+annual report,0.037,20,0.05,0.0,0.065,0.044,report,,,HDFC;ICICI;SBI
+managing director,0.037,20,0.058,0.0,0.058,0.033,director,,,HDFC;ICICI;SBI
+remuneration,0.0369,22,0.04,0.0,0.088,0.036,,Concept,,HDFC;ICICI;SBI
+plan,0.0366,20,0.037,0.0,0.094,0.032,,Concept,,HDFC;ICICI;SBI
+form,0.0364,26,0.051,0.0,0.062,0.042,,Concept,,HDFC;ICICI;SBI
+life,0.036,22,0.042,0.0,0.064,0.058,,Concept,,HDFC;ICICI;SBI
+derivative contract,0.0358,19,0.057,0.0,0.047,0.044,contract,,,HDFC;SBI
+fixed pay,0.0357,20,0.061,0.0,0.047,0.034,remuneration,,,HDFC;ICICI
+compensation,0.0354,23,0.043,0.0,0.08,0.03,,Concept,,HDFC;ICICI
+collaboration,0.0352,27,0.055,0.0,0.053,0.036,,Concept,,HDFC;ICICI;SBI
+issue,0.0349,20,0.039,0.0,0.083,0.032,,Concept,,HDFC;ICICI;SBI
+organisation,0.0347,23,0.045,0.0,0.068,0.035,,Concept,,HDFC;ICICI;SBI
+integrity,0.0347,21,0.04,0.0,0.077,0.035,,Concept,,HDFC;ICICI;SBI
+alignment,0.0345,24,0.047,0.0,0.069,0.029,,Concept,,HDFC;ICICI;SBI
+collection,0.0345,22,0.043,0.0,0.049,0.065,service,,,HDFC;ICICI;SBI
+mumbai,0.0344,26,0.052,0.0,0.051,0.04,,Concept,,HDFC;ICICI;SBI
+parivartan,0.0344,24,0.045,0.0,0.052,0.054,,Concept,,HDFC
+condition,0.0343,19,0.036,0.0,0.082,0.035,,Concept,,HDFC;ICICI;SBI
+disclosure requirements,0.0343,12,0.034,0.0,0.065,0.062,,Concept,,HDFC;ICICI;SBI
+scale,0.0341,24,0.047,0.0,0.054,0.045,,Concept,,HDFC;ICICI;SBI
+result,0.034,24,0.046,0.0,0.057,0.043,,Concept,,HDFC;ICICI;SBI
+instrument,0.0338,19,0.034,0.0,0.084,0.034,,Concept,,HDFC;ICICI;SBI
+client,0.0337,26,0.051,0.0,0.048,0.042,,Concept,,HDFC;ICICI;SBI
+efficiency,0.0337,23,0.042,0.0,0.07,0.033,,Concept,,HDFC;ICICI;SBI
+financial statement,0.0337,23,0.028,0.0,0.086,0.045,integrated annual report; statement,,,HDFC;ICICI;SBI
+consolidated financial statements,0.0337,12,0.048,0.0,0.065,0.027,,Concept,,HDFC;SBI
+location,0.0336,24,0.047,0.0,0.051,0.047,,Concept,,HDFC;ICICI;SBI
+channel,0.0336,22,0.042,0.0,0.065,0.039,group,,,HDFC;ICICI
+receipt,0.0334,21,0.039,0.0,0.065,0.045,,Concept,,HDFC;ICICI;SBI
+premise,0.0333,24,0.046,0.0,0.066,0.026,,Concept,,HDFC;ICICI;SBI
+ability,0.0332,23,0.045,0.0,0.054,0.044,,Concept,,HDFC;ICICI;SBI
+communication,0.033,21,0.041,0.0,0.074,0.026,group,,,HDFC;ICICI;SBI
+classification,0.0329,16,0.025,0.0,0.092,0.039,,Concept,,HDFC;ICICI;SBI
+accountability,0.0326,20,0.039,0.0,0.069,0.035,,Concept,,HDFC;SBI
+claim,0.0321,23,0.045,0.0,0.059,0.03,,Concept,,HDFC;ICICI;SBI
+maturity,0.0321,17,0.031,0.0,0.084,0.03,,Concept,,HDFC;ICICI;SBI
+derivative,0.032,21,0.038,0.0,0.048,0.062,,Concept,,HDFC;ICICI;SBI
+sector,0.0319,22,0.042,0.0,0.054,0.041,,Concept,,HDFC;ICICI;SBI
+composition,0.0317,17,0.03,0.0,0.078,0.037,parameter,,,HDFC;ICICI;SBI
+financial literacy,0.0315,17,0.051,0.0,0.053,0.02,community development,,,HDFC;ICICI;SBI
+afs,0.0314,16,0.026,0.0,0.079,0.044,,Concept,,HDFC;ICICI;SBI
+programme,0.0313,23,0.045,0.0,0.051,0.036,,Concept,,HDFC;ICICI;SBI
+person,0.0313,18,0.033,0.0,0.075,0.032,,Concept,,HDFC;ICICI;SBI
+sbi act,0.0313,14,0.044,0.0,0.05,0.039,act,,,SBI
+innovation,0.031,22,0.042,0.0,0.061,0.027,,Concept,,HDFC;ICICI;SBI
+related party transaction,0.031,15,0.048,0.0,0.042,0.038,transaction,,,HDFC;ICICI
+feedback,0.0309,19,0.036,0.0,0.053,0.051,,Concept,,HDFC;ICICI;SBI
+scalability,0.0309,17,0.035,0.0,0.049,0.061,,Concept,,HDFC;ICICI;SBI
+awareness,0.0307,21,0.041,0.0,0.052,0.04,community development,,,HDFC;ICICI;SBI
+industry,0.0306,22,0.043,0.0,0.05,0.037,,Concept,,HDFC;ICICI;SBI
+hedged item,0.0306,12,0.038,0.0,0.044,0.057,,Concept,,HDFC;ICICI;SBI
+identification,0.0302,19,0.037,0.0,0.065,0.029,,Concept,,HDFC;ICICI;SBI
+joint venture,0.0302,12,0.034,0.0,0.057,0.045,,Concept,,ICICI;SBI
+solution,0.0301,21,0.041,0.0,0.04,0.051,service,,,HDFC;ICICI
+ecosystem,0.0301,20,0.039,0.0,0.057,0.035,,Concept,,HDFC;ICICI
+ehdfc limited,0.03,15,0.045,0.0,0.038,0.044,,Entity,,HDFC
+independent director,0.03,15,0.044,0.0,0.045,0.038,director; independent directors,,,HDFC;ICICI;SBI
+conduct,0.0298,17,0.031,0.0,0.068,0.035,,Concept,,HDFC;ICICI;SBI
+independence,0.0296,17,0.032,0.0,0.07,0.028,,Concept,,HDFC;ICICI;SBI
+insight,0.0291,20,0.039,0.0,0.058,0.026,,Concept,,HDFC;ICICI;SBI
+sitting fee,0.0291,13,0.041,0.0,0.048,0.034,fee,,,HDFC;ICICI;SBI
+fvtpl,0.0288,15,0.028,0.0,0.064,0.042,,Concept,,HDFC;ICICI;SBI
+insurance company,0.0287,13,0.036,0.0,0.052,0.038,company,,,HDFC;ICICI;SBI
+standards,0.0287,11,0.02,0.0,0.085,0.032,,Concept,,HDFC;ICICI;SBI
+infrastructure,0.0286,19,0.036,0.0,0.049,0.041,lending; technology,,,HDFC;ICICI;SBI
+partnership,0.0285,22,0.042,0.0,0.042,0.035,,Concept,,HDFC;ICICI;SBI
+bgrnc,0.0283,15,0.03,0.0,0.066,0.03,,Concept,,ICICI
+skill,0.028,18,0.034,0.0,0.068,0.015,,Concept,,HDFC;ICICI;SBI
+reporting,0.028,17,0.031,0.0,0.059,0.036,activity,,,HDFC;ICICI;SBI
+guidance,0.0278,16,0.027,0.0,0.064,0.036,,Concept,,HDFC;ICICI;SBI
+stock exchange,0.0278,14,0.039,0.0,0.047,0.032,exchange,,,HDFC;ICICI;SBI
+farmer,0.0277,21,0.041,0.0,0.04,0.036,,Concept,,HDFC;SBI
+nps,0.0277,20,0.038,0.0,0.046,0.035,,Concept,,HDFC;ICICI;SBI
+alco,0.0277,19,0.038,0.0,0.051,0.027,,Concept,,HDFC;ICICI;SBI
+direction,0.0275,14,0.025,0.0,0.072,0.029,,Concept,,HDFC;ICICI;SBI
+application,0.0273,21,0.041,0.0,0.046,0.026,,Concept,,HDFC;ICICI;SBI
+law,0.0273,16,0.028,0.0,0.058,0.04,,Concept,,HDFC;ICICI;SBI
+future,0.0271,20,0.038,0.0,0.045,0.032,,Concept,,HDFC;ICICI;SBI
+resolution,0.027,19,0.036,0.0,0.043,0.039,,Concept,,HDFC;ICICI;SBI
+progress,0.027,18,0.034,0.0,0.056,0.026,,Concept,,HDFC;ICICI;SBI
+consideration,0.0268,17,0.032,0.0,0.058,0.027,,Concept,,HDFC;ICICI;SBI
+benefit,0.0267,19,0.035,0.0,0.054,0.023,,Concept,,HDFC;ICICI;SBI
+high level,0.0266,13,0.042,0.0,0.038,0.029,,Concept,,HDFC;ICICI;SBI
+aspect,0.0265,19,0.037,0.0,0.046,0.029,,Concept,,HDFC;ICICI;SBI
+education,0.0265,16,0.03,0.0,0.067,0.017,,Concept,,HDFC;ICICI;SBI
+oversight,0.0264,19,0.036,0.0,0.045,0.033,,Concept,,HDFC;ICICI;SBI
+commission,0.0264,16,0.029,0.0,0.053,0.038,acquisition cost,,,HDFC;ICICI;SBI
+financial institution,0.0264,15,0.043,0.0,0.033,0.031,institution,,,HDFC;ICICI;SBI
+measure,0.0259,19,0.036,0.0,0.044,0.03,,Concept,,HDFC;ICICI;SBI
+knowledge,0.0259,16,0.03,0.0,0.054,0.031,,Concept,,HDFC;ICICI;SBI
+mechanism,0.0259,16,0.03,0.0,0.045,0.043,,Concept,,HDFC;ICICI;SBI
+trading,0.0258,17,0.032,0.0,0.038,0.047,,Concept,,HDFC;ICICI;SBI
+note,0.0257,19,0.03,0.0,0.046,0.039,,Concept,,HDFC;ICICI
+hdfc limited,0.0251,15,0.045,0.0,0.031,0.022,,Entity,,HDFC
+transfer,0.0251,13,0.023,0.0,0.065,0.027,,Concept,,HDFC;ICICI;SBI
+centre,0.0249,18,0.032,0.0,0.055,0.017,,Concept,,HDFC;ICICI;SBI
+icici foundation,0.0249,15,0.045,0.0,0.032,0.019,foundation,,,ICICI
+integration,0.0247,18,0.035,0.0,0.043,0.026,multiple channel,,,HDFC;ICICI;SBI
+decision making,0.0247,15,0.045,0.0,0.035,0.014,,Concept,,HDFC;ICICI;SBI
+response,0.0246,18,0.034,0.0,0.043,0.028,,Concept,,HDFC;ICICI;SBI
+msme,0.0246,17,0.032,0.0,0.05,0.023,lending,,,HDFC;SBI
+stock option,0.0246,14,0.035,0.0,0.036,0.034,option,,,HDFC;ICICI
+ongoing basis,0.0246,13,0.042,0.0,0.039,0.015,,Concept,,HDFC;ICICI;SBI
+user,0.0245,16,0.03,0.0,0.057,0.017,,Concept,,HDFC;ICICI;SBI
+core,0.0243,16,0.029,0.0,0.044,0.035,,Concept,,HDFC;ICICI;SBI
+guarantee,0.0243,11,0.019,0.0,0.06,0.037,,Concept,,HDFC;ICICI;SBI
+power,0.0242,16,0.031,0.0,0.052,0.02,,Concept,,HDFC;ICICI;SBI
+obligations,0.0242,10,0.016,0.0,0.059,0.046,,Concept,,HDFC;ICICI;SBI
+leadership,0.0241,18,0.034,0.0,0.041,0.026,employee; programme,,,HDFC;ICICI;SBI
+derivative transaction,0.024,14,0.045,0.0,0.025,0.021,transaction,,,HDFC;ICICI;SBI
+understanding,0.0239,13,0.024,0.0,0.05,0.037,,Concept,,HDFC;ICICI;SBI
+quality,0.0238,15,0.027,0.0,0.06,0.015,,Concept,,HDFC;ICICI;SBI
+rate,0.0238,15,0.027,0.0,0.047,0.033,,Concept,,HDFC;ICICI;SBI
+accrual basis,0.0238,13,0.041,0.0,0.026,0.028,,Concept,,HDFC;ICICI;SBI
+availability,0.0235,14,0.026,0.0,0.056,0.021,,Concept,,HDFC;ICICI;SBI
+host country regulation,0.0235,8,0.032,0.0,0.031,0.041,regulation,,,ICICI
+exercise,0.0234,19,0.034,0.0,0.035,0.031,,Concept,,HDFC;ICICI;SBI
+profitability,0.0234,17,0.032,0.0,0.037,0.031,,Concept,,HDFC;ICICI;SBI
+improvement,0.0233,17,0.032,0.0,0.041,0.026,,Concept,,HDFC;ICICI;SBI
+arrangement,0.0233,12,0.019,0.0,0.055,0.037,,Concept,,HDFC;ICICI;SBI
+indian institute,0.0232,11,0.035,0.0,0.036,0.026,institute,,,HDFC;ICICI;SBI
+state,0.0231,18,0.035,0.0,0.038,0.022,,Concept,,HDFC;ICICI;SBI
+partner,0.0231,17,0.032,0.0,0.045,0.02,counterpartie,,,HDFC;ICICI
+actuarial valuation,0.0231,14,0.036,0.0,0.029,0.031,valuation,,,HDFC;ICICI;SBI
+livelihood,0.0231,14,0.026,0.0,0.058,0.016,,Concept,,HDFC;ICICI;SBI
+recommendation,0.023,12,0.021,0.0,0.06,0.023,,Concept,,HDFC;ICICI
+position,0.0229,19,0.036,0.0,0.027,0.033,,Concept,,HDFC;ICICI;SBI
+accuracy,0.0228,15,0.029,0.0,0.051,0.017,,Concept,,HDFC;ICICI;SBI
+adoption,0.0228,15,0.027,0.0,0.048,0.025,,Concept,,HDFC;ICICI;SBI
+reinsurance,0.0228,14,0.025,0.0,0.05,0.028,,Concept,,ICICI;SBI
+htm,0.0228,10,0.017,0.0,0.065,0.027,,Concept,,HDFC;ICICI;SBI
+adequate internal financial control,0.0228,6,0.027,0.0,0.051,0.019,internal financial control,,,HDFC;ICICI
+expertise,0.0226,14,0.026,0.0,0.047,0.027,,Concept,,HDFC;ICICI;SBI
+ministry,0.0226,13,0.026,0.0,0.053,0.018,,Regulator,,HDFC;ICICI;SBI
+exercise price,0.0226,11,0.035,0.0,0.033,0.026,price,,,HDFC;ICICI
+evaluation,0.0224,14,0.025,0.0,0.046,0.029,,Concept,,HDFC;ICICI;SBI
+reward,0.0223,14,0.026,0.0,0.042,0.031,,Concept,,HDFC;ICICI;SBI
+certificate,0.0223,13,0.024,0.0,0.043,0.036,,Concept,,HDFC;ICICI;SBI
+discussion,0.0222,15,0.028,0.0,0.041,0.028,,Concept,,HDFC;ICICI;SBI
+work,0.0221,14,0.026,0.0,0.048,0.024,,Concept,,HDFC;ICICI;SBI
+instance,0.022,15,0.028,0.0,0.035,0.035,,Concept,,HDFC;ICICI
+healthcare,0.0219,13,0.024,0.0,0.052,0.02,,Concept,,HDFC;ICICI
+hdfc life,0.0219,12,0.038,0.0,0.022,0.028,ind as; life,,,HDFC
+fee,0.0217,15,0.027,0.0,0.044,0.023,,Concept,,HDFC;ICICI;SBI
+pillar,0.0217,15,0.028,0.0,0.023,0.048,,Concept,,HDFC;ICICI
+group entity,0.0216,11,0.035,0.0,0.032,0.02,entity,,,HDFC;ICICI;SBI
+view,0.0214,14,0.026,0.0,0.035,0.036,,Concept,,HDFC;ICICI;SBI
+class,0.0213,18,0.034,0.0,0.023,0.031,,Concept,,HDFC;SBI
+defined contribution plan,0.0213,9,0.036,0.0,0.032,0.016,plan,,,HDFC;ICICI;SBI
+debenture,0.0212,14,0.026,0.0,0.04,0.027,,Concept,,HDFC;ICICI;SBI
+basis point,0.0212,11,0.035,0.0,0.024,0.028,,Concept,,HDFC;ICICI;SBI
+tool,0.0211,15,0.028,0.0,0.04,0.022,,Concept,,HDFC;ICICI
+relationship,0.0211,14,0.025,0.0,0.047,0.02,datum,,,HDFC;ICICI;SBI
+treasury,0.0211,13,0.023,0.0,0.039,0.034,life,,,HDFC;ICICI
+input,0.0209,15,0.028,0.0,0.04,0.019,,Concept,,HDFC;ICICI
+company secretary,0.0207,10,0.029,0.0,0.028,0.034,,Concept,,HDFC;ICICI
+range,0.0206,18,0.029,0.0,0.037,0.021,,Concept,,HDFC;ICICI;SBI
+accounting,0.0205,12,0.021,0.0,0.052,0.018,activity,,,HDFC;ICICI;SBI
+foreign office,0.0205,9,0.025,0.0,0.038,0.026,office,,,SBI
+operating effectiveness,0.0205,8,0.016,0.0,0.05,0.034,effectiveness,,,HDFC;ICICI;SBI
+importance,0.0204,16,0.03,0.0,0.033,0.023,,Concept,,HDFC;ICICI;SBI
+exchange,0.0203,16,0.029,0.0,0.031,0.027,partner,,,HDFC;ICICI;SBI
+action,0.0202,15,0.027,0.0,0.036,0.022,,Concept,,HDFC;ICICI;SBI
+atm,0.0202,14,0.026,0.0,0.038,0.023,service,,,HDFC;ICICI;SBI
+hdfc ergo,0.0202,12,0.035,0.0,0.025,0.02,,Concept,,HDFC
+safety,0.0199,14,0.026,0.0,0.039,0.019,,Concept,,HDFC;ICICI;SBI
+foreign exchange,0.0199,10,0.028,0.0,0.031,0.026,exchange,,,HDFC;ICICI
+time director,0.0198,8,0.025,0.0,0.041,0.018,director,,,HDFC;ICICI
+accessibility,0.0197,14,0.026,0.0,0.036,0.023,,Concept,,HDFC;ICICI;SBI
+digitalisation,0.0196,15,0.028,0.0,0.027,0.029,,Concept,,HDFC;SBI
+practice,0.0196,14,0.025,0.0,0.032,0.029,,Concept,,HDFC;ICICI;SBI
+institution,0.0196,13,0.023,0.0,0.03,0.038,,Concept,,HDFC;ICICI;SBI
+icai,0.0196,12,0.024,0.0,0.04,0.021,,Concept,,HDFC;ICICI;SBI
+central government,0.0196,10,0.029,0.0,0.033,0.02,government,,,HDFC;ICICI;SBI
+trustee,0.0194,11,0.022,0.0,0.036,0.031,,Concept,,HDFC;ICICI;SBI
+material respect,0.0193,6,0.019,0.0,0.051,0.017,,Concept,,HDFC;ICICI;SBI
+presence,0.0192,15,0.028,0.0,0.027,0.026,,Concept,,HDFC;ICICI;SBI
+debt,0.0192,13,0.023,0.0,0.036,0.027,investment,,,HDFC;ICICI;SBI
+notice,0.0192,13,0.023,0.0,0.04,0.022,,Concept,,HDFC;ICICI
+accounting policy,0.0192,8,0.025,0.0,0.032,0.027,policy,,,HDFC;ICICI;SBI
+amalgamation,0.0191,15,0.026,0.0,0.027,0.031,,Concept,,HDFC
+succession planning,0.0191,11,0.032,0.0,0.024,0.021,,Concept,,HDFC;ICICI;SBI
+diminution,0.0191,9,0.016,0.0,0.045,0.03,,Concept,,HDFC;ICICI;SBI
+financial reporting,0.0191,8,0.017,0.0,0.045,0.029,reporting,,,HDFC;SBI
+health,0.019,13,0.024,0.0,0.045,0.011,benefit; product,,,HDFC;ICICI;SBI
+provisioning,0.0189,13,0.023,0.0,0.038,0.022,,Concept,,HDFC;ICICI;SBI
+insurance,0.0189,12,0.021,0.0,0.045,0.018,product; service,,,HDFC;SBI
+auditor report,0.0189,9,0.019,0.0,0.042,0.026,report,,,HDFC;ICICI;SBI
+cybersecurity,0.0188,13,0.023,0.0,0.038,0.02,,Concept,,HDFC;ICICI;SBI
+reliability,0.0187,12,0.022,0.0,0.028,0.035,,Concept,,HDFC;ICICI
+record,0.0187,11,0.019,0.0,0.044,0.023,,Concept,,HDFC;ICICI;SBI
+finance,0.0186,13,0.023,0.0,0.04,0.016,,Concept,,HDFC;SBI
+society,0.0186,13,0.023,0.0,0.037,0.021,,Concept,,HDFC;ICICI
+amendment,0.0186,10,0.018,0.0,0.032,0.04,,Concept,,HDFC;ICICI;SBI
+artificial intelligence,0.0186,10,0.032,0.0,0.027,0.014,scale,,,HDFC;ICICI
+integrated annual report,0.0186,8,0.032,0.0,0.025,0.016,annual report,,,HDFC
+capability,0.0185,14,0.026,0.0,0.035,0.017,,Concept,,HDFC;ICICI
+decade,0.0185,14,0.026,0.0,0.026,0.027,,Concept,,HDFC;ICICI;SBI
+aif,0.0185,11,0.02,0.0,0.038,0.026,,Concept,,HDFC;ICICI;SBI
+key managerial personnel,0.0184,7,0.028,0.0,0.034,0.012,employee,,,HDFC;ICICI
+emission,0.0183,13,0.022,0.0,0.028,0.033,,Concept,,HDFC;ICICI
+diversity,0.0182,13,0.023,0.0,0.038,0.016,,Concept,,HDFC;ICICI;SBI
+grievance,0.0182,12,0.021,0.0,0.035,0.027,,Concept,,HDFC;ICICI
+design,0.0182,10,0.018,0.0,0.047,0.018,,Concept,,HDFC;ICICI;SBI
+analysis,0.0181,13,0.024,0.0,0.036,0.017,,Concept,,HDFC;ICICI;SBI
+decision,0.0181,12,0.02,0.0,0.039,0.021,,Concept,,HDFC;ICICI;SBI
+behalf,0.0181,11,0.022,0.0,0.035,0.023,,Concept,,HDFC;ICICI
+vendor,0.0181,11,0.019,0.0,0.04,0.022,,Concept,,HDFC;ICICI;SBI
+woman,0.018,12,0.022,0.0,0.036,0.022,,Concept,,HDFC;ICICI;SBI
+ethical requirement,0.018,6,0.016,0.0,0.051,0.015,requirement,,,HDFC;ICICI;SBI
+nse,0.0179,16,0.03,0.0,0.029,0.012,exchange,,,HDFC;ICICI;SBI
+upi,0.0179,14,0.026,0.0,0.029,0.019,application; channel,,,HDFC;ICICI;SBI
+concern,0.0179,13,0.023,0.0,0.029,0.027,,Concept,,HDFC;ICICI;SBI
+fair,0.0179,13,0.017,0.0,0.043,0.022,,Concept,,ICICI
+limit,0.0179,13,0.023,0.0,0.035,0.019,,Concept,,HDFC;ICICI;SBI
+convenience,0.0178,14,0.024,0.0,0.031,0.021,,Concept,,HDFC;ICICI;SBI
+environmental impact,0.0178,10,0.029,0.0,0.024,0.02,impact,,,HDFC;ICICI
+secretarial record,0.0178,8,0.025,0.0,0.019,0.035,record,,,HDFC;SBI
+cash,0.0176,14,0.024,0.0,0.035,0.014,,Concept,,HDFC;ICICI;SBI
+comprehensive suite,0.0175,9,0.029,0.0,0.025,0.016,,Concept,,HDFC;ICICI;SBI
+hedging instrument,0.0175,9,0.022,0.0,0.025,0.031,instrument,,,HDFC;SBI
+reach,0.0174,14,0.026,0.0,0.022,0.025,,Concept,,HDFC;ICICI
+manner,0.0174,11,0.019,0.0,0.045,0.011,,Concept,,HDFC;ICICI;SBI
+policy rate,0.0174,11,0.035,0.0,0.019,0.009,rate,,,HDFC;ICICI;SBI
+ethics,0.0174,10,0.018,0.0,0.042,0.018,,Concept,,HDFC;ICICI;SBI
+operational resilience,0.0174,10,0.032,0.0,0.015,0.022,resilience,,,HDFC;ICICI
+participation,0.0173,13,0.023,0.0,0.03,0.02,,Concept,,HDFC;ICICI;SBI
+integral part,0.0173,9,0.028,0.0,0.02,0.023,,Concept,,HDFC;ICICI;SBI
+work related hazard,0.0173,6,0.024,0.0,0.014,0.041,,Concept,,HDFC;ICICI
+method,0.0172,10,0.016,0.0,0.039,0.024,,Concept,,HDFC;ICICI;SBI
+competitive advantage,0.0172,9,0.025,0.0,0.022,0.025,,Concept,,HDFC;ICICI;SBI
+multiple channel,0.0172,8,0.025,0.0,0.029,0.017,channel,,,HDFC;ICICI;SBI
+aggregate,0.0171,12,0.02,0.0,0.041,0.012,,Concept,,HDFC;ICICI;SBI
+productivity,0.0171,12,0.022,0.0,0.031,0.021,,Concept,,HDFC;ICICI;SBI
+members,0.0171,11,0.019,0.0,0.039,0.017,,Concept,,HDFC;ICICI
+npi,0.0171,11,0.02,0.0,0.033,0.024,,Concept,,HDFC;SBI
+accretion,0.0171,7,0.014,0.0,0.051,0.013,,Concept,,HDFC;ICICI;SBI
+program,0.017,15,0.028,0.0,0.025,0.014,,Concept,,HDFC;ICICI;SBI
+parameter,0.017,10,0.018,0.0,0.04,0.018,,Concept,,HDFC;SBI
+facility,0.0169,15,0.027,0.0,0.022,0.019,,Concept,,HDFC;ICICI;SBI
+esop,0.0169,11,0.019,0.0,0.037,0.019,,Concept,,HDFC
+defined benefit plan,0.0167,7,0.028,0.0,0.024,0.014,plan,,,HDFC;ICICI
+inflation,0.0165,12,0.021,0.0,0.031,0.019,,Concept,,HDFC;ICICI;SBI
+automation,0.0164,12,0.022,0.0,0.027,0.021,,Concept,,HDFC;ICICI;SBI
+obligation,0.0164,12,0.022,0.0,0.034,0.014,,Concept,,HDFC;ICICI;SBI
+simplicity,0.0164,10,0.02,0.0,0.035,0.016,,Concept,,HDFC;ICICI
+amortisation,0.0164,7,0.012,0.0,0.051,0.013,,Concept,,HDFC;ICICI;SBI
+purchase,0.0162,11,0.02,0.0,0.024,0.029,,Concept,,HDFC;ICICI;SBI
+maintenance,0.0162,9,0.016,0.0,0.035,0.024,,Concept,,HDFC;ICICI;SBI
+kaizad bharucha,0.0162,8,0.025,0.0,0.021,0.021,,Concept,,HDFC
+graded manner,0.0162,6,0.019,0.0,0.016,0.043,manner,,,ICICI
+normal course,0.0162,6,0.019,0.0,0.023,0.033,,Concept,,HDFC;ICICI;SBI
+collateral,0.0161,14,0.026,0.0,0.022,0.018,,Concept,,ICICI;SBI
+relation,0.0161,10,0.018,0.0,0.033,0.021,,Concept,,HDFC;ICICI;SBI
+quantum,0.0161,9,0.018,0.0,0.036,0.018,,Concept,,HDFC;ICICI
+contract period,0.016,6,0.019,0.0,0.031,0.022,period,,,ICICI;SBI
+corruption,0.0159,12,0.024,0.0,0.024,0.018,,Concept,,HDFC;ICICI
+village,0.0159,12,0.022,0.0,0.032,0.012,,Concept,,HDFC;ICICI
+impairment,0.0159,10,0.017,0.0,0.035,0.021,,Concept,,HDFC;ICICI;SBI
+bhavesh zaveri,0.0159,8,0.025,0.0,0.022,0.018,,Concept,,HDFC
+postal ballot,0.0159,6,0.016,0.0,0.031,0.028,,Concept,,HDFC;ICICI
+strength,0.0158,11,0.02,0.0,0.023,0.028,,Concept,,HDFC;ICICI;SBI
+rmcb,0.0158,8,0.016,0.0,0.036,0.021,,Concept,,SBI
+execution,0.0157,12,0.021,0.0,0.029,0.017,,Concept,,HDFC;ICICI;SBI
+indian economy,0.0157,10,0.029,0.0,0.012,0.022,economy,,,HDFC;ICICI;SBI
+deputy managing director,0.0157,8,0.028,0.0,0.021,0.012,managing director,,,HDFC;SBI
+material uncertainty,0.0156,6,0.019,0.0,0.037,0.01,,Concept,,HDFC;ICICI;SBI
+payzapp,0.0155,13,0.024,0.0,0.02,0.021,platform,,,HDFC
+learning,0.0155,12,0.022,0.0,0.028,0.015,,Concept,,HDFC;ICICI;SBI
+document,0.0155,10,0.017,0.0,0.037,0.013,,Concept,,HDFC;ICICI;SBI
+stress testing,0.0155,9,0.024,0.0,0.027,0.01,,Concept,,HDFC;ICICI
+financial reporting process,0.0155,5,0.02,0.0,0.023,0.026,process,,,HDFC;ICICI;SBI
+depreciation,0.0154,10,0.017,0.0,0.032,0.02,,Concept,,HDFC;ICICI;SBI
+cash variable pay,0.0154,8,0.032,0.0,0.014,0.01,variable pay,,,HDFC
+transition,0.0153,12,0.022,0.0,0.022,0.023,,Concept,,HDFC;ICICI;SBI
+adjustment,0.0153,10,0.015,0.0,0.035,0.02,,Concept,,HDFC;ICICI;SBI
+session,0.0153,10,0.018,0.0,0.029,0.022,,Concept,,HDFC;ICICI;SBI
+content,0.0153,9,0.016,0.0,0.031,0.024,,Concept,,HDFC;ICICI;SBI
+agriculture,0.0152,11,0.02,0.0,0.034,0.011,,Concept,,HDFC;ICICI;SBI
+ease,0.0152,10,0.018,0.0,0.034,0.014,,Concept,,HDFC;ICICI;SBI
+entire amount,0.0152,7,0.022,0.0,0.02,0.024,,Concept,,HDFC;ICICI
+remaining period,0.0152,7,0.022,0.0,0.03,0.01,period,,,ICICI;SBI
+small and marginal farmer,0.0151,7,0.032,0.0,0.01,0.011,farmer,,,HDFC
+employee welfare trust,0.0151,6,0.02,0.0,0.024,0.022,trust,,,HDFC
+capacity,0.015,11,0.02,0.0,0.028,0.017,,Concept,,HDFC;ICICI;SBI
+step,0.015,10,0.018,0.0,0.031,0.017,,Concept,,HDFC;ICICI;SBI
+physical form,0.015,7,0.022,0.0,0.017,0.027,form,,,HDFC;ICICI;SBI
+chakraborty,0.0149,11,0.016,0.0,0.03,0.022,,Concept,,HDFC
+external agency,0.0149,8,0.025,0.0,0.02,0.015,,Concept,,HDFC;ICICI;SBI
+norm,0.0149,6,0.009,0.0,0.045,0.019,,Concept,,HDFC;SBI
+trade,0.0148,13,0.024,0.0,0.021,0.016,life,,,HDFC;ICICI;SBI
+complexity,0.0148,11,0.02,0.0,0.022,0.023,,Concept,,HDFC;ICICI
+party,0.0148,11,0.017,0.0,0.033,0.016,,Concept,,HDFC;ICICI
+price,0.0148,11,0.018,0.0,0.025,0.023,,Concept,,HDFC;ICICI;SBI
+financial service,0.0148,9,0.024,0.0,0.02,0.016,service,,,HDFC;ICICI;SBI
+job band,0.0148,8,0.022,0.0,0.025,0.014,,Concept,,HDFC
+low carbon economy,0.0148,7,0.024,0.0,0.021,0.016,economy,,,HDFC;ICICI
+auditor,0.0147,10,0.015,0.0,0.034,0.018,,Concept,,HDFC;ICICI;SBI
+protection,0.0147,10,0.018,0.0,0.025,0.023,,Concept,,HDFC;ICICI;SBI
+annum,0.0147,8,0.016,0.0,0.027,0.025,,Concept,,HDFC;ICICI
+declaration,0.0147,8,0.013,0.0,0.038,0.016,,Concept,,HDFC;ICICI;SBI
+specified period,0.0147,8,0.025,0.0,0.015,0.02,period,,,HDFC;ICICI
+chairperson,0.0146,10,0.016,0.0,0.029,0.021,,Concept,,HDFC;ICICI
+pension,0.0145,10,0.017,0.0,0.034,0.012,,Concept,,HDFC;ICICI;SBI
+attention,0.0145,9,0.016,0.0,0.031,0.018,,Concept,,HDFC;ICICI;SBI
+scope 2 emission,0.0145,6,0.024,0.0,0.021,0.014,emission,,,HDFC;ICICI
+financed emission,0.0144,10,0.029,0.0,0.016,0.008,emission,,,HDFC;ICICI
+trade finance,0.0144,9,0.025,0.0,0.02,0.01,finance; service,,,HDFC;ICICI;SBI
+conflict,0.0144,8,0.014,0.0,0.027,0.028,,Concept,,HDFC;ICICI;SBI
+economic decision,0.0144,6,0.019,0.0,0.034,0.007,decision,,,ICICI;SBI
+consistency,0.0143,10,0.018,0.0,0.028,0.016,,Concept,,HDFC;SBI
+assurance,0.0143,9,0.012,0.0,0.036,0.019,,Concept,,HDFC;ICICI;SBI
+completion,0.0143,9,0.018,0.0,0.023,0.022,,Concept,,HDFC;ICICI;SBI
+corrective action,0.0143,8,0.019,0.0,0.022,0.023,action,,,HDFC;ICICI;SBI
+reverse repos,0.0143,7,0.022,0.0,0.017,0.022,,Concept,,SBI
+dbu,0.0142,10,0.02,0.0,0.021,0.02,,Concept,,HDFC;ICICI
+carbon neutrality,0.0142,7,0.019,0.0,0.024,0.018,,Concept,,HDFC;ICICI;SBI
+rural development,0.0142,7,0.016,0.0,0.038,0.006,development,,,HDFC;SBI
+miscellaneous provisions act,0.0142,6,0.024,0.0,0.017,0.017,act,,,HDFC;ICICI
+emphasis,0.0141,12,0.021,0.0,0.024,0.012,,Concept,,HDFC;ICICI;SBI
+principal,0.0141,8,0.014,0.0,0.036,0.015,,Concept,,HDFC;ICICI;SBI
+product offering,0.0141,8,0.022,0.0,0.021,0.014,offering,,,HDFC;ICICI
+public disclosure,0.0141,7,0.022,0.0,0.024,0.01,disclosure,,,HDFC;ICICI;SBI
+app,0.014,12,0.022,0.0,0.019,0.017,,Concept,,HDFC;ICICI;SBI
+performance rating,0.014,8,0.022,0.0,0.024,0.01,,Concept,,HDFC
+remuneration policy,0.0139,7,0.019,0.0,0.029,0.01,policy,,,HDFC;ICICI
+exercise period,0.0139,5,0.016,0.0,0.015,0.036,period,,,ICICI
+verification,0.0138,11,0.02,0.0,0.022,0.018,,Concept,,HDFC;ICICI;SBI
+currency,0.0138,10,0.017,0.0,0.022,0.022,,Concept,,HDFC;ICICI
+house,0.0138,10,0.018,0.0,0.022,0.02,,Concept,,HDFC;SBI
+continuous improvement,0.0138,8,0.025,0.0,0.019,0.008,improvement,,,HDFC;ICICI;SBI
+applicable regulation,0.0138,7,0.022,0.0,0.013,0.023,regulation,,,HDFC;SBI
+grant date,0.0138,7,0.022,0.0,0.023,0.01,date,,,HDFC;ICICI
+service first culture,0.0138,6,0.024,0.0,0.009,0.024,culture,,,HDFC
+sbi general,0.0137,8,0.025,0.0,0.014,0.013,,Concept,,SBI
+business continuity programme,0.0137,6,0.024,0.0,0.017,0.013,programme,,,HDFC
+constant yield basis,0.0137,5,0.02,0.0,0.027,0.009,,Concept,,HDFC;ICICI
+high trading volume,0.0137,5,0.02,0.0,0.02,0.019,,Concept,,HDFC;ICICI
+resource,0.0136,11,0.02,0.0,0.021,0.018,aspect,,,HDFC;ICICI;SBI
+hereinafter,0.0136,7,0.012,0.0,0.036,0.015,,Concept,,HDFC;ICICI
+institute,0.0135,10,0.015,0.0,0.029,0.016,,Concept,,HDFC;SBI
+rpmc,0.0135,10,0.018,0.0,0.022,0.018,,Concept,,HDFC
+defence,0.0135,9,0.015,0.0,0.023,0.023,,Concept,,HDFC;ICICI
+good practice,0.0135,9,0.02,0.0,0.022,0.015,practice,,,HDFC;ICICI;SBI
+choice,0.0135,8,0.014,0.0,0.025,0.024,,Concept,,HDFC;ICICI;SBI
+icaap,0.0134,10,0.017,0.0,0.022,0.019,,Concept,,HDFC;ICICI;SBI
+agenda,0.0134,9,0.015,0.0,0.026,0.019,,Concept,,HDFC;SBI
+context,0.0134,9,0.016,0.0,0.029,0.013,,Concept,,HDFC;ICICI;SBI
+department,0.0134,9,0.015,0.0,0.031,0.012,,Concept,,HDFC;ICICI;SBI
+money,0.0133,12,0.022,0.0,0.018,0.014,,Concept,,HDFC;ICICI;SBI
+merchant,0.0133,10,0.018,0.0,0.019,0.023,,Concept,,HDFC;ICICI;SBI
+constitution,0.0133,7,0.012,0.0,0.035,0.015,,Concept,,HDFC;ICICI;SBI
+contingency,0.0133,7,0.01,0.0,0.028,0.027,,Concept,,HDFC;ICICI
+local regulation,0.0133,5,0.012,0.0,0.033,0.016,regulation,,,HDFC;SBI
+city,0.0132,10,0.017,0.0,0.017,0.025,,Concept,,HDFC;ICICI;SBI
+workshop,0.0132,9,0.016,0.0,0.031,0.009,,Concept,,HDFC;ICICI;SBI
+nav,0.0132,8,0.013,0.0,0.027,0.022,,Concept,,HDFC;ICICI;SBI
+staff,0.0132,8,0.013,0.0,0.034,0.012,,Concept,,HDFC;ICICI;SBI
+annual contribution,0.0132,7,0.022,0.0,0.014,0.018,contribution,,,HDFC;ICICI;SBI
+going concern,0.0132,7,0.016,0.0,0.031,0.011,concern,,,HDFC;ICICI;SBI
+qualification,0.0132,6,0.01,0.0,0.039,0.013,,Concept,,HDFC;ICICI
+agm,0.0131,10,0.015,0.0,0.026,0.017,,Concept,,HDFC;ICICI;SBI
+goal,0.0131,10,0.017,0.0,0.022,0.018,,Concept,,HDFC;ICICI
+synergy,0.0131,10,0.018,0.0,0.022,0.015,,Concept,,HDFC;ICICI;SBI
+renewable energy,0.0131,8,0.022,0.0,0.02,0.01,,Concept,,HDFC;ICICI;SBI
+guiding principle,0.0131,7,0.022,0.0,0.016,0.014,principle,,,HDFC;ICICI
+training,0.013,11,0.02,0.0,0.02,0.015,,Concept,,HDFC;ICICI;SBI
+functioning,0.013,8,0.013,0.0,0.03,0.016,,Concept,,HDFC;ICICI;SBI
+gain,0.013,8,0.012,0.0,0.026,0.023,,Concept,,HDFC;ICICI;SBI
+mitigation,0.013,8,0.014,0.0,0.017,0.033,,Concept,,HDFC;ICICI;SBI
+overseas location,0.013,6,0.019,0.0,0.021,0.015,location,,,HDFC;ICICI
+auditing,0.013,5,0.008,0.0,0.036,0.021,,Concept,,HDFC;ICICI;SBI
+citizen,0.0129,10,0.012,0.0,0.022,0.028,stakeholder,,,HDFC;ICICI;SBI
+talent,0.0129,10,0.018,0.0,0.021,0.017,,Concept,,HDFC;ICICI
+material topic,0.0129,8,0.022,0.0,0.013,0.017,,Concept,,HDFC;ICICI
+reporting date,0.0129,7,0.019,0.0,0.016,0.021,date,,,HDFC;ICICI
+skill development,0.0129,7,0.018,0.0,0.026,0.008,development,,,HDFC;ICICI
+default,0.0128,10,0.018,0.0,0.022,0.014,,Concept,,ICICI;SBI
+geography,0.0128,10,0.017,0.0,0.022,0.016,,Concept,,HDFC;ICICI;SBI
+water conservation,0.0128,8,0.022,0.0,0.019,0.008,,Concept,,HDFC;ICICI
+business unit,0.0128,7,0.019,0.0,0.021,0.014,unit,,,HDFC;ICICI
+chartered accountants,0.0128,7,0.022,0.0,0.017,0.011,,Concept,,HDFC;SBI
+explanation,0.0128,6,0.01,0.0,0.026,0.027,,Concept,,HDFC;ICICI
+industry good practice,0.0128,5,0.02,0.0,0.018,0.015,good practice,,,HDFC
+restricted stock units,0.0128,5,0.02,0.0,0.019,0.014,,Concept,,HDFC
+enterprise,0.0127,10,0.018,0.0,0.021,0.016,,Concept,,HDFC;SBI
+domestic operation,0.0127,6,0.019,0.0,0.009,0.028,operation,,,HDFC;ICICI;SBI
+assumption,0.0126,9,0.013,0.0,0.029,0.015,,Concept,,HDFC;ICICI;SBI
+care,0.0126,9,0.015,0.0,0.027,0.012,,Concept,,HDFC;ICICI;SBI
+minute,0.0126,9,0.016,0.0,0.017,0.024,,Concept,,HDFC;SBI
+reduction,0.0126,9,0.015,0.0,0.022,0.02,,Concept,,HDFC;ICICI;SBI
+npis,0.0126,7,0.014,0.0,0.025,0.018,,Concept,,HDFC;SBI
+nbfc,0.0125,8,0.013,0.0,0.022,0.024,corporate; subsidiary,,,HDFC;ICICI;SBI
+lease term,0.0125,5,0.016,0.0,0.024,0.014,,Concept,,HDFC;SBI
+realisation basis,0.0125,5,0.016,0.0,0.016,0.026,,Concept,,SBI
+economy,0.0124,12,0.02,0.0,0.017,0.012,,Concept,,HDFC;ICICI;SBI
+ceo,0.0124,9,0.016,0.0,0.029,0.007,,Concept,,HDFC;ICICI;SBI
+global headwind,0.0124,8,0.022,0.0,0.01,0.017,,Concept,,HDFC;ICICI;SBI
+sub,0.0124,8,0.013,0.0,0.026,0.016,,Concept,,HDFC;ICICI
+deferral arrangement,0.0124,7,0.022,0.0,0.02,0.006,arrangement,,,HDFC;ICICI
+genai,0.0123,12,0.021,0.0,0.015,0.012,,Concept,,HDFC
+factor,0.0123,10,0.017,0.0,0.022,0.013,,Concept,,HDFC;SBI
+moderation,0.0123,10,0.018,0.0,0.014,0.021,,Concept,,HDFC;SBI
+excess,0.0123,9,0.013,0.0,0.027,0.015,,Concept,,HDFC;ICICI;SBI
+confirmation,0.0123,8,0.014,0.0,0.028,0.012,activity,,,HDFC;ICICI
+target,0.0123,8,0.014,0.0,0.028,0.012,,Concept,,HDFC;ICICI;SBI
+diverse range,0.0123,6,0.019,0.0,0.017,0.015,range,,,HDFC
+operational excellence,0.0123,6,0.019,0.0,0.018,0.014,,Concept,,HDFC;ICICI;SBI
+unrealised gain,0.0123,5,0.012,0.0,0.02,0.027,gain,,,HDFC;ICICI
+incident,0.0122,11,0.02,0.0,0.02,0.009,,Concept,,HDFC;ICICI
+launch,0.0122,10,0.017,0.0,0.015,0.022,,Concept,,HDFC;ICICI;SBI
+methodology,0.0122,10,0.018,0.0,0.023,0.009,,Concept,,HDFC;ICICI
+sme,0.0122,9,0.015,0.0,0.019,0.021,,Concept,,HDFC;SBI
+micromarket,0.0122,7,0.011,0.0,0.025,0.021,,Concept,,ICICI
+related disclosure,0.0122,6,0.014,0.0,0.028,0.011,disclosure,,,HDFC;ICICI;SBI
+requisite approval,0.0122,5,0.016,0.0,0.024,0.013,approval,,,HDFC;ICICI
+vulnerability,0.0121,10,0.017,0.0,0.017,0.019,,Concept,,HDFC
+candidate,0.0121,8,0.014,0.0,0.022,0.019,,Concept,,HDFC;ICICI;SBI
+creation,0.0121,7,0.011,0.0,0.03,0.016,business,,,HDFC;ICICI;SBI
+key role,0.0121,7,0.022,0.0,0.014,0.01,role,,,HDFC;ICICI
+affair,0.0121,6,0.012,0.0,0.029,0.014,,Concept,,HDFC;SBI
+business activity,0.0121,6,0.019,0.0,0.014,0.018,activity,,,HDFC;ICICI
+key assumption,0.0121,6,0.019,0.0,0.013,0.019,assumption,,,ICICI
+prudent basis,0.0121,5,0.016,0.0,0.018,0.02,,Concept,,HDFC;ICICI
+website,0.012,10,0.014,0.0,0.023,0.016,,Concept,,HDFC;ICICI
+hand,0.012,9,0.016,0.0,0.017,0.02,,Concept,,HDFC;ICICI;SBI
+touchpoint,0.012,9,0.016,0.0,0.017,0.021,,Concept,,HDFC;ICICI
+voice,0.012,8,0.013,0.0,0.025,0.015,multiple channel,,,HDFC;ICICI
+data centre,0.012,7,0.019,0.0,0.022,0.006,centre,,,ICICI;SBI
+private player,0.012,7,0.022,0.0,0.012,0.012,,Concept,,HDFC;SBI
+business line,0.012,6,0.019,0.0,0.022,0.007,,Concept,,HDFC;ICICI
+ind as,0.012,6,0.016,0.0,0.02,0.017,,Concept,,HDFC;ICICI
+reasonable basis,0.012,6,0.019,0.0,0.018,0.013,,Concept,,HDFC;ICICI;SBI
+cash flow,0.0119,7,0.018,0.0,0.017,0.014,,Concept,,HDFC;ICICI;SBI
+measurement,0.0119,7,0.012,0.0,0.034,0.007,,Concept,,HDFC;ICICI;SBI
+financial result,0.0119,6,0.019,0.0,0.016,0.014,result,,,HDFC;ICICI
+material related party transaction,0.0119,5,0.023,0.0,0.009,0.013,related party transaction,,,HDFC;ICICI
+challenge,0.0118,10,0.018,0.0,0.019,0.012,,Concept,,HDFC
+agility,0.0118,9,0.016,0.0,0.023,0.01,,Concept,,HDFC;ICICI
+relevance,0.0118,8,0.014,0.0,0.021,0.018,,Concept,,HDFC;ICICI
+appropriateness,0.0118,7,0.01,0.0,0.032,0.013,,Concept,,HDFC;ICICI;SBI
+trustees,0.0118,7,0.014,0.0,0.013,0.029,,Concept,,HDFC;SBI
+qualitative factor,0.0118,5,0.013,0.0,0.024,0.017,factor,,,HDFC;ICICI;SBI
+turnaround time,0.0117,8,0.02,0.0,0.017,0.009,,Concept,,HDFC;ICICI;SBI
+audits,0.0117,7,0.012,0.0,0.026,0.015,,Concept,,HDFC;ICICI;SBI
+brsr,0.0117,7,0.012,0.0,0.026,0.015,,Concept,,HDFC;ICICI
+valuation date,0.0117,6,0.019,0.0,0.015,0.014,date,,,HDFC;ICICI
+continuity,0.0116,9,0.014,0.0,0.024,0.011,,Concept,,HDFC;ICICI
+financial sector,0.0116,7,0.019,0.0,0.019,0.008,sector,,,HDFC
+csp,0.0116,6,0.012,0.0,0.022,0.021,,Concept,,SBI
+group company,0.0116,6,0.016,0.0,0.016,0.02,company,,,HDFC;ICICI;SBI
+virtue,0.0116,5,0.01,0.0,0.027,0.018,,Concept,,HDFC;SBI
+kyc,0.0115,8,0.013,0.0,0.024,0.013,,Concept,,HDFC;ICICI;SBI
+redemption,0.0115,8,0.014,0.0,0.019,0.02,,Concept,,ICICI;SBI
+duty,0.0115,7,0.012,0.0,0.022,0.019,,Concept,,HDFC;ICICI;SBI
+movement,0.0115,7,0.011,0.0,0.02,0.024,,Concept,,HDFC;ICICI;SBI
+new product,0.0115,6,0.019,0.0,0.014,0.014,product,,,HDFC;SBI
+monthly basis,0.0115,5,0.016,0.0,0.021,0.012,,Concept,,HDFC;ICICI;SBI
+agreement,0.0114,9,0.015,0.0,0.014,0.021,,Concept,,HDFC;ICICI;SBI
+minimum,0.0114,9,0.015,0.0,0.021,0.013,,Concept,,HDFC;ICICI
+pensioner,0.0114,9,0.013,0.0,0.02,0.019,,Concept,,HDFC;SBI
+source,0.0114,9,0.016,0.0,0.023,0.008,,Concept,,HDFC;ICICI;SBI
+forefront,0.0114,7,0.014,0.0,0.022,0.013,,Concept,,HDFC;ICICI;SBI
+speed,0.0114,7,0.014,0.0,0.023,0.012,,Concept,,HDFC
+feature,0.0112,11,0.019,0.0,0.014,0.011,,Concept,,HDFC;ICICI;SBI
+email,0.0112,9,0.015,0.0,0.022,0.011,,Concept,,HDFC;ICICI;SBI
+right,0.0112,9,0.015,0.0,0.02,0.012,,Concept,,HDFC;ICICI;SBI
+introduction,0.0112,8,0.016,0.0,0.017,0.015,,Concept,,HDFC;ICICI
+query,0.0112,7,0.012,0.0,0.023,0.015,,Concept,,HDFC;ICICI
+appreciation,0.0112,6,0.009,0.0,0.023,0.022,,Concept,,HDFC;ICICI;SBI
+remote area,0.0112,6,0.019,0.0,0.007,0.022,technology,,,HDFC;ICICI;SBI
+comprehensive bouquet,0.0112,5,0.016,0.0,0.016,0.017,,Concept,,HDFC
+irdai,0.0111,9,0.015,0.0,0.019,0.013,,Regulator,,HDFC;SBI
+cash management,0.0111,7,0.017,0.0,0.017,0.011,management; service,,,HDFC;ICICI;SBI
+financing,0.0111,7,0.012,0.0,0.021,0.02,,Concept,,HDFC;ICICI
+leadership development,0.0111,7,0.019,0.0,0.01,0.016,development,,,HDFC;ICICI;SBI
+structure,0.0111,7,0.011,0.0,0.029,0.009,,Concept,,HDFC;ICICI;SBI
+necessary action,0.0111,6,0.019,0.0,0.015,0.01,action,,,HDFC;ICICI
+rules,0.0111,5,0.007,0.0,0.032,0.014,,Concept,,HDFC;ICICI;SBI
+size,0.0111,5,0.006,0.0,0.029,0.021,,Concept,,HDFC;ICICI;SBI
+foundation,0.011,11,0.016,0.0,0.017,0.013,,Concept,,HDFC;ICICI
+belief,0.011,8,0.014,0.0,0.021,0.013,,Concept,,HDFC;ICICI;SBI
+revaluation,0.011,7,0.011,0.0,0.016,0.026,,Concept,,HDFC;ICICI;SBI
+looking statement,0.011,6,0.019,0.0,0.012,0.013,statement,,,ICICI
+supervision,0.011,6,0.009,0.0,0.027,0.017,,Concept,,HDFC;SBI
+connection,0.011,5,0.008,0.0,0.022,0.027,,Concept,,HDFC;ICICI;SBI
+delivery,0.0109,8,0.012,0.0,0.022,0.013,,Concept,,HDFC;ICICI
+brand,0.0109,7,0.012,0.0,0.021,0.018,,Concept,,HDFC;ICICI;SBI
+interaction,0.0108,8,0.013,0.0,0.019,0.016,,Concept,,HDFC;ICICI
+financial stability,0.0108,7,0.019,0.0,0.012,0.011,,Concept,,HDFC;ICICI
+email address,0.0108,6,0.019,0.0,0.015,0.008,,Concept,,HDFC;ICICI
+regular basis,0.0108,6,0.019,0.0,0.011,0.013,,Concept,,HDFC;ICICI
+senior citizen,0.0108,6,0.019,0.0,0.017,0.005,citizen,,,HDFC
+critical area,0.0108,5,0.016,0.0,0.019,0.01,,Concept,,HDFC;ICICI
+hqla,0.0107,9,0.016,0.0,0.016,0.013,,Concept,,HDFC;SBI
+sarg,0.0107,8,0.014,0.0,0.015,0.019,,Concept,,SBI
+counterparty,0.0107,7,0.011,0.0,0.02,0.019,,Concept,,HDFC;ICICI;SBI
+regional language,0.0107,7,0.022,0.0,0.014,0.001,,Concept,,HDFC;ICICI;SBI
+settlement,0.0107,7,0.011,0.0,0.022,0.017,activity,,,HDFC;ICICI;SBI
+relationship manager,0.0107,6,0.015,0.0,0.02,0.011,,Concept,,HDFC;ICICI
+hdbfsl,0.0106,8,0.014,0.0,0.017,0.016,,Concept,,HDFC
+datum privacy,0.0106,7,0.018,0.0,0.009,0.015,cyber threat,,,HDFC;ICICI
+gratuity,0.0106,7,0.011,0.0,0.023,0.014,,Concept,,HDFC;ICICI;SBI
+influence,0.0106,7,0.011,0.0,0.021,0.018,,Concept,,HDFC;SBI
+circular,0.0106,6,0.009,0.0,0.027,0.013,,Concept,,HDFC;ICICI;SBI
+consolidation,0.0106,6,0.012,0.0,0.017,0.021,,Concept,,HDFC
+assurance function,0.0106,5,0.013,0.0,0.021,0.014,function; senior management,,,ICICI
+business correspondents,0.0106,5,0.016,0.0,0.02,0.008,,Concept,,HDFC;SBI
+essential service,0.0106,5,0.016,0.0,0.018,0.01,service,,,HDFC
+onboarding,0.0105,9,0.016,0.0,0.016,0.012,,Concept,,HDFC;ICICI;SBI
+statement,0.0105,9,0.007,0.0,0.023,0.023,,Concept,,HDFC;ICICI;SBI
+workplace,0.0105,8,0.014,0.0,0.018,0.014,,Concept,,HDFC;ICICI
+business segment,0.0105,6,0.016,0.0,0.013,0.016,segment,,,HDFC;ICICI;SBI
+commencement,0.0105,5,0.01,0.0,0.023,0.015,,Concept,,SBI
+respective country,0.0105,5,0.016,0.0,0.021,0.006,country,,,HDFC;ICICI;SBI
+counterpartie,0.0104,8,0.014,0.0,0.019,0.012,,Concept,,HDFC;ICICI;SBI
+gst,0.0104,8,0.014,0.0,0.019,0.012,,Concept,,HDFC;ICICI;SBI
+spectrum,0.0104,6,0.009,0.0,0.023,0.017,,Concept,,HDFC;ICICI;SBI
+santhosh keshavan,0.0104,5,0.016,0.0,0.011,0.018,,Concept,,HDFC
+subsequent revision,0.0104,5,0.016,0.0,0.013,0.015,,Concept,,HDFC;ICICI;SBI
+allocation,0.0103,7,0.012,0.0,0.018,0.017,,Concept,,HDFC;ICICI;SBI
+marketing,0.0103,7,0.012,0.0,0.022,0.012,,Concept,,HDFC;ICICI;SBI
+variety,0.0103,7,0.012,0.0,0.019,0.016,,Concept,,HDFC
+st august,0.0103,5,0.016,0.0,0.017,0.01,,Concept,,SBI
+maharashtra,0.0102,9,0.018,0.0,0.014,0.007,,Concept,,HDFC;ICICI;SBI
+offering,0.0102,9,0.015,0.0,0.019,0.008,,Concept,,HDFC;ICICI
+community development,0.0102,5,0.012,0.0,0.02,0.013,development,,,HDFC;ICICI
+yono,0.0101,9,0.015,0.0,0.015,0.011,,Concept,,SBI
+inspection,0.0101,6,0.009,0.0,0.019,0.021,,Concept,,HDFC;ICICI;SBI
+examination,0.0101,5,0.01,0.0,0.02,0.018,,Concept,,HDFC;ICICI;SBI
+aim,0.01,10,0.018,0.0,0.012,0.008,,Concept,,HDFC;ICICI;SBI
+certification,0.01,7,0.012,0.0,0.024,0.007,,Concept,,HDFC;SBI
+micro,0.01,7,0.012,0.0,0.021,0.011,entity,,,HDFC
+model,0.01,7,0.012,0.0,0.021,0.012,,Concept,,HDFC
+success,0.01,7,0.011,0.0,0.02,0.015,,Concept,,HDFC;ICICI
+whatsapp,0.01,6,0.009,0.0,0.02,0.019,,Concept,,HDFC;SBI
+listed entity,0.01,5,0.016,0.0,0.007,0.02,entity,,,HDFC;ICICI
+card,0.0099,9,0.015,0.0,0.013,0.014,collection,,,HDFC
+transformation,0.0099,8,0.013,0.0,0.02,0.009,,Concept,,HDFC;SBI
+achievement,0.0099,6,0.01,0.0,0.022,0.013,,Concept,,HDFC;ICICI;SBI
+upto,0.0099,6,0.012,0.0,0.021,0.01,,Concept,,HDFC;ICICI;SBI
+aggregate amount,0.0099,5,0.016,0.0,0.012,0.013,,Concept,,HDFC
+participant,0.0098,9,0.015,0.0,0.016,0.008,,Concept,,HDFC;ICICI;SBI
+related party,0.0098,8,0.01,0.0,0.019,0.016,party,,,HDFC;ICICI
+ownership,0.0098,6,0.01,0.0,0.023,0.011,,Concept,,HDFC;ICICI
+frontline team,0.0098,5,0.016,0.0,0.01,0.015,team,,,HDFC;ICICI
+hyderabad,0.0097,7,0.014,0.0,0.02,0.006,,Concept,,ICICI;SBI
+earning,0.0097,6,0.01,0.0,0.022,0.013,,Concept,,HDFC;SBI
+reporting bank,1.0,2153,0,0,0,0,,Company,,HDFC;ICICI;SBI

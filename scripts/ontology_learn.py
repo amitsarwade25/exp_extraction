@@ -8,7 +8,10 @@ kpi_dictionary.py, and learned classes are placed under a small fixed upper laye
 Run from the project root:
     python -m scripts.ontology_learn                          # all companies in qualitative_all.json
     python -m scripts.ontology_learn --company SBI            # one company
-    python -m scripts.ontology_learn --text-field both        # use the verbatim quotes too
+    python -m scripts.ontology_learn --source md              # learn from the parsed report markdown, all banks
+    python -m scripts.ontology_learn --source md --company SBI --max-sentences 3000   # quick trial
+    python -m scripts.ontology_learn --source both            # reports + qualitative findings
+    python -m scripts.ontology_learn --text-field both        # findings: use the verbatim quotes too
     python -m scripts.ontology_learn --min-freq 3 --top-k 300
 
 Needs: pip install spacy rdflib scikit-learn pandas && python -m spacy download en_core_web_sm
@@ -33,10 +36,15 @@ Differences from the paper, all deliberate:
     - Seed words and the keyword filter come from your KPI dictionary instead of a short generic finance list.
     - Head-word containment ("retail loan" -> "loan") is written as subClassOf, not partOf.
 """
-import re, csv, json, math, argparse
+import re, csv, json, math, time, argparse
 from pathlib import Path
 from collections import Counter, defaultdict
 from itertools import combinations
+from abbreviations import schwartz_hearst
+from scripts.synonym_resolution import (
+    discover_synonyms,
+    save_synonym_records
+)
 
 import numpy as np
 
@@ -61,6 +69,11 @@ BASE_SEEDS = {
 ORG_WORDS = {"committee", "board", "limited", "ltd", "trust", "subsidiary", "council"}   # -> Entity
 HEAD_BLOCK = {"share"}            # "market share" is not a kind of "share": never use these words as a parent
 PLURAL_KEEP = {"news", "series", "species", "means", "status", "analysis", "basis", "bonus", "gas"}
+SELF_BY_COMPANY = {"SBI": {"bank", "sbi", "state bank"}, "ICICI": {"bank", "icici", "icici bank"},
+                   "HDFC": {"bank", "hdfc", "hdfc bank"}}      # another bank's name stays an ordinary term
+MD_PATHS = {"SBI": "parsed_reports/SBI_AR_25.md", "ICICI": "parsed_reports/ICICI_AR_25.md",
+            "HDFC": "parsed_reports/HDFC_AR_25.md"}
+MAX_KEEP = 6000                   # co-occurrence and LSA only look at this many most frequent candidates
 SELF_NAME = "reporting bank"      # every mention of the bank itself is mapped to this one class (under Company)
 SELF_TERMS = {"bank", "sbi", "icici", "hdfc", "icici bank", "hdfc bank", "state bank"}
 ALIASES = [                        # long names split by "of" are collapsed before parsing
@@ -94,6 +107,13 @@ MIN_SUPPORT = {"hearst": 1, "subsumption": 1, "dependency": 2, "partof": 2, "ass
 REGULATOR_WORDS = {"rbi", "sebi", "irdai", "npci", "nabard", "regulator", "authority", "ministry", "government",
                    "commission", "exchange", "sidbi", "ombudsman"}
 SCHEME_WORDS = {"scheme", "yojana", "mission"}
+
+_SELF = SELF_TERMS                 # set per sentence while parsing
+
+ABBREVIATION_MAP = {}
+ABBREVIATIONS_BY_BANK = {}
+ABBREVIATION_RECORDS = []
+_ACTIVE_ABBREVIATIONS = {}
 
 UPPER_CLASSES = {          # keep in sync with the node labels used by kg_loader.py
     "Concept": None, "Metric": "Concept", "Entity": "Concept", "Regulator": "Entity", "Scheme": "Entity",
@@ -132,6 +152,116 @@ def build_sentences(records, text_field):
     return out
 
 
+# --------------------------------------------------
+# 1b. Sentences from the parsed annual-report markdown
+# --------------------------------------------------
+
+SKIP_HEADINGS = [
+    r"independent auditor", r"auditors?'? report", r"significant accounting polic",
+    r"notes? (forming part|to (the )?(standalone|consolidated|financial))", r"schedules? forming part",
+    r"^notice", r"^n\s?o\s?t\s?i\s?c\s?e", r"attendance slip", r"proxy form", r"route map", r"form no",
+    r"resolution no", r"e-?voting", r"explanatory statement", r"ordinary business", r"special business",
+    r"profile of", r"supplementary allowance", r"brief details of the businesses", r"^item nos?\.?",
+    r"annexure .*(notice|item)", r"general instructions", r"^notes?$", r"non-resident shareholders",
+    r"nomination facility", r"updation of details", r"dispute resolution", r"availability of notice",
+]
+NOTICE_PHRASES = ["e-voting", "cut-off date", "record date", "ordinary resolution", "special resolution",
+                  "resolved that", "proxy", "explanatory statement", "scrutini", "venue of the", "book closure",
+                  "item no", "nomination facility", "depository participant", "registrar and transfer agent",
+                  "members who", "shareholders who", "dispute resolution mechanism", "updation of"]
+KEYWORDS = ["strategy", "growth", "risk", "governance", "board", "npa", "asset quality", "digital", "technology",
+            "cyber", "customer", "employee", "sustainab", "esg", "csr", "climate", "outlook", "regulat",
+            "compliance", "capital", "liquidity", "credit", "deposit", "branch", "initiative", "priorit",
+            "challenge", "opportunit", "penalt"]
+ABBREV_END = {"rs", "no", "ltd", "dr", "mr", "mrs", "ms", "vs", "etc", "e.g", "i.e", "fig", "st", "sr", "jr",
+              "co", "pvt", "inc", "approx", "viz", "cf", "ca", "sh", "smt"}
+_SENT_SPLIT = re.compile(r"(?<=[.!?])\s+(?=[A-Z\"'(])")
+
+
+def clean_markdown(text):
+    """Drop tables, images and leftover HTML (the numbers come from the quantitative pipeline)."""
+    text = re.sub(r"<table.*?</table>", " ", text, flags=re.S | re.I)
+    text = "\n".join(l for l in text.splitlines() if not l.strip().startswith("|"))
+    text = re.sub(r"!\[[^\]]*\]\([^)]*\)", " ", text)
+    text = re.sub(r"<[^>]+>", " ", text)
+    text = re.sub(r"[ \t]+", " ", text)
+    return re.sub(r"\n{3,}", "\n\n", text).strip()
+
+
+def split_sections(text):
+    """[(heading, body)] using markdown headings."""
+    sections, heading, buf = [], "", []
+    for line in text.splitlines():
+        m = re.match(r"^#{1,6}\s+(.*)", line)
+        if m:
+            if "".join(buf).strip():
+                sections.append((heading, "\n".join(buf).strip()))
+            heading, buf = re.sub(r"\s+", " ", re.sub(r"[*_#`]+", "", m.group(1))).strip(), []
+        else:
+            buf.append(line)
+    if "".join(buf).strip():
+        sections.append((heading, "\n".join(buf).strip()))
+    return sections
+
+
+def split_md_sentences(par):
+    out = []
+    for piece in _SENT_SPLIT.split(par):
+        if out and out[-1].endswith("."):
+            words = out[-1].split()
+            if words and words[-1].lower().rstrip(".") in ABBREV_END:
+                out[-1] += " " + piece
+                continue
+        out.append(piece)
+    return out
+
+
+def good_sentence(s):
+    n = len(s)
+    if not (40 <= n <= 400) or not s[0].isupper() or s.rstrip()[-1] not in '.!?"\u201d)':
+        return False
+    if not (6 <= len(s.split()) <= 60) or any(x in s for x in ("|", "http", "www.", "@")):
+        return False
+    letters = sum(c.isalpha() for c in s)
+    digits = sum(c.isdigit() for c in s)
+    upper = sum(c.isupper() for c in s)
+    return (letters / n >= 0.70 and digits / n <= 0.15 and upper / max(letters, 1) <= 0.30
+            and bool(re.search(r"[a-z]{4,}", s)))
+
+
+def load_md_sentences(company, path, max_sentences=None):
+    """Clean report sentences: tables, notices, auditor/legal sections and short fragments removed."""
+    text = clean_markdown(Path(path).read_text(encoding="utf-8"))
+    seen, out, skipped_sections = set(), [], 0
+    for heading, body in split_sections(text):
+        low = body.lower()
+        if (any(re.search(p, heading.lower()) for p in SKIP_HEADINGS)
+                or sum(low.count(k) for k in KEYWORDS) < 3):
+            skipped_sections += 1
+            continue
+        for par in re.split(r"\n\s*\n", body):
+            plow = par.lower()
+            if sum(p in plow for p in NOTICE_PHRASES) >= 3:
+                continue
+            par = re.sub(r"^[\s*\-\u2022\d.)]+(?=[A-Z])", "", " ".join(par.split()))
+            par = re.sub(r"[*_`#>]+", "", par)
+            for sent in split_md_sentences(par):
+                sent = sent.strip()
+                if not good_sentence(sent):
+                    continue
+                for pat, rep in ALIASES:
+                    sent = re.sub(pat, rep, sent, flags=re.I)
+                key = sent.lower()
+                if key in seen:
+                    continue
+                seen.add(key)
+                out.append({"text": sent, "company": company, "category": "", "entities": []})
+                if max_sentences and len(out) >= max_sentences:
+                    return out
+    print(f"   {company}: {len(out)} sentences from {path} ({skipped_sections} sections skipped as notice/auditor/boilerplate)")
+    return out
+
+
 def load_nlp():
     import spacy
     try:
@@ -140,19 +270,43 @@ def load_nlp():
         raise SystemExit("spaCy model missing. Run: python -m spacy download en_core_web_sm")
 
 
+
 def tok_norm(t):
-    """Normalised form of one token (lemma), or None for tokens we drop (punctuation, possessive 's)."""
+    """Normalize a token while preserving financial terminology."""
+
     if t.dep_ == "case" and t.lower_ in ("'s", "\u2019s", "'", "\u2019"):
         return None
+
     if t.is_punct or t.is_space:
         return None
-    w = t.lemma_.lower()
-    if t.tag_ in ("VBG", "VBN") and t.dep_ in ("amod", "compound"):
-        w = t.lower_                                       # "non-performing", "restructured"
-    elif (w == t.lower_ and len(w) > 3 and w.endswith("s") and not w.endswith(("ss", "us", "is"))
-          and w not in PLURAL_KEEP and t.pos_ in ("NOUN", "PROPN")):
-        w = w[:-1]                                         # "npas" -> "npa", "assets" -> "asset"
+
+    surface = t.lower_
+
+    # Correct known domain-specific normalization errors.
+    corrections = {
+        "taxes": "tax",
+        "securities": "security",
+        "npas": "npa",
+        "kpis": "kpi",
+    }
+
+    if surface in corrections:
+        return corrections[surface]
+
+    # Preserve proper names.
+    if t.pos_ == "PROPN":
+        w = surface
+
+    # Preserve meaningful participial modifiers.
+    elif t.tag_ in ("VBG", "VBN") and t.dep_ in ("amod", "compound"):
+        w = surface
+
+    # Rely on spaCy lemmatization for other tokens.
+    else:
+        w = t.lemma_.lower()
+
     return w if re.fullmatch(r"[a-z0-9]+", w) else None
+
 
 
 def norm_chunk(span):
@@ -168,13 +322,23 @@ def norm_chunk(span):
             toks.pop()
     if not toks:
         return None
+    
     words = []
     for t in toks:
         if t.is_punct and t.text not in {"-"}:
             return None
+
+        expansion = resolve_abbreviation(t)
+
+        if expansion:
+            words.extend(expansion.split())
+            continue
+
         w = tok_norm(t)
+
         if w is None:
             continue
+
         words.append(w)
     while len(words) >= 3 and words[0] in {"bank", "sbi"}:
         words.pop(0)                                       # "bank total fund asset" -> "total fund asset"
@@ -183,7 +347,7 @@ def norm_chunk(span):
     if any(re.fullmatch(r"\d{3,}", w) or re.fullmatch(r"(fy|q|h)\d{1,4}", w) for w in words) \
             or all(w.isdigit() for w in words):
         return None
-    if " ".join(words) in SELF_TERMS:
+    if " ".join(words) in _SELF:
         return SELF_NAME
     if any(w in NOISE_WORDS or w in REJECT_WORDS for w in words):
         return None
@@ -194,12 +358,9 @@ def norm_chunk(span):
     return " ".join(words)
 
 
-def to_concept(span, term_set):
-    """Longest word-suffix of the chunk that is a kept concept ('retail loan portfolio' -> 'loan portfolio')."""
-    s = norm_chunk(span)
-    if not s:
-        return None
-    words = s.split()
+def map_concept(raw, term_set):
+    """Longest word-suffix of a normalised phrase that is a kept concept ('retail loan portfolio' -> 'loan portfolio')."""
+    words = raw.split()
     for i in range(len(words)):
         cand = " ".join(words[i:])
         if cand in term_set:
@@ -208,19 +369,270 @@ def to_concept(span, term_set):
 
 
 def norm_text(doc):
-    """Sentence as lemma tokens, so Hearst patterns and term mentions are matched on the same forms as concepts.
-    Markers such as 'including' or 'and' stay as written; commas and semicolons are kept as separate tokens."""
+    """Normalize text consistently for relation matching."""
+
     out = []
+
     for t in doc:
-        if t.lower_ in KEEP_SURFACE:
+
+        expansion = resolve_abbreviation(t)
+
+        if expansion:
+            out.extend(expansion.split())
+
+        elif t.lower_ in KEEP_SURFACE:
             out.append(t.lower_)
+
         elif t.text in {",", ";"}:
             out.append(t.text)
+
         else:
             w = tok_norm(t)
+
             if w:
                 out.append(w)
+
     return " " + " ".join(out) + " "
+
+
+
+# --------------------------------------------------
+# 1c. Automatic abbreviation discovery and validation
+# --------------------------------------------------
+
+def normalize_abbreviation(text):
+    text = text.strip()
+
+    # NPAs -> NPA, but preserve uppercase forms such as SAS.
+    if re.fullmatch(r"[A-Z][A-Z0-9]+s", text):
+        text = text[:-1]
+
+    return re.sub(r"[^A-Z0-9]", "", text.upper())
+
+
+def validate_expansion(short, long):
+    """Conservative validation using word initials."""
+
+    words = re.findall(r"[A-Za-z0-9]+", long)
+
+    if not 2 <= len(words) <= 10:
+        return False, "invalid expansion length"
+
+    if words[0].lower() in {
+        "and", "or", "of", "the", "for", "in", "to"
+    }:
+        return False, "incomplete expansion"
+
+    # Initials including connecting words.
+    initials = "".join(w[0].upper() for w in words)
+
+    # Initials excluding connecting words.
+    content_initials = "".join(
+        w[0].upper()
+        for w in words
+        if w.lower() not in {
+            "and", "of", "the", "for", "in",
+            "to", "on", "a", "an", "with", "by"
+        }
+    )
+
+    if short not in {initials, content_initials}:
+        return False, "initial alignment mismatch"
+
+    return True, ""
+
+def resolve_abbreviation(token):
+    """Resolve only uppercase abbreviation mentions."""
+
+    surface = token.text.strip()
+
+    if not re.fullmatch(r"[A-Z][A-Z0-9]{1,9}s?", surface):
+        return None
+
+    key = normalize_abbreviation(surface).lower()
+
+    return _ACTIVE_ABBREVIATIONS.get(key)
+
+
+def normalize_expansion(text, nlp):
+    """Normalize an expansion without destroying its phrase meaning."""
+
+    doc = nlp(text)
+    words = []
+
+    for t in doc:
+        if t.is_punct or t.is_space:
+            continue
+
+        surface = t.lower_
+
+        # Preserve participles such as "given" and "performing".
+        if t.tag_ in {"VBG", "VBN"}:
+            word = surface
+
+        # Normalize common nouns.
+        elif t.pos_ == "NOUN":
+            word = tok_norm(t)
+
+        # Preserve other words and proper names.
+        else:
+            word = surface
+
+        if word and re.fullmatch(r"[a-z0-9]+", word):
+            words.append(word)
+
+    return " ".join(words)
+
+
+def discover_abbreviations(sentences, nlp, args):
+    """Discover and validate definitions separately for each bank."""
+
+    candidates = defaultdict(Counter)
+    evidence = {}
+    records = []
+
+    sources = []
+
+    # Discover from complete Markdown before section filtering.
+    if args.source in {"md", "both"}:
+        for company, relative_path in MD_PATHS.items():
+
+            if args.company and company != args.company:
+                continue
+
+            path = PROJECT_ROOT / relative_path
+
+            if not path.exists():
+                continue
+
+            text = path.read_text(encoding="utf-8")
+
+            # Preserve definitions inside tables and headings.
+            text = re.sub(r"!\[[^\]]*\]\([^)]*\)", " ", text)
+            text = re.sub(r"<[^>]+>", " ", text)
+            text = re.sub(r"[*_`#]+", "", text)
+
+            # Process local text blocks rather than the entire
+            # report as one sentence.
+            for block in re.split(r"\n\s*\n", text):
+                block = " ".join(block.split())
+
+                if block:
+                    sources.append((company, block))
+
+    else:
+        for meta in sentences:
+            sources.append(
+                (meta["company"], meta["text"])
+            )
+
+    for company, text in sources:
+
+        # Avoid parsing blocks without possible definitions.
+        if "(" not in text or ")" not in text:
+            continue
+
+        for sentence in split_md_sentences(text):
+
+            pairs = (
+                schwartz_hearst
+                .extract_abbreviation_definition_pairs(
+                    doc_text=sentence
+                )
+            )
+
+            for raw_short, raw_long in pairs.items():
+
+                raw_short = str(raw_short).strip()
+                raw_long = str(raw_long).strip()
+
+                if not re.fullmatch(
+                    r"[A-Z][A-Z0-9]{1,9}s?",
+                    raw_short
+                ):
+                    continue
+
+                short = normalize_abbreviation(raw_short)
+
+                valid, reason = validate_expansion(
+                    short, raw_long
+                )
+
+                if not valid:
+                    records.append({
+                        "abbreviation": short,
+                        "original_expansion": raw_long,
+                        "canonical_concept": "",
+                        "bank": company,
+                        "support": 1,
+                        "status": "rejected",
+                        "reason": reason,
+                        "evidence": sentence[:500]
+                    })
+                    continue
+
+                canonical = normalize_expansion(
+                    raw_long, nlp
+                )
+
+                if not canonical:
+                    continue
+
+                key = (company, short)
+
+                candidates[key][canonical] += 1
+
+                evidence.setdefault(
+                    (company, short, canonical),
+                    (raw_long, sentence[:500])
+                )
+
+    mappings = defaultdict(dict)
+
+    for (company, short), definitions in sorted(
+        candidates.items()
+    ):
+
+        ambiguous = len(definitions) > 1
+
+        for canonical, support in definitions.items():
+
+            raw_long, source_text = evidence[
+                (company, short, canonical)
+            ]
+
+            status = (
+                "ambiguous" if ambiguous else "accepted"
+            )
+
+            if not ambiguous:
+                mappings[company][short.lower()] = canonical
+
+            records.append({
+                "abbreviation": short,
+                "original_expansion": raw_long,
+                "canonical_concept": canonical,
+                "bank": company,
+                "support": support,
+                "status": status,
+                "reason": (
+                    "multiple definitions in document"
+                    if ambiguous else ""
+                ),
+                "evidence": source_text
+            })
+
+    print("\nAbbreviation discovery results:")
+
+    for company, mapping in sorted(mappings.items()):
+        print(f"   {company}: {len(mapping)} accepted mappings")
+
+    print(f"   Status counts: {dict(Counter(
+        r['status'] for r in records
+    ))}")
+
+    return dict(mappings), records
+
 
 
 # --------------------------------------------------
@@ -244,30 +656,113 @@ def build_seeds(stop_words):
     return seeds - stop_words, kpi_phrases
 
 
-def collect_candidates(docs, sentences):
-    """freq, per-sentence term sets, context words, and which company/category each term appears in."""
-    freq, ctx = Counter(), defaultdict(set)
-    sent_terms = []
-    by_company, by_category = defaultdict(Counter), defaultdict(Counter)
-    for doc, meta in zip(docs, sentences):
+class Corpus:
+    """Everything kept from the single spaCy pass (no Doc objects, so three full reports fit in memory)."""
+    def __init__(self):
+        self.freq, self.ctx, self.sent_terms = Counter(), defaultdict(set), []
+        self.by_company, self.by_category = defaultdict(Counter), defaultdict(Counter)
+        self.ntexts, self.dep_raw = [], []
+
+
+def raw_dependency_triples(doc):
+    """(subject, predicate, object, kind) as normalised noun phrases; mapped to concepts after scoring."""
+    chunk_of = {}
+    for ch in doc.noun_chunks:
+        for t in ch:
+            chunk_of[t.i] = ch
+
+    def norms(tok):
+        out = []
+        for x in [tok] + list(tok.conjuncts):
+            ch = chunk_of.get(x.i)
+            n = norm_chunk(ch) if ch is not None else None
+            if n:
+                out.append(n)
+        return out
+
+    triples = []
+    for v in doc:
+        if v.pos_ != "VERB":
+            continue
+        lemma = v.lemma_.lower()
+        if lemma in BAD_VERBS:
+            continue
+        subs, objs = [], []
+        for c in v.children:
+            if c.dep_ in {"nsubj", "nsubjpass"}:
+                subs += norms(c)
+            elif c.dep_ in {"dobj", "attr", "dative"}:
+                objs.append((lemma, norms(c)))
+            elif c.dep_ == "prep" and c.lower_ in PREP_OK:
+                for p in c.children:
+                    if p.dep_ == "pobj":
+                        objs.append((f"{lemma}_{c.lower_}", norms(p)))
+        for pred, targets in objs:
+            for sub in subs:
+                for o in targets:
+                    kind = "partof" if (lemma in PART_OF_VERBS and pred == lemma) else "dependency"
+                    triples.append((sub, pred, o, kind))
+    return triples
+
+
+def collect_candidates(docs, sentences, progress=5000):
+    """One streaming pass over the parsed sentences."""
+
+    global _SELF, _ACTIVE_ABBREVIATIONS
+
+    C = Corpus()
+
+    for n, (doc, meta) in enumerate(zip(docs, sentences), 1):
+
+        _SELF = SELF_BY_COMPANY.get(
+            meta["company"], SELF_TERMS
+        )
+
+        _ACTIVE_ABBREVIATIONS = ABBREVIATIONS_BY_BANK.get(
+            meta["company"], {}
+        )
+
         terms_here = set()
+
         for chunk in doc.noun_chunks:
             term = norm_chunk(chunk)
+
             if not term:
                 continue
-            freq[term] += 1
+
+            C.freq[term] += 1
             terms_here.add(term)
-            lo, hi = max(chunk.start - 3, 0), min(chunk.end + 3, len(doc))
-            for t in list(doc[lo:chunk.start]) + list(doc[chunk.end:hi]):
+
+            lo = max(chunk.start - 3, 0)
+            hi = min(chunk.end + 3, len(doc))
+
+            for t in (
+                list(doc[lo:chunk.start])
+                + list(doc[chunk.end:hi])
+            ):
                 if not (t.is_stop or t.is_punct):
                     w = tok_norm(t)
+
                     if w:
-                        ctx[term].add(w)
+                        C.ctx[term].add(w)
+
         for term in terms_here:
-            by_company[term][meta["company"]] += 1
-            by_category[term][meta["category"]] += 1
-        sent_terms.append(terms_here)
-    return freq, ctx, sent_terms, by_company, by_category
+            C.by_company[term][meta["company"]] += 1
+
+            if meta["category"] not in ("", "?"):
+                C.by_category[term][meta["category"]] += 1
+
+        C.sent_terms.append(terms_here)
+        C.ntexts.append(norm_text(doc))
+        C.dep_raw.append(raw_dependency_triples(doc))
+
+        if progress and n % progress == 0:
+            print(f"   parsed {n} sentences", flush=True)
+
+    _SELF = SELF_TERMS
+    _ACTIVE_ABBREVIATIONS = {}
+
+    return C
 
 
 def c_values(freq):
@@ -333,6 +828,8 @@ def score_terms(freq, ctx, sent_terms, seeds, min_freq, top_k, require_seed):
     self_n = freq.pop(SELF_NAME, 0)            # the bank itself is not a learned concept; it is added at the end
     cv = c_values(freq)
     keep = {t for t, f in freq.items() if f >= min_freq}
+    if len(keep) > MAX_KEEP:
+        keep = set(sorted(keep, key=lambda t: (-freq[t], t))[:MAX_KEEP])
     if require_seed:
         keep = {t for t in keep if any(w in seeds for w in t.split())}
     max_ctx = max((len(ctx[t]) for t in keep), default=1) or 1
@@ -391,6 +888,8 @@ def split_enumeration(right):
 
 def hearst_relations(rx, ntext, rels, meta, orig):
     body = ntext.strip()
+    if not re.search(r" (such as|including|especially|namely|and other) ", f" {body} "):
+        return
     for pattern, hyper_side in ((HEARST_FIRST, "left"), (HEARST_LAST, "left")):
         m = pattern.match(body)
         if not m:
@@ -421,44 +920,7 @@ def subsumption_relations(term_set, rels):
                 break
 
 
-def dependency_relations(doc, term_set, rels, meta, orig):
-    chunk_of = {}
-    for ch in doc.noun_chunks:
-        for t in ch:
-            chunk_of[t.i] = ch
 
-    def concepts_for(tok):
-        out = []
-        for x in [tok] + list(tok.conjuncts):
-            ch = chunk_of.get(x.i)
-            c = to_concept(ch, term_set) if ch is not None else None
-            if c:
-                out.append(c)
-        return out
-
-    for v in doc:
-        if v.pos_ != "VERB":
-            continue
-        lemma = v.lemma_.lower()
-        if lemma in BAD_VERBS:
-            continue
-        subs, objs = [], []
-        for c in v.children:
-            if c.dep_ in {"nsubj", "nsubjpass"}:
-                subs += concepts_for(c)
-            elif c.dep_ in {"dobj", "attr", "dative"}:
-                objs.append((lemma, concepts_for(c)))
-            elif c.dep_ == "prep" and c.lower_ in PREP_OK:
-                for p in c.children:
-                    if p.dep_ == "pobj":
-                        objs.append((f"{lemma}_{c.lower_}", concepts_for(p)))
-        for pred, targets in objs:
-            for s in subs:
-                for o in targets:
-                    if lemma in PART_OF_VERBS and pred == lemma:
-                        rels.add(o, "partOf", s, "partof", meta, orig)       # "X includes Y" -> Y partOf X
-                    else:
-                        rels.add(s, pred, o, "dependency", meta, orig)
 
 
 def association_relations(sent_terms, term_set, rels, min_support=3, min_conf=0.3):
@@ -467,27 +929,32 @@ def association_relations(sent_terms, term_set, rels, min_support=3, min_conf=0.
         ts = sorted(t for t in terms if t in term_set and t != SELF_NAME)
         single.update(ts)
         pair.update(combinations(ts, 2))
-    meta = {"company": "-"}
     for (a, b), c in pair.items():
         if c < min_support:
             continue
-        conf = max(c / single[a], c / single[b])
-        if conf < min_conf:
+        if max(c / single[a], c / single[b]) < min_conf:
             continue
         e = rels.data.setdefault((a, "associatedWith", b, "association"),
                                  {"support": 0, "banks": set(), "example": f"co-occur in {c} sentences"})
         e["support"] = c
 
 
-def extract_relations(docs, sentences, sent_terms, term_set):
+def extract_relations(C, sentences, term_set):
     rx = mention_regex(term_set)
     rels = Relations()
-    for doc, meta in zip(docs, sentences):
+    for ntext, triples, meta in zip(C.ntexts, C.dep_raw, sentences):
         orig = meta["text"]
-        hearst_relations(rx, norm_text(doc), rels, meta, orig)
-        dependency_relations(doc, term_set, rels, meta, orig)
+        hearst_relations(rx, ntext, rels, meta, orig)
+        for sub, pred, obj, kind in triples:
+            s2, o2 = map_concept(sub, term_set), map_concept(obj, term_set)
+            if not s2 or not o2:
+                continue
+            if kind == "partof":
+                rels.add(o2, "partOf", s2, "partof", meta, orig)           # "X includes Y" -> Y partOf X
+            else:
+                rels.add(s2, pred, o2, "dependency", meta, orig)
     subsumption_relations(term_set, rels)
-    association_relations(sent_terms, term_set, rels)
+    association_relations(C.sent_terms, term_set, rels, min_support=max(3, len(sentences) // 1500))
     return rels
 
 
@@ -582,6 +1049,9 @@ def build_graph(concepts, rels, parents, kpi_phrases, entity_names, by_company, 
         g.add((node, RDF.type, OWL.Class))
         g.add((node, RDFS.label, Literal(t)))
         g.add((node, SKOS.prefLabel, Literal(t)))
+        for short, canonical in ABBREVIATION_MAP.items():
+            if canonical == t:
+                g.add((node, SKOS.altLabel, Literal(short.upper())))
         g.add((node, BK.frequency, Literal(c["freq"], datatype=XSD.integer)))
         g.add((node, BK.score, Literal(c["score"], datatype=XSD.decimal)))
         if by_category[t]:
@@ -615,46 +1085,192 @@ def build_graph(concepts, rels, parents, kpi_phrases, entity_names, by_company, 
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--input", default=str(PROJECT_ROOT / "extracted_data" / "qualitative_all.json"))
-    ap.add_argument("--out", default=str(PROJECT_ROOT / "extracted_data" / "ontology"))
-    ap.add_argument("--company", help="SBI, ICICI or HDFC; default = all in the file")
+    ap.add_argument("--source", choices=["findings", "md", "both"], default="findings",
+                    help="findings = qualitative_all.json; md = the parsed annual-report markdown; both")
+    ap.add_argument("--input", default=str(PROJECT_ROOT / "extracted_data" / "qualitative_all.json"),
+                    help="findings file (used when --source is findings or both)")
+    ap.add_argument("--out", help="default: extracted_data/ontology/<source>_<company or all>")
+    ap.add_argument("--company", choices=list(MD_PATHS), help="default = all banks available")
     ap.add_argument("--text-field", choices=["statement", "source_text", "both"], default="statement")
-    ap.add_argument("--min-freq", type=int, default=2, help="a term must occur in at least this many noun phrases")
-    ap.add_argument("--top-k", type=int, default=400, help="keep this many best-scoring concepts")
+    ap.add_argument("--min-freq", type=int, help="default 2 for findings, 5 for md/both")
+    ap.add_argument("--top-k", type=int, help="default 400 for findings, 1000 for md/both")
     ap.add_argument("--require-seed", action="store_true", help="drop terms with no seed word (paper's strict filter)")
-    ap.add_argument("--limit", type=int, help="use only the first N findings (quick trial)")
+    ap.add_argument("--limit", type=int, help="findings: use only the first N findings (quick trial)")
+    ap.add_argument("--max-sentences", type=int, help="md: cap sentences per company (quick trial)")
+    ap.add_argument("--n-process", type=int, default=1, help="spaCy worker processes (try 2-4 on a big machine)")
     args = ap.parse_args()
 
-    records = load_findings(args.input, args.company)
-    if args.limit:
-        records = records[:args.limit]
-    sentences = build_sentences(records, args.text_field)
-    print(f"{len(records)} findings -> {len(sentences)} unique sentences "
-          f"({', '.join(sorted({r.get('company', '?') for r in records}))})")
+    big = args.source != "findings"
+    args.min_freq = args.min_freq or (5 if big else 2)
+    args.top_k = args.top_k or (1000 if big else 400)
+    t0 = time.time()
 
+    sentences, seen = [], set()
+
+    def add(batch):
+        for sent in batch:
+            key = sent["text"].lower()
+            if key not in seen:
+                seen.add(key)
+                sentences.append(sent)
+
+    if args.source in ("findings", "both"):
+        records = load_findings(args.input, args.company)
+        if args.limit:
+            records = records[:args.limit]
+        add(build_sentences(records, args.text_field))
+        print(f"findings: {len(records)} -> {len(sentences)} unique sentences")
+    if args.source in ("md", "both"):
+        for company, rel in MD_PATHS.items():
+            if args.company and company != args.company:
+                continue
+            path = PROJECT_ROOT / rel
+            if not path.exists():
+                print(f"SKIPPED {company}: {path} not found")
+                continue
+            add(load_md_sentences(company, path, args.max_sentences))
+    if not sentences:
+        raise SystemExit("No sentences to learn from.")
+    by_bank = Counter(s["company"] for s in sentences)
+    print(f"{len(sentences)} unique sentences: {dict(by_bank)}")
+
+    
     nlp = load_nlp()
-    docs = list(nlp.pipe([s["text"] for s in sentences], batch_size=64))
+
+    global ABBREVIATION_MAP
+    global ABBREVIATIONS_BY_BANK
+    global ABBREVIATION_RECORDS
+
+    ABBREVIATIONS_BY_BANK, ABBREVIATION_RECORDS = (
+        discover_abbreviations(sentences, nlp, args)
+    )
+
+    # Consolidate definitions for ontology alternative labels.
+    definitions = defaultdict(set)
+
+    for record in ABBREVIATION_RECORDS:
+        if record["status"] in {"accepted", "ambiguous"}:
+            definitions[
+                record["abbreviation"].lower()
+            ].add(record["canonical_concept"])
+
+    # Only globally consistent abbreviations become
+    # unqualified alternative labels.
+    ABBREVIATION_MAP = {
+        short: next(iter(expansions))
+        for short, expansions in definitions.items()
+        if len(expansions) == 1
+    }
+
+    print(
+        f"Globally consistent abbreviation mappings: "
+        f"{len(ABBREVIATION_MAP)}"
+    )
+
+    for short, long in sorted(
+        ABBREVIATION_MAP.items()
+    )[:20]:
+        print(f"   {short.upper()} -> {long}")
+
+    docs = nlp.pipe(
+        [s["text"] for s in sentences],
+        batch_size=64,
+        n_process=args.n_process
+    )
+
     seeds, kpi_phrases = build_seeds(nlp.Defaults.stop_words)
-    print(f"{len(seeds)} seed words, {len(kpi_phrases)} KPI phrases")
+    print(f"{len(seeds)} seed words, {len(kpi_phrases)} KPI phrases | parsing...")
 
-    freq, ctx, sent_terms, by_company, by_category = collect_candidates(docs, sentences)
-    concepts = score_terms(freq, ctx, sent_terms, seeds, args.min_freq, args.top_k, args.require_seed)
+    C = collect_candidates(docs, sentences)
+    synonym_terms = [
+        term
+        for term, freq in C.freq.items()
+        if freq >= args.min_freq
+        and term != "reporting bank"
+    ]
+
+    # Limit the first experiment to frequent concepts.
+    synonym_terms = sorted(
+        synonym_terms,
+        key=lambda t: (-C.freq[t], t)
+    )[:2000]
+
+    synonym_records = discover_synonyms(
+        terms=synonym_terms,
+        frequencies=C.freq,
+        contexts=C.ctx
+    )
+
+    synonym_status = Counter(
+        r["status"] for r in synonym_records
+    )
+
+    print("\nSynonym discovery results:")
+    print(f"   {dict(synonym_status)}")
+
+    print("\nTop synonym candidates:")
+
+    for record in synonym_records[:20]:
+
+        print(
+            f"   {record['concept_a']} <-> "
+            f"{record['concept_b']} | "
+            f"score={record['combined_score']} | "
+            f"{record['status']}"
+        )
+    print(f"parsed in {time.time() - t0:.0f}s")
+    concepts = score_terms(C.freq, C.ctx, C.sent_terms, seeds, args.min_freq, args.top_k, args.require_seed)
     term_set = {c["term"] for c in concepts}
-    print(f"{len(freq)} candidate terms -> {len(concepts)} kept (min-freq {args.min_freq}, top-k {args.top_k})")
+    print(f"{len(C.freq)} candidate terms -> {len(concepts)} kept (min-freq {args.min_freq}, top-k {args.top_k})")
     if not concepts:
-        raise SystemExit("No concepts kept. Lower --min-freq or run on more findings.")
+        raise SystemExit("No concepts kept. Lower --min-freq or use more text.")
 
-    rels = extract_relations(docs, sentences, sent_terms, term_set)
+    # relations seen in only a few sentences are chance at report scale, so the threshold grows with the corpus
+    MIN_SUPPORT["dependency"] = MIN_SUPPORT["partof"] = max(2, round(len(sentences) / 8000))
+    rels = extract_relations(C, sentences, term_set)
     parents, dropped = build_hierarchy(rels, term_set)
 
-    entity_names = {re.sub(r"[^a-z0-9 ]", " ", e.lower()).strip() for s in sentences for e in s["entities"]}
-    entity_names = {re.sub(r"\s+", " ", e) for e in entity_names if e}
-    g, ids, written = build_graph(concepts, rels, parents, kpi_phrases, entity_names, by_company, by_category, args)
+    entity_names = {re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]", " ", e.lower())).strip()
+                    for s in sentences for e in s["entities"]}
+    entity_names = {e for e in entity_names if e}
+    if args.company is None:
+        args.company = "all"
+    g, ids, written = build_graph(concepts, rels, parents, kpi_phrases, entity_names,
+                                  C.by_company, C.by_category, args)
 
-    out = Path(args.out)
+    out = Path(args.out) if args.out else PROJECT_ROOT / "extracted_data" / "ontology" / f"{args.source}_{args.company}"
     out.mkdir(parents=True, exist_ok=True)
+
+    save_synonym_records(
+        synonym_records,
+        out / "synonyms.csv"
+    )
+
+    with open(
+        out / "abbreviations.csv",
+        "w",
+        newline="",
+        encoding="utf-8-sig"
+    ) as f:
+
+        fields = [
+            "abbreviation",
+            "original_expansion",
+            "canonical_concept",
+            "bank",
+            "support",
+            "status",
+            "reason",
+            "evidence"
+        ]
+
+        writer = csv.DictWriter(f, fieldnames=fields)
+        writer.writeheader()
+        writer.writerows(ABBREVIATION_RECORDS)
+
     g.serialize(destination=str(out / "bank_ontology.ttl"), format="turtle")
 
+    by_company, by_category = C.by_company, C.by_category
     with open(out / "concepts.csv", "w", newline="", encoding="utf-8-sig") as f:
         w = csv.writer(f)
         w.writerow(["term", "score", "freq", "nc", "seed", "cooc", "lsa", "parent", "upper_class", "main_category", "banks"])
@@ -669,22 +1285,26 @@ def main():
     with open(out / "relations.csv", "w", newline="", encoding="utf-8-sig") as f:
         w = csv.writer(f)
         w.writerow(["subject", "predicate", "object", "method", "support", "banks", "in_ttl", "example", "correct"])
-        for (s, p, o, m), v in sorted(rels.data.items(), key=lambda kv: (-kv[1]["support"], kv[0])):
-            in_ttl = s in ids and o in ids and (p == "isA" or v["support"] >= MIN_SUPPORT[m])
-            w.writerow([s, p, o, m, v["support"], ";".join(sorted(v["banks"])), int(in_ttl), v["example"], ""])
+        for (s_, p_, o_, m_), v in sorted(rels.data.items(), key=lambda kv: (-kv[1]["support"], kv[0]))[:20000]:
+            in_ttl = s_ in ids and o_ in ids and (p_ == "isA" or v["support"] >= MIN_SUPPORT[m_])
+            w.writerow([s_, p_, o_, m_, v["support"], ";".join(sorted(v["banks"])), int(in_ttl), v["example"], ""])
 
     methods = Counter(m for (_, _, _, m) in rels.data)
     print(f"\nRelations found: {dict(methods)} | hierarchy edges: {sum(len(v) for v in parents.values())} "
           f"({dropped} dropped to avoid cycles) | object-property triples in .ttl: {dict(written)}")
-    print(f"Ontology: {len(g)} triples, {len(concepts)} learned classes -> {out / 'bank_ontology.ttl'}")
+    shared = sum(1 for c in concepts if len(by_company[c['term']]) == len(by_bank) > 1)
+    if len(by_bank) > 1:
+        print(f"Concepts seen in every bank: {shared} of {len(concepts)}")
+    print(f"Ontology: {len(g)} triples, {len(concepts)} learned classes -> {out / 'bank_ontology.ttl'} "
+          f"({time.time() - t0:.0f}s total)")
     print("\nTop concepts:")
     for c in concepts[:15]:
-        print(f"  {c['score']:.3f}  freq={c['freq']:<4} {c['term']}")
+        print(f"  {c['score']:.3f}  freq={c['freq']:<5} {c['term']}")
     top_rel = [(k, v) for k, v in sorted(rels.data.items(), key=lambda kv: -kv[1]["support"])
                if k[3] in ("hearst", "dependency", "partof")][:10]
     print("\nTop relations:")
-    for (s, p, o, m), v in top_rel:
-        print(f"  ({s}) -[{p}]-> ({o})  [{m}, support {v['support']}]")
+    for (s_, p_, o_, m_), v in top_rel:
+        print(f"  ({s_}) -[{p_}]-> ({o_})  [{m_}, support {v['support']}]")
 
 
 if __name__ == "__main__":

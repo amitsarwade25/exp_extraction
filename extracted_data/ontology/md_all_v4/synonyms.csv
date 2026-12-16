@@ -1,0 +1,94 @@
+﻿concept_a,concept_b,frequency_a,frequency_b,semantic_similarity,lexical_similarity,context_similarity,combined_score,canonical_concept,alternative_label,status,reason
+standalone financial statement,standalone financial statements,31,20,0.9484,0.9836,0.5526,0.8798,standalone financial statement,standalone financial statements,candidate,combined similarity evidence
+consolidated financial statement,consolidated financial statements,38,12,0.9603,0.9846,0.1818,0.8119,consolidated financial statement,consolidated financial statements,uncertain,insufficient equivalence evidence
+non banking finance company,non banking financial company,7,5,0.9758,0.9286,0.1579,0.798,non banking finance company,non banking financial company,uncertain,insufficient equivalence evidence
+related party transaction,related party transactions,15,8,0.9424,0.9804,0.1379,0.7929,related party transaction,related party transactions,uncertain,insufficient equivalence evidence
+business correspondent,business correspondents,10,5,0.964,0.9778,0.0833,0.792,business correspondent,business correspondents,uncertain,insufficient equivalence evidence
+material related party transaction,material related party transactions,5,5,0.9559,0.9855,0.0476,0.7831,material related party transaction,material related party transactions,uncertain,insufficient equivalence evidence
+non executive director,non executive directors,5,16,0.9469,0.9778,0.0625,0.7793,non executive directors,non executive director,uncertain,insufficient equivalence evidence
+employee stock option,employee stock options,6,7,0.9555,0.9767,0.0385,0.7784,employee stock options,employee stock option,uncertain,insufficient equivalence evidence
+security receipt,security receipts,6,9,0.9135,0.9697,0.0952,0.7667,security receipts,security receipt,uncertain,insufficient equivalence evidence
+independent director,independent directors,15,29,0.8924,0.9756,0.1343,0.7658,independent directors,independent director,uncertain,insufficient equivalence evidence
+executive director,executive directors,25,6,0.928,0.973,0.0417,0.7642,executive director,executive directors,uncertain,insufficient equivalence evidence
+time director,time directors,8,19,0.9187,0.963,0.0769,0.7636,time directors,time director,uncertain,insufficient equivalence evidence
+relationship manager,relationship managers,7,5,0.9409,0.9756,0.0,0.7632,relationship manager,relationship managers,uncertain,insufficient equivalence evidence
+group risk management committee,risk management committee,11,8,0.9264,0.8929,0.15,0.761,group risk management committee,risk management committee,uncertain,insufficient equivalence evidence
+committee,committees,64,29,0.8913,0.9474,0.1304,0.7559,committee,committees,uncertain,insufficient equivalence evidence
+audit,audits,86,7,0.9312,0.9091,0.0581,0.75,audit,audits,uncertain,insufficient equivalence evidence
+cyber security,cybersecurity,12,13,0.8613,0.963,0.1509,0.7497,cybersecurity,cyber security,accepted,orthographic variant
+asset liability management,asset liability management policy,6,6,0.9339,0.8814,0.0741,0.7462,asset liability management,asset liability management policy,uncertain,insufficient equivalence evidence
+scope 2 emission,scope 3 emission,6,5,0.9299,0.9375,0.0,0.7462,scope 2 emission,scope 3 emission,rejected,conflicting modifiers
+chief risk officer,group chief risk officer,5,9,0.9176,0.8571,0.1364,0.7432,group chief risk officer,chief risk officer,uncertain,insufficient equivalence evidence
+corporate social responsibility,corporate social responsibility policy,33,14,0.9234,0.8986,0.0526,0.7418,corporate social responsibility,corporate social responsibility policy,uncertain,insufficient equivalence evidence
+operation,operations,103,8,0.8996,0.9474,0.0312,0.7403,operation,operations,uncertain,insufficient equivalence evidence
+employee stock option plan,employee stock options,11,7,0.9129,0.875,0.0968,0.7383,employee stock option plan,employee stock options,uncertain,insufficient equivalence evidence
+director,directors,55,113,0.8533,0.9412,0.1453,0.7381,directors,director,uncertain,insufficient equivalence evidence
+climate related risk,climate risk,8,8,0.9633,0.75,0.1562,0.7379,climate risk,climate related risk,uncertain,insufficient equivalence evidence
+corporate social responsibility,corporate social responsibility activity,33,17,0.9112,0.8732,0.0923,0.736,corporate social responsibility,corporate social responsibility activity,uncertain,insufficient equivalence evidence
+employee stock option,employee stock option plan,6,11,0.9187,0.8936,0.0263,0.7327,employee stock option plan,employee stock option,uncertain,insufficient equivalence evidence
+counterpartie,counterparty,8,7,0.8948,0.88,0.1034,0.7321,counterpartie,counterparty,uncertain,insufficient equivalence evidence
+obligation,obligations,12,10,0.8908,0.9524,0.0,0.7311,obligation,obligations,uncertain,insufficient equivalence evidence
+member,members,54,11,0.8842,0.9231,0.0506,0.7291,member,members,uncertain,insufficient equivalence evidence
+rule,rules,21,5,0.8894,0.8889,0.0741,0.7262,rule,rules,uncertain,insufficient equivalence evidence
+adequate internal financial control,internal financial control,6,23,0.912,0.8525,0.0714,0.726,internal financial control,adequate internal financial control,uncertain,insufficient equivalence evidence
+provision,provisioning,125,13,0.9169,0.8571,0.0464,0.7248,provision,provisioning,uncertain,insufficient equivalence evidence
+interest income,net interest income,9,9,0.878,0.8824,0.0909,0.7219,interest income,net interest income,uncertain,insufficient equivalence evidence
+email,mail,9,5,0.8507,0.8889,0.1379,0.7196,email,mail,uncertain,insufficient equivalence evidence
+corporate social responsibility,corporate social responsibility rule,33,8,0.8694,0.9254,0.0222,0.7167,corporate social responsibility,corporate social responsibility rule,uncertain,insufficient equivalence evidence
+corporate social responsibility activity,corporate social responsibility policy,17,14,0.8684,0.8718,0.1042,0.7166,corporate social responsibility activity,corporate social responsibility policy,uncertain,insufficient equivalence evidence
+corporate social responsibility policy,corporate social responsibility rule,14,8,0.8812,0.8919,0.037,0.7156,corporate social responsibility policy,corporate social responsibility rule,uncertain,insufficient equivalence evidence
+risk committee,risk management committee,8,8,0.9458,0.7179,0.125,0.7133,risk committee,risk management committee,uncertain,insufficient equivalence evidence
+corporate social responsibility,corporate social responsibility project,33,5,0.8768,0.8857,0.0196,0.708,corporate social responsibility,corporate social responsibility project,uncertain,insufficient equivalence evidence
+audit,auditing,86,5,0.9493,0.7692,0.0,0.7054,audit,auditing,uncertain,insufficient equivalence evidence
+corporate social responsibility activity,corporate social responsibility project,17,5,0.8719,0.8608,0.0465,0.7035,corporate social responsibility activity,corporate social responsibility project,uncertain,insufficient equivalence evidence
+internal audit,internal audit function,5,5,0.8918,0.7568,0.15,0.7029,internal audit,internal audit function,uncertain,insufficient equivalence evidence
+international banking,international banking group,5,5,0.858,0.875,0.0526,0.7021,international banking,international banking group,uncertain,insufficient equivalence evidence
+corporate social responsibility,corporate social responsibility initiative,33,11,0.8784,0.8493,0.0345,0.7009,corporate social responsibility,corporate social responsibility initiative,uncertain,insufficient equivalence evidence
+risk management,risk management policy,29,5,0.9074,0.8108,0.0143,0.6998,risk management,risk management policy,uncertain,insufficient equivalence evidence
+secretarial audit,secretarial audit report,8,9,0.9019,0.8293,0.0,0.6997,secretarial audit report,secretarial audit,uncertain,insufficient equivalence evidence
+owned subsidiary,subsidiary,9,88,0.915,0.7692,0.0522,0.6987,subsidiary,owned subsidiary,uncertain,insufficient equivalence evidence
+subsidiary,subsidiary company,88,8,0.9458,0.7143,0.0504,0.6973,subsidiary,subsidiary company,uncertain,insufficient equivalence evidence
+remuneration,remuneration policy,22,7,0.9281,0.7742,0.0,0.6963,remuneration,remuneration policy,uncertain,insufficient equivalence evidence
+risk management,risk management practice,29,5,0.9137,0.7692,0.0423,0.6961,risk management,risk management practice,uncertain,insufficient equivalence evidence
+total variable pay,variable pay,5,36,0.8983,0.8,0.0185,0.6929,variable pay,total variable pay,uncertain,insufficient equivalence evidence
+material risk,material risk takers,8,14,0.8978,0.7879,0.0333,0.692,material risk takers,material risk,uncertain,insufficient equivalence evidence
+board committee,committee,5,64,0.909,0.75,0.0366,0.6868,committee,board committee,uncertain,insufficient equivalence evidence
+balance sheet,balance sheet size,35,6,0.8575,0.8387,0.0169,0.6837,balance sheet,balance sheet size,uncertain,insufficient equivalence evidence
+corporate social responsibility initiative,corporate social responsibility policy,11,14,0.8507,0.825,0.05,0.6829,corporate social responsibility policy,corporate social responsibility initiative,uncertain,insufficient equivalence evidence
+internal audit,internal audit group,5,6,0.8503,0.8235,0.0455,0.6813,internal audit group,internal audit,uncertain,insufficient equivalence evidence
+lending portfolio,loan portfolio,5,7,0.8963,0.7742,0.0,0.6804,loan portfolio,lending portfolio,uncertain,insufficient equivalence evidence
+financial reporting,financial reporting process,8,5,0.8648,0.8261,0.0,0.6802,financial reporting,financial reporting process,uncertain,insufficient equivalence evidence
+board committee,board level committees,5,7,0.8557,0.8108,0.0417,0.6794,board level committees,board committee,uncertain,insufficient equivalence evidence
+risk management policy,risk management practice,5,5,0.8628,0.8261,0.0,0.6792,risk management policy,risk management practice,uncertain,insufficient equivalence evidence
+subsidiaries,subsidiary,6,88,0.8532,0.8182,0.0339,0.6789,subsidiary,subsidiaries,uncertain,insufficient equivalence evidence
+corporate social responsibility initiative,corporate social responsibility project,11,5,0.8684,0.8148,0.0,0.6786,corporate social responsibility initiative,corporate social responsibility project,uncertain,insufficient equivalence evidence
+auditing,audits,5,7,0.927,0.7143,0.0,0.6778,audits,auditing,uncertain,insufficient equivalence evidence
+additional provision,specific provision,7,10,0.8828,0.6316,0.2,0.6709,specific provision,additional provision,uncertain,insufficient equivalence evidence
+prudent risk management,risk management,6,29,0.8565,0.7895,0.0282,0.6707,risk management,prudent risk management,uncertain,insufficient equivalence evidence
+governance,governance framework,39,7,0.8601,0.6667,0.1757,0.6652,governance,governance framework,uncertain,insufficient equivalence evidence
+effective risk management,risk management,5,29,0.8722,0.75,0.0154,0.6642,risk management,effective risk management,uncertain,insufficient equivalence evidence
+prudent risk management,prudent risk taking,6,5,0.8644,0.7619,0.0,0.6607,prudent risk management,prudent risk taking,uncertain,insufficient equivalence evidence
+group risk management committee,risk management group,11,15,0.8722,0.6538,0.1379,0.6599,risk management group,group risk management committee,uncertain,insufficient equivalence evidence
+disclosure,public disclosure,28,7,0.8625,0.7407,0.0312,0.6597,disclosure,public disclosure,uncertain,insufficient equivalence evidence
+insurance,insurer,12,6,0.8674,0.75,0.0,0.6587,insurance,insurer,uncertain,insufficient equivalence evidence
+audit function,internal audit function,5,5,0.8551,0.7568,0.0,0.6546,audit function,internal audit function,uncertain,insufficient equivalence evidence
+provision,specific provision,125,10,0.8832,0.6667,0.0649,0.6546,provision,specific provision,uncertain,insufficient equivalence evidence
+owned subsidiary,subsidiary company,9,8,0.9001,0.5882,0.1304,0.6526,owned subsidiary,subsidiary company,uncertain,insufficient equivalence evidence
+group risk management committee,risk committee,11,8,0.8635,0.6222,0.1667,0.6518,group risk management committee,risk committee,uncertain,insufficient equivalence evidence
+banking,banks,21,5,0.8995,0.6667,0.0,0.6497,banking,banks,uncertain,insufficient equivalence evidence
+range,wide range,18,20,0.8516,0.6667,0.1194,0.6497,wide range,range,uncertain,insufficient equivalence evidence
+company secretary,secretary,10,6,0.8693,0.6923,0.0357,0.6495,company secretary,secretary,uncertain,insufficient equivalence evidence
+disclosure,related disclosure,28,6,0.8535,0.7143,0.0377,0.6486,disclosure,related disclosure,uncertain,insufficient equivalence evidence
+respective shareholder,shareholder,5,43,0.878,0.6667,0.0303,0.6451,shareholder,respective shareholder,uncertain,insufficient equivalence evidence
+climate risk,climate risk assessment,8,5,0.8647,0.6857,0.0286,0.6438,climate risk,climate risk assessment,uncertain,insufficient equivalence evidence
+deposit,total deposit,57,5,0.8518,0.7,0.0392,0.6437,deposit,total deposit,uncertain,insufficient equivalence evidence
+equity,equity share,22,44,0.8608,0.6667,0.0581,0.6421,equity share,equity,uncertain,insufficient equivalence evidence
+banking,banking service,21,13,0.852,0.6364,0.1,0.6369,banking,banking service,uncertain,insufficient equivalence evidence
+held to maturity,maturity,10,17,0.8561,0.6667,0.0323,0.6345,maturity,held to maturity,uncertain,insufficient equivalence evidence
+investment portfolio,portfolio,6,30,0.8782,0.6207,0.0308,0.6315,portfolio,investment portfolio,uncertain,insufficient equivalence evidence
+subsidiaries,subsidiary company,6,8,0.8561,0.6,0.08,0.624,subsidiary company,subsidiaries,uncertain,insufficient equivalence evidence
+additional provision,provision,7,125,0.8564,0.6207,0.04,0.6224,provision,additional provision,uncertain,insufficient equivalence evidence
+email,email address,9,6,0.8636,0.5556,0.0,0.5985,email,email address,uncertain,insufficient equivalence evidence
+insurance company,insurer,13,6,0.8583,0.5,0.0667,0.5925,insurance company,insurer,uncertain,insufficient equivalence evidence
+audit,audit procedure,86,5,0.8693,0.5,0.0247,0.5896,audit,audit procedure,uncertain,insufficient equivalence evidence
+company,corporate,96,12,0.8624,0.5,0.0169,0.5846,company,corporate,uncertain,insufficient equivalence evidence
