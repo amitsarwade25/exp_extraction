@@ -1,0 +1,101 @@
+pair_id,concept_a,concept_b,frequency_a,frequency_b,semantic_similarity,lexical_similarity,context_similarity,combined_score,canonical_concept,alternative_label,status,reason,gold_label,stratum
+1,board governance,sport,5,6,0.1621,0.1905,0.5898,0.3161,sport,board governance,uncertain,insufficient equivalence evidence,,low
+2,financial reporting process,information security group,5,8,0.1752,0.4151,0.6107,0.3636,information security group,financial reporting process,uncertain,insufficient equivalence evidence,,medium
+3,accuracy,generative artificial intelligence,15,6,0.2341,0.1905,0.5818,0.3493,accuracy,generative artificial intelligence,uncertain,insufficient equivalence evidence,,medium
+4,cash component,compensation,7,23,0.1955,0.5385,0.7125,0.4279,compensation,cash component,uncertain,insufficient equivalence evidence,,high
+5,customer delight,customer engagement,5,16,0.6331,0.6857,0.5455,0.6103,customer engagement,customer delight,uncertain,insufficient equivalence evidence,,high
+6,high level,high standard,13,11,0.5832,0.4348,0.6675,0.5904,high level,high standard,uncertain,insufficient equivalence evidence,,high
+7,bank website,website,17,10,0.4861,0.7368,0.6699,0.588,bank website,website,uncertain,modifier or phrase containment difference,,high
+8,comprehensive bouquet,csp,5,6,0.1556,0.1667,0.5931,0.3104,csp,comprehensive bouquet,uncertain,insufficient equivalence evidence,,low
+9,emission,scope 2 emission,13,6,0.7399,0.6667,0.9057,0.787,emission,scope 2 emission,rejected,conflicting modifiers or numbers,,rejected
+10,operation,operations,103,8,0.8996,0.9474,0.4027,0.7329,operation,operations,candidate,combined semantic and contextual evidence,,candidate
+11,financed emission,scope 3 emission,10,5,0.495,0.6667,0.5086,0.5255,financed emission,scope 3 emission,rejected,conflicting modifiers or numbers,,rejected
+12,corporate affairs,regulatory body,10,5,0.3513,0.25,0.536,0.4008,corporate affairs,regulatory body,uncertain,insufficient equivalence evidence,,high
+13,accountability,strength,20,11,0.2319,0.1818,0.6313,0.3642,accountability,strength,uncertain,insufficient equivalence evidence,,medium
+14,annual contribution,fund,7,42,0.4687,0.1739,0.5309,0.4462,fund,annual contribution,uncertain,insufficient equivalence evidence,,high
+15,integration,state,18,22,0.101,0.375,0.5259,0.2908,state,integration,uncertain,insufficient equivalence evidence,,low
+16,corporate social responsibility activity,corporate social responsibility policy,17,14,0.8684,0.8718,0.5034,0.7412,corporate social responsibility activity,corporate social responsibility policy,candidate,combined semantic and contextual evidence,,candidate
+17,climate risk,holistic approach,8,6,0.0529,0.3448,0.5482,0.27,climate risk,holistic approach,uncertain,insufficient equivalence evidence,,low
+18,material risk taker,revision,15,5,0.1252,0.2222,0.6532,0.3245,material risk taker,revision,uncertain,insufficient equivalence evidence,,low
+19,income,interest expense,53,5,0.3643,0.2727,0.5504,0.4157,income,interest expense,rejected,conflicting modifiers or numbers,,rejected
+20,legacy,reach,6,14,0.2522,0.5455,0.6103,0.4215,reach,legacy,uncertain,insufficient equivalence evidence,,high
+21,duty,travel,7,6,0.3226,0.2,0.5152,0.3716,duty,travel,uncertain,insufficient equivalence evidence,,medium
+22,derivative transaction,related party,14,8,0.1014,0.4,0.5257,0.2947,derivative transaction,related party,uncertain,insufficient equivalence evidence,,low
+23,culture,legacy,32,6,0.3446,0.3077,0.5865,0.4238,culture,legacy,uncertain,insufficient equivalence evidence,,high
+24,ahmedabad,singapore,5,6,0.4039,0.2222,0.5468,0.4266,singapore,ahmedabad,uncertain,insufficient equivalence evidence,,high
+25,resilience,sustainable growth,40,8,0.2682,0.2857,0.6023,0.3878,resilience,sustainable growth,uncertain,insufficient equivalence evidence,,medium
+26,loss,profit,54,58,0.5278,0.2,0.5477,0.4856,profit,loss,rejected,conflicting modifiers or numbers,,rejected
+27,claim,income,24,53,0.3047,0.3636,0.6212,0.4243,income,claim,uncertain,insufficient equivalence evidence,,high
+28,community development,space,5,6,0.2032,0.1538,0.5039,0.301,space,community development,uncertain,insufficient equivalence evidence,,low
+29,corporate social responsibility activity,corporate social responsibility project,17,7,0.8719,0.8608,0.5096,0.7434,corporate social responsibility activity,corporate social responsibility project,candidate,combined semantic and contextual evidence,,candidate
+30,commerce,new delhi,5,5,0.2283,0.2353,0.5756,0.3509,commerce,new delhi,uncertain,insufficient equivalence evidence,,medium
+31,budget,scope 2 emission,5,6,0.1561,0.0909,0.6211,0.3091,scope 2 emission,budget,rejected,conflicting modifiers or numbers,,rejected
+32,customer service committee,nomination and remuneration committee,6,50,0.4762,0.5079,0.6234,0.5325,nomination and remuneration committee,customer service committee,uncertain,modifier or phrase containment difference,,high
+33,hindi,late balance sheet,5,5,0.0286,0.087,0.5086,0.2053,hindi,late balance sheet,uncertain,insufficient equivalence evidence,,low
+34,consolidated financial statement,financial result,50,6,0.5434,0.5,0.5004,0.5219,consolidated financial statement,financial result,uncertain,insufficient equivalence evidence,,high
+35,geography,payment business,10,5,0.1175,0.16,0.5426,0.2726,geography,payment business,uncertain,insufficient equivalence evidence,,low
+36,group risk management committee,risk management group,11,15,0.8722,0.6538,0.7097,0.7826,risk management group,group risk management committee,candidate,combined semantic and contextual evidence,,candidate
+37,continuity,information security,9,12,0.1406,0.5333,0.5998,0.3602,information security,continuity,uncertain,insufficient equivalence evidence,,medium
+38,confidence,legacy,5,6,0.1443,0.25,0.7045,0.3562,legacy,confidence,uncertain,insufficient equivalence evidence,,medium
+39,applicable regulation,regulatory compliance,7,17,0.7508,0.4286,-0.0534,0.4397,regulatory compliance,applicable regulation,uncertain,insufficient equivalence evidence,,high
+40,bps,scope 3 emission,6,5,0.0198,0.2105,0.5516,0.2346,bps,scope 3 emission,rejected,conflicting modifiers or numbers,,rejected
+41,executive director,non executive directors,31,16,0.7297,0.878,0.6816,0.7352,executive director,non executive directors,uncertain,insufficient equivalence evidence,,high
+42,ahmedabad,bangalore,5,5,0.6061,0.2222,0.7976,0.6156,ahmedabad,bangalore,uncertain,insufficient equivalence evidence,,high
+43,non executive director,non executive directors,5,16,0.9469,0.9778,0.3988,0.7597,non executive directors,non executive director,candidate,combined semantic and contextual evidence,,candidate
+44,audit evidence,method,19,10,0.145,0.2,0.5012,0.2779,audit evidence,method,uncertain,insufficient equivalence evidence,,low
+45,objective,team,37,35,0.3475,0.3077,0.6423,0.4447,objective,team,uncertain,insufficient equivalence evidence,,high
+46,asset,liability,82,78,0.4127,0.2857,0.689,0.4903,asset,liability,rejected,conflicting modifiers or numbers,,rejected
+47,brokerage,bullion,5,6,0.1046,0.25,0.5354,0.2772,bullion,brokerage,uncertain,insufficient equivalence evidence,,low
+48,compliance,regulatory guideline,124,14,0.4798,0.3333,0.5625,0.4868,compliance,regulatory guideline,uncertain,insufficient equivalence evidence,,high
+49,composition,customer service committee,17,6,0.2001,0.3243,0.5396,0.3375,composition,customer service committee,uncertain,insufficient equivalence evidence,,medium
+50,scope 2 emission,scope 3 emission,6,5,0.9299,0.9375,0.1681,0.6644,scope 2 emission,scope 3 emission,rejected,conflicting modifiers or numbers,,rejected
+51,innovation,technology,22,62,0.6212,0.3,0.6762,0.5923,technology,innovation,uncertain,insufficient equivalence evidence,,high
+52,email,mail,9,5,0.8507,0.8889,0.7254,0.8126,email,mail,candidate,combined semantic and contextual evidence,,candidate
+53,corporate social responsibility fund,retail loan,5,5,0.1895,0.2979,0.555,0.3337,retail loan,corporate social responsibility fund,rejected,conflicting modifiers or numbers,,rejected
+54,debt security,held to maturity,8,10,0.2433,0.5517,0.6127,0.4188,held to maturity,debt security,uncertain,insufficient equivalence evidence,,high
+55,provision,provisioning,128,13,0.9169,0.8571,0.5117,0.7661,provision,provisioning,candidate,combined semantic and contextual evidence,,candidate
+56,public disclosure,rule,7,26,0.1562,0.2857,0.5146,0.301,rule,public disclosure,uncertain,insufficient equivalence evidence,,low
+57,start up,startup,7,5,0.6476,0.9333,0.0631,0.4859,start up,startup,candidate,spacing variant; review required,,candidate
+58,board,responsibility,310,57,0.3589,0.1053,0.5594,0.391,board,responsibility,uncertain,insufficient equivalence evidence,,medium
+59,employee experience,excellence,5,5,0.3219,0.4828,0.6182,0.4497,excellence,employee experience,uncertain,insufficient equivalence evidence,,high
+60,maintenance,nsfr,9,5,0.2499,0.1333,0.5218,0.3276,maintenance,nsfr,uncertain,insufficient equivalence evidence,,low
+61,analytic,digital public infrastructure,8,5,0.1341,0.2703,0.69,0.3491,analytic,digital public infrastructure,uncertain,insufficient equivalence evidence,,medium
+62,guidance note,stock exchange,15,18,0.1147,0.2963,0.6434,0.327,stock exchange,guidance note,uncertain,insufficient equivalence evidence,,low
+63,audit evidence,bank customer,19,5,0.2521,0.2963,0.6207,0.3878,audit evidence,bank customer,uncertain,insufficient equivalence evidence,,medium
+64,debit card,internet banking,5,6,0.4535,0.3077,0.5384,0.4614,internet banking,debit card,uncertain,insufficient equivalence evidence,,high
+65,inclusive growth,initiative,11,106,0.2258,0.3846,0.6136,0.3853,initiative,inclusive growth,uncertain,insufficient equivalence evidence,,medium
+66,intervention,saving,6,6,0.3119,0.3333,0.513,0.3855,saving,intervention,uncertain,insufficient equivalence evidence,,medium
+67,monetary policy committee,reserve bank of india,7,162,0.5297,0.2609,0.5165,0.4847,reserve bank of india,monetary policy committee,uncertain,insufficient equivalence evidence,,high
+68,cancellation,employment,5,6,0.2198,0.3636,0.5202,0.3465,employment,cancellation,uncertain,insufficient equivalence evidence,,medium
+69,chartered accountant,city,8,10,0.1496,0.1667,0.7092,0.348,city,chartered accountant,uncertain,insufficient equivalence evidence,,medium
+70,critical area,implementation,5,46,0.1025,0.2963,0.5293,0.2809,implementation,critical area,uncertain,insufficient equivalence evidence,,low
+71,high level,trust,13,32,0.2628,0.0,0.5527,0.3249,trust,high level,uncertain,insufficient equivalence evidence,,low
+72,point,right,7,14,0.375,0.4,0.6064,0.4597,right,point,uncertain,insufficient equivalence evidence,,high
+73,condition,guideline,19,35,0.1546,0.3333,0.7154,0.3777,guideline,condition,uncertain,insufficient equivalence evidence,,medium
+74,board level committee,local boards,11,5,0.4975,0.303,0.5693,0.4935,board level committee,local boards,uncertain,insufficient equivalence evidence,,high
+75,expense,state bank of india,34,45,0.1796,0.1538,0.5396,0.3018,state bank of india,expense,uncertain,insufficient equivalence evidence,,low
+76,life,partner,22,17,0.3079,0.1818,0.5059,0.3583,life,partner,uncertain,insufficient equivalence evidence,,medium
+77,information,minute,71,10,0.1733,0.3529,0.5226,0.3225,information,minute,uncertain,insufficient equivalence evidence,,low
+78,expansion,range,6,18,0.3391,0.2857,0.5502,0.405,range,expansion,uncertain,insufficient equivalence evidence,,high
+79,customer experience,program,44,15,0.243,0.1538,0.5148,0.3248,customer experience,program,uncertain,insufficient equivalence evidence,,low
+80,power,talent,16,10,0.3374,0.1818,0.5533,0.3896,power,talent,uncertain,insufficient equivalence evidence,,medium
+81,financial asset,purchase,9,11,0.2229,0.3478,0.5582,0.359,purchase,financial asset,uncertain,insufficient equivalence evidence,,medium
+82,general reserve,unit,9,48,0.266,0.1053,0.5083,0.3267,unit,general reserve,uncertain,insufficient equivalence evidence,,low
+83,information security group,internal audit group,8,7,0.4742,0.6087,0.6909,0.5702,information security group,internal audit group,uncertain,modifier or phrase containment difference,,high
+84,chief executive officer,deputy managing director,5,10,0.5485,0.3404,0.8039,0.6067,deputy managing director,chief executive officer,uncertain,insufficient equivalence evidence,,high
+85,counterpartie,counterparty,8,7,0.8948,0.88,0.5912,0.7863,counterpartie,counterparty,candidate,combined semantic and contextual evidence,,candidate
+86,initiative,sustainability,106,36,0.2334,0.4167,0.5941,0.3872,initiative,sustainability,uncertain,insufficient equivalence evidence,,medium
+87,partner,payment business,17,5,0.3104,0.4348,0.5635,0.4177,partner,payment business,uncertain,insufficient equivalence evidence,,high
+88,owned subsidiary,subsidiary company,9,8,0.9001,0.5882,0.603,0.7494,owned subsidiary,subsidiary company,candidate,combined semantic and contextual evidence,,candidate
+89,business centre,institution,28,13,0.4371,0.3077,0.5565,0.4595,business centre,institution,uncertain,insufficient equivalence evidence,,high
+90,amalgamation,lease term,15,5,0.0163,0.2727,0.5488,0.2411,amalgamation,lease term,uncertain,insufficient equivalence evidence,,low
+91,complexity,deposit growth,11,5,0.1217,0.25,0.567,0.2968,complexity,deposit growth,uncertain,insufficient equivalence evidence,,low
+92,comprehensive bouquet,operational excellence,5,6,0.2346,0.3256,0.6396,0.39,operational excellence,comprehensive bouquet,uncertain,insufficient equivalence evidence,,medium
+93,employment,net interest margin,6,7,0.0448,0.2069,0.6351,0.2757,net interest margin,employment,uncertain,insufficient equivalence evidence,,low
+94,bank website,remote area,17,6,0.0978,0.2609,0.5884,0.294,bank website,remote area,uncertain,insufficient equivalence evidence,,low
+95,financial reporting,internal financial control,8,25,0.5462,0.5333,0.615,0.5683,internal financial control,financial reporting,uncertain,insufficient equivalence evidence,,high
+96,dubai international financial centre,forward rate agreement,5,6,0.1678,0.3448,0.5697,0.335,forward rate agreement,dubai international financial centre,uncertain,insufficient equivalence evidence,,medium
+97,initiative,parivartan,106,24,0.1454,0.3,0.7029,0.3637,initiative,parivartan,uncertain,insufficient equivalence evidence,,medium
+98,customer base,scope 3 emission,7,5,0.0908,0.3448,0.5113,0.2761,customer base,scope 3 emission,rejected,conflicting modifiers or numbers,,rejected
+99,convenience,digiease,14,7,0.1481,0.3158,0.5749,0.3226,convenience,digiease,uncertain,insufficient equivalence evidence,,low
+100,atm,internet banking,11,6,0.2587,0.1053,0.5732,0.3458,atm,internet banking,uncertain,insufficient equivalence evidence,,medium
