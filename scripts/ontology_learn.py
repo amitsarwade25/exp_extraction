@@ -46,6 +46,8 @@ from scripts.synonym_resolution import (
     save_synonym_records
 )
 
+from scripts.concept_consolidation import discover_merges, consolidate, save_merges
+
 import numpy as np
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
@@ -110,6 +112,7 @@ SCHEME_WORDS = {"scheme", "yojana", "mission"}
 
 _SELF = SELF_TERMS                 # set per sentence while parsing
 
+CONCEPT_ALIASES = {}
 ABBREVIATION_MAP = {}
 ABBREVIATIONS_BY_BANK = {}
 ABBREVIATION_RECORDS = []
@@ -875,7 +878,7 @@ def mention_regex(term_set):
 
 
 def find_mentions(rx, text):
-    return [(m.start(), m.end(), m.group(1)) for m in rx.finditer(text)]
+    return [(m.start(), m.end(), CONCEPT_ALIASES.get(m.group(1), m.group(1))) for m in rx.finditer(text)]
 
 
 HEARST_FIRST = re.compile(r"^(?P<left>.+?) ?,? (?:such as|including|especially|namely) (?P<right>.+)$")
@@ -940,7 +943,7 @@ def association_relations(sent_terms, term_set, rels, min_support=3, min_conf=0.
 
 
 def extract_relations(C, sentences, term_set):
-    rx = mention_regex(term_set)
+    rx = mention_regex(term_set | {a for a, c in CONCEPT_ALIASES.items() if c in term_set})
     rels = Relations()
     for ntext, triples, meta in zip(C.ntexts, C.dep_raw, sentences):
         orig = meta["text"]
@@ -1049,8 +1052,11 @@ def build_graph(concepts, rels, parents, kpi_phrases, entity_names, by_company, 
         g.add((node, RDF.type, OWL.Class))
         g.add((node, RDFS.label, Literal(t)))
         g.add((node, SKOS.prefLabel, Literal(t)))
-        for short, canonical in ABBREVIATION_MAP.items():
+        for alias, canonical in CONCEPT_ALIASES.items():
             if canonical == t:
+                g.add((node, SKOS.altLabel, Literal(alias)))
+        for short, canonical in ABBREVIATION_MAP.items():
+            if CONCEPT_ALIASES.get(canonical, canonical) == t:
                 g.add((node, SKOS.altLabel, Literal(short.upper())))
         g.add((node, BK.frequency, Literal(c["freq"], datatype=XSD.integer)))
         g.add((node, BK.score, Literal(c["score"], datatype=XSD.decimal)))
@@ -1182,6 +1188,11 @@ def main():
     print(f"{len(seeds)} seed words, {len(kpi_phrases)} KPI phrases | parsing...")
 
     C = collect_candidates(docs, sentences)
+    global CONCEPT_ALIASES
+    before = len(C.freq)
+    CONCEPT_ALIASES, merge_records = discover_merges(C.freq, nlp)
+    consolidate(C, sentences, CONCEPT_ALIASES)
+    print(f"Concept consolidation: {before} -> {len(C.freq)} candidates; {len(merge_records)} aliases")
     synonym_terms = [
         term
         for term, freq in C.freq.items()
@@ -1240,6 +1251,8 @@ def main():
 
     out = Path(args.out) if args.out else PROJECT_ROOT / "extracted_data" / "ontology" / f"{args.source}_{args.company}"
     out.mkdir(parents=True, exist_ok=True)
+
+    save_merges(merge_records, out / "concept_merges.csv")
 
     save_synonym_records(
         synonym_records,
