@@ -2,38 +2,58 @@
 import csv
 from collections import Counter, defaultdict
 
-# Restrict spelling joins to known safe examples; do not join arbitrary words.
-SPELLINGS = {'cybersecurity': 'cyber security'}
-PROTECTED = {'reporting bank', 'securities', 'series', 'species', 'means', 'news', 'status', 'business', 'analysis', 'basis'}
+# Protect ambiguous or invariant noun heads; expand only after review.
+PROTECTED = {'reporting bank', 'securities', 'series', 'species', 'means', 'news', 'status', 'business', 'analysis', 'basis', 'analytics', 'analytic', 'economics', 'statistics', 'operations'}
 
 def discover_merges(freq, nlp):
     aliases = {}
-    records = []
+    reasons = {}
     terms = sorted(freq)
     for term, doc in zip(terms, nlp.pipe(terms, batch_size=128)):
-        if term in PROTECTED or not len(doc):
+        words = term.split()
+        if not words or not len(doc) or term in PROTECTED or words[-1] in PROTECTED:
             continue
-        canonical = SPELLINGS.get(term)
-        reason = 'orthographic variant'
-        if canonical is None:
-            head = doc[-1]
-            if head.tag_ != 'NNS' or head.lower_ in PROTECTED:
-                continue
-            lemma = head.lemma_.lower()
-            if not lemma.isalpha() or lemma == head.lower_:
-                continue
-            canonical = ' '.join(term.split()[:-1] + [lemma])
-            reason = 'plural noun head'
-        # Require an observed target, preserve proper names and all modifiers.
-        if canonical not in freq or canonical == term or canonical in PROTECTED:
+        head = words[-1]
+        # Only regular, reversible plural spelling changes. Require observed singular.
+        candidates = set()
+        if head.endswith('ies') and len(head) > 4:
+            candidates.add(head[:-3] + 'y')
+        if head.endswith(('ches', 'shes', 'xes', 'sses', 'zes')):
+            candidates.add(head[:-2])
+        if head.endswith('s') and not head.endswith(('ss', 'us', 'is', 'ics')):
+            candidates.add(head[:-1])
+        lemma = doc[-1].lemma_.lower()
+        if doc[-1].tag_ == 'NNS' and lemma != head:
+            candidates.add(lemma)
+        targets = {' '.join(words[:-1] + [c]) for c in candidates
+                   if c.isalpha() and c not in PROTECTED}
+        targets = {t for t in targets if t in freq and t != term and t not in PROTECTED}
+        if len(targets) == 1 and not any(t.pos_ == 'PROPN' for t in doc[:-1]):
+            aliases[term] = next(iter(targets))
+            reasons[term] = 'observed singular variant'
+    # Automatic spacing candidates: restrict to one word versus two words,
+    # alphabetic forms, and require both forms to occur in the corpus.
+    groups = defaultdict(list)
+    for term in terms:
+        words = term.split()
+        if len(words) in (1, 2) and all(w.isalpha() and len(w) >= 3 for w in words) and term not in PROTECTED:
+            groups[''.join(words)].append(term)
+    for group in groups.values():
+        if len(group) != 2 or sorted(len(t.split()) for t in group) != [1, 2]:
             continue
-        if any(t.pos_ == 'PROPN' for t in doc):
+        a, b = group
+        if a in aliases or b in aliases:
             continue
-        aliases[term] = canonical
-        records.append({'alternative_label': term, 'canonical_concept': canonical,
-                        'frequency_before': freq[term], 'reason': reason})
-    # Resolve chains defensively; fail rather than silently introduce cycles.
-    for term in aliases:
+        # Require shared sentence context for automatic spelling merges is
+        # deferred: these are candidates, not automatic equivalences.
+        # Keep the two previously reviewed spelling pairs only.
+        if frozenset(group) not in {frozenset(('cybersecurity','cyber security')), frozenset(('startup','start up'))}:
+            continue
+        canonical = min(group, key=lambda t: (-freq[t], len(t), t))
+        alternative = b if canonical == a else a
+        aliases[alternative] = canonical
+        reasons[alternative] = 'reviewed spacing variant'
+    for term in list(aliases):
         target = aliases[term]
         seen = {term}
         while target in aliases:
@@ -42,8 +62,9 @@ def discover_merges(freq, nlp):
             seen.add(target)
             target = aliases[target]
         aliases[term] = target
-    for row in records:
-        row['canonical_concept'] = aliases[row['alternative_label']]
+    records = [{'alternative_label': t, 'canonical_concept': c,
+                'frequency_before': freq[t], 'reason': reasons[t]}
+               for t,c in sorted(aliases.items())]
     return aliases, records
 
 
