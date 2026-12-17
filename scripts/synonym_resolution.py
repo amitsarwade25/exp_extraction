@@ -150,21 +150,23 @@ def discover_synonyms(terms, frequencies, contexts):
         semantic, context = float(S[i,j]), float(C[i,j])
         lexical = lexical_similarity(a,b)
         compact = compact_form(a) == compact_form(b)
-        if not compact and semantic < 0.75 and context < 0.50:
+        if not compact and semantic < SEMANTIC_THRESHOLD:
+            continue
+        if not compact and context < CONTEXT_THRESHOLD and lexical < 0.85:
             continue
         score = .50 * semantic + .35 * max(0, context) + .15 * lexical
         if conflicting_modifiers(a,b):
             status, reason = "rejected", "conflicting modifiers or numbers"
         elif compact:
-            status, reason = "candidate", "spacing variant; review required"
+            status, reason = "uncertain", "spacing variant; review required"
         elif modifier_guard(a,b):
             status, reason = "uncertain", "modifier or phrase containment difference"
         elif semantic >= SEMANTIC_THRESHOLD and context >= CONTEXT_THRESHOLD and score >= COMBINED_THRESHOLD:
-            status, reason = "candidate", "combined semantic and contextual evidence"
+            status, reason = "review", "semantic association; equivalence not established"
         else:
             status, reason = "uncertain", "insufficient equivalence evidence"
-        canonical = choose_canonical(a,b,frequencies)
-        records.append(dict(concept_a=a, concept_b=b, frequency_a=frequencies.get(a,0), frequency_b=frequencies.get(b,0), semantic_similarity=round(semantic,4), lexical_similarity=round(lexical,4), context_similarity=round(context,4), combined_score=round(score,4), canonical_concept=canonical, alternative_label=b if canonical==a else a, status=status, reason=reason))
+        canonical = ""  # No canonical label until equivalence is validated
+        records.append(dict(concept_a=a, concept_b=b, frequency_a=frequencies.get(a,0), frequency_b=frequencies.get(b,0), semantic_similarity=round(semantic,4), lexical_similarity=round(lexical,4), context_similarity=round(context,4), combined_score=round(score,4), canonical_concept=canonical, alternative_label="", status=status, reason=reason))
     return sorted(records,key=lambda r:(-r["combined_score"],r["concept_a"],r["concept_b"]))
 
 
