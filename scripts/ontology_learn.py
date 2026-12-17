@@ -45,6 +45,15 @@ from scripts.synonym_resolution import (
     discover_synonyms,
     save_synonym_records
 )
+from scripts.concept_filtering import (
+    assess_concepts,
+    save_quality_records
+)
+from scripts.concept_filtering import (
+    assess_concepts,
+    save_quality_records,
+    filter_and_rerank
+)
 
 from scripts.concept_consolidation import discover_merges, consolidate, save_merges
 
@@ -1231,10 +1240,73 @@ def main():
         )
     print(f"parsed in {time.time() - t0:.0f}s")
     concepts = score_terms(C.freq, C.ctx, C.sent_terms, seeds, args.min_freq, args.top_k, args.require_seed)
+        # V5: Concept quality assessment
+    quality_records = assess_concepts(
+        concepts,
+        C,
+        sentences,
+        nlp
+    )
+
+    quality_counts = Counter(
+        record["decision"]
+        for record in quality_records
+    )
+
+    print("\nConcept quality assessment:")
+
+    for decision, count in quality_counts.items():
+        print(f"  {decision}: {count}")
+
+    print("\nSample concepts requiring review:")
+
+    review_records = [
+        record for record in quality_records
+        if record["decision"] == "review"
+    ]
+
+    for record in review_records[:20]:
+        print(
+            f"  {record['term']} | "
+            f"score={record['existing_score']} | "
+            f"zipf={record['general_zipf']} | "
+            f"{record['reason']}"
+        )
     term_set = {c["term"] for c in concepts}
     print(f"{len(C.freq)} candidate terms -> {len(concepts)} kept (min-freq {args.min_freq}, top-k {args.top_k})")
     if not concepts:
         raise SystemExit("No concepts kept. Lower --min-freq or use more text.")
+
+        # Preserve baseline ranking for evaluation
+    baseline_concepts = [
+        dict(concept) for concept in concepts
+    ]
+
+    # Apply final conservative filtering
+    concepts, filtering_records = filter_and_rerank(
+        concepts,
+        quality_records
+    )
+
+    filtering_counts = Counter(
+        record["action"]
+        for record in filtering_records
+    )
+
+    print("\nFinal concept filtering:")
+
+    for action, count in filtering_counts.items():
+        print(f"  {action}: {count}")
+
+    print(
+        f"  Concepts before filtering: "
+        f"{len(baseline_concepts)}"
+    )
+
+    print(
+        f"  Concepts after filtering: "
+        f"{len(concepts)}"
+    )
 
     # relations seen in only a few sentences are chance at report scale, so the threshold grows with the corpus
     MIN_SUPPORT["dependency"] = MIN_SUPPORT["partof"] = max(2, round(len(sentences) / 8000))
@@ -1251,6 +1323,42 @@ def main():
 
     out = Path(args.out) if args.out else PROJECT_ROOT / "extracted_data" / "ontology" / f"{args.source}_{args.company}"
     out.mkdir(parents=True, exist_ok=True)
+    save_quality_records(
+        quality_records,
+        out / "concept_quality.csv"
+    )
+    save_quality_records(
+        filtering_records,
+        out / "concept_filtering.csv"
+    )
+
+    save_quality_records(
+        [
+            {
+                "rank": rank,
+                "term": concept["term"],
+                "score": concept["score"]
+            }
+            for rank, concept in enumerate(
+                baseline_concepts, start=1
+            )
+        ],
+        out / "baseline_ranking.csv"
+    )
+
+    save_quality_records(
+        [
+            {
+                "rank": rank,
+                "term": concept["term"],
+                "score": concept["score"]
+            }
+            for rank, concept in enumerate(
+                concepts, start=1
+            )
+        ],
+        out / "filtered_ranking.csv"
+    )
 
     save_merges(merge_records, out / "concept_merges.csv")
 
