@@ -1,0 +1,16 @@
+{
+  "input_sha256": "e69b9db7f899e25678d607a2e2bcdd22b80dc7f84765d1c64c4151e1858432c3",
+  "records": 336,
+  "primary": 325,
+  "duplicates": 11,
+  "conflict_records": 0,
+  "provenance": {
+    "original": 306,
+    "recovered_report_level": 30
+  },
+  "derivation": {
+    "not_derived": 276,
+    "reconstructed_match": 60
+  },
+  "preparation_review": 40
+}
