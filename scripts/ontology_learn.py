@@ -37,6 +37,8 @@ Differences from the paper, all deliberate:
     - Head-word containment ("retail loan" -> "loan") is written as subClassOf, not partOf.
 """
 import re, csv, json, math, time, argparse
+import hashlib
+from scripts.concept_filtering import low_frequency_candidates
 from pathlib import Path
 from collections import Counter, defaultdict
 from itertools import combinations
@@ -261,13 +263,14 @@ def load_md_sentences(company, path, max_sentences=None):
                 sent = sent.strip()
                 if not good_sentence(sent):
                     continue
+                source_text = sent
                 for pat, rep in ALIASES:
                     sent = re.sub(pat, rep, sent, flags=re.I)
                 key = sent.lower()
                 if key in seen:
                     continue
                 seen.add(key)
-                out.append({"text": sent, "company": company, "category": "", "entities": []})
+                out.append({"text": sent, "source_text": source_text, "company": company, "category": "", "entities": [], "section": heading, "source_file": Path(path).name, "report_year": "FY2025"})
                 if max_sentences and len(out) >= max_sentences:
                     return out
     print(f"   {company}: {len(out)} sentences from {path} ({skipped_sections} sections skipped as notice/auditor/boilerplate)")
@@ -835,11 +838,26 @@ def lsa_scores(sent_terms, keep, n_components=50):
     return scale({t: float(np.linalg.norm(vecs[i])) for i, t in enumerate(vocab)})
 
 
-def score_terms(freq, ctx, sent_terms, seeds, min_freq, top_k, require_seed):
+def score_terms(freq, ctx, sent_terms, seeds, min_freq, top_k, require_seed, nlp):
     freq = Counter(freq)
     self_n = freq.pop(SELF_NAME, 0)            # the bank itself is not a learned concept; it is added at the end
     cv = c_values(freq)
     keep = {t for t, f in freq.items() if f >= min_freq}
+
+# Domain-aware low-frequency eligibility
+    low_freq_keep = low_frequency_candidates(
+        freq, nlp, min_freq
+    )
+
+    keep.update(low_freq_keep)
+
+    print("\nDomain-aware frequency filtering:")
+    print(f"   Standard candidates: {len(keep - low_freq_keep)}")
+    print(f"   Low-frequency candidates admitted: {len(low_freq_keep)}")
+    print(f"   Total eligible candidates: {len(keep)}")
+
+    for term in sorted(low_freq_keep)[:20]:
+        print(f"   {term} | frequency={freq[term]}")
     if len(keep) > MAX_KEEP:
         keep = set(sorted(keep, key=lambda t: (-freq[t], t))[:MAX_KEEP])
     if require_seed:
@@ -857,6 +875,12 @@ def score_terms(freq, ctx, sent_terms, seeds, min_freq, top_k, require_seed):
         rows.append({"term": t, "score": round(score, 4), "freq": freq[t], "nc": round(nc_s[t], 3),
                      "seed": round(seed[t], 3), "cooc": round(cooc.get(t, 0), 3), "lsa": round(lsa.get(t, 0), 3)})
     rows.sort(key=lambda r: (-r["score"], -r["freq"], r["term"]))
+    global SCORED_CANDIDATES
+
+    SCORED_CANDIDATES = [
+        {**row, "rank": rank}
+        for rank, row in enumerate(rows, start=1)
+    ]
     rows = rows[:top_k]
     if self_n:
         rows.append({"term": SELF_NAME, "score": 1.0, "freq": self_n, "nc": 0, "seed": 0, "cooc": 0, "lsa": 0})
@@ -1093,6 +1117,71 @@ def build_graph(concepts, rels, parents, kpi_phrases, entity_names, by_company, 
         written[method] += 1
     return g, ids, written
 
+def export_evidence(C, sentences, term_set, out):
+    """Export source sentences and their learned concept mappings."""
+
+    evidence_records = []
+    mention_records = []
+
+    if len(sentences) != len(C.sent_terms):
+        raise ValueError("Sentence and concept mappings are misaligned")
+
+    for meta, terms in zip(sentences, C.sent_terms):
+
+        source_text = meta.get("source_text", meta["text"])
+        company = meta["company"]
+        source_file = meta.get("source_file", "")
+        section = meta.get("section", "")
+
+        key = f"{company}|{source_file}|{section}|{source_text}"
+
+        evidence_id = hashlib.sha256(
+            key.encode("utf-8")
+        ).hexdigest()[:24]
+
+        matched_concepts = sorted(
+            terms.intersection(term_set)
+        )
+
+        evidence_records.append({
+            "evidence_id": evidence_id,
+            "company": company,
+            "report_year": meta.get("report_year", ""),
+            "source_file": source_file,
+            "section": section,
+            "text": source_text,
+            "normalized_text": meta["text"],
+            "concept_count": len(matched_concepts)
+        })
+
+        for concept in matched_concepts:
+            mention_records.append({
+                "evidence_id": evidence_id,
+                "concept": concept
+            })
+
+    save_quality_records(
+        evidence_records,
+        out / "evidence.csv"
+    )
+
+    save_quality_records(
+        mention_records,
+        out / "evidence_concepts.csv"
+    )
+
+    linked_evidence = sum(
+        r["concept_count"] > 0
+        for r in evidence_records
+    )
+
+    print("\nEvidence export:")
+    print(f"   Evidence sentences: {len(evidence_records)}")
+    print(f"   Sentences linked to concepts: {linked_evidence}")
+    print(f"   Evidence-concept links: {len(mention_records)}")
+    print(f"   Unique linked concepts: "
+          f"{len({r['concept'] for r in mention_records})}")
+
 
 # --------------------------------------------------
 # 5. Main
@@ -1124,7 +1213,7 @@ def main():
 
     def add(batch):
         for sent in batch:
-            key = sent["text"].lower()
+            key = (sent["company"], sent["text"].lower())
             if key not in seen:
                 seen.add(key)
                 sentences.append(sent)
@@ -1200,6 +1289,20 @@ def main():
     global CONCEPT_ALIASES
     before = len(C.freq)
     CONCEPT_ALIASES, merge_records = discover_merges(C.freq, nlp)
+
+# Targeted NSFR abbreviation consolidation
+    if "nsfr" in C.freq and "net stable funding ratio" in C.freq:
+        CONCEPT_ALIASES["nsfr"] = "net stable funding ratio"
+
+        merge_records.append({
+            "alternative_label": "nsfr",
+            "canonical_concept": "net stable funding ratio",
+            "frequency_before": C.freq["nsfr"],
+            "reason": "manual_abbreviation_resolution"
+        })
+
+        print("NSFR consolidated into net stable funding ratio")
+
     consolidate(C, sentences, CONCEPT_ALIASES)
     print(f"Concept consolidation: {before} -> {len(C.freq)} candidates; {len(merge_records)} aliases")
     synonym_terms = [
@@ -1239,7 +1342,7 @@ def main():
             f"{record['status']}"
         )
     print(f"parsed in {time.time() - t0:.0f}s")
-    concepts = score_terms(C.freq, C.ctx, C.sent_terms, seeds, args.min_freq, args.top_k, args.require_seed)
+    concepts = score_terms(C.freq, C.ctx, C.sent_terms, seeds, args.min_freq, args.top_k, args.require_seed, nlp)
         # V5: Concept quality assessment
     quality_records = assess_concepts(
         concepts,
@@ -1307,6 +1410,7 @@ def main():
         f"  Concepts after filtering: "
         f"{len(concepts)}"
     )
+    term_set = {c["term"] for c in concepts}
 
     # relations seen in only a few sentences are chance at report scale, so the threshold grows with the corpus
     MIN_SUPPORT["dependency"] = MIN_SUPPORT["partof"] = max(2, round(len(sentences) / 8000))
@@ -1323,6 +1427,55 @@ def main():
 
     out = Path(args.out) if args.out else PROJECT_ROOT / "extracted_data" / "ontology" / f"{args.source}_{args.company}"
     out.mkdir(parents=True, exist_ok=True)
+    scored_lookup = {
+        row["term"]: row
+        for row in SCORED_CANDIDATES
+    }
+
+    candidate_records = []
+
+    for term, freq in C.freq.most_common():
+
+        scored = scored_lookup.get(term, {})
+
+        if term in term_set:
+            status = "retained"
+        elif scored.get("rank", 0) > args.top_k:
+            status = "outside_top_k"
+        elif term in scored_lookup:
+            status = "excluded_final_filter"
+        elif freq < args.min_freq:
+            status = "below_min_freq"
+        else:
+            status = "not_scored"
+
+        candidate_records.append({
+            "term": term,
+            "frequency": freq,
+            "score": scored.get("score", ""),
+            "rank": scored.get("rank", ""),
+            "status": status
+        })
+
+    save_quality_records(
+        candidate_records,
+        out / "candidate_diagnostics.csv"
+    )
+
+    print(
+        "\nCandidate diagnostic records:",
+        len(candidate_records)
+    )
+
+    print(dict(Counter(
+        r["status"] for r in candidate_records
+    )))
+    export_evidence(
+        C,
+        sentences,
+        term_set,
+        out
+    )
     save_quality_records(
         quality_records,
         out / "concept_quality.csv"

@@ -1,0 +1,1002 @@
+﻿rank,term,frequency,existing_score,general_zipf,word_count,noun_head,banks_present,SBI_per_1000,ICICI_per_1000,HDFC_per_1000,context_size,decision,reason
+1,customer,342,0.9541,4.61,1,True,3,26.374,59.39,42.601,439,retain,
+2,board,312,0.8944,5.24,1,True,3,32.234,42.804,40.359,274,retain,
+3,risk,217,0.7276,5.05,1,True,3,27.839,33.708,24.415,252,retain,
+4,reserve bank of india,162,0.6528,4.39,4,True,3,27.839,27.287,14.699,187,retain,
+5,employee,310,0.6018,4.5,1,True,3,18.315,71.161,32.387,399,retain,
+6,provision,130,0.5689,4.14,1,True,3,24.176,18.192,11.211,145,retain,
+7,investment,125,0.5687,4.84,1,True,3,24.908,16.051,12.706,171,retain,
+8,compliance,125,0.5633,4.17,1,True,3,18.315,20.867,13.702,142,retain,
+9,committee,93,0.5036,5.01,1,True,3,12.454,14.446,9.965,92,retain,
+10,subsidiary,94,0.4985,3.92,1,True,3,8.791,14.981,10.713,118,retain,
+11,branch,84,0.4874,4.58,1,True,3,24.176,4.28,8.47,151,retain,
+12,audit,103,0.4862,4.04,1,True,3,13.919,12.306,9.467,86,retain,
+13,growth,73,0.4707,5.03,1,True,3,5.128,9.631,11.211,135,retain,
+14,liability,78,0.4693,4.16,1,True,3,15.385,6.421,10.962,101,retain,
+15,asset,82,0.4665,4.23,1,True,3,16.117,9.096,8.969,120,retain,
+16,loan,68,0.4487,4.68,1,True,3,9.524,10.166,8.221,100,retain,
+17,security,72,0.4404,5.2,1,True,3,12.454,10.166,7.225,103,retain,
+18,technology,62,0.4394,5.09,1,True,3,6.593,7.491,9.467,118,retain,
+19,cost,59,0.4372,5.24,1,True,3,11.722,11.236,4.733,78,retain,
+20,advance,67,0.4278,4.65,1,False,3,12.454,11.771,5.73,71,review,weak noun phrase structure
+21,profit,58,0.4243,4.7,1,True,3,20.513,7.491,3.239,61,retain,
+22,income,53,0.4188,4.97,1,True,3,18.315,4.28,4.983,59,retain,
+23,deposit,58,0.4178,4.24,1,True,3,10.989,4.815,6.726,96,retain,
+24,interest,60,0.4091,5.17,1,True,3,12.454,7.491,6.228,88,retain,
+25,value,60,0.4083,5.15,1,True,3,11.722,10.701,5.481,105,retain,
+26,npa,52,0.3941,2.68,1,True,3,7.326,10.701,3.986,55,retain,
+27,equity share,44,0.3908,4.25,2,True,3,2.198,9.631,4.235,56,retain,
+28,market,41,0.385,5.29,1,True,3,4.396,10.166,3.737,53,retain,
+29,shareholder,47,0.3829,3.63,1,True,3,5.861,5.886,6.477,69,retain,
+30,fund,42,0.3756,4.82,1,True,3,8.791,6.956,3.986,60,retain,
+31,credit,41,0.3663,5.0,1,True,3,8.059,6.421,3.737,65,retain,
+32,governance,39,0.3661,4.09,1,True,3,2.93,4.815,6.477,66,retain,
+33,standard,29,0.3624,5.03,1,True,3,3.663,5.35,3.488,34,retain,
+34,corporate governance,29,0.3619,3.98,2,True,3,6.593,2.675,3.488,38,retain,
+35,strategy,36,0.3604,4.74,1,True,3,4.396,5.35,4.983,76,retain,
+36,expense,34,0.3585,4.23,1,True,3,6.593,3.21,4.484,41,retain,
+37,non performing investment,26,0.3583,4.33,3,True,3,10.256,0.535,0.997,24,retain,
+38,audit committee,27,0.3573,4.0,2,True,3,4.396,6.421,1.993,38,retain,
+39,sustainability,36,0.3559,3.77,1,True,3,6.593,3.21,5.232,61,retain,
+40,merger,32,0.3541,3.97,1,True,3,1.465,0.535,7.225,47,retain,
+41,share,36,0.351,5.2,1,True,3,5.128,3.745,4.484,67,retain,
+42,regulator,30,0.3502,3.62,1,True,3,2.198,6.421,3.239,58,retain,
+43,capital,30,0.3475,5.01,1,True,3,3.663,6.956,2.491,52,retain,
+44,credit risk,24,0.347,4.72,2,True,3,8.791,1.605,2.242,46,retain,
+45,portfolio,30,0.3442,4.15,1,True,3,5.861,2.14,4.484,56,retain,
+46,non performing asset,19,0.3424,4.04,3,True,3,5.128,0.535,2.74,23,retain,
+47,investor,24,0.3423,3.96,1,True,3,1.465,5.886,2.74,40,retain,
+48,net,27,0.3422,4.76,1,True,3,4.396,5.35,1.993,48,retain,
+49,director,168,0.3411,5.15,1,True,3,23.443,23.542,19.681,172,retain,
+50,equity,22,0.3389,4.3,1,True,3,7.326,2.14,1.993,35,retain,
+51,esg committee,14,0.334,2.3,2,True,1,0.0,0.0,3.488,14,retain,
+52,acquisition,18,0.3323,4.26,1,True,3,4.396,1.605,1.993,25,retain,
+53,regulatory compliance,17,0.332,3.9,2,True,3,0.733,4.28,1.993,37,retain,
+54,inclusion,20,0.3319,4.02,1,True,3,0.733,3.21,3.239,33,retain,
+55,revenue,20,0.3311,4.64,1,True,3,8.059,0.535,1.744,36,retain,
+56,liquidity coverage ratio,17,0.3306,3.38,3,True,3,2.198,0.535,2.242,26,retain,
+57,net stable funding ratio,13,0.3304,3.93,4,True,2,3.663,0.0,1.495,21,retain,
+58,market value,14,0.3291,4.91,2,True,2,3.663,0.0,2.242,20,retain,
+59,balance,20,0.3274,4.76,1,True,3,4.396,2.14,1.993,37,retain,
+60,banking,21,0.3272,4.35,1,True,3,4.396,2.14,2.74,44,retain,
+61,net asset value,14,0.3265,4.08,3,True,3,1.465,1.605,1.246,15,retain,
+62,dividend,19,0.3261,3.82,1,True,3,2.93,0.535,2.491,33,retain,
+63,acquisition cost,13,0.3261,4.22,2,True,3,3.663,0.535,1.495,16,retain,
+64,borrowing,14,0.3242,3.75,1,False,3,1.465,4.28,0.997,20,review,weak noun phrase structure
+65,return,15,0.3232,5.19,1,False,3,2.198,3.745,1.246,19,review,weak noun phrase structure
+66,liquidity,14,0.3231,3.45,1,True,2,0.0,3.745,1.744,24,retain,
+67,market risk,12,0.3227,4.85,2,True,3,3.663,0.535,1.495,16,retain,
+68,bond,14,0.3222,4.59,1,True,3,2.93,3.21,0.997,28,retain,
+69,esg,15,0.3214,2.3,1,True,1,0.0,0.0,3.488,24,retain,
+70,market share,13,0.321,4.94,2,True,2,3.663,0.0,1.744,28,retain,
+71,sebi,13,0.321,2.42,1,True,1,9.524,0.0,0.0,25,retain,
+72,non performing advance,8,0.3208,4.26,3,True,2,0.0,1.07,1.495,14,retain,
+73,adequacy,10,0.3203,2.85,1,True,3,0.733,1.07,1.744,13,retain,
+74,penalty,14,0.3196,4.45,1,True,3,0.733,2.14,2.242,18,retain,
+75,net interest income,9,0.319,4.46,3,True,3,2.93,1.605,0.249,13,retain,
+76,risk committee,8,0.3176,4.73,2,True,1,0.0,4.28,0.0,8,retain,
+77,bank board,8,0.3174,4.9,2,True,3,2.93,0.535,0.747,9,retain,
+78,standard asset,8,0.3169,4.17,2,True,3,0.733,0.535,1.495,12,retain,
+79,gross non performing asset,7,0.3162,3.9,4,True,2,0.0,1.07,0.747,12,retain,
+80,total asset,7,0.3157,4.19,2,True,2,0.0,1.605,0.997,10,retain,
+81,reserve,14,0.3156,4.6,1,True,3,1.465,1.605,1.993,25,retain,
+82,climate risk,8,0.3156,4.55,2,True,2,0.0,1.07,1.495,22,retain,
+83,net interest margin,7,0.315,4.11,3,True,3,0.733,1.605,0.747,12,retain,
+84,coverage,11,0.3149,4.63,1,True,2,0.0,3.21,1.246,23,retain,
+85,corporate,13,0.3148,4.64,1,False,3,2.198,0.535,2.242,31,review,weak noun phrase structure
+86,liquidity risk,7,0.3145,3.44,2,True,3,0.733,0.535,1.246,12,retain,
+87,non performing loan,6,0.3143,4.27,3,True,1,0.0,3.21,0.0,10,retain,
+88,book,8,0.314,5.43,1,True,3,2.198,1.07,0.747,13,retain,
+89,retail banking,7,0.3133,4.14,2,True,3,1.465,1.605,0.498,18,retain,
+90,ratio,9,0.3129,4.37,1,True,3,1.465,1.605,0.997,22,retain,
+91,investment portfolio,6,0.3128,4.07,2,True,3,0.733,0.535,0.747,11,retain,
+92,loan asset,5,0.3127,4.1,2,True,2,2.93,0.0,0.249,6,retain,
+93,interest income,9,0.3126,4.76,2,True,3,1.465,1.07,1.246,11,retain,
+94,loan portfolio,7,0.3124,4.04,2,True,3,0.733,2.675,0.249,14,retain,
+95,bank branch,7,0.3122,4.48,2,True,3,0.733,1.07,0.997,14,retain,
+96,capital adequacy ratio,7,0.3121,2.83,3,True,3,1.465,0.535,0.747,9,retain,
+97,corporate banking,6,0.3119,4.17,2,True,3,2.198,1.07,0.249,10,retain,
+98,board governance,5,0.3117,4.06,2,True,2,0.0,2.14,0.249,5,retain,
+99,net book value,5,0.3116,4.55,3,True,1,2.93,0.0,0.0,8,retain,
+100,net profit,7,0.3114,4.43,2,True,3,0.733,2.14,0.249,11,retain,
+101,funding,9,0.3113,4.63,1,False,2,1.465,0.0,1.744,23,review,weak noun phrase structure
+102,regulatory standard,6,0.3113,4.17,2,True,3,0.733,0.535,0.997,10,retain,
+103,bank asset,5,0.3113,4.18,2,True,2,2.198,0.0,0.498,10,retain,
+104,board committee,5,0.3108,4.81,2,True,3,0.733,1.605,0.249,14,retain,
+105,credit growth,6,0.3107,4.71,2,True,3,2.93,0.535,0.249,11,retain,
+106,interest expense,5,0.3106,4.18,2,True,3,1.465,0.535,0.498,8,retain,
+107,bank customer,5,0.3104,4.5,2,True,3,1.465,0.535,0.498,8,retain,
+108,banking book,6,0.3101,4.32,2,True,3,1.465,0.535,0.747,9,retain,
+109,surplus,7,0.31,3.87,1,True,2,0.0,3.21,0.249,6,retain,
+110,total deposit,5,0.3092,4.2,2,True,2,1.465,0.0,0.747,10,retain,
+111,digital banking,6,0.3088,4.23,2,True,3,1.465,0.535,0.747,13,retain,
+112,retail customer,6,0.3088,4.28,2,True,2,0.733,0.0,1.246,12,retain,
+113,lending,6,0.3085,3.87,1,False,3,0.733,1.07,0.498,14,review,weak noun phrase structure
+114,esg strategy,4,0.3083,2.3,2,True,1,0.0,0.0,0.997,10,retain,
+115,retail loan,5,0.3076,4.31,2,True,2,0.0,1.07,0.747,10,retain,
+116,lending portfolio,5,0.3061,3.69,2,True,2,0.0,0.535,0.997,9,retain,
+117,gross npa,4,0.3061,2.67,2,True,3,0.733,0.535,0.498,7,retain,
+118,net npa,2,0.306,2.68,2,True,2,0.733,0.0,0.249,4,retain,
+119,capital adequacy,4,0.3059,2.85,2,True,3,0.733,0.535,0.498,6,retain,
+120,deposit growth,5,0.3058,4.18,2,True,2,0.0,0.535,0.747,7,retain,
+121,net worth,5,0.305,4.61,2,True,3,0.733,0.535,0.498,11,retain,
+122,basel iii ratio,2,0.3039,3.35,3,True,1,0.0,0.0,0.498,5,retain,
+123,esg risk,3,0.3029,2.3,2,True,1,0.0,0.0,0.747,7,retain,
+124,basel committee,2,0.3027,3.41,2,True,2,0.733,0.535,0.0,5,retain,
+125,basel iii,2,0.3021,3.39,2,True,2,0.733,0.0,0.249,3,retain,
+126,accordance,134,0.2838,4.13,1,True,3,16.85,24.612,15.695,145,retain,
+127,service,136,0.2764,5.49,1,True,3,20.513,21.402,15.446,167,retain,
+128,fair value,57,0.2691,4.76,2,True,3,8.791,6.421,5.979,69,retain,
+129,cent,147,0.2682,4.83,1,True,2,0.733,0.0,27.404,169,retain,
+130,policy,120,0.2578,5.17,1,True,3,10.256,19.797,16.442,161,retain,
+131,period,113,0.2498,5.21,1,True,3,25.641,22.472,8.47,124,retain,
+132,asset liability management committee,8,0.2454,3.84,4,True,2,3.663,1.605,0.0,9,retain,
+133,market value of equity,5,0.2384,4.2,4,True,2,2.198,0.0,0.249,7,retain,
+134,customer experience,44,0.2343,4.52,2,True,3,8.791,5.886,4.484,77,retain,
+135,statutory liquidity ratio security,4,0.2335,3.24,4,True,2,0.0,0.535,0.747,7,retain,
+136,basel iii capital regulations,2,0.2308,3.35,4,True,2,0.733,0.535,0.0,5,retain,
+137,initiative,106,0.2295,4.36,1,True,3,10.989,14.446,15.944,170,retain,
+138,digital banking units,14,0.2281,4.12,3,True,2,0.0,1.605,1.744,26,retain,
+139,operation,103,0.2277,4.92,1,True,3,10.989,13.376,15.695,177,retain,
+140,process,104,0.2259,5.26,1,True,3,5.861,17.657,15.446,139,retain,
+141,board level committee,11,0.2246,4.71,3,True,3,5.128,1.07,0.498,15,retain,
+142,climate related risk,8,0.2242,4.44,3,True,1,0.0,0.0,1.993,15,retain,
+143,interest rate risk,10,0.2237,4.64,3,True,3,2.198,1.605,0.997,23,retain,
+144,alternative investment fund,10,0.2234,4.31,3,True,2,3.663,0.0,0.997,19,retain,
+145,product,101,0.2229,4.95,1,True,3,9.524,15.516,14.449,159,retain,
+146,balance sheet,35,0.2227,4.24,2,True,3,13.187,1.605,3.488,49,retain,
+147,risk management committee,12,0.2227,4.58,3,True,1,7.326,0.0,0.0,17,retain,
+148,profit and loss account,48,0.2214,4.46,4,True,3,13.919,8.561,2.99,35,retain,
+149,company,101,0.22,5.6,1,True,3,23.443,9.631,10.463,161,retain,
+150,customer service committee,6,0.2155,4.42,3,True,2,0.0,1.605,0.747,7,retain,
+151,business,94,0.2152,5.56,1,True,3,5.861,17.657,13.204,157,retain,
+152,venture capital fund,5,0.212,4.1,3,True,1,0.0,2.14,0.0,6,retain,
+153,capital adequacy projection,3,0.2108,2.8,3,True,1,0.0,0.0,0.747,5,retain,
+154,provident fund balance,4,0.2103,2.64,3,True,2,1.465,1.07,0.0,5,retain,
+155,high net worth,5,0.2094,4.58,3,True,1,0.0,0.0,1.246,7,retain,
+156,climate risk assessment,5,0.2089,4.2,3,True,2,0.0,0.535,0.997,14,retain,
+157,counterparty credit risk,4,0.2089,2.42,3,True,2,0.733,0.0,0.498,9,retain,
+158,non contractual asset,3,0.2083,3.36,3,True,2,1.465,0.0,0.249,7,retain,
+159,investment fluctuation reserve,4,0.2082,2.88,3,True,1,0.0,1.07,0.0,6,retain,
+160,consolidated profit,24,0.208,3.77,2,True,3,0.733,0.535,4.733,17,retain,
+161,nomination and remuneration committee,50,0.2079,3.19,4,True,2,1.465,0.0,10.463,45,retain,
+162,central board,29,0.2075,4.88,2,True,2,19.048,0.0,0.249,26,retain,
+163,asset liability management,6,0.2074,3.87,3,True,2,3.663,0.535,0.0,16,retain,
+164,basel iii framework,3,0.207,3.34,3,True,2,0.0,0.535,0.498,4,retain,
+165,basel iii guideline,3,0.2064,3.02,3,True,2,0.733,1.07,0.0,4,retain,
+166,additional gross npa,2,0.2055,2.67,3,True,1,0.0,0.0,0.498,6,retain,
+167,unquoted equity share,3,0.2046,1.61,3,True,2,0.0,1.07,0.249,1,retain,
+168,credit risk mitigant,2,0.2044,0.0,3,True,1,1.465,0.0,0.0,4,retain,
+169,healthy capital adequacy,2,0.2044,2.84,3,True,1,0.0,1.07,0.0,2,retain,
+170,risk management,29,0.203,4.79,2,True,3,4.396,2.14,4.733,60,retain,
+171,audit evidence,21,0.2025,4.01,2,True,3,3.663,3.745,1.744,7,retain,
+172,statutory liquidity ratio,3,0.2008,3.24,3,True,2,0.0,0.535,0.249,7,retain,
+173,overseas branch,21,0.1947,4.11,2,True,2,0.0,8.026,1.495,32,retain,
+174,climate change,23,0.1946,4.65,2,True,2,0.0,2.14,4.733,54,retain,
+175,digital channel,21,0.191,4.54,2,True,3,1.465,5.35,2.242,42,retain,
+176,interest rate,21,0.1907,4.85,2,True,3,8.059,1.07,1.744,29,retain,
+177,state bank of india,45,0.1896,4.75,4,True,1,31.502,0.0,0.0,79,retain,
+178,customer service,20,0.1872,4.56,2,True,3,0.733,4.28,2.242,43,retain,
+179,date,94,0.1871,5.22,1,True,3,13.919,17.121,8.969,114,review,common word with low concept score
+180,group,87,0.1871,5.57,1,True,3,6.593,14.981,11.211,135,review,common word with low concept score
+181,asset classification,17,0.1852,3.9,2,True,3,2.198,3.745,1.744,20,retain,
+182,mutual fund,18,0.1847,4.16,2,True,3,5.128,0.535,1.993,25,retain,
+183,entity,79,0.1844,4.12,1,True,3,6.593,16.051,8.969,98,retain,
+184,bank website,17,0.1839,4.82,2,True,3,1.465,4.28,1.744,21,retain,
+185,financial inclusion,18,0.1836,3.98,2,True,3,2.198,0.535,3.239,42,retain,
+186,face value,15,0.1815,4.97,2,True,3,2.198,4.28,0.747,19,retain,
+187,digital platform,17,0.1804,4.44,2,True,2,0.0,2.675,2.99,40,retain,
+188,security receipt,15,0.1795,3.9,2,True,3,4.396,3.21,0.249,21,retain,
+189,operational risk,15,0.1786,4.15,2,True,3,2.198,1.605,2.242,25,retain,
+190,customer engagement,16,0.1783,4.13,2,True,3,0.733,3.21,2.242,31,retain,
+191,regulatory guideline,14,0.1768,3.21,2,True,3,2.198,1.07,2.242,24,retain,
+192,framework,73,0.176,4.29,1,True,3,2.198,11.236,12.207,127,retain,
+193,place,71,0.1751,5.71,1,True,3,12.454,9.631,8.969,93,review,common word with low concept score
+194,board meeting,12,0.1749,4.89,2,True,2,0.733,0.0,2.74,23,retain,
+195,regulatory requirement,14,0.1747,3.94,2,True,3,1.465,1.605,2.242,25,retain,
+196,government security,12,0.1747,5.05,2,True,3,2.198,1.07,1.744,23,retain,
+197,group risk management committee,11,0.1743,4.54,4,True,2,0.0,1.07,1.246,13,retain,
+198,fixed asset,12,0.1735,4.1,2,True,3,2.198,2.14,1.246,19,retain,
+199,credit card,12,0.1731,4.72,2,True,3,0.733,0.535,2.491,27,retain,
+200,high standard,11,0.173,4.95,2,True,2,0.0,1.07,2.242,20,retain,
+201,information security,12,0.1728,5.0,2,True,2,0.0,1.07,2.491,31,retain,
+202,specific provision,10,0.1725,4.09,2,True,2,0.0,2.675,1.246,19,retain,
+203,banking regulation act,28,0.172,4.04,3,True,3,4.396,6.421,2.242,20,retain,
+204,banking service,13,0.1718,4.32,2,True,3,2.198,2.14,1.495,33,retain,
+205,board member,11,0.1717,4.91,2,True,3,0.733,0.535,2.242,19,retain,
+206,customer segment,12,0.1716,4.1,2,True,2,0.0,0.535,2.74,24,retain,
+207,management,88,0.1711,5.13,1,True,3,18.315,10.166,10.214,112,review,common word with low concept score
+208,bank commitment,11,0.1706,4.36,2,True,3,2.93,2.14,0.747,25,retain,
+209,asset quality,13,0.1703,4.18,2,True,2,2.93,0.0,2.242,27,retain,
+210,corporate affairs,10,0.1701,4.35,2,True,3,0.733,1.605,1.495,9,retain,
+211,audit procedure,7,0.17,3.89,2,True,3,1.465,1.605,0.498,5,retain,
+212,corporate social responsibility,33,0.1696,4.35,3,True,3,0.733,5.886,4.484,39,retain,
+213,debt security,8,0.1694,4.57,2,True,3,2.198,1.605,0.498,9,retain,
+214,floating provision,9,0.1687,3.86,2,True,2,0.0,1.605,1.495,11,retain,
+215,value chain,11,0.1684,4.53,2,True,2,0.0,1.605,1.993,21,retain,
+216,insurance subsidiary,10,0.1684,3.88,2,True,2,0.0,4.815,0.249,14,retain,
+217,customer journey,10,0.1682,4.33,2,True,2,0.0,3.745,0.747,25,retain,
+218,preference share,8,0.168,4.08,2,True,2,4.396,0.0,0.498,17,retain,
+219,general reserve,9,0.1678,4.55,2,True,3,0.733,3.21,0.498,12,retain,
+220,non banking finance company,7,0.1678,4.13,4,True,1,0.0,0.0,1.495,12,retain,
+221,customer need,10,0.1673,4.59,2,True,3,0.733,3.745,0.498,26,retain,
+222,inclusive growth,11,0.1672,3.93,2,True,2,0.0,3.745,0.997,16,retain,
+223,cyber threat,9,0.1672,3.89,2,True,2,0.0,1.07,1.744,16,retain,
+224,gold loan,9,0.1671,4.56,2,True,3,1.465,0.535,1.495,22,retain,
+225,closing price,9,0.1669,4.39,2,True,3,0.733,1.605,0.997,13,retain,
+226,digital transformation,10,0.1668,4.12,2,True,3,0.733,2.14,1.246,22,retain,
+227,financial asset,9,0.1665,4.17,2,True,3,0.733,1.605,0.747,15,retain,
+228,customer centricity,8,0.1665,1.78,2,True,3,0.733,2.14,0.747,19,retain,
+229,excess provision,7,0.1663,3.87,2,True,3,1.465,0.535,0.997,11,retain,
+230,home loan,8,0.1659,4.65,2,True,3,2.198,0.535,0.997,19,retain,
+231,customer feedback,8,0.1658,4.14,2,True,2,0.0,1.605,1.246,18,retain,
+232,outstanding balance,8,0.1658,4.31,2,True,2,5.128,0.0,0.249,11,retain,
+233,bank approach,9,0.1657,4.73,2,True,3,0.733,2.675,0.747,22,retain,
+234,owned subsidiary,9,0.1655,3.86,2,True,3,2.93,2.14,0.249,11,retain,
+235,provident fund,9,0.1655,2.65,2,True,3,1.465,2.14,0.747,18,retain,
+236,subsidiary company,8,0.1652,3.91,2,True,1,0.0,0.0,1.993,15,retain,
+237,corporate social responsibility committee,6,0.1649,4.26,4,True,3,0.733,1.07,0.747,11,retain,
+238,bank policy,7,0.1648,4.86,2,True,2,0.0,2.14,0.747,7,retain,
+239,respective shareholder,5,0.1643,3.52,2,True,1,0.0,2.675,0.0,3,retain,
+240,core value,8,0.164,4.59,2,True,2,0.0,0.535,1.744,16,retain,
+241,digital journey,8,0.164,4.43,2,True,2,0.0,1.07,1.495,17,retain,
+242,digital offering,8,0.1639,4.4,2,True,2,1.465,0.0,1.495,12,retain,
+243,sustainable growth,8,0.1636,4.13,2,True,3,0.733,1.605,0.997,19,retain,
+244,audit opinion,6,0.1633,3.99,2,True,3,1.465,0.535,0.747,5,retain,
+245,additional provision,7,0.1632,4.08,2,True,3,0.733,2.675,0.249,11,retain,
+246,historical cost,6,0.1632,4.58,2,True,2,0.0,1.07,0.997,6,retain,
+247,corporate social responsibility fund,5,0.1631,4.23,4,True,2,0.0,2.14,0.249,7,retain,
+248,banking product,7,0.163,4.25,2,True,2,0.0,1.605,0.997,16,retain,
+249,non banking financial company,5,0.163,4.22,4,True,3,0.733,1.07,0.249,10,retain,
+250,accrued interest,6,0.1629,3.14,2,True,2,0.0,2.14,0.249,7,retain,
+251,cash credit,6,0.1629,4.66,2,True,1,4.396,0.0,0.0,7,retain,
+252,bank endeavour,7,0.1628,3.44,2,True,2,0.0,2.14,0.747,14,retain,
+253,risk category,7,0.1628,4.45,2,True,2,0.0,2.14,0.747,9,retain,
+254,economic growth,8,0.1627,4.76,2,True,2,2.93,0.0,0.997,17,retain,
+255,human capital,8,0.1627,4.85,2,True,3,2.93,1.605,0.249,18,retain,
+256,governance framework,7,0.1627,3.88,2,True,2,0.0,1.07,1.246,21,retain,
+257,stakeholder,68,0.1624,3.01,1,True,3,2.198,17.657,7.723,102,retain,
+258,business strategy,7,0.1624,4.68,2,True,2,0.0,1.605,0.997,13,retain,
+259,customer base,7,0.1623,4.48,2,True,2,0.733,0.0,1.495,19,retain,
+260,account,71,0.1622,5.21,1,False,3,16.85,9.631,7.225,132,review,weak noun phrase structure; common word with low concept score
+261,bank operation,7,0.1621,4.72,2,True,2,0.0,1.07,1.246,17,retain,
+262,information technology,7,0.1621,4.93,2,True,3,0.733,1.07,0.747,18,retain,
+263,bank employee,6,0.162,4.41,2,True,2,0.0,1.605,0.747,12,retain,
+264,credit facility,6,0.1618,4.45,2,True,3,2.198,0.535,0.498,11,retain,
+265,superannuation fund,6,0.1618,3.0,2,True,1,0.0,3.21,0.0,10,retain,
+266,customer datum,7,0.1617,2.52,2,True,2,0.0,1.605,0.997,17,retain,
+267,asset liability management policy,6,0.1617,3.85,4,True,2,2.93,0.0,0.498,13,retain,
+268,rural customer,6,0.1615,4.3,2,True,1,0.0,0.0,1.495,12,retain,
+269,accounting standard,5,0.1615,4.22,2,True,2,0.0,1.605,0.498,9,retain,
+270,customer relationship,7,0.1614,4.5,2,True,2,0.0,1.07,1.246,16,retain,
+271,risk and compliance culture,5,0.1614,4.06,4,True,1,0.0,2.675,0.0,10,retain,
+272,digital tool,5,0.1613,4.37,2,True,2,0.0,1.605,0.498,14,retain,
+273,branch network,8,0.161,4.45,2,True,3,1.465,0.535,1.246,16,retain,
+274,regulatory expectation,6,0.161,3.79,2,True,2,0.0,0.535,1.246,11,retain,
+275,customer satisfaction,6,0.1609,4.03,2,True,2,1.465,0.0,0.997,15,retain,
+276,trade credit,5,0.1609,4.76,2,True,2,0.733,0.0,0.997,18,retain,
+277,risk appetite,8,0.1608,3.84,2,True,2,0.0,1.07,1.495,19,retain,
+278,fee income,6,0.1607,4.38,2,True,3,1.465,0.535,0.747,10,retain,
+279,value proposition,6,0.1607,3.83,2,True,3,1.465,1.605,0.249,17,retain,
+280,standing committee,5,0.1607,4.63,2,True,2,0.0,1.605,0.498,8,retain,
+281,banking sector,8,0.1606,4.18,2,True,2,0.733,0.0,1.744,22,retain,
+282,customer focus,6,0.1606,4.46,2,True,1,0.0,0.0,1.495,9,retain,
+283,esg risk management framework,5,0.1606,2.29,4,True,1,0.0,0.0,1.246,10,retain,
+284,premium income,5,0.1606,4.24,2,True,2,2.198,1.07,0.0,8,retain,
+285,digital innovation,6,0.1605,4.2,2,True,3,2.93,0.535,0.249,16,retain,
+286,internet banking,6,0.1605,4.27,2,True,1,0.0,3.21,0.0,11,retain,
+287,interest payment,8,0.1603,4.54,2,True,2,0.0,2.14,0.249,11,retain,
+288,global growth,6,0.16,4.69,2,True,2,2.198,0.0,0.747,9,retain,
+289,bank account,5,0.1598,4.88,2,True,3,0.733,1.07,0.498,12,retain,
+290,personal loan,5,0.1598,4.57,2,True,3,0.733,0.535,0.747,14,retain,
+291,risk assessment,6,0.1597,4.36,2,True,3,1.465,1.07,0.498,19,retain,
+292,general provision,5,0.1596,4.12,2,True,2,0.0,0.535,0.997,8,retain,
+293,wallet share,5,0.1596,4.11,2,True,2,0.0,0.535,0.997,9,retain,
+294,regulatory framework,5,0.1595,3.96,2,True,1,0.0,0.0,1.246,8,retain,
+295,customer delight,5,0.1594,3.88,2,True,2,0.0,1.605,0.498,11,retain,
+296,market leader,5,0.1594,4.79,2,True,2,1.465,0.0,0.747,6,retain,
+297,climate resilience,5,0.1593,3.55,2,True,1,0.0,0.0,1.246,13,retain,
+298,customer complaint,5,0.1591,4.14,2,True,2,0.0,2.14,0.249,18,retain,
+299,digital adoption,5,0.159,4.08,2,True,1,0.0,0.0,1.246,12,retain,
+300,international banking,5,0.1589,4.31,2,True,1,3.663,0.0,0.0,6,retain,
+301,customer grievance,4,0.1589,3.14,2,True,1,0.0,0.0,0.997,11,retain,
+302,bank guarantee,5,0.1586,4.36,2,True,3,0.733,0.535,0.249,13,retain,
+303,possible slippage,3,0.1586,2.62,2,True,1,0.0,0.0,0.747,5,retain,
+304,private equity,5,0.1584,4.25,2,True,3,1.465,0.535,0.498,14,retain,
+305,sustainability goal,5,0.1583,3.75,2,True,2,0.0,1.07,0.747,12,retain,
+306,country,66,0.1582,5.48,1,True,3,5.128,3.21,12.207,109,review,common word with low concept score
+307,customer expectation,5,0.1581,3.9,2,True,3,0.733,0.535,0.747,14,retain,
+308,private investment,5,0.1581,4.68,2,True,2,1.465,0.0,0.747,4,retain,
+309,strategic investment,5,0.1581,4.29,2,True,2,0.733,0.0,0.997,14,retain,
+310,customer trust,5,0.1577,4.5,2,True,2,0.0,1.07,0.747,10,retain,
+311,digital solution,5,0.1576,4.53,2,True,2,0.0,1.605,0.498,15,retain,
+312,material risk,8,0.1575,4.7,2,True,2,0.0,1.07,1.495,15,retain,
+313,bank complie,4,0.1575,0.0,2,True,3,0.733,1.07,0.249,3,retain,
+314,regulatory body,5,0.1572,4.2,2,True,1,0.0,0.0,1.246,12,retain,
+315,term loan,5,0.1572,4.57,2,True,3,2.198,0.535,0.249,11,retain,
+316,revaluation reserve,4,0.1571,2.44,2,True,2,1.465,1.07,0.0,8,retain,
+317,secretarial audit,8,0.157,2.7,2,True,3,1.465,2.14,0.498,6,retain,
+318,internal audit,5,0.157,3.95,2,True,3,0.733,0.535,0.747,12,retain,
+319,future growth,5,0.1569,4.85,2,True,2,0.0,1.07,0.747,12,retain,
+320,bank intranet,3,0.1568,2.54,2,True,1,0.0,1.605,0.0,3,retain,
+321,bank commensurate,2,0.1568,2.83,2,True,2,0.733,0.535,0.0,2,retain,
+322,capex investment,2,0.1567,2.32,2,True,2,0.0,0.535,0.249,1,retain,
+323,esg agenda,4,0.1566,2.3,2,True,1,0.0,0.0,0.997,9,retain,
+324,digital fulfilment,3,0.1566,2.96,2,True,1,0.0,0.0,0.747,8,retain,
+325,contingency provision,4,0.1565,3.36,2,True,1,0.0,2.14,0.0,4,retain,
+326,esg principle,4,0.1565,2.3,2,True,1,0.0,0.0,0.997,13,retain,
+327,liquidity need,4,0.1565,3.45,2,True,2,1.465,0.0,0.498,7,retain,
+328,liquidity position,4,0.1565,3.44,2,True,2,1.465,0.0,0.498,6,retain,
+329,regulatory compliance stakeholder relationship,2,0.1565,2.95,4,True,1,0.0,1.07,0.0,4,retain,
+330,credit guarantors,2,0.1563,2.22,2,True,1,0.0,0.0,0.498,3,retain,
+331,standalone profit,2,0.1563,3.37,2,True,2,0.0,0.535,0.249,4,retain,
+332,institutional shareholder,4,0.1562,3.48,2,True,3,0.733,0.535,0.498,7,retain,
+333,amalgamation reserve,3,0.1562,3.07,2,True,1,0.0,0.0,0.747,3,retain,
+334,branch auditor,3,0.1562,3.45,2,True,1,1.465,0.0,0.0,5,retain,
+335,erstwhile bank,4,0.1561,2.9,2,True,1,0.0,1.07,0.0,6,retain,
+336,customer convenience,5,0.156,3.92,2,True,2,1.465,0.0,0.747,9,retain,
+337,gratuity liability,3,0.156,2.63,2,True,1,0.0,1.605,0.0,4,retain,
+338,nri customer,3,0.156,2.51,2,True,2,0.733,1.07,0.0,9,retain,
+339,esg disclosure,3,0.1559,2.29,2,True,1,0.0,0.0,0.747,5,retain,
+340,brokerage income,3,0.1558,3.36,2,True,2,1.465,0.535,0.0,3,retain,
+341,esop reserve,2,0.1558,1.91,2,True,1,0.0,1.07,0.0,3,retain,
+342,incremental home loan customer,2,0.1558,3.33,4,True,1,0.0,0.0,0.498,5,retain,
+343,risk dashboard,2,0.1558,3.32,2,True,1,0.0,1.07,0.0,4,retain,
+344,datum security,3,0.1557,2.52,2,True,1,0.0,0.0,0.747,7,retain,
+345,customer onboarding,3,0.1556,2.28,2,True,2,0.0,1.07,0.249,7,retain,
+346,esg framework,3,0.1556,2.3,2,True,1,0.0,0.0,0.747,7,retain,
+347,audit function,5,0.1555,3.97,2,True,3,1.465,0.535,0.498,12,retain,
+348,bank stakeholder,3,0.1555,3.01,2,True,1,0.0,0.0,0.747,7,retain,
+349,liquidity requirement,3,0.1554,3.39,2,True,1,0.0,0.0,0.747,9,retain,
+350,portfolio diversification,3,0.1554,3.17,2,True,3,0.733,0.535,0.249,6,retain,
+351,customer appropriateness,2,0.1551,2.75,2,True,1,1.465,0.0,0.0,3,retain,
+352,liquidity characteristic,2,0.155,3.33,2,True,1,1.465,0.0,0.0,3,retain,
+353,pronged strategy,2,0.155,2.78,2,True,1,0.0,0.0,0.498,3,retain,
+354,unallocable asset,2,0.155,0.0,2,True,1,0.0,0.0,0.498,3,retain,
+355,unsecured asset,2,0.1549,3.11,2,True,1,1.465,0.0,0.0,2,retain,
+356,datum governance,2,0.1548,2.51,2,True,2,0.0,0.535,0.249,7,retain,
+357,systemic liquidity,2,0.1546,3.27,2,True,1,0.0,1.07,0.0,4,retain,
+358,corporate borrower,2,0.1544,3.23,2,True,1,0.0,0.0,0.498,3,retain,
+359,esg kpi,2,0.1544,1.88,2,True,1,0.0,0.0,0.498,4,retain,
+360,fund manager,5,0.1543,4.59,2,True,1,0.0,0.0,1.246,12,retain,
+361,diversified portfolio,2,0.1543,3.36,2,True,2,0.733,0.0,0.249,5,retain,
+362,specialised branch,2,0.1543,3.42,2,True,1,1.465,0.0,0.0,6,retain,
+363,digital footprint,3,0.1541,3.5,2,True,2,0.733,0.0,0.498,9,retain,
+364,bullion borrowing,2,0.1541,3.08,2,True,1,0.0,1.07,0.0,4,retain,
+365,overall cyber security posture,2,0.1541,3.46,4,True,1,0.0,0.0,0.498,3,retain,
+366,slr investment,2,0.154,2.95,2,True,1,1.465,0.0,0.0,1,retain,
+367,affluent customer,2,0.1539,3.35,2,True,1,1.465,0.0,0.0,2,retain,
+368,esg priority,3,0.1538,2.3,2,True,1,0.0,0.0,0.747,7,retain,
+369,bank preparedness,2,0.1538,3.31,2,True,1,0.0,0.0,0.498,5,retain,
+370,security orchestration,2,0.1538,2.74,2,True,1,0.0,0.0,0.498,2,retain,
+371,credit appraisal,3,0.1537,3.42,2,True,1,0.0,0.0,0.747,7,retain,
+372,customer lifecycle,2,0.1537,2.86,2,True,2,0.0,0.535,0.249,4,retain,
+373,customer touchpoint,2,0.1537,1.69,2,True,1,0.0,0.0,0.498,7,retain,
+374,interest capitalization,2,0.1536,3.12,2,True,1,0.0,0.0,0.498,2,retain,
+375,market fluctuation,2,0.1536,2.89,2,True,1,0.0,0.0,0.498,7,retain,
+376,total net cash outflow,2,0.1536,2.99,4,True,2,0.733,0.0,0.249,3,retain,
+377,whatsapp banking,3,0.1534,3.49,2,True,2,0.733,0.0,0.498,5,retain,
+378,loan syndication,2,0.1534,2.79,2,True,2,0.733,0.0,0.249,8,retain,
+379,non proportional reinsurance cost,2,0.1534,2.75,4,True,1,1.465,0.0,0.0,2,retain,
+380,digital onboarding,2,0.1531,2.28,2,True,2,0.0,0.535,0.249,6,retain,
+381,esg function,2,0.1531,2.3,2,True,1,0.0,0.0,0.498,4,retain,
+382,esg performance,2,0.1531,2.3,2,True,1,0.0,0.0,0.498,3,retain,
+383,sufficient liquidity,2,0.1531,3.39,2,True,2,0.733,0.535,0.0,7,retain,
+384,cyber resilience,2,0.153,3.43,2,True,1,0.0,0.0,0.498,5,retain,
+385,unclaimed dividend,2,0.153,2.89,2,True,2,0.733,0.0,0.249,5,retain,
+386,cyber frauds,2,0.1529,2.98,2,True,2,0.733,0.0,0.249,4,retain,
+387,doorstep banking,2,0.1529,3.44,2,True,1,1.465,0.0,0.0,3,retain,
+388,risk mitigation,2,0.1529,3.45,2,True,2,0.733,0.0,0.249,7,retain,
+389,liquidity management,2,0.1528,3.44,2,True,1,1.465,0.0,0.0,1,retain,
+390,credit underwriting,2,0.1527,3.13,2,True,1,1.465,0.0,0.0,8,retain,
+391,liquidity condition,2,0.1527,3.43,2,True,2,0.733,0.535,0.0,4,retain,
+392,balance sheet date,23,0.1519,4.2,3,True,3,4.396,1.605,3.239,28,retain,
+393,seamless banking,2,0.1517,3.27,2,True,1,0.0,0.0,0.498,1,retain,
+394,consolidated financial statement,56,0.1511,3.77,3,True,3,8.059,6.421,6.477,44,retain,
+395,regulation,78,0.1491,4.38,1,True,3,14.652,10.701,7.972,93,retain,
+396,effect,60,0.1458,5.02,1,True,3,3.663,9.631,8.719,93,review,common word with low concept score
+397,information,72,0.1455,5.43,1,True,3,9.524,9.096,7.972,94,review,common word with low concept score
+398,standalone financial statement,53,0.143,3.37,3,True,3,11.722,9.631,2.99,38,retain,
+399,platform,58,0.1427,4.67,1,True,3,3.663,10.166,8.47,115,review,common word with low concept score
+400,opportunity,57,0.1427,4.95,1,True,3,1.465,11.236,8.47,112,review,common word with low concept score
+401,non executive directors,16,0.1416,4.27,3,True,3,4.396,2.14,1.495,24,retain,
+402,material risk taker,15,0.1345,3.21,3,True,1,0.0,0.0,2.99,17,retain,
+403,detail,54,0.1336,4.57,1,True,3,2.93,10.166,7.723,73,review,common word with low concept score
+404,focus,56,0.132,5.0,1,False,3,3.663,13.911,6.228,92,review,weak noun phrase structure; common word with low concept score
+405,member,65,0.1297,5.18,1,True,3,3.663,11.771,9.218,79,review,common word with low concept score
+406,risk management group,15,0.1288,4.72,3,True,2,0.0,2.14,2.491,20,retain,
+407,share linked instrument,13,0.1287,4.05,3,True,2,0.0,2.675,1.744,18,retain,
+408,secretarial audit report,11,0.1271,2.7,3,True,3,2.198,3.21,0.498,9,retain,
+409,consolidated balance sheet,10,0.1266,3.68,3,True,3,0.733,0.535,1.993,10,retain,
+410,liquidity adjustment facility,12,0.1263,3.29,3,True,2,2.198,2.675,0.0,13,retain,
+411,value chain partner,13,0.1261,4.36,3,True,2,0.0,3.745,1.495,28,retain,
+412,transaction,64,0.1238,4.21,1,True,3,14.652,10.166,5.481,97,retain,
+413,core banking system,10,0.1238,4.18,3,True,2,0.0,1.07,1.744,13,retain,
+414,risk management framework,12,0.1228,4.17,3,True,2,0.0,4.815,0.747,25,retain,
+415,responsibility,58,0.1219,4.75,1,True,3,7.326,8.026,8.221,86,review,common word with low concept score
+416,and domestic subsidiary,9,0.1208,3.85,3,True,1,0.0,4.815,0.0,6,retain,
+417,intrinsic value method,8,0.1205,3.44,3,True,2,0.0,3.21,0.498,9,retain,
+418,opinion,57,0.1187,4.94,1,True,3,10.989,9.631,5.979,29,review,common word with low concept score
+419,net promoter score,9,0.1187,3.51,3,True,3,1.465,1.605,0.997,17,retain,
+420,long term value,9,0.1186,4.84,3,True,3,0.733,0.535,1.744,12,retain,
+421,corporate social responsibility activity,17,0.118,4.24,4,True,3,0.733,5.886,1.246,32,retain,
+422,ifsc banking unit,9,0.1177,2.1,3,True,2,0.0,2.14,0.498,10,retain,
+423,know your customer,8,0.1164,4.59,3,True,3,2.198,1.07,0.498,13,retain,
+424,asset reconstruction company,8,0.116,3.77,3,True,2,2.198,1.07,0.0,15,retain,
+425,identified sustainability information,6,0.1152,3.71,3,True,1,0.0,3.21,0.0,9,retain,
+426,normal banking business,5,0.1152,4.24,3,True,2,0.0,1.605,0.498,2,retain,
+427,internal audit group,7,0.1144,3.94,3,True,1,0.0,3.21,0.0,14,retain,
+428,report,54,0.1141,5.32,1,False,3,4.396,6.421,7.972,82,review,weak noun phrase structure; common word with low concept score
+429,enhanced customer experience,6,0.1137,3.95,3,True,3,0.733,0.535,0.997,12,retain,
+430,offshore banking unit,6,0.1136,3.75,3,True,2,0.0,2.14,0.249,13,retain,
+431,pension fund manager,6,0.1135,4.06,3,True,1,3.663,0.0,0.0,14,retain,
+432,monetary policy committee,7,0.1134,4.02,3,True,1,0.0,2.675,0.0,16,retain,
+433,prudent risk management,6,0.1133,3.39,3,True,3,0.733,1.07,0.747,13,retain,
+434,information security group,8,0.1132,4.9,3,True,2,0.0,2.675,0.498,21,retain,
+435,balance sheet size,6,0.1129,4.19,3,True,2,0.0,0.535,1.246,11,retain,
+436,risk appetite framework,8,0.1128,3.71,3,True,2,0.0,2.14,0.249,11,retain,
+437,deferred tax asset,5,0.1125,3.45,3,True,2,0.733,2.14,0.0,6,retain,
+438,credit support annex,6,0.1119,3.48,3,False,3,0.733,1.605,0.249,9,review,weak noun phrase structure
+439,internal audit function,5,0.1119,3.89,3,True,3,0.733,0.535,0.747,11,retain,
+440,effort,39,0.1111,4.92,1,True,3,2.93,3.21,7.225,84,review,common word with low concept score
+441,customer effort score,5,0.1109,4.29,3,True,1,2.198,0.0,0.0,5,retain,
+442,digital public infrastructure,5,0.1109,4.28,3,True,1,0.0,2.675,0.0,13,retain,
+443,late balance sheet,5,0.1109,4.21,3,True,3,1.465,1.07,0.249,4,retain,
+444,non executive director,5,0.1099,4.59,3,True,2,0.0,0.535,0.997,10,retain,
+445,financial market volatility,4,0.1098,3.47,3,True,1,0.0,0.0,0.997,12,retain,
+446,risk management policy,5,0.1096,4.64,3,True,2,0.0,2.14,0.249,11,retain,
+447,employees provident fund,4,0.1096,2.64,3,True,2,0.0,1.07,0.498,7,retain,
+448,risk management practice,5,0.1094,4.6,3,True,2,0.733,0.0,0.997,14,retain,
+449,total variable pay,5,0.1094,4.06,3,True,2,0.0,0.535,0.997,4,retain,
+450,corporate social responsibility policy,14,0.1093,4.29,4,True,3,0.733,2.675,1.495,21,retain,
+451,effective risk management,5,0.1093,4.53,3,True,1,0.0,0.0,1.246,6,retain,
+452,interest rate swap,5,0.1092,3.89,3,True,2,2.198,1.07,0.0,9,retain,
+453,performance,55,0.1088,5.16,1,True,3,5.128,3.745,9.218,95,review,common word with low concept score
+454,xpress car loan,4,0.1085,2.34,3,True,1,0.0,0.0,0.997,10,retain,
+455,prudent risk taking,5,0.1084,3.4,3,True,2,0.0,1.605,0.498,7,retain,
+456,international banking group,5,0.1083,4.29,3,True,1,2.93,0.0,0.0,14,retain,
+457,non cooperative borrower,3,0.1082,3.15,3,True,2,0.0,0.535,0.498,7,retain,
+458,credit appetite memorandum,4,0.108,3.32,3,True,1,0.0,0.0,0.747,10,retain,
+459,priority sector lending,5,0.1079,3.71,3,True,1,0.0,0.0,1.246,10,retain,
+460,available for sale reserve,11,0.1075,4.39,4,True,3,3.663,1.605,0.249,18,retain,
+461,esg apex council,3,0.1075,2.28,3,True,1,0.0,0.0,0.747,7,retain,
+462,resilient balance sheet,4,0.1073,3.43,3,True,1,0.0,2.14,0.0,9,retain,
+463,kisan credit card,4,0.1071,2.24,3,True,3,0.733,0.535,0.249,11,retain,
+464,seamless customer experience,3,0.1071,3.28,3,True,1,0.0,1.605,0.0,7,retain,
+465,chief risk officer,6,0.107,4.59,3,True,3,0.733,1.07,0.747,14,retain,
+466,interest rate derivative,5,0.1069,3.62,3,True,2,2.198,0.535,0.0,6,retain,
+467,erstwhile centurion bank,2,0.1069,2.67,3,True,1,0.0,0.0,0.498,3,retain,
+468,standalone balance sheet,2,0.1069,3.33,3,True,2,0.0,0.535,0.249,2,retain,
+469,government,47,0.1068,5.57,1,True,3,2.198,6.421,7.225,84,review,common word with low concept score
+470,doorstep banking service,3,0.1068,3.44,3,True,2,1.465,0.0,0.249,9,retain,
+471,customer centric approach,4,0.1061,3.39,3,True,2,0.0,0.535,0.747,10,retain,
+472,necessary provision thereon,2,0.1059,2.75,3,True,1,0.0,0.0,0.498,2,retain,
+473,meeting,60,0.1058,5.15,1,True,3,13.187,5.886,5.979,59,review,common word with low concept score
+474,market repurchase transaction,2,0.1058,2.92,3,True,1,0.0,1.07,0.0,5,retain,
+475,pmjdy account opening,2,0.1057,0.0,3,True,1,1.465,0.0,0.0,3,retain,
+476,customer centric action,2,0.1053,3.4,3,True,1,0.0,0.0,0.498,4,retain,
+477,large value frauds,2,0.1052,3.03,3,True,1,1.465,0.0,0.0,3,retain,
+478,non convertible debenture,2,0.105,2.16,3,True,1,0.0,0.535,0.0,5,retain,
+479,extant regulatory guideline,2,0.1049,2.93,3,True,1,0.0,0.0,0.498,2,retain,
+480,unquoted government security,2,0.1048,1.61,3,True,2,0.0,0.535,0.249,5,retain,
+481,enterprise risk management,5,0.1047,4.24,3,True,1,0.0,2.14,0.0,7,retain,
+482,customer centric ethos,2,0.1047,3.06,3,True,2,0.733,0.535,0.0,6,retain,
+483,risk mitigation measure,2,0.1047,3.42,3,True,1,1.465,0.0,0.0,6,retain,
+484,procedure,55,0.1044,4.44,1,True,3,7.326,9.631,6.477,65,retain,
+485,erstwhile sangli bank,2,0.1044,1.62,3,True,1,0.0,1.07,0.0,3,retain,
+486,applicable statutory provision,2,0.1042,3.49,3,True,2,0.733,0.0,0.249,2,retain,
+487,standing liquidity facility,2,0.1042,3.4,3,True,1,0.0,0.535,0.0,4,retain,
+488,unforeseen performance risk,2,0.104,3.16,3,True,1,0.0,0.0,0.498,1,retain,
+489,digital onboarding journey,2,0.1038,2.28,3,True,1,0.0,0.0,0.498,4,retain,
+490,provident fund scheme,2,0.1033,2.64,3,True,1,1.465,0.0,0.0,4,retain,
+491,seamless banking experience,2,0.1033,3.27,3,True,2,0.0,0.535,0.249,5,retain,
+492,non deliverable option,2,0.1028,2.43,3,True,1,0.733,0.0,0.0,6,retain,
+493,pristine asset quality,2,0.1028,3.27,3,True,1,0.0,0.0,0.498,2,retain,
+494,loss,54,0.1027,5.07,1,True,3,12.454,4.815,6.228,65,review,common word with low concept score
+495,multi tier cropping,2,0.1026,3.0,3,True,1,0.0,0.0,0.498,5,retain,
+496,change,59,0.1023,5.54,1,False,3,15.385,6.421,4.484,90,review,weak noun phrase structure; common word with low concept score
+497,corporate social responsibility initiative,11,0.1015,4.05,4,True,3,0.733,2.14,1.495,21,retain,
+498,scheme,53,0.0986,4.57,1,True,3,7.326,11.236,4.484,67,review,common word with low concept score
+499,option,53,0.0983,4.8,1,True,3,7.326,10.701,4.733,61,review,common word with low concept score
+500,corporate social responsibility rule,9,0.0975,4.25,4,True,2,0.0,3.745,0.498,8,retain,
+501,independent director,44,0.0969,4.73,2,True,3,5.128,6.421,5.232,67,retain,
+502,reference,45,0.0962,4.74,1,True,3,6.593,8.561,3.986,25,review,common word with low concept score
+503,group chief risk officer,9,0.0958,4.54,4,True,3,1.465,1.07,0.997,15,retain,
+504,stressed assets resolution group,9,0.0957,3.91,4,True,1,5.861,0.0,0.0,17,retain,
+505,system,53,0.0931,5.56,1,True,3,5.861,2.14,9.965,89,review,common word with low concept score
+506,corporate social responsibility project,7,0.0922,4.3,4,True,2,0.0,1.605,0.997,18,retain,
+507,projected unit credit method,6,0.0906,3.86,4,True,3,1.465,1.07,0.498,7,retain,
+508,premium,48,0.0901,4.33,1,True,3,10.256,9.096,3.488,52,retain,
+509,gross premium valuation method,5,0.0898,3.56,4,True,1,0.0,0.0,1.246,6,retain,
+510,unit,48,0.0887,4.95,1,True,3,2.93,13.376,4.235,71,review,common word with low concept score
+511,priority sector lending certificate,5,0.0859,3.61,4,True,2,0.0,1.07,0.747,10,retain,
+512,commitment,41,0.0844,4.43,1,True,3,2.93,3.745,7.474,86,retain,
+513,segment,38,0.0842,4.26,1,True,3,7.326,4.815,4.484,68,retain,
+514,fair value hierarchy viz,3,0.0831,3.08,4,True,2,1.465,0.0,0.249,5,retain,
+515,regional provident fund commissioner,2,0.0811,2.64,4,True,1,0.0,1.07,0.0,3,retain,
+516,approach,38,0.0805,4.93,1,True,3,2.93,9.096,4.235,70,review,common word with low concept score
+517,agile risk management approach,2,0.0805,3.38,4,True,1,0.0,1.07,0.0,5,retain,
+518,dow jones sustainability index,2,0.08,3.35,4,True,1,0.0,0.535,0.0,3,retain,
+519,new digital onboarding platform,2,0.0794,2.28,4,True,1,0.0,1.07,0.0,5,retain,
+520,purpose,44,0.0792,4.88,1,True,3,4.396,9.631,4.983,72,review,common word with low concept score
+521,fraud,41,0.079,4.37,1,True,3,8.059,8.561,2.491,40,retain,
+522,euromoney private banking awards,2,0.0786,1.85,4,True,1,0.0,0.0,0.498,2,retain,
+523,impact,47,0.0784,4.92,1,True,3,8.059,8.561,4.733,83,review,common word with low concept score
+524,act,40,0.0774,5.3,1,True,3,2.198,6.421,5.979,46,review,common word with low concept score
+525,implementation,46,0.0771,4.31,1,True,3,8.791,4.28,6.228,88,retain,
+526,loss account,51,0.075,4.83,2,True,3,16.117,1.605,5.481,22,retain,
+527,sale,45,0.0737,4.99,1,True,3,6.593,5.35,5.481,64,review,common word with low concept score
+528,grant,40,0.0733,4.67,1,True,2,0.0,9.096,3.986,32,review,common word with low concept score
+529,material misstatement,27,0.0727,1.99,2,True,3,5.861,5.886,1.993,10,retain,
+530,exposure,46,0.0723,4.44,1,True,3,5.861,9.096,3.737,80,retain,
+531,internal financial control,27,0.069,4.47,3,True,3,3.663,4.815,1.495,11,retain,
+532,approval,38,0.0682,4.5,1,True,3,0.733,8.026,4.983,50,review,common word with low concept score
+533,nature,39,0.0674,4.98,1,True,3,6.593,7.491,3.986,55,review,common word with low concept score
+534,assessment,40,0.0673,4.46,1,True,3,1.465,9.096,4.983,74,retain,
+535,resilience,40,0.0662,3.58,1,True,3,3.663,7.491,5.232,85,retain,
+536,objective,38,0.0655,4.36,1,True,3,6.593,5.886,4.484,74,retain,
+537,principle,38,0.0639,4.34,1,True,3,0.733,9.631,4.733,68,retain,
+538,contribution,38,0.0636,4.34,1,True,3,5.861,5.886,3.986,51,retain,
+539,guideline,35,0.0635,3.25,1,True,3,7.326,6.956,2.99,53,retain,
+540,matter,39,0.0633,5.38,1,True,3,6.593,2.14,4.484,46,review,common word with low concept score
+541,variable pay,36,0.0633,4.1,2,False,2,0.0,5.35,5.73,51,review,weak noun phrase structure
+542,control,35,0.0633,5.4,1,True,3,6.593,4.815,4.235,55,review,common word with low concept score
+543,project,34,0.0629,5.22,1,True,3,0.733,3.21,6.228,65,review,common word with low concept score
+544,need,39,0.0611,5.97,1,False,3,4.396,5.886,5.481,83,review,weak noun phrase structure; common word with low concept score
+545,payment,39,0.0611,4.66,1,True,3,5.128,2.14,6.228,86,review,common word with low concept score
+546,executive director,31,0.059,4.69,2,True,3,5.128,4.815,2.99,48,retain,
+547,review,36,0.0585,5.12,1,False,3,3.663,5.886,4.983,57,review,weak noun phrase structure; common word with low concept score
+548,time director,27,0.057,5.12,2,True,3,1.465,1.07,5.73,39,retain,
+549,access,39,0.0569,5.05,1,True,3,1.465,2.14,7.972,80,review,common word with low concept score
+550,appointment,30,0.0557,4.49,1,True,3,0.733,7.491,3.488,41,retain,
+551,development,32,0.0556,5.31,1,True,3,2.93,3.745,5.232,69,review,common word with low concept score
+552,error,23,0.0554,4.55,1,True,3,5.128,5.35,1.495,5,review,common word with low concept score
+553,activity,35,0.0553,4.86,1,True,3,2.93,9.631,2.74,69,review,common word with low concept score
+554,companies act,25,0.0551,4.94,2,False,2,0.0,7.491,2.74,26,review,weak noun phrase structure
+555,applicable law,23,0.0551,4.11,2,True,3,2.198,3.745,3.239,29,retain,
+556,listing regulations,25,0.0548,4.1,2,True,3,4.396,5.35,2.242,20,retain,
+557,eligible employee,26,0.0541,4.08,2,True,3,5.128,5.886,1.993,34,retain,
+558,reasonable assurance,21,0.0539,3.74,2,True,3,4.396,4.815,1.495,16,retain,
+559,business centre,28,0.0535,4.85,2,True,1,0.0,14.446,0.0,57,retain,
+560,internal control,23,0.0534,4.59,2,True,3,2.198,4.28,2.99,32,retain,
+561,team,35,0.0528,5.67,1,True,3,3.663,9.631,2.74,69,review,common word with low concept score
+562,community,32,0.0527,5.34,1,True,3,0.733,2.675,6.477,64,review,common word with low concept score
+563,rule,26,0.0526,4.94,1,True,3,4.396,5.35,2.491,27,review,common word with low concept score
+564,trust,32,0.0523,5.13,1,True,3,1.465,5.886,4.733,67,review,common word with low concept score
+565,managing director,27,0.0507,4.33,2,True,3,11.722,1.07,1.993,55,retain,
+566,event,31,0.0506,5.18,1,True,3,3.663,6.956,3.239,49,review,common word with low concept score
+567,journey,29,0.0506,4.65,1,True,2,0.0,4.28,5.232,49,review,common word with low concept score
+568,requirement,29,0.0506,4.26,1,True,3,6.593,4.815,2.74,49,retain,
+569,associate,23,0.0502,4.39,1,True,3,4.396,7.491,0.498,24,retain,
+570,chairman,32,0.0501,4.8,1,True,3,9.524,2.14,3.239,49,review,common word with low concept score
+571,straight line basis,19,0.05,4.56,3,True,3,1.465,2.14,3.239,20,retain,
+572,datum,31,0.0498,2.52,1,True,3,1.465,8.026,3.488,56,review,low existing concept score
+573,office,32,0.0482,5.4,1,True,3,3.663,5.35,4.235,67,review,common word with low concept score; low existing concept score
+574,effectiveness,28,0.0482,4.05,1,True,3,2.93,4.28,3.986,35,review,low existing concept score
+575,category,32,0.048,4.57,1,True,3,8.059,2.14,3.239,67,review,common word with low concept score; low existing concept score
+576,role,30,0.048,5.16,1,True,3,4.396,4.815,3.488,63,review,common word with low concept score; low existing concept score
+577,experience,31,0.0477,5.27,1,True,3,2.198,3.21,5.481,60,review,common word with low concept score; low existing concept score
+578,environment,29,0.0476,4.87,1,True,3,2.198,8.026,2.74,48,review,common word with low concept score; low existing concept score
+579,monitoring,30,0.0474,4.34,1,False,3,5.128,3.21,3.737,56,review,weak noun phrase structure; low existing concept score
+580,code,28,0.0467,5.08,1,True,3,1.465,2.675,4.983,44,review,common word with low concept score; low existing concept score
+581,waste,31,0.046,4.81,1,True,3,0.733,4.28,4.235,33,review,common word with low concept score; low existing concept score
+582,senior management,22,0.046,4.71,2,True,2,0.0,1.605,4.733,30,review,low existing concept score
+583,culture,32,0.0458,5.03,1,True,3,2.93,8.026,2.99,62,review,common word with low concept score; low existing concept score
+584,engagement,31,0.0454,4.31,1,True,3,1.465,8.561,3.239,54,review,low existing concept score
+585,disclosure,28,0.0454,4.0,1,True,3,3.663,3.21,4.235,50,review,low existing concept score
+586,letter,28,0.0454,4.95,1,True,3,2.198,10.166,1.495,39,review,common word with low concept score; low existing concept score
+587,artificial intelligence,27,0.045,4.11,2,True,2,0.0,3.745,3.737,45,review,low existing concept score
+588,support,30,0.0447,5.53,1,False,3,0.733,2.675,5.979,46,review,weak noun phrase structure; common word with low concept score; low existing concept score
+589,compensation policy,23,0.0442,4.27,2,True,3,0.733,3.745,3.488,39,review,low existing concept score
+590,valuation,25,0.0434,3.75,1,True,3,2.93,1.605,4.484,32,review,low existing concept score
+591,related party transaction,23,0.0431,4.14,3,True,2,0.0,1.605,3.986,29,review,low existing concept score
+592,tax,23,0.0429,5.14,1,True,3,1.465,7.491,1.744,31,review,common word with low concept score; low existing concept score
+593,criterion,25,0.0425,3.46,1,True,3,2.93,4.815,2.74,45,review,low existing concept score
+594,wide range,20,0.0417,4.73,2,True,3,3.663,2.675,2.491,39,review,low existing concept score
+595,individual,27,0.0415,5.0,1,True,3,1.465,2.14,5.232,59,review,common word with low concept score; low existing concept score
+596,discount,19,0.0415,4.35,1,True,3,3.663,2.675,2.242,20,review,low existing concept score
+597,borrower,26,0.0412,3.25,1,True,3,2.93,4.28,2.99,47,review,low existing concept score
+598,guidance note,15,0.0412,4.25,2,True,3,2.198,3.21,1.495,11,review,low existing concept score
+599,increase,28,0.041,5.08,1,True,3,1.465,6.956,2.74,46,review,common word with low concept score; low existing concept score
+600,complaint,27,0.0403,4.32,1,True,3,1.465,8.561,2.242,41,review,low existing concept score
+601,contract,26,0.0396,4.94,1,True,3,2.93,2.14,3.986,34,review,common word with low concept score; low existing concept score
+602,function,25,0.0396,4.78,1,True,3,2.93,3.21,3.737,47,review,common word with low concept score; low existing concept score
+603,cybersecurity,25,0.0395,3.35,1,True,3,3.663,3.745,3.239,53,review,low existing concept score
+604,form,27,0.0392,5.31,1,True,3,3.663,3.21,3.986,59,review,common word with low concept score; low existing concept score
+605,efficiency,25,0.0391,4.38,1,True,3,3.663,3.21,3.488,49,review,low existing concept score
+606,scope,25,0.0391,4.26,1,True,3,1.465,3.745,3.737,41,review,low existing concept score
+607,inception,24,0.0387,3.65,1,True,3,0.733,2.675,4.484,34,review,low existing concept score
+608,channel,24,0.0386,4.85,1,True,2,0.0,3.21,4.484,48,review,common word with low concept score; low existing concept score
+609,annual report,21,0.0386,4.79,2,True,3,2.198,5.35,1.993,26,review,low existing concept score
+610,transparency,25,0.0385,3.9,1,True,3,2.198,4.28,3.488,47,review,low existing concept score
+611,life,23,0.0382,5.89,1,True,3,2.198,1.605,3.986,42,review,common word with low concept score; low existing concept score
+612,joint venture,15,0.038,4.13,2,True,3,4.396,3.21,0.249,13,review,low existing concept score
+613,inter alia,16,0.0379,3.08,2,True,3,1.465,2.675,2.242,35,review,low existing concept score
+614,derivative contract,20,0.0378,3.63,2,True,3,5.128,0.535,1.744,30,review,low existing concept score
+615,available for sale,16,0.0376,4.81,3,True,3,7.326,2.14,0.498,15,review,low existing concept score
+616,person,23,0.0375,5.55,1,True,3,0.733,4.815,2.74,38,review,common word with low concept score; low existing concept score
+617,operational efficiency,19,0.0375,3.99,2,True,3,4.396,3.745,1.495,41,review,low existing concept score
+618,recovery,23,0.0374,4.58,1,True,3,8.791,2.14,1.744,43,review,common word with low concept score; low existing concept score
+619,collaboration,27,0.0372,4.28,1,True,3,1.465,1.605,5.481,61,review,low existing concept score
+620,adherence,24,0.0372,3.34,1,True,3,3.663,2.675,3.488,46,review,low existing concept score
+621,plan,20,0.0372,5.29,1,True,3,1.465,3.21,2.99,23,review,common word with low concept score; low existing concept score
+622,client,26,0.0363,4.54,1,True,3,2.198,4.28,3.488,59,review,common word with low concept score; low existing concept score
+623,result,24,0.0361,5.18,1,False,3,5.861,1.07,3.488,46,review,weak noun phrase structure; common word with low concept score; low existing concept score
+624,fixed pay,20,0.0361,4.62,2,True,2,0.0,1.07,3.986,27,review,low existing concept score
+625,scale,24,0.0359,4.83,1,True,3,1.465,0.535,5.232,41,review,common word with low concept score; low existing concept score
+626,compensation,23,0.0357,4.33,1,True,2,0.0,6.421,2.491,41,review,low existing concept score
+627,obligation,22,0.0355,4.07,1,True,3,2.93,2.675,3.239,25,review,low existing concept score
+628,alignment,24,0.0354,3.78,1,True,3,0.733,2.675,4.235,55,review,low existing concept score
+629,issue,21,0.0353,5.23,1,True,3,2.198,4.815,1.993,42,review,common word with low concept score; low existing concept score
+630,mumbai,26,0.0351,3.96,1,True,3,5.128,2.675,3.488,49,review,low existing concept score
+631,organisation,23,0.0351,4.36,1,True,3,2.198,4.28,2.99,45,review,low existing concept score
+632,remuneration,22,0.0351,3.26,1,True,3,0.733,4.28,3.239,38,review,low existing concept score
+633,parivartan,24,0.035,1.17,1,True,1,0.0,0.0,5.979,41,review,low existing concept score
+634,sitting fee,16,0.0345,4.35,2,True,3,4.396,1.07,1.993,18,review,low existing concept score
+635,ability,23,0.0344,4.96,1,True,3,1.465,1.605,4.235,67,review,common word with low concept score; low existing concept score
+636,integrity,21,0.0342,4.22,1,True,3,0.733,5.886,2.242,42,review,low existing concept score
+637,collection,22,0.0341,4.96,1,True,3,1.465,1.07,3.986,42,review,common word with low concept score; low existing concept score
+638,communication,21,0.0341,4.68,1,True,3,2.93,4.28,2.242,46,review,common word with low concept score; low existing concept score
+639,claim,24,0.034,4.95,1,False,3,8.791,1.605,0.747,42,review,weak noun phrase structure; common word with low concept score; low existing concept score
+640,instrument,19,0.0337,4.26,1,True,3,3.663,1.605,2.491,33,review,low existing concept score
+641,location,24,0.0334,4.86,1,True,3,0.733,2.675,4.235,58,review,common word with low concept score; low existing concept score
+642,feedback,20,0.0334,4.32,1,True,3,1.465,5.886,1.495,37,review,low existing concept score
+643,condition,19,0.0334,4.86,1,True,3,4.396,3.745,1.246,25,review,common word with low concept score; low existing concept score
+644,premise,24,0.0329,3.82,1,True,3,0.733,9.096,1.246,40,review,low existing concept score
+645,receipt,21,0.0327,3.92,1,True,3,2.93,3.745,2.242,43,review,low existing concept score
+646,maturity,17,0.0325,3.87,1,True,3,2.93,2.675,1.744,18,review,low existing concept score
+647,stock exchange,18,0.0323,4.59,2,True,3,1.465,4.28,1.993,28,review,low existing concept score
+648,innovation,22,0.0322,4.32,1,True,3,2.93,0.535,4.235,48,review,low existing concept score
+649,derivative,21,0.0322,3.65,1,False,3,4.396,3.745,1.993,40,review,weak noun phrase structure; low existing concept score
+650,trustee,18,0.0322,3.68,1,True,3,3.663,1.605,2.491,17,review,low existing concept score
+651,classification,16,0.0321,4.18,1,True,3,5.128,2.675,0.997,23,review,low existing concept score
+652,sector,22,0.032,4.66,1,True,3,2.93,3.21,2.74,48,review,common word with low concept score; low existing concept score
+653,high level,15,0.0319,5.25,2,True,3,1.465,1.07,2.74,24,review,low existing concept score
+654,awareness,21,0.0318,4.44,1,True,3,0.733,6.956,1.744,43,review,low existing concept score
+655,programme,23,0.0317,4.57,1,True,3,2.93,1.07,3.986,52,review,common word with low concept score; low existing concept score
+656,industry,22,0.0317,5.19,1,True,3,1.465,3.745,3.239,47,review,common word with low concept score; low existing concept score
+657,accountability,20,0.0317,3.91,1,True,2,1.465,0.0,4.484,37,review,low existing concept score
+658,composition,17,0.0316,4.33,1,True,3,2.93,1.605,2.491,23,review,low existing concept score
+659,financial literacy,17,0.0314,3.87,2,True,3,0.733,2.14,2.74,41,review,low existing concept score
+660,ecosystem,20,0.0311,3.78,1,True,2,0.0,7.491,1.495,39,review,low existing concept score
+661,financial institution,17,0.0309,4.33,2,True,3,1.465,2.675,2.491,29,review,low existing concept score
+662,insurance company,13,0.0306,4.85,2,True,3,0.733,2.675,1.744,13,review,low existing concept score
+663,financial statement,25,0.0304,4.72,2,True,3,5.128,3.21,2.99,39,review,low existing concept score
+664,conduct,17,0.0304,4.52,1,True,3,1.465,1.605,2.99,20,review,common word with low concept score; low existing concept score
+665,ehdfc limited,15,0.0304,0.0,2,False,1,0.0,0.0,3.737,28,review,weak noun phrase structure; low existing concept score
+666,hedged item,12,0.0304,2.56,2,True,3,3.663,0.535,1.495,14,review,low existing concept score
+667,solution,21,0.0303,4.84,1,True,2,0.0,4.815,2.99,51,review,common word with low concept score; low existing concept score
+668,direction,15,0.0303,4.93,1,True,3,2.93,2.675,1.495,27,review,common word with low concept score; low existing concept score
+669,partnership,22,0.03,4.48,1,True,3,1.465,3.745,3.239,49,review,low existing concept score
+670,skill,20,0.03,4.42,1,True,3,3.663,3.21,2.242,45,review,low existing concept score
+671,state,22,0.0299,5.78,1,True,3,4.396,0.535,3.488,52,review,common word with low concept score; low existing concept score
+672,guarantee,14,0.0299,4.44,1,False,3,2.93,2.675,1.246,14,review,weak noun phrase structure; low existing concept score
+673,identification,19,0.0298,4.18,1,True,3,2.198,3.21,2.242,40,review,low existing concept score
+674,application,23,0.0296,4.86,1,True,3,2.198,3.745,2.99,39,review,common word with low concept score; low existing concept score
+675,disclosure requirement,13,0.0296,3.81,2,True,3,2.198,0.535,2.242,6,review,low existing concept score
+676,nps,20,0.0295,3.06,1,True,3,6.593,3.21,1.246,28,review,low existing concept score
+677,scalability,17,0.0295,2.69,1,True,3,0.733,4.28,1.993,32,review,low existing concept score
+678,insight,20,0.0291,4.19,1,True,3,2.93,4.815,1.744,42,review,low existing concept score
+679,commission,17,0.0287,4.91,1,True,3,5.128,2.675,0.747,26,review,common word with low concept score; low existing concept score
+680,employee stock option plan,11,0.0285,4.19,4,True,1,0.0,0.0,2.74,23,review,low existing concept score
+681,reporting,17,0.0284,4.54,1,False,3,0.733,3.745,2.242,31,review,weak noun phrase structure; common word with low concept score; low existing concept score
+682,alco,19,0.0283,2.17,1,True,3,10.256,1.07,0.747,25,review,low existing concept score
+683,bgrnc,15,0.0283,0.0,1,True,1,0.0,8.026,0.0,26,review,low existing concept score
+684,certificate,16,0.0282,4.29,1,True,3,2.93,2.14,1.744,22,review,low existing concept score
+685,assurance,15,0.0282,3.81,1,True,3,2.93,3.21,1.246,16,review,low existing concept score
+686,infrastructure,19,0.028,4.46,1,True,3,2.198,2.14,2.99,44,review,low existing concept score
+687,independence,17,0.028,4.58,1,True,3,0.733,2.675,2.242,28,review,common word with low concept score; low existing concept score
+688,understanding,15,0.028,4.82,1,False,3,0.733,2.675,2.242,30,review,weak noun phrase structure; common word with low concept score; low existing concept score
+689,held to maturity,10,0.0279,3.85,3,True,3,4.396,0.535,0.747,14,review,low existing concept score
+690,auditor report,12,0.0278,3.47,2,True,3,0.733,2.675,1.495,8,review,low existing concept score
+691,consideration,17,0.0277,4.28,1,True,3,2.198,1.605,2.74,34,review,low existing concept score
+692,farmer,21,0.0276,4.15,1,True,2,1.465,0.0,4.733,57,review,low existing concept score
+693,future,20,0.0276,5.33,1,True,3,1.465,1.07,3.986,32,review,common word with low concept score; low existing concept score
+694,law,16,0.0276,5.46,1,True,3,3.663,2.14,1.744,28,review,common word with low concept score; low existing concept score
+695,guidance,16,0.0274,4.33,1,True,3,1.465,4.815,1.246,28,review,low existing concept score
+696,benefit,19,0.0273,4.82,1,True,3,4.396,1.07,2.74,44,review,common word with low concept score; low existing concept score
+697,user,17,0.0273,4.69,1,True,3,1.465,4.28,1.744,32,review,common word with low concept score; low existing concept score
+698,progress,18,0.0272,4.78,1,False,3,0.733,2.14,3.239,34,review,weak noun phrase structure; common word with low concept score; low existing concept score
+699,oversight,19,0.0271,3.83,1,True,3,0.733,2.675,3.239,34,review,low existing concept score
+700,aspect,19,0.0267,4.41,1,True,3,0.733,3.745,2.74,46,review,low existing concept score
+701,measure,19,0.0267,4.65,1,True,3,4.396,3.745,1.495,38,review,common word with low concept score; low existing concept score
+702,education,16,0.0267,5.28,1,True,3,0.733,0.535,3.488,33,review,common word with low concept score; low existing concept score
+703,knowledge,16,0.0266,4.96,1,True,3,3.663,1.605,1.744,28,review,common word with low concept score; low existing concept score
+704,adequate internal financial control,7,0.0266,3.91,4,True,3,0.733,1.605,0.747,6,review,low existing concept score
+705,resolution,19,0.0264,4.59,1,True,3,4.396,2.14,1.993,36,review,common word with low concept score; low existing concept score
+706,ethic,15,0.0258,3.54,1,False,3,1.465,3.21,1.495,25,review,weak noun phrase structure; low existing concept score
+707,note,19,0.0257,5.04,1,False,2,0.0,3.21,2.99,19,review,weak noun phrase structure; common word with low concept score; low existing concept score
+708,integration,18,0.0257,4.22,1,True,3,2.93,0.535,3.239,45,review,low existing concept score
+709,mechanism,16,0.0257,4.27,1,True,3,1.465,4.28,1.246,31,review,low existing concept score
+710,leadership,18,0.0254,4.77,1,True,3,5.861,1.07,1.993,53,review,common word with low concept score; low existing concept score
+711,company secretary,12,0.0254,4.86,2,True,2,0.0,2.14,1.993,22,review,low existing concept score
+712,trading,17,0.0253,4.63,1,True,3,4.396,1.07,1.993,28,review,common word with low concept score; low existing concept score
+713,quality,16,0.0253,5.11,1,True,3,2.198,4.28,1.246,41,review,common word with low concept score; low existing concept score
+714,decision making,15,0.0252,4.96,2,True,3,2.198,1.07,2.491,37,review,low existing concept score
+715,instance,16,0.0251,4.59,1,True,2,0.0,2.14,2.491,27,review,common word with low concept score; low existing concept score
+716,response,18,0.025,5.03,1,True,3,1.465,2.14,2.99,33,review,common word with low concept score; low existing concept score
+717,msme,17,0.025,1.74,1,True,2,2.93,0.0,3.239,43,review,low existing concept score
+718,centre,18,0.0248,4.95,1,True,3,5.128,3.21,1.246,42,review,common word with low concept score; low existing concept score
+719,power,16,0.0247,5.52,1,True,3,3.663,2.675,1.495,44,review,common word with low concept score; low existing concept score
+720,accrual basis,13,0.0247,2.5,2,True,3,5.128,1.605,0.747,8,review,low existing concept score
+721,ongoing basis,13,0.0245,4.2,2,True,3,0.733,2.675,1.744,25,review,low existing concept score
+722,input,16,0.0244,4.35,1,False,2,0.0,3.745,1.993,36,review,weak noun phrase structure; low existing concept score
+723,improvement,17,0.0242,4.49,1,True,3,3.663,2.14,1.993,43,review,low existing concept score
+724,core,16,0.0242,4.73,1,True,3,0.733,3.21,2.242,24,review,common word with low concept score; low existing concept score
+725,indian institute,11,0.0242,4.55,2,True,3,2.198,0.535,1.495,18,review,low existing concept score
+726,transfer,13,0.0241,4.72,1,True,3,1.465,2.14,1.744,22,review,common word with low concept score; low existing concept score
+727,practice,16,0.024,5.06,1,False,3,1.465,2.675,2.242,36,review,weak noun phrase structure; common word with low concept score; low existing concept score
+728,derivative transaction,14,0.024,3.54,2,True,3,2.93,2.14,1.495,29,review,low existing concept score
+729,reinsurance,14,0.024,2.82,1,True,2,6.593,2.14,0.0,18,review,low existing concept score
+730,rate,15,0.0239,5.14,1,True,3,5.128,2.675,0.747,33,review,common word with low concept score; low existing concept score
+731,business correspondent,15,0.0238,3.85,2,True,2,2.198,0.0,1.993,24,review,low existing concept score
+732,availability,14,0.0238,4.13,1,True,3,2.198,1.605,1.993,26,review,low existing concept score
+733,foreign office,11,0.0238,4.91,2,True,1,8.059,0.0,0.0,22,review,low existing concept score
+734,accuracy,15,0.0237,4.24,1,True,3,0.733,2.14,2.491,39,review,low existing concept score
+735,exercise,19,0.0236,4.68,1,True,3,2.198,3.745,1.993,25,review,common word with low concept score; low existing concept score
+736,profitability,17,0.0236,3.5,1,True,3,3.663,1.605,2.242,36,review,low existing concept score
+737,partner,17,0.0234,4.84,1,True,2,0.0,1.605,3.488,35,review,common word with low concept score; low existing concept score
+738,adoption,15,0.0232,4.17,1,True,3,0.733,4.815,1.246,35,review,low existing concept score
+739,actuarial valuation,14,0.0232,2.75,2,True,3,3.663,3.745,0.498,13,review,low existing concept score
+740,livelihood,14,0.0231,3.42,1,True,3,0.733,2.14,2.242,25,review,low existing concept score
+741,fee,16,0.023,4.51,1,True,3,3.663,1.07,2.242,36,review,common word with low concept score; low existing concept score
+742,host country regulation,8,0.023,4.21,3,True,1,0.0,3.745,0.0,10,review,low existing concept score
+743,arrangement,12,0.0229,4.25,1,True,3,0.733,4.815,0.249,8,review,low existing concept score
+744,exercise price,11,0.0228,4.57,2,True,2,0.0,4.815,0.498,11,review,low existing concept score
+745,reward,14,0.0225,4.33,1,True,3,0.733,3.745,1.495,26,review,low existing concept score
+746,work,14,0.0224,5.96,1,False,3,2.93,2.675,1.246,27,review,weak noun phrase structure; common word with low concept score; low existing concept score
+747,recommendation,12,0.0224,4.09,1,True,2,0.0,3.21,1.495,19,review,low existing concept score
+748,healthcare,13,0.0223,4.47,1,True,2,0.0,3.21,1.744,22,review,low existing concept score
+749,expertise,14,0.0222,4.06,1,True,3,1.465,1.605,2.242,29,review,low existing concept score
+750,view,14,0.0222,5.19,1,True,3,5.128,1.605,0.997,17,review,common word with low concept score; low existing concept score
+751,class,18,0.022,5.36,1,True,2,2.93,0.0,3.488,32,review,common word with low concept score; low existing concept score
+752,evaluation,14,0.022,4.21,1,True,3,1.465,1.07,2.491,26,review,low existing concept score
+753,group entity,11,0.022,4.1,2,True,3,4.396,0.535,0.997,21,review,low existing concept score
+754,position,19,0.0219,5.21,1,True,3,5.861,1.07,2.242,44,review,common word with low concept score; low existing concept score
+755,affair,10,0.0219,4.3,1,True,3,2.93,1.07,0.997,6,review,low existing concept score
+756,defined contribution plan,9,0.0219,4.11,3,True,3,1.465,1.605,0.747,10,review,low existing concept score
+757,discussion,15,0.0218,4.71,1,True,3,1.465,2.14,2.242,35,review,common word with low concept score; low existing concept score
+758,treasury,13,0.0217,4.24,1,True,2,0.0,4.815,0.997,27,review,low existing concept score
+759,basis point,11,0.0216,4.74,2,True,3,0.733,3.21,0.498,16,review,low existing concept score
+760,stock option,14,0.0215,4.56,2,True,2,0.0,3.21,1.993,19,review,low existing concept score
+761,material related party transaction,10,0.0215,4.08,4,True,2,0.0,1.07,1.993,21,review,low existing concept score
+762,debenture,14,0.0214,2.18,1,True,3,8.791,0.535,0.249,15,review,low existing concept score
+763,relationship,14,0.0214,5.15,1,True,3,2.93,2.675,1.246,32,review,common word with low concept score; low existing concept score
+764,future viability,8,0.0214,3.43,2,True,3,2.198,1.07,0.747,2,review,low existing concept score
+765,work related hazard,7,0.0214,3.94,3,True,2,0.0,2.675,0.498,13,review,low existing concept score
+766,tool,15,0.0213,4.56,1,True,2,0.0,2.14,2.74,29,review,common word with low concept score; low existing concept score
+767,exchange,16,0.0212,4.85,1,True,3,4.396,2.14,1.246,32,review,common word with low concept score; low existing concept score
+768,debt,14,0.0212,4.69,1,True,3,2.93,1.07,1.993,25,review,common word with low concept score; low existing concept score
+769,pillar,15,0.0207,3.64,1,True,2,0.0,2.675,2.491,31,review,low existing concept score
+770,importance,16,0.0206,4.56,1,True,3,0.733,3.21,2.242,34,review,common word with low concept score; low existing concept score
+771,presence,15,0.0204,4.73,1,True,3,3.663,1.07,1.993,35,review,common word with low concept score; low existing concept score
+772,central government,10,0.0204,4.99,2,True,3,3.663,0.535,0.997,17,review,low existing concept score
+773,right,14,0.0202,5.96,1,False,3,2.93,2.675,0.997,26,review,weak noun phrase structure; common word with low concept score; low existing concept score
+774,new york stock exchange,9,0.0202,4.51,4,True,2,0.0,1.605,0.997,15,review,low existing concept score
+775,provisioning,13,0.0201,2.71,1,False,3,1.465,2.14,1.246,13,review,weak noun phrase structure; low existing concept score
+776,range,18,0.02,5.12,1,True,3,1.465,3.21,2.491,36,review,common word with low concept score; low existing concept score
+777,safety,14,0.02,4.97,1,True,3,1.465,3.21,1.246,26,review,common word with low concept score; low existing concept score
+778,aggregate,13,0.02,3.94,1,False,3,2.93,1.07,1.744,3,review,weak noun phrase structure; low existing concept score
+779,institution,13,0.02,4.41,1,True,3,3.663,1.605,1.246,28,review,low existing concept score
+780,integral part,10,0.02,3.95,2,True,3,0.733,1.605,1.495,13,review,low existing concept score
+781,accessibility,14,0.0199,3.51,1,True,3,0.733,1.07,2.74,30,review,low existing concept score
+782,employee stock option,13,0.0199,4.23,3,True,2,0.0,1.07,2.74,26,review,low existing concept score
+783,foreign exchange,10,0.0199,4.65,2,True,2,0.0,0.535,1.993,24,review,low existing concept score
+784,facility,16,0.0197,4.6,1,True,3,2.198,2.14,2.242,36,review,common word with low concept score; low existing concept score
+785,action,15,0.0197,5.25,1,True,3,0.733,2.675,2.242,31,review,common word with low concept score; low existing concept score
+786,ministry,13,0.0197,4.63,1,True,3,0.733,1.07,2.491,22,review,common word with low concept score; low existing concept score
+787,accounting,12,0.0197,4.29,1,True,3,1.465,2.14,1.246,34,review,low existing concept score
+788,deputy managing director,10,0.0196,4.12,3,True,2,1.465,0.0,1.744,16,review,low existing concept score
+789,relationship manager,12,0.0194,4.75,2,True,3,2.93,1.605,1.246,27,review,low existing concept score
+790,succession planning,11,0.0194,3.92,2,True,3,2.198,0.535,1.744,19,review,low existing concept score
+791,operating effectiveness,8,0.0194,3.97,2,True,3,1.465,1.605,0.747,6,review,low existing concept score
+792,health,13,0.0193,5.44,1,True,3,4.396,1.07,1.246,26,review,common word with low concept score; low existing concept score
+793,diminution,9,0.0193,2.4,1,False,3,2.198,0.535,1.246,10,review,weak noun phrase structure; low existing concept score
+794,amalgamation,15,0.0192,3.08,1,True,1,0.0,0.0,3.488,18,review,low existing concept score
+795,digitalisation,15,0.0192,1.68,1,True,2,0.733,0.0,3.488,33,review,low existing concept score
+796,accounting policy,8,0.0192,4.24,2,True,3,0.733,2.14,0.747,13,review,low existing concept score
+797,material respect,6,0.0192,4.69,2,True,3,0.733,1.07,0.747,4,review,low existing concept score
+798,finance,13,0.0191,4.65,1,True,2,4.396,0.0,1.744,29,review,common word with low concept score; low existing concept score
+799,notice,13,0.0191,4.9,1,False,2,0.0,3.745,1.246,24,review,weak noun phrase structure; common word with low concept score; low existing concept score
+800,capability,14,0.019,4.07,1,True,2,0.0,3.21,1.993,32,review,low existing concept score
+801,job band,10,0.019,4.82,2,True,1,0.0,0.0,2.491,12,review,low existing concept score
+802,financial reporting,8,0.019,4.43,2,True,2,5.128,0.0,0.249,6,review,low existing concept score
+803,society,13,0.0189,5.17,1,True,2,0.0,3.21,1.744,26,review,common word with low concept score; low existing concept score
+804,integrated annual report,8,0.0188,4.17,3,True,1,0.0,0.0,1.993,12,review,low existing concept score
+805,upi,14,0.0187,3.0,1,False,3,0.733,2.14,2.242,29,review,weak noun phrase structure; low existing concept score
+806,diversity,13,0.0187,4.32,1,True,3,1.465,2.675,1.495,25,review,low existing concept score
+807,record,11,0.0187,5.21,1,True,3,0.733,3.21,0.997,23,review,common word with low concept score; low existing concept score
+808,emission,13,0.0186,3.7,1,True,2,0.0,1.605,2.491,27,review,low existing concept score
+809,cash,14,0.0185,4.92,1,True,3,2.198,1.605,1.993,26,review,common word with low concept score; low existing concept score
+810,method,10,0.0185,4.8,1,True,3,2.198,1.605,0.997,19,review,common word with low concept score; low existing concept score
+811,holistic rural development programme,9,0.0185,3.28,4,True,1,0.0,0.0,1.495,14,review,low existing concept score
+812,insurance,12,0.0184,4.94,1,True,2,3.663,0.0,1.744,29,review,common word with low concept score; low existing concept score
+813,secretarial record,8,0.0184,2.72,2,True,2,2.93,0.0,0.997,6,review,low existing concept score
+814,postal ballot,7,0.0184,3.69,2,True,2,0.0,2.675,0.498,10,review,low existing concept score
+815,analysis,13,0.0183,4.91,1,True,3,2.198,2.14,1.495,25,review,common word with low concept score; low existing concept score
+816,aif,10,0.0183,2.24,1,True,2,0.0,1.07,1.495,19,review,low existing concept score
+817,fair,13,0.0182,4.99,1,False,1,0.0,4.815,0.0,7,review,weak noun phrase structure; common word with low concept score; low existing concept score
+818,decision,12,0.0182,5.09,1,True,3,1.465,2.14,1.495,25,review,common word with low concept score; low existing concept score
+819,program,15,0.0181,5.27,1,True,3,1.465,2.14,1.993,38,review,common word with low concept score; low existing concept score
+820,decade,14,0.0181,4.52,1,True,3,0.733,1.605,2.491,28,review,common word with low concept score; low existing concept score
+821,concern,13,0.0181,4.66,1,True,3,0.733,3.21,1.495,27,review,common word with low concept score; low existing concept score
+822,grievance,12,0.0181,3.15,1,True,2,0.0,2.675,1.495,23,review,low existing concept score
+823,woman,12,0.0181,5.35,1,True,3,0.733,2.675,1.495,27,review,common word with low concept score; low existing concept score
+824,behalf,11,0.0181,4.42,1,True,2,0.0,3.745,0.747,19,review,low existing concept score
+825,vendor,11,0.0181,3.79,1,True,3,0.733,1.605,1.744,25,review,low existing concept score
+826,step,11,0.018,5.13,1,False,3,0.733,3.21,0.997,20,review,weak noun phrase structure; common word with low concept score; low existing concept score
+827,design,10,0.018,5.17,1,True,3,0.733,1.07,1.744,16,review,common word with low concept score; low existing concept score
+828,key managerial personnel,7,0.018,3.51,3,True,2,0.0,0.535,1.246,14,review,low existing concept score
+829,limit,13,0.0179,4.7,1,False,3,1.465,0.535,2.491,31,review,weak noun phrase structure; common word with low concept score; low existing concept score
+830,atm,11,0.0179,3.85,1,True,2,4.396,1.605,0.0,23,review,low existing concept score
+831,policy rate,11,0.0179,4.85,2,True,3,0.733,2.675,0.747,24,review,low existing concept score
+832,environmental impact,10,0.0179,4.5,2,True,2,0.0,1.07,1.993,18,review,low existing concept score
+833,ethical requirement,6,0.0179,3.85,2,True,3,0.733,1.605,0.498,5,review,low existing concept score
+834,convenience,14,0.0178,4.02,1,True,3,0.733,2.675,1.993,29,review,low existing concept score
+835,self help group,10,0.0178,5.0,3,True,2,0.0,2.14,0.997,19,review,low existing concept score
+836,economic decision,7,0.0178,4.79,2,True,3,2.93,1.07,0.249,6,review,low existing concept score
+837,reliability,12,0.0177,3.92,1,True,2,0.0,1.605,2.242,22,review,low existing concept score
+838,comprehensive suite,9,0.0177,3.96,2,True,3,0.733,1.605,1.246,22,review,low existing concept score
+839,operational resilience,10,0.0176,3.49,2,True,2,0.0,4.28,0.498,23,review,low existing concept score
+840,reach,14,0.0175,4.94,1,False,2,0.0,0.535,3.239,28,review,weak noun phrase structure; common word with low concept score; low existing concept score
+841,competitive advantage,9,0.0175,4.36,2,True,3,0.733,1.07,1.495,21,review,low existing concept score
+842,accretion,7,0.0175,2.78,1,True,3,0.733,1.07,0.997,3,review,low existing concept score
+843,productivity,12,0.0174,4.15,1,True,3,2.93,0.535,1.744,24,review,low existing concept score
+844,hedging instrument,9,0.0174,2.94,2,True,2,3.663,0.0,0.747,17,review,low existing concept score
+845,participation,13,0.0173,4.33,1,True,3,0.733,1.07,1.744,29,review,low existing concept score
+846,manner,11,0.0173,4.55,1,True,3,2.198,2.14,0.997,15,review,common word with low concept score; low existing concept score
+847,defined benefit plan,7,0.0173,4.32,3,True,2,0.0,3.21,0.249,9,review,low existing concept score
+848,automation,12,0.0172,3.8,1,True,3,2.198,0.535,1.993,28,review,low existing concept score
+849,multiple channel,8,0.0171,4.58,2,True,3,0.733,2.14,0.747,16,review,low existing concept score
+850,inflation,12,0.017,4.14,1,True,3,0.733,0.535,2.491,23,review,low existing concept score
+851,restricted stock units,7,0.0169,4.03,3,True,1,0.0,0.0,1.246,11,review,low existing concept score
+852,purchase,11,0.0168,4.71,1,True,3,1.465,2.675,0.997,18,review,common word with low concept score; low existing concept score
+853,kaizad bharucha,8,0.0168,0.0,2,True,1,0.0,0.0,1.993,13,review,low existing concept score
+854,amortisation,7,0.0168,1.92,1,True,3,0.733,1.07,0.997,6,review,low existing concept score
+855,merchant,11,0.0166,4.08,1,True,3,2.198,0.535,1.495,29,review,low existing concept score
+856,parameter,10,0.0166,3.57,1,True,2,2.198,0.0,1.744,20,review,low existing concept score
+857,simplicity,10,0.0166,3.77,1,True,2,0.0,3.745,0.747,21,review,low existing concept score
+858,collateral,14,0.0165,3.66,1,True,2,3.663,2.675,0.0,21,review,low existing concept score
+859,maintenance,9,0.0165,4.55,1,True,3,2.198,2.14,0.498,17,review,common word with low concept score; low existing concept score
+860,quantum,9,0.0165,4.07,1,True,2,0.0,0.535,1.993,15,review,low existing concept score
+861,contract period,6,0.0164,4.75,2,True,2,2.93,1.07,0.0,5,review,low existing concept score
+862,graded manner,6,0.0164,3.42,2,True,1,0.0,3.21,0.0,5,review,low existing concept score
+863,bhavesh zaveri,8,0.0163,1.04,2,True,1,0.0,0.0,1.993,14,review,low existing concept score
+864,payzapp,13,0.0162,0.0,1,True,1,0.0,0.0,3.239,20,review,low existing concept score
+865,corruption,12,0.0162,4.35,1,True,2,0.0,1.07,1.993,16,review,low existing concept score
+866,execution,12,0.0162,4.29,1,True,3,2.93,0.535,1.744,21,review,low existing concept score
+867,verification,12,0.0162,3.7,1,True,3,2.198,1.605,1.495,14,review,low existing concept score
+868,relation,10,0.0162,4.31,1,True,3,0.733,1.605,1.495,22,review,low existing concept score
+869,amendment,10,0.0161,4.38,1,True,3,1.465,1.605,1.246,17,review,low existing concept score
+870,agriculture,11,0.016,4.37,1,True,3,0.733,0.535,2.242,30,review,low existing concept score
+871,depreciation,10,0.016,3.37,1,True,3,2.93,1.605,0.747,20,review,low existing concept score
+872,document,10,0.016,4.5,1,True,3,3.663,1.07,0.747,19,review,common word with low concept score; low existing concept score
+873,commercial paper,6,0.016,4.69,2,True,3,0.733,1.605,0.498,9,review,low existing concept score
+874,normal course,6,0.016,4.87,2,True,3,0.733,1.07,0.747,10,review,low existing concept score
+875,strength,11,0.0159,4.8,1,True,3,0.733,0.535,1.993,24,review,common word with low concept score; low existing concept score
+876,business unit,8,0.0159,4.85,2,True,3,0.733,1.07,1.246,19,review,low existing concept score
+877,material uncertainty,6,0.0159,3.98,2,True,3,1.465,1.07,0.498,4,review,low existing concept score
+878,impairment,10,0.0158,3.55,1,True,3,2.198,1.605,0.997,21,review,low existing concept score
+879,village,12,0.0157,4.82,1,True,2,0.0,0.535,2.74,30,review,common word with low concept score; low existing concept score
+880,indian economy,10,0.0157,4.59,2,True,3,1.465,1.605,1.246,18,review,low existing concept score
+881,appropriateness,9,0.0157,2.76,1,True,3,0.733,2.14,0.997,14,review,low existing concept score
+882,financial reporting process,5,0.0156,4.37,3,True,3,0.733,1.07,0.498,6,review,low existing concept score
+883,learning,12,0.0155,4.92,1,False,3,2.198,3.21,0.498,27,review,weak noun phrase structure; common word with low concept score; low existing concept score
+884,annual general meeting,8,0.0155,4.66,3,True,2,0.0,3.21,0.249,15,review,low existing concept score
+885,entire amount,7,0.0155,4.81,2,True,2,0.0,2.14,0.747,10,review,low existing concept score
+886,remaining period,7,0.0155,4.53,2,True,2,0.733,3.21,0.0,7,review,low existing concept score
+887,employee welfare trust,6,0.0155,4.12,3,True,1,0.0,0.0,1.246,8,review,low existing concept score
+888,transition,12,0.0154,4.46,1,True,3,1.465,0.535,2.242,26,review,low existing concept score
+889,content,9,0.0154,5.0,1,True,3,1.465,1.605,0.997,15,review,common word with low concept score; low existing concept score
+890,cash variable pay,8,0.0154,4.04,3,False,1,0.0,0.0,1.495,10,review,weak noun phrase structure; low existing concept score
+891,capacity,11,0.0153,4.71,1,True,3,1.465,2.14,1.246,23,review,common word with low concept score; low existing concept score
+892,complexity,11,0.0153,4.02,1,True,2,0.0,1.07,2.242,27,review,low existing concept score
+893,stress testing,9,0.0153,4.4,2,True,2,0.0,1.07,1.744,15,review,low existing concept score
+894,annum,8,0.0153,3.23,1,True,2,0.0,1.605,0.498,1,review,low existing concept score
+895,national stock exchange,8,0.0153,4.54,3,True,2,0.733,2.675,0.0,12,review,low existing concept score
+896,specified period,8,0.0153,4.03,2,True,2,0.0,3.21,0.498,9,review,low existing concept score
+897,auditor,10,0.0152,3.48,1,True,3,2.198,0.535,0.997,18,review,low existing concept score
+898,auditor judgement,5,0.0151,3.33,2,True,3,0.733,1.07,0.498,3,review,low existing concept score
+899,ease,10,0.015,4.34,1,True,3,2.198,2.675,0.498,22,review,low existing concept score
+900,financial service,9,0.015,4.94,2,True,3,0.733,1.605,1.246,26,review,low existing concept score
+901,depository participant,8,0.015,2.88,2,True,3,3.663,0.535,0.249,20,review,low existing concept score
+902,external agency,8,0.015,4.36,2,True,3,0.733,2.675,0.498,13,review,low existing concept score
+903,human right,8,0.015,5.26,2,True,2,0.0,3.21,0.498,15,review,low existing concept score
+904,small and marginal farmer,7,0.015,3.57,4,True,1,0.0,0.0,1.744,16,review,low existing concept score
+905,trade,13,0.0149,5.12,1,True,3,2.93,1.605,1.495,38,review,common word with low concept score; low existing concept score
+906,chakraborty,11,0.0149,2.42,1,True,1,0.0,0.0,2.491,13,review,low existing concept score
+907,session,10,0.0149,4.72,1,True,3,2.93,2.14,0.498,24,review,common word with low concept score; low existing concept score
+908,trade finance,9,0.0149,4.52,2,True,3,4.396,0.535,0.498,22,review,low existing concept score
+909,miscellaneous provisions act,6,0.0149,3.34,3,True,2,0.0,2.14,0.498,4,review,low existing concept score
+910,chairperson,10,0.0148,3.15,1,True,2,0.0,2.675,0.997,24,review,low existing concept score
+911,consistency,10,0.0148,3.99,1,True,2,3.663,0.0,1.246,21,review,low existing concept score
+912,pension,10,0.0148,4.22,1,True,3,2.93,1.07,0.997,17,review,low existing concept score
+913,goal,11,0.0147,5.06,1,True,2,0.0,0.535,2.242,20,review,common word with low concept score; low existing concept score
+914,adjustment,10,0.0147,3.88,1,True,3,1.465,1.07,1.495,18,review,low existing concept score
+915,realisation basis,5,0.0147,3.19,2,True,1,3.663,0.0,0.0,4,review,low existing concept score
+916,price,11,0.0146,5.23,1,True,3,1.465,2.14,0.997,19,review,common word with low concept score; low existing concept score
+917,protection,10,0.0146,4.85,1,True,3,0.733,0.535,1.993,20,review,common word with low concept score; low existing concept score
+918,attention,9,0.0146,5.11,1,True,3,2.198,0.535,1.246,14,review,common word with low concept score; low existing concept score
+919,corrective action,8,0.0146,3.29,2,True,3,1.465,0.535,1.246,15,review,low existing concept score
+920,statutory auditor,8,0.0146,3.3,2,True,3,0.733,0.535,1.495,15,review,low existing concept score
+921,carbon neutrality,7,0.0146,3.62,2,True,3,0.733,1.605,0.747,9,review,low existing concept score
+922,low carbon economy,7,0.0146,4.33,3,True,2,0.0,0.535,1.495,5,review,low existing concept score
+923,professional judgment,6,0.0146,4.21,2,True,3,1.465,1.07,0.498,6,review,low existing concept score
+924,card,12,0.0145,5.04,1,True,1,0.0,0.0,2.491,22,review,common word with low concept score; low existing concept score
+925,financed emission,10,0.0145,3.39,2,True,2,0.0,0.535,1.993,22,review,low existing concept score
+926,conflict,8,0.0145,4.64,1,True,3,0.733,1.605,0.747,14,review,common word with low concept score; low existing concept score
+927,scope 2 emission,6,0.0145,3.59,3,True,2,0.0,1.605,0.747,8,review,low existing concept score
+928,app,12,0.0144,4.86,1,True,3,0.733,0.535,2.491,22,review,common word with low concept score; low existing concept score
+929,resource,11,0.0144,4.39,1,True,3,1.465,1.07,1.744,29,review,low existing concept score
+930,completion,9,0.0144,4.22,1,True,3,2.93,2.14,0.249,18,review,low existing concept score
+931,norm,6,0.0144,3.93,1,True,2,3.663,0.0,0.249,4,review,low existing concept score
+932,constant yield basis,5,0.0144,3.94,3,True,2,0.0,2.14,0.249,5,review,low existing concept score
+933,emphasis,12,0.0143,4.19,1,True,3,0.733,3.745,0.997,28,review,low existing concept score
+934,party,11,0.0143,5.49,1,True,2,0.0,4.28,0.747,18,review,common word with low concept score; low existing concept score
+935,declaration,8,0.0142,4.1,1,True,3,0.733,2.14,0.747,19,review,low existing concept score
+936,public disclosure,7,0.0142,3.99,2,True,3,0.733,0.535,1.246,16,review,low existing concept score
+937,product offering,8,0.0141,4.44,2,True,2,0.0,0.535,1.744,20,review,low existing concept score
+938,service first culture,6,0.0141,4.87,3,True,1,0.0,0.0,1.495,4,review,low existing concept score
+939,exercise period,5,0.0141,4.57,2,True,1,0.0,2.675,0.0,8,review,low existing concept score
+940,rpmc,10,0.014,0.0,1,True,1,0.0,0.0,2.491,9,review,low existing concept score
+941,defence,9,0.014,4.51,1,True,2,0.0,0.535,1.993,12,review,common word with low concept score; low existing concept score
+942,choice,8,0.014,5.08,1,True,3,0.733,1.605,0.997,13,review,common word with low concept score; low existing concept score
+943,continuous improvement,8,0.014,4.03,2,True,3,0.733,1.07,1.246,14,review,low existing concept score
+944,annual contribution,7,0.014,4.24,2,True,3,2.93,1.07,0.249,9,review,low existing concept score
+945,grant date,7,0.014,4.56,2,True,2,0.0,3.21,0.249,8,review,low existing concept score
+946,performance rating,8,0.0139,4.37,2,True,1,0.0,0.0,1.993,11,review,low existing concept score
+947,good practice,9,0.0138,5.03,2,True,3,0.733,1.605,1.246,16,review,low existing concept score
+948,reverse repo,8,0.0138,3.08,2,False,2,5.128,0.0,0.249,10,review,weak noun phrase structure; low existing concept score
+949,applicable regulation,7,0.0138,3.94,2,True,2,0.733,0.0,1.495,4,review,low existing concept score
+950,physical form,7,0.0138,4.79,2,True,3,3.663,0.535,0.249,8,review,low existing concept score
+951,remuneration policy,7,0.0138,3.26,2,True,2,0.0,1.605,0.997,9,review,low existing concept score
+952,house,10,0.0137,5.71,1,True,2,5.128,0.0,0.747,20,review,common word with low concept score; low existing concept score
+953,institute,10,0.0137,4.8,1,True,2,2.198,0.0,1.744,19,review,common word with low concept score; low existing concept score
+954,constitution,7,0.0137,4.56,1,True,3,2.198,0.535,0.747,11,review,common word with low concept score; low existing concept score
+955,business continuity programme,6,0.0137,3.7,3,True,1,0.0,0.0,1.495,14,review,low existing concept score
+956,hereinafter,7,0.0136,2.95,1,True,2,0.0,1.07,1.246,13,review,low existing concept score
+957,currency,10,0.0135,4.37,1,True,2,0.0,1.605,1.495,22,review,low existing concept score
+958,context,9,0.0135,4.63,1,True,3,0.733,2.14,0.997,18,review,common word with low concept score; low existing concept score
+959,material topic,8,0.0135,4.36,2,True,2,0.0,1.07,1.495,12,review,low existing concept score
+960,principal,8,0.0135,4.52,1,True,3,1.465,0.535,0.747,10,review,common word with low concept score; low existing concept score
+961,high trading volume,5,0.0135,4.37,3,True,2,0.0,1.605,0.498,7,review,low existing concept score
+962,money,12,0.0134,5.64,1,True,3,2.93,0.535,1.246,20,review,common word with low concept score; low existing concept score
+963,department,9,0.0134,5.23,1,True,3,1.465,0.535,1.495,18,review,common word with low concept score; low existing concept score
+964,workshop,9,0.0134,4.15,1,True,3,3.663,1.605,0.249,20,review,low existing concept score
+965,interactive voice response,7,0.0134,3.98,3,True,2,0.0,0.535,0.997,15,review,low existing concept score
+966,minute,10,0.0133,4.98,1,True,2,2.93,0.0,1.495,18,review,common word with low concept score; low existing concept score
+967,talent,10,0.0133,4.64,1,True,2,0.0,1.07,1.993,24,review,common word with low concept score; low existing concept score
+968,data centre,8,0.0133,4.8,2,True,3,0.733,3.21,0.249,16,review,low existing concept score
+969,contingency,7,0.0133,3.44,1,True,2,0.0,1.605,0.997,9,review,low existing concept score
+970,going concern,7,0.0133,4.64,2,True,3,2.198,1.07,0.498,5,review,low existing concept score
+971,cash recycler machine,6,0.0133,2.12,3,True,2,0.0,1.605,0.498,10,review,low existing concept score
+972,unpublished price sensitive information,5,0.0133,3.36,4,True,1,0.0,0.0,0.997,10,review,low existing concept score
+973,economy,12,0.0132,4.87,1,True,3,2.198,0.535,1.993,22,review,common word with low concept score; low existing concept score
+974,synergy,10,0.0132,3.22,1,True,3,0.733,1.07,1.744,23,review,low existing concept score
+975,vulnerability,10,0.0132,3.7,1,True,1,0.0,0.0,2.491,15,review,low existing concept score
+976,assumption,9,0.0132,4.07,1,True,3,0.733,3.745,0.249,16,review,low existing concept score
+977,renewable energy,8,0.0132,3.89,2,True,3,1.465,2.14,0.498,21,review,low existing concept score
+978,water conservation,8,0.0132,4.3,2,True,2,0.0,2.14,0.997,21,review,low existing concept score
+979,guiding principle,7,0.0132,3.62,2,True,2,0.0,3.21,0.249,16,review,low existing concept score
+980,skill development,7,0.0132,4.37,2,True,2,0.0,0.535,1.495,17,review,low existing concept score
+981,local regulation,5,0.0132,4.34,2,True,2,2.93,0.0,0.249,4,review,low existing concept score
+982,factor,10,0.0131,4.67,1,True,2,1.465,0.0,1.993,21,review,common word with low concept score; low existing concept score
+983,mitigation,8,0.0131,3.46,1,True,3,1.465,0.535,1.246,14,review,low existing concept score
+984,staff,8,0.0131,5.08,1,True,3,1.465,1.605,0.747,19,review,common word with low concept score; low existing concept score
+985,foundation,11,0.013,4.81,1,True,2,0.0,1.07,2.242,29,review,common word with low concept score; low existing concept score
+986,geography,10,0.013,3.98,1,True,3,1.465,1.605,1.246,23,review,low existing concept score
+987,agenda,9,0.013,4.3,1,True,2,0.733,0.0,0.997,13,review,low existing concept score
+988,machine learning,9,0.013,4.61,2,True,2,0.0,0.535,1.246,14,review,low existing concept score
+989,functioning,8,0.013,4.02,1,False,3,0.733,0.535,1.495,18,review,weak noun phrase structure; low existing concept score
+990,reporting date,7,0.013,4.46,2,True,2,0.0,0.535,1.495,10,review,low existing concept score
+991,overseas location,6,0.013,4.19,2,True,2,0.0,2.14,0.498,9,review,low existing concept score
+992,training,11,0.0129,5.18,1,False,3,0.733,1.07,1.993,29,review,weak noun phrase structure; common word with low concept score; low existing concept score
+993,citizen,10,0.0129,4.39,1,True,3,2.198,0.535,1.495,20,review,low existing concept score
+994,city,10,0.0129,5.61,1,True,3,0.733,1.07,1.495,23,review,common word with low concept score; low existing concept score
+995,qualification,6,0.0129,3.88,1,True,2,0.0,2.14,0.498,10,review,low existing concept score
+996,lease term,5,0.0129,4.13,2,True,2,0.733,0.0,0.997,8,review,low existing concept score
+997,requisite approval,5,0.0129,3.22,2,True,2,0.0,0.535,0.997,6,review,low existing concept score
+998,genai,12,0.0128,0.0,1,True,1,0.0,0.0,2.74,26,review,low existing concept score
+999,reduction,9,0.0128,4.39,1,True,3,0.733,0.535,1.744,20,review,low existing concept score
+1000,gain,8,0.0128,4.81,1,False,3,2.198,1.605,0.498,15,review,weak noun phrase structure; common word with low concept score; low existing concept score
+1001,reporting bank,1940,1.0,4.45,2,True,3,221.245,317.817,228.201,1287,retain,protected structural concept

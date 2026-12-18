@@ -1,0 +1,47 @@
+﻿metric,concept,matched_label,match_type,mapping_type,score,status,rank
+book_value_per_share,net asset value,net asset value per share,embedding,related_candidate,0.8393,review,1
+book_value_per_share,net book value,book value per share,embedding,related_candidate,0.7236,review,2
+book_value_per_share,equity share,book value per equity share,embedding,related_candidate,0.7084,review,3
+casa_ratio,total deposit,current and saving account deposit to total deposit,embedding,related_candidate,0.7167,review,1
+cash_from_financing,cash credit,cash from financing,embedding,related_candidate,0.6953,review,1
+cash_from_investing,investment,cash from investing,embedding,related_candidate,0.6739,review,1
+cash_from_investing,cash,cash from investing,embedding,related_candidate,0.6508,review,2
+cash_from_operations,cash,cash from operation,embedding,related_candidate,0.7049,review,1
+cash_from_operations,bank operation,cash from operation,embedding,related_candidate,0.6662,review,2
+cet1,capital adequacy ratio,cet 1 capital ratio,embedding,related_candidate,0.6765,review,1
+cet1,ratio,cet 1 ratio,embedding,related_candidate,0.6506,review,2
+cost_to_income,income,cost to income,embedding,related_candidate,0.6907,review,1
+cost_to_income,fee income,cost to income,embedding,related_candidate,0.658,review,2
+cost_to_income_reported,income,cost to income,embedding,related_candidate,0.6907,review,1
+cost_to_income_reported,fee income,cost to income,embedding,related_candidate,0.658,review,2
+credit_deposit_ratio_reported,deposit growth,advances to deposit ratio,embedding,related_candidate,0.7648,review,1
+dividend_per_share,dividend,dividend per share,embedding,related_candidate,0.8267,review,1
+dividend_per_share,equity share,dividend per equity share,embedding,related_candidate,0.7614,review,2
+eps_basic,equity share,earning per equity share basic,embedding,related_candidate,0.7672,review,1
+eps_diluted,equity share,earning per equity share diluted,embedding,related_candidate,0.7025,review,1
+eps_diluted,unquoted equity share,earning per equity share diluted,embedding,related_candidate,0.6531,review,2
+gross_npa_ratio,gross non performing asset,gross non performing asset to gross advance,embedding,related_candidate,0.8502,review,1
+gross_npa_ratio,additional gross npa,gross npa ratio,embedding,related_candidate,0.8019,review,2
+gross_npa_ratio,gross npa,gross npa ratio,embedding,related_candidate,0.7838,review,3
+interest_earned,interest income,interest earned,embedding,related_candidate,0.8068,review,1
+interest_earned,interest,interest earned,embedding,related_candidate,0.7762,review,2
+interest_earned,interest payment,interest earned,embedding,related_candidate,0.7722,review,3
+interest_expended,interest payment,interest expended,embedding,related_candidate,0.7858,review,1
+interest_expended,interest expense,interest expended,embedding,related_candidate,0.7793,review,2
+interest_expended,interest,interest expended,embedding,related_candidate,0.776,review,3
+leverage_ratio,basel iii ratio,basel iii leverage ratio,embedding,related_candidate,0.7715,review,1
+net_npa_ratio,net npa,net npa to net advance,embedding,related_candidate,0.7966,review,1
+net_npa_ratio,non performing asset,net non performing asset to net advance,embedding,related_candidate,0.682,review,2
+net_npa_ratio,non performing advance,net non performing asset to net advance,embedding,related_candidate,0.6639,review,3
+operating_expenses,expense,operating expense,embedding,related_candidate,0.8184,review,1
+operating_profit,profit,operating profit,embedding,related_candidate,0.8055,review,1
+operating_profit,net profit,operating profit,embedding,related_candidate,0.7414,review,2
+operating_profit,profitability,operating profit,embedding,related_candidate,0.7037,review,3
+other_income,income,other income,embedding,related_candidate,0.8452,review,1
+pcr_excl_auca,liquidity coverage ratio,provision coverage ratio,embedding,related_candidate,0.7011,review,1
+provision_coverage_ratio,liquidity coverage ratio,provision coverage ratio,embedding,related_candidate,0.7011,review,1
+roe,equity,return on equity,embedding,related_candidate,0.7434,review,1
+roe,net worth,return on net worth,embedding,related_candidate,0.7228,review,2
+roe,equity share,return on equity,embedding,related_candidate,0.7147,review,3
+tier1,capital adequacy ratio,tier i capital adequacy ratio,embedding,related_candidate,0.7905,review,1
+tier1,capital adequacy,tier i capital adequacy ratio,embedding,related_candidate,0.6599,review,2

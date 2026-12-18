@@ -1,0 +1,4 @@
+﻿metric,evidence_id,company,matched_variant,text,validation
+operating_expenses,d7d2c25d27c0a666b732f675,HDFC,operating cost,The addition in expenses includes HDFC Limited operating cost post-merger.,pending
+credit_cost,314c70b404a67bd6fc97c164,SBI,loan loss provisions,"Advances are net of specific loan loss provisions, unrealised interest, EGC claims received and bills rediscounted.",pending
+credit_cost,2ee7887b4fbcb7ce27b0af44,HDFC,loan loss provisions,Net Non- Performing Assets (Gross Non-Performing Assets Less Specific Loan Loss provisions) was 0.43 per cent of Net Advances.,pending

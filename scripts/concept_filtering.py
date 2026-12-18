@@ -184,3 +184,50 @@ def filter_and_rerank(concepts, quality_records):
     )
 
     return retained, decisions
+
+def low_frequency_candidates(freq, nlp, min_freq=5):
+
+    candidates = sorted(
+        term for term, count in freq.items()
+        if 2 <= count < min_freq
+        and 2 <= len(term.split()) <= 4
+    )
+
+    eligible = set()
+
+    docs = nlp.pipe(candidates, batch_size=128)
+
+    for term, doc in zip(candidates, docs):
+
+        if not len(doc):
+            continue
+
+        if not re.fullmatch(r"[a-zA-Z][a-zA-Z ]+", term):
+            continue
+
+        if re.search(r"^(st|nd|rd|th)\s", term):
+            continue
+
+        if doc[-1].pos_ not in {"NOUN", "PROPN"}:
+            continue
+
+        if any(
+            token.pos_ not in {
+                "NOUN", "PROPN", "ADJ"
+            }
+            for token in doc
+        ):
+            continue
+
+        if zipf_frequency(term, "en") > 3.5:
+            continue
+
+        if not any(
+            zipf_frequency(word, "en") <= 4.0
+            for word in term.split()
+        ):
+            continue
+
+        eligible.add(term)
+
+    return eligible
