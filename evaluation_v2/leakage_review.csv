@@ -1,0 +1,14 @@
+dev,test,source_overlap,lexical_similarity
+D01,H01,False,0.5481
+D02,H02,False,0.2999
+D03,H03,False,0.2716
+D04,H04,False,0.2292
+D09,H10,False,0.3008
+D11,H02,False,0.2426
+D12,H14,False,0.3404
+D13,H13,False,0.3198
+D13,H14,False,0.2079
+D14,H11,False,0.3694
+D14,H12,False,0.2025
+D14,H30,False,0.2211
+D24,H34,False,0.2121

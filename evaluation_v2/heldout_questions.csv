@@ -1,0 +1,36 @@
+id,category,question
+H01,numeric,What was SBI standalone net interest income in FY2025?
+H02,numeric,What was HDFC Bank FY2025 proposed dividend per share?
+H03,numeric,What was ICICI Bank FY2025 core operating profit in billion rupees?
+H04,numeric,What was SBI standalone workforce headcount at 31 March 2025?
+H05,numeric,What is the capital planning horizon in ICICI ICAAP?
+H06,narrative,What are SBI plans for risk-adjusted lending growth?
+H07,narrative,How is HDFC moving beyond generative AI pilots?
+H08,narrative,What types of services do ICICI digital banking units provide?
+H09,narrative,How does HDFC independently assess IT risk management?
+H10,narrative,What does SBI plan to do to strengthen employee capabilities?
+H11,cross_bank,Compare SBI and ICICI approaches to senior leadership succession.
+H12,cross_bank,Compare HDFC and ICICI approaches to business continuity testing.
+H13,cross_bank,Compare SBI and HDFC approaches to maintaining liquidity buffers.
+H14,cross_bank,Compare ICICI and HDFC approaches to cyber governance.
+H15,cross_bank,Compare SBI and HDFC FY2025 cost-to-income ratios and their direction versus FY2024.
+H16,multi_hop,How does SBI link its planned customer onboarding changes to inclusion?
+H17,multi_hop,How does ICICI connect climate disaster assessment to continuity of customer-critical operations?
+H18,multi_hop,How does HDFC connect succession planning to continuity risk and preparation for senior roles?
+H19,multi_hop,How does SBI connect customer feedback measurement to its multichannel model?
+H20,multi_hop,How does ICICI connect its risk appetite framework to business operations?
+H21,numeric_narrative,"What was SBI provision coverage ratio with and without AUCA, and why must the two figures be distinguished?"
+H22,numeric_narrative,How many HDFC GenAI lighthouse programmes were identified and what purposes were described?
+H23,numeric_narrative,How many ICICI PMJDY accounts were reported and how does the bank encourage their use?
+H24,numeric_narrative,How much did SBI allocate for CSR in FY2025 and how many initiatives in aspirational districts did it undertake?
+H25,numeric_narrative,What gender diversity target does HDFC set for FY27 and what does it measure?
+H26,numeric,What dividend per equity share did SBI declare for FY2025?
+H27,numeric,How much renewable energy did ICICI purchase certificates equivalent to in fiscal 2025?
+H28,narrative,What is the role of HDFC internal ombudsmen before a rejected complaint decision is communicated?
+H29,narrative,What does SBI whistle blower policy enable personnel to report?
+H30,cross_bank,Compare HDFC and ICICI approaches to stress testing.
+H31,cross_bank,Compare SBI and HDFC mechanisms for employee and customer grievance review respectively.
+H32,multi_hop,How do SBI liquid asset monitoring and the LCR standard jointly support short-term liquidity resilience?
+H33,multi_hop,How does HDFC continuity programme connect governance to recovery of critical services?
+H34,numeric_narrative,What complaint reduction did SBI report for Sanjeevani and what additional support does it provide?
+H35,numeric_narrative,What certification does HDFC report for its continuity programme and how is its effectiveness maintained?

@@ -1,0 +1,1001 @@
+﻿rank,term,score
+1,reporting bank,1.0
+2,customer,0.9547
+3,board,0.8922
+4,risk,0.7277
+5,reserve bank of india,0.6519
+6,employee,0.5985
+7,provision,0.5676
+8,investment,0.5666
+9,compliance,0.5639
+10,committee,0.5016
+11,subsidiary,0.496
+12,audit,0.4893
+13,branch,0.4863
+14,liability,0.4747
+15,growth,0.4679
+16,asset,0.4593
+17,loan,0.4544
+18,security,0.4479
+19,cost,0.4343
+20,advance,0.4251
+21,technology,0.4232
+22,profit,0.4196
+23,deposit,0.4125
+24,income,0.4122
+25,interest,0.4063
+26,value,0.4054
+27,market,0.3924
+28,npa,0.3918
+29,equity share,0.3894
+30,merger,0.3821
+31,shareholder,0.3817
+32,fund,0.3731
+33,governance,0.3659
+34,credit,0.3637
+35,corporate governance,0.3625
+36,standard,0.362
+37,strategy,0.359
+38,expense,0.3588
+39,non performing investment,0.3582
+40,audit committee,0.3573
+41,sustainability,0.3563
+42,share,0.3523
+43,regulator,0.3495
+44,capital,0.3476
+45,portfolio,0.3471
+46,credit risk,0.3465
+47,non performing asset,0.3426
+48,net,0.3424
+49,director,0.3422
+50,investor,0.3417
+51,equity,0.3385
+52,esg committee,0.3331
+53,acquisition,0.3316
+54,regulatory compliance,0.3314
+55,inclusion,0.3312
+56,revenue,0.3309
+57,liquidity coverage ratio,0.3297
+58,market value,0.329
+59,balance,0.3276
+60,banking,0.3273
+61,net asset value,0.3265
+62,dividend,0.3261
+63,acquisition cost,0.3259
+64,borrowing,0.3239
+65,return,0.3233
+66,liquidity,0.3229
+67,market risk,0.3226
+68,bond,0.3223
+69,sebi,0.3212
+70,market share,0.3207
+71,esg,0.3205
+72,adequacy,0.3204
+73,non performing advance,0.3201
+74,penalty,0.3196
+75,net interest income,0.3188
+76,net stable funding ratio,0.3186
+77,risk committee,0.3177
+78,bank board,0.3167
+79,standard asset,0.3164
+80,gross non performing asset,0.316
+81,reserve,0.3158
+82,total asset,0.3155
+83,climate risk,0.3154
+84,coverage,0.3148
+85,net interest margin,0.3147
+86,corporate,0.3143
+87,liquidity risk,0.3142
+88,non performing loan,0.3141
+89,book,0.314
+90,retail banking,0.3132
+91,ratio,0.3131
+92,investment portfolio,0.3128
+93,loan asset,0.3128
+94,interest income,0.3125
+95,capital adequacy ratio,0.3121
+96,bank branch,0.3119
+97,loan portfolio,0.3118
+98,board governance,0.3118
+99,corporate banking,0.3117
+100,net book value,0.3115
+101,net profit,0.3113
+102,regulatory standard,0.3113
+103,bank asset,0.3112
+104,funding,0.3109
+105,board committee,0.3108
+106,credit growth,0.3105
+107,interest expense,0.3103
+108,bank customer,0.3101
+109,surplus,0.31
+110,banking book,0.3099
+111,total deposit,0.3091
+112,lending,0.309
+113,retail customer,0.3088
+114,digital banking,0.3084
+115,nsfr,0.3077
+116,retail loan,0.3074
+117,lending portfolio,0.3059
+118,deposit growth,0.3058
+119,net worth,0.305
+120,accordance,0.2845
+121,service,0.2725
+122,fair value,0.2713
+123,cent,0.2689
+124,policy,0.258
+125,period,0.2467
+126,asset liability management committee,0.2453
+127,customer experience,0.2395
+128,market value of equity,0.2383
+129,digital banking units,0.2278
+130,initiative,0.2268
+131,process,0.2257
+132,operation,0.2257
+133,board level committee,0.2247
+134,climate related risk,0.2237
+135,interest rate risk,0.2235
+136,alternative investment fund,0.2231
+137,balance sheet,0.2226
+138,risk management committee,0.2225
+139,profit and loss account,0.2223
+140,product,0.2196
+141,company,0.2173
+142,customer service committee,0.2156
+143,business,0.2139
+144,venture capital fund,0.2118
+145,high net worth,0.2091
+146,climate risk assessment,0.2088
+147,central board,0.2083
+148,consolidated profit,0.2077
+149,asset liability management,0.2074
+150,nomination and remuneration committee,0.207
+151,audit evidence,0.2024
+152,risk management,0.2023
+153,overseas branch,0.1945
+154,climate change,0.1942
+155,state bank of india,0.1919
+156,digital channel,0.1905
+157,interest rate,0.1904
+158,customer service,0.1872
+159,asset classification,0.1853
+160,mutual fund,0.1843
+161,financial inclusion,0.1833
+162,bank website,0.1828
+163,entity,0.1826
+164,face value,0.1808
+165,digital platform,0.1793
+166,security receipt,0.1793
+167,operational risk,0.1782
+168,customer engagement,0.1772
+169,regulatory guideline,0.1769
+170,framework,0.1763
+171,board meeting,0.1755
+172,government security,0.1749
+173,regulatory requirement,0.1746
+174,group risk management committee,0.1742
+175,fixed asset,0.1735
+176,credit card,0.1732
+177,information security,0.173
+178,high standard,0.1729
+179,banking regulation act,0.1721
+180,specific provision,0.1721
+181,board member,0.1717
+182,banking service,0.1713
+183,customer segment,0.1711
+184,asset quality,0.171
+185,bank commitment,0.1705
+186,audit procedure,0.1701
+187,corporate affairs,0.17
+188,debt security,0.1696
+189,value chain,0.1684
+190,customer journey,0.1683
+191,floating provision,0.1683
+192,insurance subsidiary,0.1681
+193,general reserve,0.168
+194,preference share,0.168
+195,non banking finance company,0.1676
+196,corporate social responsibility,0.1675
+197,cyber threat,0.1673
+198,customer need,0.167
+199,closing price,0.167
+200,inclusive growth,0.1667
+201,gold loan,0.1665
+202,digital transformation,0.1664
+203,excess provision,0.1664
+204,financial asset,0.1661
+205,customer centricity,0.1661
+206,home loan,0.166
+207,outstanding balance,0.166
+208,customer feedback,0.1658
+209,bank approach,0.1653
+210,owned subsidiary,0.1652
+211,provident fund,0.1652
+212,subsidiary company,0.165
+213,corporate social responsibility committee,0.1649
+214,bank policy,0.1647
+215,respective shareholder,0.1641
+216,digital journey,0.1638
+217,core value,0.1637
+218,accrued interest,0.1637
+219,sustainable growth,0.1635
+220,digital offering,0.1632
+221,additional provision,0.1632
+222,audit opinion,0.1631
+223,corporate social responsibility fund,0.1631
+224,cash credit,0.1629
+225,historical cost,0.1629
+226,risk category,0.1628
+227,banking product,0.1627
+228,non banking financial company,0.1627
+229,bank endeavour,0.1626
+230,governance framework,0.1626
+231,economic growth,0.1625
+232,human capital,0.1625
+233,bank operation,0.1624
+234,business strategy,0.1624
+235,rural customer,0.1622
+236,customer base,0.1621
+237,information technology,0.162
+238,bank employee,0.1619
+239,superannuation fund,0.1618
+240,credit facility,0.1617
+241,accounting standard,0.1616
+242,customer relationship,0.1615
+243,customer datum,0.1614
+244,asset liability management policy,0.1614
+245,risk and compliance culture,0.1613
+246,stakeholder,0.1611
+247,regulatory expectation,0.1611
+248,digital tool,0.1611
+249,customer satisfaction,0.161
+250,standing committee,0.161
+251,branch network,0.1609
+252,risk appetite,0.1607
+253,value proposition,0.1607
+254,trade credit,0.1607
+255,customer focus,0.1605
+256,digital innovation,0.1605
+257,fee income,0.1605
+258,premium income,0.1605
+259,esg risk management framework,0.1604
+260,interest payment,0.1603
+261,internet banking,0.1603
+262,banking sector,0.1601
+263,bank account,0.1599
+264,personal loan,0.1598
+265,general provision,0.1597
+266,global growth,0.1595
+267,regulatory framework,0.1594
+268,risk assessment,0.1593
+269,customer delight,0.1593
+270,wallet share,0.1593
+271,climate resilience,0.159
+272,customer complaint,0.159
+273,private equity,0.1589
+274,bank guarantee,0.1586
+275,digital adoption,0.1586
+276,sustainability goal,0.1583
+277,market leader,0.1582
+278,private investment,0.1581
+279,strategic investment,0.1581
+280,customer expectation,0.158
+281,digital solution,0.1575
+282,material risk,0.1574
+283,customer trust,0.1574
+284,regulatory body,0.1572
+285,international banking,0.1571
+286,secretarial audit,0.157
+287,internal audit,0.157
+288,term loan,0.157
+289,future growth,0.1569
+290,customer convenience,0.1557
+291,audit function,0.1556
+292,fund manager,0.154
+293,balance sheet date,0.1523
+294,consolidated financial statement,0.1518
+295,regulation,0.1502
+296,date,0.14824
+297,group,0.14816000000000001
+298,standalone financial statement,0.1444
+299,management,0.14248000000000002
+300,non executive directors,0.1421
+301,place,0.13808
+302,material risk taker,0.1346
+303,account,0.13152
+304,transaction,0.129
+305,share linked instrument,0.1288
+306,risk management group,0.1286
+307,secretarial audit report,0.1278
+308,consolidated balance sheet,0.1265
+309,liquidity adjustment facility,0.1259
+310,value chain partner,0.1255
+311,country,0.12456
+312,core banking system,0.1235
+313,risk management framework,0.1223
+314,and domestic subsidiary,0.1205
+315,intrinsic value method,0.1201
+316,long term value,0.1185
+317,net promoter score,0.1185
+318,ifsc banking unit,0.1176
+319,corporate social responsibility activity,0.1168
+320,know your customer,0.1163
+321,asset reconstruction company,0.1161
+322,normal banking business,0.1154
+323,identified sustainability information,0.1151
+324,internal audit group,0.1144
+325,effect,0.11432
+326,information,0.11368
+327,enhanced customer experience,0.1135
+328,offshore banking unit,0.1134
+329,prudent risk management,0.1132
+330,information security group,0.1131
+331,monetary policy committee,0.1131
+332,pension fund manager,0.1131
+333,risk appetite framework,0.1128
+334,balance sheet size,0.1128
+335,deferred tax asset,0.1121
+336,internal audit function,0.112
+337,credit support annex,0.1117
+338,customer effort score,0.1111
+339,digital public infrastructure,0.1109
+340,platform,0.11064000000000002
+341,late balance sheet,0.1106
+342,focus,0.11032
+343,opportunity,0.11016
+344,non executive director,0.1097
+345,risk management policy,0.1096
+346,risk management practice,0.1094
+347,interest rate swap,0.1092
+348,total variable pay,0.1092
+349,corporate social responsibility policy,0.109
+350,effective risk management,0.109
+351,international banking group,0.1084
+352,prudent risk taking,0.1082
+353,priority sector lending,0.1079
+354,available for sale reserve,0.1073
+355,chief risk officer,0.107
+356,interest rate derivative,0.1069
+357,enterprise risk management,0.1047
+358,detail,0.10384
+359,member,0.10328
+360,procedure,0.1029
+361,corporate social responsibility initiative,0.1004
+362,corporate social responsibility rule,0.0974
+363,independent director,0.0968
+364,group chief risk officer,0.0958
+365,stressed assets resolution group,0.0956
+366,opinion,0.0952
+367,premium,0.0936
+368,responsibility,0.09336
+369,corporate social responsibility project,0.0921
+370,report,0.09040000000000001
+371,projected unit credit method,0.0904
+372,gross premium valuation method,0.0898
+373,performance,0.08768000000000001
+374,loss,0.08600000000000001
+375,priority sector lending certificate,0.0859
+376,meeting,0.08560000000000001
+377,government,0.08208
+378,change,0.08184000000000001
+379,effort,0.08096
+380,option,0.08080000000000001
+381,fraud,0.0788
+382,scheme,0.07792
+383,reference,0.0772
+384,implementation,0.0739
+385,loss account,0.0727
+386,material misstatement,0.0727
+387,commitment,0.0721
+388,exposure,0.0711
+389,system,0.07048
+390,assessment,0.0698
+391,unit,0.06904
+392,internal financial control,0.0688
+393,resilience,0.0686
+394,segment,0.0684
+395,objective,0.0647
+396,impact,0.06232
+397,contribution,0.0622
+398,guideline,0.0621
+399,variable pay,0.0619
+400,purpose,0.061680000000000006
+401,act,0.0616
+402,principle,0.0616
+403,approach,0.061200000000000004
+404,sale,0.059680000000000004
+405,grant,0.05888
+406,executive director,0.0585
+407,time director,0.0568
+408,appointment,0.0563
+409,listing regulations,0.0552
+410,companies act,0.0547
+411,applicable law,0.0546
+412,approval,0.05448
+413,reasonable assurance,0.0541
+414,internal control,0.0537
+415,eligible employee,0.0527
+416,nature,0.052320000000000005
+417,business centre,0.0518
+418,matter,0.05112
+419,control,0.050960000000000005
+420,straight line basis,0.05
+421,requirement,0.0498
+422,need,0.049600000000000005
+423,effectiveness,0.0491
+424,managing director,0.049
+425,associate,0.0487
+426,payment,0.0484
+427,access,0.04752000000000001
+428,monitoring,0.0468
+429,datum,0.0467
+430,review,0.04648
+431,senior management,0.0462
+432,engagement,0.0461
+433,disclosure,0.0455
+434,compensation policy,0.0454
+435,error,0.044640000000000006
+436,activity,0.04456
+437,artificial intelligence,0.0439
+438,team,0.0436
+439,project,0.043120000000000006
+440,valuation,0.043
+441,related party transaction,0.0428
+442,discount,0.0426
+443,criterion,0.0424
+444,rule,0.041920000000000006
+445,chairman,0.04152
+446,wide range,0.0414
+447,guidance note,0.0413
+448,trust,0.04104
+449,borrower,0.0409
+450,complaint,0.0403
+451,development,0.04024
+452,community,0.039760000000000004
+453,annual report,0.0397
+454,cybersecurity,0.0392
+455,event,0.039040000000000005
+456,efficiency,0.039
+457,scope,0.0385
+458,inception,0.0382
+459,category,0.03816
+460,operational efficiency,0.0381
+461,experience,0.03808
+462,transparency,0.038
+463,derivative contract,0.0379
+464,office,0.037840000000000006
+465,environment,0.037840000000000006
+466,joint venture,0.0377
+467,inter alia,0.0374
+468,adherence,0.0373
+469,available for sale,0.0373
+470,support,0.03712
+471,code,0.037040000000000003
+472,role,0.03672
+473,collaboration,0.0365
+474,obligation,0.0362
+475,waste,0.03616
+476,culture,0.03576
+477,letter,0.03576
+478,journey,0.03568
+479,mumbai,0.0352
+480,remuneration,0.0347
+481,fixed pay,0.0347
+482,sitting fee,0.0346
+483,alignment,0.0345
+484,compensation,0.0345
+485,integrity,0.0342
+486,individual,0.03408
+487,organisation,0.034
+488,instrument,0.0338
+489,tax,0.03368
+490,receipt,0.0333
+491,feedback,0.0333
+492,premise,0.0332
+493,form,0.033120000000000004
+494,parivartan,0.0329
+495,maturity,0.0328
+496,stock exchange,0.0325
+497,function,0.032240000000000005
+498,classification,0.0322
+499,innovation,0.032
+500,trustee,0.032
+501,derivative,0.0316
+502,accountability,0.0316
+503,composition,0.0316
+504,high level,0.0315
+505,scalability,0.0314
+506,increase,0.031200000000000002
+507,identification,0.0311
+508,awareness,0.031
+509,financial literacy,0.0309
+510,contract,0.0308
+511,ecosystem,0.0305
+512,disclosure requirement,0.0303
+513,hedged item,0.0303
+514,channel,0.030240000000000003
+515,person,0.03016
+516,financial institution,0.0301
+517,recovery,0.03
+518,guarantee,0.03
+519,skill,0.0298
+520,ehdfc limited,0.0298
+521,financial statement,0.0296
+522,life,0.0296
+523,insurance company,0.0295
+524,scale,0.02944
+525,plan,0.0292
+526,assurance,0.0292
+527,insight,0.0289
+528,issue,0.028880000000000003
+529,partnership,0.0287
+530,nps,0.0284
+531,bgrnc,0.0283
+532,employee stock option plan,0.0283
+533,result,0.028160000000000004
+534,infrastructure,0.0281
+535,held to maturity,0.0281
+536,client,0.028000000000000004
+537,certificate,0.0278
+538,alco,0.0276
+539,integration,0.0274
+540,auditor report,0.0274
+541,location,0.02728
+542,communication,0.027039999999999998
+543,consideration,0.027
+544,farmer,0.0269
+545,aspect,0.0269
+546,guidance,0.0269
+547,adequate internal financial control,0.0269
+548,claim,0.02688
+549,ability,0.02688
+550,condition,0.02688
+551,collection,0.026640000000000004
+552,oversight,0.0261
+553,mechanism,0.0258
+554,ethic,0.0258
+555,decision making,0.0251
+556,sector,0.02488
+557,programme,0.024800000000000003
+558,msme,0.0248
+559,company secretary,0.0248
+560,ongoing basis,0.0246
+561,indian institute,0.0246
+562,industry,0.024560000000000002
+563,accrual basis,0.0244
+564,direction,0.02424
+565,conduct,0.02408
+566,foreign office,0.0239
+567,business correspondent,0.0238
+568,reinsurance,0.0238
+569,improvement,0.0236
+570,availability,0.0236
+571,derivative transaction,0.0236
+572,profitability,0.0235
+573,application,0.023440000000000003
+574,solution,0.023440000000000003
+575,input,0.0234
+576,state,0.02304
+577,actuarial valuation,0.023
+578,commission,0.02288
+579,affair,0.0228
+580,accuracy,0.0227
+581,livelihood,0.0227
+582,exercise price,0.0227
+583,host country regulation,0.0227
+584,adoption,0.0226
+585,arrangement,0.0226
+586,understanding,0.02248
+587,independence,0.022400000000000003
+588,reporting,0.022400000000000003
+589,reward,0.0223
+590,evaluation,0.0222
+591,future viability,0.0222
+592,future,0.02216
+593,law,0.02216
+594,recommendation,0.0221
+595,expertise,0.022
+596,healthcare,0.0218
+597,group entity,0.0218
+598,user,0.02168
+599,benefit,0.02144
+600,education,0.02144
+601,resolution,0.021360000000000004
+602,progress,0.021360000000000004
+603,stock option,0.0213
+604,material related party transaction,0.0213
+605,defined contribution plan,0.0213
+606,treasury,0.0212
+607,basis point,0.0211
+608,knowledge,0.021040000000000003
+609,measure,0.020880000000000003
+610,pillar,0.0207
+611,trading,0.020560000000000002
+612,quality,0.020560000000000002
+613,work related hazard,0.0205
+614,note,0.02016
+615,debenture,0.0201
+616,foreign exchange,0.02
+617,centre,0.01992
+618,instance,0.01992
+619,accessibility,0.0199
+620,aggregate,0.0199
+621,provisioning,0.0198
+622,central government,0.0198
+623,employee stock option,0.0197
+624,power,0.019600000000000003
+625,institution,0.0196
+626,accounting,0.0196
+627,response,0.019520000000000003
+628,new york stock exchange,0.0195
+629,operating effectiveness,0.0195
+630,leadership,0.01944
+631,core,0.01944
+632,job band,0.0194
+633,material respect,0.0194
+634,relationship manager,0.0193
+635,succession planning,0.0193
+636,deputy managing director,0.0193
+637,transfer,0.019200000000000002
+638,integral part,0.0192
+639,diminution,0.0191
+640,financial reporting,0.0191
+641,accounting policy,0.019
+642,exercise,0.01896
+643,position,0.01896
+644,practice,0.01888
+645,fee,0.0188
+646,amalgamation,0.0188
+647,digitalisation,0.0188
+648,partner,0.01872
+649,integrated annual report,0.0187
+650,upi,0.0186
+651,holistic rural development programme,0.0186
+652,diversity,0.0185
+653,class,0.01848
+654,rate,0.01848
+655,reliability,0.0184
+656,emission,0.0183
+657,behalf,0.0183
+658,vendor,0.0183
+659,view,0.018240000000000003
+660,capability,0.0182
+661,grievance,0.0182
+662,ethical requirement,0.0182
+663,aif,0.0181
+664,secretarial record,0.0179
+665,postal ballot,0.0179
+666,work,0.01784
+667,economic decision,0.0178
+668,key managerial personnel,0.0178
+669,accretion,0.0177
+670,convenience,0.0176
+671,atm,0.0176
+672,self help group,0.0176
+673,comprehensive suite,0.0176
+674,environmental impact,0.0174
+675,operational resilience,0.0174
+676,policy rate,0.0173
+677,discussion,0.0172
+678,hedging instrument,0.0172
+679,multiple channel,0.0172
+680,participation,0.0171
+681,productivity,0.0171
+682,parameter,0.017
+683,amortisation,0.017
+684,exchange,0.01696
+685,relationship,0.01696
+686,competitive advantage,0.0169
+687,tool,0.016800000000000002
+688,debt,0.016800000000000002
+689,range,0.01672
+690,inflation,0.0167
+691,defined benefit plan,0.0166
+692,restricted stock units,0.0166
+693,automation,0.0165
+694,quantum,0.0165
+695,simplicity,0.0163
+696,kaizad bharucha,0.0163
+697,contract period,0.0163
+698,importance,0.01624
+699,presence,0.01624
+700,relation,0.0162
+701,graded manner,0.0162
+702,safety,0.01616
+703,collateral,0.0161
+704,merchant,0.0161
+705,indian economy,0.0161
+706,material uncertainty,0.0161
+707,corruption,0.016
+708,verification,0.016
+709,amendment,0.016
+710,bhavesh zaveri,0.016
+711,right,0.01592
+712,impairment,0.0159
+713,appropriateness,0.0159
+714,payzapp,0.0158
+715,business unit,0.0158
+716,normal course,0.0158
+717,professional judgment,0.0158
+718,execution,0.0157
+719,remaining period,0.0157
+720,action,0.01568
+721,notice,0.015600000000000001
+722,depreciation,0.0156
+723,transition,0.0155
+724,annual general meeting,0.0155
+725,commercial paper,0.0155
+726,stress testing,0.0154
+727,cash variable pay,0.0154
+728,entire amount,0.0154
+729,financial reporting process,0.0154
+730,ministry,0.015359999999999999
+731,agriculture,0.0153
+732,national stock exchange,0.0153
+733,employee welfare trust,0.0153
+734,health,0.01528
+735,small and marginal farmer,0.0152
+736,auditor judgement,0.0152
+737,auditor,0.0151
+738,reach,0.015040000000000001
+739,finance,0.015040000000000001
+740,complexity,0.015
+741,ease,0.015
+742,trade finance,0.015
+743,annum,0.015
+744,facility,0.014960000000000001
+745,consistency,0.0149
+746,specified period,0.0149
+747,society,0.014879999999999999
+748,insurance,0.0148
+749,chakraborty,0.0148
+750,decade,0.01472
+751,decision,0.01472
+752,chairperson,0.0147
+753,financial service,0.0147
+754,depository participant,0.0147
+755,human right,0.0147
+756,low carbon economy,0.0147
+757,statutory auditor,0.0146
+758,adjustment,0.0145
+759,financed emission,0.0145
+760,external agency,0.0145
+761,carbon neutrality,0.0145
+762,scope 2 emission,0.0145
+763,constant yield basis,0.0145
+764,realisation basis,0.0145
+765,analysis,0.014480000000000002
+766,woman,0.014480000000000002
+767,record,0.014480000000000002
+768,corrective action,0.0144
+769,declaration,0.0144
+770,miscellaneous provisions act,0.0144
+771,norm,0.0144
+772,concern,0.01432
+773,fair,0.01432
+774,design,0.01432
+775,method,0.01432
+776,pension,0.0143
+777,performance rating,0.0143
+778,cash,0.014240000000000001
+779,emphasis,0.0142
+780,physical form,0.0142
+781,limit,0.01416
+782,public disclosure,0.0141
+783,program,0.014080000000000002
+784,manner,0.014000000000000002
+785,step,0.014000000000000002
+786,product offering,0.014
+787,resource,0.0139
+788,completion,0.0139
+789,good practice,0.0139
+790,grant date,0.0139
+791,remuneration policy,0.0139
+792,exercise period,0.0139
+793,currency,0.0138
+794,rpmc,0.0137
+795,continuous improvement,0.0137
+796,service first culture,0.0137
+797,annual contribution,0.0136
+798,business continuity programme,0.0136
+799,unpublished price sensitive information,0.0136
+800,hereinafter,0.0135
+801,high trading volume,0.0135
+802,synergy,0.0134
+803,data centre,0.0134
+804,applicable regulation,0.0134
+805,interactive voice response,0.0134
+806,contingency,0.0133
+807,cash recycler machine,0.0133
+808,renewable energy,0.0132
+809,reverse repo,0.0132
+810,going concern,0.0132
+811,workshop,0.0131
+812,local regulation,0.0131
+813,material topic,0.013
+814,mitigation,0.013
+815,guiding principle,0.013
+816,overseas location,0.013
+817,geography,0.0129
+818,agenda,0.0129
+819,functioning,0.0129
+820,skill development,0.0129
+821,qualification,0.0129
+822,strength,0.01288
+823,maintenance,0.01288
+824,chartered accountant,0.0128
+825,reporting date,0.0128
+826,industry good practice,0.0128
+827,purchase,0.012720000000000002
+828,citizen,0.0127
+829,assumption,0.0127
+830,machine learning,0.0127
+831,reduction,0.0127
+832,related disclosure,0.0127
+833,auditing,0.0127
+834,lease term,0.0127
+835,wholetime director,0.0127
+836,document,0.012640000000000002
+837,methodology,0.0126
+838,vulnerability,0.0126
+839,water conservation,0.0126
+840,domestic operation,0.0126
+841,explanation,0.0126
+842,requisite approval,0.0126
+843,genai,0.0125
+844,pensioner,0.0124
+845,excess,0.0124
+846,global headwind,0.0124
+847,multi national corporations,0.0124
+848,unrealised gain,0.0124
+849,learning,0.012320000000000001
+850,village,0.012320000000000001
+851,enterprise,0.0123
+852,diverse range,0.0123
+853,group company,0.0123
+854,content,0.012240000000000001
+855,moderation,0.0122
+856,deferral arrangement,0.0122
+857,key role,0.0122
+858,micromarket,0.0122
+859,business line,0.0122
+860,chief data officer,0.0122
+861,capacity,0.01216
+862,default,0.0121
+863,key assumption,0.0121
+864,reasonable basis,0.0121
+865,master direction,0.0121
+866,trade,0.012
+867,nse,0.012
+868,touchpoint,0.012
+869,confirmation,0.012
+870,cash flow,0.012
+871,financial result,0.012
+872,prudent basis,0.012
+873,agility,0.0119
+874,relevance,0.0119
+875,business activity,0.0119
+876,operational excellence,0.0119
+877,supervision,0.0119
+878,session,0.011840000000000002
+879,goal,0.01176
+880,price,0.01176
+881,turnaround time,0.0117
+882,measurement,0.0117
+883,card,0.011680000000000001
+884,attention,0.011600000000000001
+885,extended producer responsibility,0.0116
+886,financial sector,0.0116
+887,private player,0.0116
+888,new product,0.0116
+889,valuation date,0.0116
+890,qualitative factor,0.0116
+891,protection,0.01152
+892,consultation,0.0115
+893,continuity,0.0115
+894,dubai international financial centre,0.0115
+895,party,0.01144
+896,conflict,0.01144
+897,ind as,0.0114
+898,marginal standing facility,0.0114
+899,monthly basis,0.0114
+900,redemption,0.0113
+901,regional language,0.0113
+902,national company law tribunal,0.0113
+903,choice,0.011200000000000002
+904,belief,0.0112
+905,topic,0.0112
+906,financing,0.0112
+907,correctness,0.0112
+908,csp,0.0112
+909,email address,0.0112
+910,app,0.01112
+911,defence,0.01112
+912,leadership development,0.0111
+913,query,0.0111
+914,consolidation,0.0111
+915,looking statement,0.0111
+916,loss limit,0.0111
+917,necessary action,0.0111
+918,remote area,0.0111
+919,senior citizen,0.0111
+920,cash management,0.011
+921,frequency,0.011
+922,comprehensive bouquet,0.011
+923,foreign exchange contract,0.011
+924,subsequent revision,0.011
+925,constitution,0.010960000000000001
+926,hqla,0.0109
+927,hdbfsl,0.0109
+928,ceo,0.0109
+929,financial stability,0.0109
+930,assurance function,0.0109
+931,santhosh keshavan,0.0109
+932,virtue,0.0109
+933,institute,0.01088
+934,principal,0.01088
+935,house,0.0108
+936,context,0.0108
+937,interaction,0.0108
+938,ipo,0.0108
+939,appreciation,0.0108
+940,atal pension yojana,0.0108
+941,regular basis,0.0108
+942,department,0.01072
+943,counterparty,0.0107
+944,forefront,0.0107
+945,rural development,0.0107
+946,onboarding,0.0106
+947,workplace,0.0106
+948,datum privacy,0.0106
+949,business segment,0.0106
+950,critical area,0.0106
+951,city,0.01056
+952,talent,0.01056
+953,staff,0.01056
+954,certification,0.0105
+955,revaluation,0.0105
+956,settlement,0.0105
+957,automated teller machine,0.0105
+958,forward rate agreement,0.0105
+959,policyholder,0.0105
+960,commencement,0.0105
+961,efficacy,0.0105
+962,essential service,0.0105
+963,respective country,0.0105
+964,gain,0.010480000000000001
+965,foundation,0.0104
+966,maharashtra,0.0104
+967,money,0.010320000000000001
+968,minute,0.010320000000000001
+969,training,0.01024
+970,factor,0.010000000000000002
+971,care,0.010000000000000002
+972,economy,0.009840000000000002
+973,incident,0.009760000000000001
+974,sub,0.009760000000000001
+975,launch,0.009600000000000001
+976,hand,0.009600000000000001
+977,target,0.009600000000000001
+978,challenge,0.00952
+979,movement,0.00952
+980,candidate,0.00928
+981,voice,0.00928
+982,creation,0.00928
+983,website,0.0092
+984,source,0.0092
+985,duty,0.0092
+986,email,0.009120000000000001
+987,introduction,0.009120000000000001
+988,head,0.00904
+989,speed,0.00904
+990,saving,0.00904
+991,feature,0.008960000000000001
+992,connection,0.008960000000000001
+993,size,0.008960000000000001
+994,brand,0.00888
+995,agreement,0.0088
+996,structure,0.0088
+997,delivery,0.00864
+998,influence,0.00864
+999,material,0.00856
+1000,marketing,0.00848

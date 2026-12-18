@@ -1,0 +1,13 @@
+{
+  "status": "candidate_pending_review",
+  "sha256": {
+    "unanswerable_diagnostics.csv": "b14ea900628092b1caff4b32bc5e1c302c395770dad21aeb50fa9c26450c1a99",
+    "README.txt": "cd43cb88cd051f3cc0884571a6be243374e4df29824076fa1c205063069d7cb2",
+    "development_questions.csv": "2a31c000c8fa6672bb6cf9fb181de00102a47ece1427cfdc33c7064b9f856fe9",
+    "heldout.csv": "73f39ebe2ffb923875ec9b5bfa8c0b201155352e738fb2af807b73ac141aa2f8",
+    "leakage_review.csv": "ff897a82afcfe7e37b510bb24b67e044b7e03b611280720b3b55ecad4f358699",
+    "development.csv": "7bfbdf15f1573c502a8710f045ea42b6968b21381bdf98857a25940a64352bbd",
+    "heldout_questions.csv": "b706bdab364b83ce9312a88c4e65c5128e6ff26821f3b75c3cae921cee4e4627"
+  },
+  "evidence_sha256": "f49099e790f8f0963c214e6ab546abc975548057ad123b7020e43ab1b000b975"
+}

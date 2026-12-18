@@ -1,0 +1,42 @@
+﻿metric,concept,match_type,matched_label,score,status
+advances,advance,exact_name,advances,100.0,accepted
+book_value_per_share,,,,0.0,unmapped
+borrowings,borrowing,exact_name,borrowings,100.0,accepted
+casa_ratio,,,,0.0,unmapped
+cash_from_financing,,,,0.0,unmapped
+cash_from_investing,,,,0.0,unmapped
+cash_from_operations,,,,0.0,unmapped
+cet1,,,,0.0,unmapped
+cost_to_income,,,,0.0,unmapped
+cost_to_income_reported,,,,0.0,unmapped
+crar,capital adequacy ratio,kpi_variant,capital adequacy ratio,100.0,accepted
+credit_cost,,,,0.0,unmapped
+credit_deposit_ratio,,,,0.0,unmapped
+credit_deposit_ratio_reported,,,,0.0,unmapped
+deposits,deposit,exact_name,deposits,100.0,accepted
+dividend_per_share,,,,0.0,unmapped
+eps_basic,,,,0.0,unmapped
+eps_diluted,,,,0.0,unmapped
+gross_npa_ratio,,,,0.0,unmapped
+interest_earned,,,,0.0,unmapped
+interest_expended,,,,0.0,unmapped
+investments,investment,exact_name,investments,100.0,accepted
+lcr,liquidity coverage ratio,exact_name,lcr,100.0,accepted
+leverage_ratio,,,,0.0,unmapped
+net_interest_income,net interest income,exact_name,net_interest_income,100.0,accepted
+net_npa_amount,,,,0.0,unmapped
+net_npa_ratio,,,,0.0,unmapped
+net_profit,net profit,exact_name,net_profit,100.0,accepted
+nim,net interest margin,exact_name,nim,100.0,accepted
+nsfr,net stable funding ratio,exact_name,nsfr,100.0,accepted
+operating_expenses,,,,0.0,unmapped
+operating_profit,,,,0.0,unmapped
+other_income,,,,0.0,unmapped
+pcr_excl_auca,,,,0.0,unmapped
+profit_before_tax,,,,0.0,unmapped
+provision_coverage_ratio,,,,0.0,unmapped
+provisions,provision,exact_name,provisions,100.0,accepted
+roa,,,,0.0,unmapped
+roe,,,,0.0,unmapped
+tier1,,,,0.0,unmapped
+total_assets,total asset,exact_name,total_assets,100.0,accepted

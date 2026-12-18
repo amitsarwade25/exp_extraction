@@ -1,0 +1,14 @@
+{
+  "status": "candidate_pending_review",
+  "sha256": {
+    "development_questions.csv": "1416671c87aff0beba22dcaf4b78c1e2783ad5d7200420b40135df7eecb5122d",
+    "heldout.csv": "b22a566c529c42f179d3116b11fbad63b778b562f2455249177fc944dcab699e",
+    "README.txt": "d000329d6236bdfec1ea2e3ff94c26c9f969cc01ec1276d6f67731f6af51b6a7",
+    "development.csv": "c899beb04dd662ce8a5756d7089a60904440cbd36a4bcc30ac7b79807b691c45",
+    "heldout_questions.csv": "90ff3d42843a0bb95da873f81a9ca35cc561d126c79fc2231723bc2bf908e229",
+    "SBI_AR_25.md": "84c7635a4be245f47a96bcf5acf13977ead1d44335eff15c51b59c5b33ad3875",
+    "HDFC_AR_25.md": "3ba9bf4ec2059465730a3f152bc1339c7331dedeb40aeba8f6d056cda1dbb69a",
+    "ICICI_AR_25.md": "1c948e8372f624697fa55a696c3beb72a293c399b720696fe62549bb5dc49f4c",
+    "extracted_all.csv": "e69b9db7f899e25678d607a2e2bcdd22b80dc7f84765d1c64c4151e1858432c3"
+  }
+}

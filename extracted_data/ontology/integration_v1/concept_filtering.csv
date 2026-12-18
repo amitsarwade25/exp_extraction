@@ -1,0 +1,1002 @@
+﻿term,original_score,adjusted_score,action,reason
+customer,0.9547,0.9547,retain,
+board,0.8922,0.8922,retain,
+risk,0.7277,0.7277,retain,
+reserve bank of india,0.6519,0.6519,retain,
+employee,0.5985,0.5985,retain,
+provision,0.5676,0.5676,retain,
+investment,0.5666,0.5666,retain,
+compliance,0.5639,0.5639,retain,
+committee,0.5016,0.5016,retain,
+subsidiary,0.496,0.496,retain,
+audit,0.4893,0.4893,retain,
+branch,0.4863,0.4863,retain,
+liability,0.4747,0.4747,retain,
+growth,0.4679,0.4679,retain,
+asset,0.4593,0.4593,retain,
+loan,0.4544,0.4544,retain,
+security,0.4479,0.4479,retain,
+cost,0.4343,0.4343,retain,
+advance,0.4251,0.4251,retain,
+technology,0.4232,0.4232,retain,
+profit,0.4196,0.4196,retain,
+deposit,0.4125,0.4125,retain,
+income,0.4122,0.4122,retain,
+interest,0.4063,0.4063,retain,
+value,0.4054,0.4054,retain,
+market,0.3924,0.3924,retain,
+npa,0.3918,0.3918,retain,
+equity share,0.3894,0.3894,retain,
+merger,0.3821,0.3821,retain,
+shareholder,0.3817,0.3817,retain,
+fund,0.3731,0.3731,retain,
+governance,0.3659,0.3659,retain,
+credit,0.3637,0.3637,retain,
+corporate governance,0.3625,0.3625,retain,
+standard,0.362,0.362,retain,
+strategy,0.359,0.359,retain,
+expense,0.3588,0.3588,retain,
+non performing investment,0.3582,0.3582,retain,
+audit committee,0.3573,0.3573,retain,
+sustainability,0.3563,0.3563,retain,
+share,0.3523,0.3523,retain,
+regulator,0.3495,0.3495,retain,
+capital,0.3476,0.3476,retain,
+portfolio,0.3471,0.3471,retain,
+credit risk,0.3465,0.3465,retain,
+non performing asset,0.3426,0.3426,retain,
+net,0.3424,0.3424,retain,
+director,0.3422,0.3422,retain,
+investor,0.3417,0.3417,retain,
+equity,0.3385,0.3385,retain,
+esg committee,0.3331,0.3331,retain,
+acquisition,0.3316,0.3316,retain,
+regulatory compliance,0.3314,0.3314,retain,
+inclusion,0.3312,0.3312,retain,
+revenue,0.3309,0.3309,retain,
+liquidity coverage ratio,0.3297,0.3297,retain,
+market value,0.329,0.329,retain,
+balance,0.3276,0.3276,retain,
+banking,0.3273,0.3273,retain,
+net asset value,0.3265,0.3265,retain,
+dividend,0.3261,0.3261,retain,
+acquisition cost,0.3259,0.3259,retain,
+borrowing,0.3239,0.3239,retain,
+return,0.3233,0.3233,retain,
+liquidity,0.3229,0.3229,retain,
+market risk,0.3226,0.3226,retain,
+bond,0.3223,0.3223,retain,
+sebi,0.3212,0.3212,retain,
+market share,0.3207,0.3207,retain,
+esg,0.3205,0.3205,retain,
+adequacy,0.3204,0.3204,retain,
+non performing advance,0.3201,0.3201,retain,
+penalty,0.3196,0.3196,retain,
+net interest income,0.3188,0.3188,retain,
+net stable funding ratio,0.3186,0.3186,retain,
+risk committee,0.3177,0.3177,retain,
+bank board,0.3167,0.3167,retain,
+standard asset,0.3164,0.3164,retain,
+gross non performing asset,0.316,0.316,retain,
+reserve,0.3158,0.3158,retain,
+total asset,0.3155,0.3155,retain,
+climate risk,0.3154,0.3154,retain,
+coverage,0.3148,0.3148,retain,
+net interest margin,0.3147,0.3147,retain,
+corporate,0.3143,0.3143,retain,
+liquidity risk,0.3142,0.3142,retain,
+non performing loan,0.3141,0.3141,retain,
+book,0.314,0.314,retain,
+retail banking,0.3132,0.3132,retain,
+ratio,0.3131,0.3131,retain,
+investment portfolio,0.3128,0.3128,retain,
+loan asset,0.3128,0.3128,retain,
+interest income,0.3125,0.3125,retain,
+capital adequacy ratio,0.3121,0.3121,retain,
+bank branch,0.3119,0.3119,retain,
+loan portfolio,0.3118,0.3118,retain,
+board governance,0.3118,0.3118,retain,
+corporate banking,0.3117,0.3117,retain,
+net book value,0.3115,0.3115,retain,
+net profit,0.3113,0.3113,retain,
+regulatory standard,0.3113,0.3113,retain,
+bank asset,0.3112,0.3112,retain,
+funding,0.3109,0.3109,retain,
+board committee,0.3108,0.3108,retain,
+credit growth,0.3105,0.3105,retain,
+interest expense,0.3103,0.3103,retain,
+bank customer,0.3101,0.3101,retain,
+surplus,0.31,0.31,retain,
+banking book,0.3099,0.3099,retain,
+total deposit,0.3091,0.3091,retain,
+lending,0.309,0.309,retain,
+retail customer,0.3088,0.3088,retain,
+digital banking,0.3084,0.3084,retain,
+nsfr,0.3077,0.3077,retain,
+retail loan,0.3074,0.3074,retain,
+lending portfolio,0.3059,0.3059,retain,
+deposit growth,0.3058,0.3058,retain,
+net worth,0.305,0.305,retain,
+accordance,0.2845,0.2845,retain,
+service,0.2725,0.2725,retain,
+fair value,0.2713,0.2713,retain,
+cent,0.2689,0.2689,retain,
+policy,0.258,0.258,retain,
+period,0.2467,0.2467,retain,
+asset liability management committee,0.2453,0.2453,retain,
+customer experience,0.2395,0.2395,retain,
+market value of equity,0.2383,0.2383,retain,
+digital banking units,0.2278,0.2278,retain,
+initiative,0.2268,0.2268,retain,
+process,0.2257,0.2257,retain,
+operation,0.2257,0.2257,retain,
+board level committee,0.2247,0.2247,retain,
+climate related risk,0.2237,0.2237,retain,
+interest rate risk,0.2235,0.2235,retain,
+alternative investment fund,0.2231,0.2231,retain,
+balance sheet,0.2226,0.2226,retain,
+risk management committee,0.2225,0.2225,retain,
+profit and loss account,0.2223,0.2223,retain,
+product,0.2196,0.2196,retain,
+company,0.2173,0.2173,retain,
+customer service committee,0.2156,0.2156,retain,
+business,0.2139,0.2139,retain,
+venture capital fund,0.2118,0.2118,retain,
+high net worth,0.2091,0.2091,retain,
+climate risk assessment,0.2088,0.2088,retain,
+central board,0.2083,0.2083,retain,
+consolidated profit,0.2077,0.2077,retain,
+asset liability management,0.2074,0.2074,retain,
+nomination and remuneration committee,0.207,0.207,retain,
+audit evidence,0.2024,0.2024,retain,
+risk management,0.2023,0.2023,retain,
+overseas branch,0.1945,0.1945,retain,
+climate change,0.1942,0.1942,retain,
+state bank of india,0.1919,0.1919,retain,
+digital channel,0.1905,0.1905,retain,
+interest rate,0.1904,0.1904,retain,
+customer service,0.1872,0.1872,retain,
+date,0.1853,0.14824,penalize,common word with low domain score
+asset classification,0.1853,0.1853,retain,
+group,0.1852,0.14816,penalize,common word with low domain score
+mutual fund,0.1843,0.1843,retain,
+financial inclusion,0.1833,0.1833,retain,
+bank website,0.1828,0.1828,retain,
+entity,0.1826,0.1826,retain,
+face value,0.1808,0.1808,retain,
+digital platform,0.1793,0.1793,retain,
+security receipt,0.1793,0.1793,retain,
+operational risk,0.1782,0.1782,retain,
+management,0.1781,0.14248,penalize,common word with low domain score
+customer engagement,0.1772,0.1772,retain,
+regulatory guideline,0.1769,0.1769,retain,
+framework,0.1763,0.1763,retain,
+board meeting,0.1755,0.1755,retain,
+government security,0.1749,0.1749,retain,
+regulatory requirement,0.1746,0.1746,retain,
+group risk management committee,0.1742,0.1742,retain,
+fixed asset,0.1735,0.1735,retain,
+credit card,0.1732,0.1732,retain,
+information security,0.173,0.173,retain,
+high standard,0.1729,0.1729,retain,
+place,0.1726,0.13808,penalize,common word with low domain score
+banking regulation act,0.1721,0.1721,retain,
+specific provision,0.1721,0.1721,retain,
+board member,0.1717,0.1717,retain,
+banking service,0.1713,0.1713,retain,
+customer segment,0.1711,0.1711,retain,
+asset quality,0.171,0.171,retain,
+bank commitment,0.1705,0.1705,retain,
+audit procedure,0.1701,0.1701,retain,
+corporate affairs,0.17,0.17,retain,
+debt security,0.1696,0.1696,retain,
+value chain,0.1684,0.1684,retain,
+customer journey,0.1683,0.1683,retain,
+floating provision,0.1683,0.1683,retain,
+insurance subsidiary,0.1681,0.1681,retain,
+general reserve,0.168,0.168,retain,
+preference share,0.168,0.168,retain,
+non banking finance company,0.1676,0.1676,retain,
+corporate social responsibility,0.1675,0.1675,retain,
+cyber threat,0.1673,0.1673,retain,
+customer need,0.167,0.167,retain,
+closing price,0.167,0.167,retain,
+inclusive growth,0.1667,0.1667,retain,
+gold loan,0.1665,0.1665,retain,
+digital transformation,0.1664,0.1664,retain,
+excess provision,0.1664,0.1664,retain,
+financial asset,0.1661,0.1661,retain,
+customer centricity,0.1661,0.1661,retain,
+home loan,0.166,0.166,retain,
+outstanding balance,0.166,0.166,retain,
+customer feedback,0.1658,0.1658,retain,
+bank approach,0.1653,0.1653,retain,
+owned subsidiary,0.1652,0.1652,retain,
+provident fund,0.1652,0.1652,retain,
+subsidiary company,0.165,0.165,retain,
+corporate social responsibility committee,0.1649,0.1649,retain,
+bank policy,0.1647,0.1647,retain,
+account,0.1644,0.13152,penalize,common word with low domain score
+respective shareholder,0.1641,0.1641,retain,
+digital journey,0.1638,0.1638,retain,
+core value,0.1637,0.1637,retain,
+accrued interest,0.1637,0.1637,retain,
+sustainable growth,0.1635,0.1635,retain,
+digital offering,0.1632,0.1632,retain,
+additional provision,0.1632,0.1632,retain,
+audit opinion,0.1631,0.1631,retain,
+corporate social responsibility fund,0.1631,0.1631,retain,
+cash credit,0.1629,0.1629,retain,
+historical cost,0.1629,0.1629,retain,
+risk category,0.1628,0.1628,retain,
+banking product,0.1627,0.1627,retain,
+non banking financial company,0.1627,0.1627,retain,
+bank endeavour,0.1626,0.1626,retain,
+governance framework,0.1626,0.1626,retain,
+economic growth,0.1625,0.1625,retain,
+human capital,0.1625,0.1625,retain,
+bank operation,0.1624,0.1624,retain,
+business strategy,0.1624,0.1624,retain,
+rural customer,0.1622,0.1622,retain,
+customer base,0.1621,0.1621,retain,
+information technology,0.162,0.162,retain,
+bank employee,0.1619,0.1619,retain,
+superannuation fund,0.1618,0.1618,retain,
+credit facility,0.1617,0.1617,retain,
+accounting standard,0.1616,0.1616,retain,
+customer relationship,0.1615,0.1615,retain,
+customer datum,0.1614,0.1614,retain,
+asset liability management policy,0.1614,0.1614,retain,
+risk and compliance culture,0.1613,0.1613,retain,
+stakeholder,0.1611,0.1611,retain,
+regulatory expectation,0.1611,0.1611,retain,
+digital tool,0.1611,0.1611,retain,
+customer satisfaction,0.161,0.161,retain,
+standing committee,0.161,0.161,retain,
+branch network,0.1609,0.1609,retain,
+risk appetite,0.1607,0.1607,retain,
+value proposition,0.1607,0.1607,retain,
+trade credit,0.1607,0.1607,retain,
+customer focus,0.1605,0.1605,retain,
+digital innovation,0.1605,0.1605,retain,
+fee income,0.1605,0.1605,retain,
+premium income,0.1605,0.1605,retain,
+esg risk management framework,0.1604,0.1604,retain,
+interest payment,0.1603,0.1603,retain,
+internet banking,0.1603,0.1603,retain,
+banking sector,0.1601,0.1601,retain,
+bank account,0.1599,0.1599,retain,
+personal loan,0.1598,0.1598,retain,
+general provision,0.1597,0.1597,retain,
+global growth,0.1595,0.1595,retain,
+regulatory framework,0.1594,0.1594,retain,
+risk assessment,0.1593,0.1593,retain,
+customer delight,0.1593,0.1593,retain,
+wallet share,0.1593,0.1593,retain,
+climate resilience,0.159,0.159,retain,
+customer complaint,0.159,0.159,retain,
+private equity,0.1589,0.1589,retain,
+bank guarantee,0.1586,0.1586,retain,
+digital adoption,0.1586,0.1586,retain,
+sustainability goal,0.1583,0.1583,retain,
+market leader,0.1582,0.1582,retain,
+private investment,0.1581,0.1581,retain,
+strategic investment,0.1581,0.1581,retain,
+customer expectation,0.158,0.158,retain,
+digital solution,0.1575,0.1575,retain,
+material risk,0.1574,0.1574,retain,
+customer trust,0.1574,0.1574,retain,
+regulatory body,0.1572,0.1572,retain,
+international banking,0.1571,0.1571,retain,
+secretarial audit,0.157,0.157,retain,
+internal audit,0.157,0.157,retain,
+term loan,0.157,0.157,retain,
+future growth,0.1569,0.1569,retain,
+country,0.1557,0.12456,penalize,common word with low domain score
+customer convenience,0.1557,0.1557,retain,
+audit function,0.1556,0.1556,retain,
+fund manager,0.154,0.154,retain,
+balance sheet date,0.1523,0.1523,retain,
+consolidated financial statement,0.1518,0.1518,retain,
+regulation,0.1502,0.1502,retain,
+standalone financial statement,0.1444,0.1444,retain,
+effect,0.1429,0.11432,penalize,common word with low domain score
+information,0.1421,0.11368,penalize,common word with low domain score
+non executive directors,0.1421,0.1421,retain,
+platform,0.1383,0.11064,penalize,common word with low domain score
+focus,0.1379,0.11032,penalize,common word with low domain score
+opportunity,0.1377,0.11016,penalize,common word with low domain score
+material risk taker,0.1346,0.1346,retain,
+detail,0.1298,0.10384,penalize,common word with low domain score
+member,0.1291,0.10328,penalize,common word with low domain score
+transaction,0.129,0.129,retain,
+share linked instrument,0.1288,0.1288,retain,
+risk management group,0.1286,0.1286,retain,
+secretarial audit report,0.1278,0.1278,retain,
+consolidated balance sheet,0.1265,0.1265,retain,
+liquidity adjustment facility,0.1259,0.1259,retain,
+value chain partner,0.1255,0.1255,retain,
+core banking system,0.1235,0.1235,retain,
+risk management framework,0.1223,0.1223,retain,
+and domestic subsidiary,0.1205,0.1205,retain,
+intrinsic value method,0.1201,0.1201,retain,
+opinion,0.119,0.0952,penalize,common word with low domain score
+long term value,0.1185,0.1185,retain,
+net promoter score,0.1185,0.1185,retain,
+ifsc banking unit,0.1176,0.1176,retain,
+corporate social responsibility activity,0.1168,0.1168,retain,
+responsibility,0.1167,0.09336,penalize,common word with low domain score
+know your customer,0.1163,0.1163,retain,
+asset reconstruction company,0.1161,0.1161,retain,
+normal banking business,0.1154,0.1154,retain,
+identified sustainability information,0.1151,0.1151,retain,
+internal audit group,0.1144,0.1144,retain,
+enhanced customer experience,0.1135,0.1135,retain,
+offshore banking unit,0.1134,0.1134,retain,
+prudent risk management,0.1132,0.1132,retain,
+information security group,0.1131,0.1131,retain,
+monetary policy committee,0.1131,0.1131,retain,
+pension fund manager,0.1131,0.1131,retain,
+report,0.113,0.0904,penalize,common word with low domain score
+risk appetite framework,0.1128,0.1128,retain,
+balance sheet size,0.1128,0.1128,retain,
+deferred tax asset,0.1121,0.1121,retain,
+internal audit function,0.112,0.112,retain,
+credit support annex,0.1117,0.1117,retain,
+customer effort score,0.1111,0.1111,retain,
+digital public infrastructure,0.1109,0.1109,retain,
+late balance sheet,0.1106,0.1106,retain,
+non executive director,0.1097,0.1097,retain,
+performance,0.1096,0.08768,penalize,common word with low domain score
+risk management policy,0.1096,0.1096,retain,
+risk management practice,0.1094,0.1094,retain,
+interest rate swap,0.1092,0.1092,retain,
+total variable pay,0.1092,0.1092,retain,
+corporate social responsibility policy,0.109,0.109,retain,
+effective risk management,0.109,0.109,retain,
+international banking group,0.1084,0.1084,retain,
+prudent risk taking,0.1082,0.1082,retain,
+priority sector lending,0.1079,0.1079,retain,
+loss,0.1075,0.086,penalize,common word with low domain score
+available for sale reserve,0.1073,0.1073,retain,
+meeting,0.107,0.0856,penalize,common word with low domain score
+chief risk officer,0.107,0.107,retain,
+interest rate derivative,0.1069,0.1069,retain,
+enterprise risk management,0.1047,0.1047,retain,
+procedure,0.1029,0.1029,retain,
+government,0.1026,0.08208,penalize,common word with low domain score
+change,0.1023,0.08184,penalize,common word with low domain score
+effort,0.1012,0.08096,penalize,common word with low domain score
+option,0.101,0.0808,penalize,common word with low domain score
+corporate social responsibility initiative,0.1004,0.1004,retain,
+scheme,0.0974,0.07792,penalize,common word with low domain score
+corporate social responsibility rule,0.0974,0.0974,retain,
+independent director,0.0968,0.0968,retain,
+reference,0.0965,0.0772,penalize,common word with low domain score
+group chief risk officer,0.0958,0.0958,retain,
+stressed assets resolution group,0.0956,0.0956,retain,
+premium,0.0936,0.0936,retain,
+corporate social responsibility project,0.0921,0.0921,retain,
+projected unit credit method,0.0904,0.0904,retain,
+gross premium valuation method,0.0898,0.0898,retain,
+system,0.0881,0.07048,penalize,common word with low domain score
+unit,0.0863,0.06904,penalize,common word with low domain score
+priority sector lending certificate,0.0859,0.0859,retain,
+fraud,0.0788,0.0788,retain,
+impact,0.0779,0.06232,penalize,common word with low domain score
+purpose,0.0771,0.06168,penalize,common word with low domain score
+act,0.077,0.0616,penalize,common word with low domain score
+approach,0.0765,0.0612,penalize,common word with low domain score
+sale,0.0746,0.05968,penalize,common word with low domain score
+implementation,0.0739,0.0739,retain,
+grant,0.0736,0.05888,penalize,common word with low domain score
+loss account,0.0727,0.0727,retain,
+material misstatement,0.0727,0.0727,retain,
+commitment,0.0721,0.0721,retain,
+exposure,0.0711,0.0711,retain,
+assessment,0.0698,0.0698,retain,
+internal financial control,0.0688,0.0688,retain,
+resilience,0.0686,0.0686,retain,
+segment,0.0684,0.0684,retain,
+approval,0.0681,0.05448,penalize,common word with low domain score
+nature,0.0654,0.05232,penalize,common word with low domain score
+objective,0.0647,0.0647,retain,
+matter,0.0639,0.05112,penalize,common word with low domain score
+control,0.0637,0.05096,penalize,common word with low domain score
+contribution,0.0622,0.0622,retain,
+guideline,0.0621,0.0621,retain,
+need,0.062,0.0496,penalize,common word with low domain score
+variable pay,0.0619,0.0619,retain,
+principle,0.0616,0.0616,retain,
+payment,0.0605,0.0484,penalize,common word with low domain score
+access,0.0594,0.04752,penalize,common word with low domain score
+executive director,0.0585,0.0585,retain,
+review,0.0581,0.04648,penalize,common word with low domain score
+time director,0.0568,0.0568,retain,
+appointment,0.0563,0.0563,retain,
+error,0.0558,0.04464,penalize,common word with low domain score
+activity,0.0557,0.04456,penalize,common word with low domain score
+listing regulations,0.0552,0.0552,retain,
+companies act,0.0547,0.0547,retain,
+applicable law,0.0546,0.0546,retain,
+team,0.0545,0.0436,penalize,common word with low domain score
+reasonable assurance,0.0541,0.0541,retain,
+project,0.0539,0.04312,penalize,common word with low domain score
+internal control,0.0537,0.0537,retain,
+eligible employee,0.0527,0.0527,retain,
+rule,0.0524,0.04192,penalize,common word with low domain score
+chairman,0.0519,0.04152,penalize,common word with low domain score
+business centre,0.0518,0.0518,retain,
+trust,0.0513,0.04104,penalize,common word with low domain score
+development,0.0503,0.04024,penalize,common word with low domain score
+straight line basis,0.05,0.05,retain,
+requirement,0.0498,0.0498,retain,
+community,0.0497,0.03976,penalize,common word with low domain score
+effectiveness,0.0491,0.0491,retain,
+managing director,0.049,0.049,retain,
+event,0.0488,0.03904,penalize,common word with low domain score
+associate,0.0487,0.0487,retain,
+category,0.0477,0.03816,penalize,common word with low domain score
+experience,0.0476,0.03808,penalize,common word with low domain score
+office,0.0473,0.03784,penalize,common word with low domain score
+environment,0.0473,0.03784,penalize,common word with low domain score
+monitoring,0.0468,0.0468,retain,
+datum,0.0467,0.0467,retain,
+support,0.0464,0.03712,penalize,common word with low domain score
+code,0.0463,0.03704,penalize,common word with low domain score
+senior management,0.0462,0.0462,retain,
+engagement,0.0461,0.0461,retain,
+role,0.0459,0.03672,penalize,common word with low domain score
+disclosure,0.0455,0.0455,retain,
+compensation policy,0.0454,0.0454,retain,
+waste,0.0452,0.03616,penalize,common word with low domain score
+culture,0.0447,0.03576,penalize,common word with low domain score
+letter,0.0447,0.03576,penalize,common word with low domain score
+journey,0.0446,0.03568,penalize,common word with low domain score
+artificial intelligence,0.0439,0.0439,retain,
+valuation,0.043,0.043,retain,
+related party transaction,0.0428,0.0428,retain,
+individual,0.0426,0.03408,penalize,common word with low domain score
+discount,0.0426,0.0426,retain,
+criterion,0.0424,0.0424,retain,
+tax,0.0421,0.03368,penalize,common word with low domain score
+form,0.0414,0.03312,penalize,common word with low domain score
+wide range,0.0414,0.0414,retain,
+guidance note,0.0413,0.0413,retain,
+borrower,0.0409,0.0409,retain,
+complaint,0.0403,0.0403,retain,
+function,0.0403,0.03224,penalize,common word with low domain score
+annual report,0.0397,0.0397,retain,
+cybersecurity,0.0392,0.0392,retain,
+increase,0.039,0.0312,penalize,common word with low domain score
+efficiency,0.039,0.039,retain,
+contract,0.0385,0.0308,penalize,common word with low domain score
+scope,0.0385,0.0385,retain,
+inception,0.0382,0.0382,retain,
+operational efficiency,0.0381,0.0381,retain,
+transparency,0.038,0.038,retain,
+derivative contract,0.0379,0.0379,retain,
+channel,0.0378,0.03024,penalize,common word with low domain score
+person,0.0377,0.03016,penalize,common word with low domain score
+joint venture,0.0377,0.0377,retain,
+recovery,0.0375,0.03,penalize,common word with low domain score
+inter alia,0.0374,0.0374,retain,
+adherence,0.0373,0.0373,retain,
+available for sale,0.0373,0.0373,retain,
+life,0.037,0.0296,penalize,common word with low domain score
+scale,0.0368,0.02944,penalize,common word with low domain score
+collaboration,0.0365,0.0365,retain,
+plan,0.0365,0.0292,penalize,common word with low domain score
+obligation,0.0362,0.0362,retain,
+issue,0.0361,0.02888,penalize,common word with low domain score
+mumbai,0.0352,0.0352,retain,
+result,0.0352,0.02816,penalize,common word with low domain score
+client,0.035,0.028,penalize,common word with low domain score
+remuneration,0.0347,0.0347,retain,
+fixed pay,0.0347,0.0347,retain,
+sitting fee,0.0346,0.0346,retain,
+alignment,0.0345,0.0345,retain,
+compensation,0.0345,0.0345,retain,
+integrity,0.0342,0.0342,retain,
+location,0.0341,0.02728,penalize,common word with low domain score
+organisation,0.034,0.034,retain,
+communication,0.0338,0.02704,penalize,common word with low domain score
+instrument,0.0338,0.0338,retain,
+claim,0.0336,0.02688,penalize,common word with low domain score
+ability,0.0336,0.02688,penalize,common word with low domain score
+condition,0.0336,0.02688,penalize,common word with low domain score
+collection,0.0333,0.02664,penalize,common word with low domain score
+receipt,0.0333,0.0333,retain,
+feedback,0.0333,0.0333,retain,
+premise,0.0332,0.0332,retain,
+parivartan,0.0329,0.0329,retain,
+maturity,0.0328,0.0328,retain,
+stock exchange,0.0325,0.0325,retain,
+classification,0.0322,0.0322,retain,
+innovation,0.032,0.032,retain,
+trustee,0.032,0.032,retain,
+derivative,0.0316,0.0316,retain,
+accountability,0.0316,0.0316,retain,
+composition,0.0316,0.0316,retain,
+high level,0.0315,0.0315,retain,
+scalability,0.0314,0.0314,retain,
+sector,0.0311,0.02488,penalize,common word with low domain score
+identification,0.0311,0.0311,retain,
+programme,0.031,0.0248,penalize,common word with low domain score
+awareness,0.031,0.031,retain,
+financial literacy,0.0309,0.0309,retain,
+industry,0.0307,0.02456,penalize,common word with low domain score
+ecosystem,0.0305,0.0305,retain,
+direction,0.0303,0.02424,penalize,common word with low domain score
+disclosure requirement,0.0303,0.0303,retain,
+hedged item,0.0303,0.0303,retain,
+conduct,0.0301,0.02408,penalize,common word with low domain score
+financial institution,0.0301,0.0301,retain,
+guarantee,0.03,0.03,retain,
+skill,0.0298,0.0298,retain,
+ehdfc limited,0.0298,0.0298,retain,
+financial statement,0.0296,0.0296,retain,
+insurance company,0.0295,0.0295,retain,
+application,0.0293,0.02344,penalize,common word with low domain score
+solution,0.0293,0.02344,penalize,common word with low domain score
+assurance,0.0292,0.0292,retain,
+insight,0.0289,0.0289,retain,
+state,0.0288,0.02304,penalize,common word with low domain score
+partnership,0.0287,0.0287,retain,
+commission,0.0286,0.02288,penalize,common word with low domain score
+nps,0.0284,0.0284,retain,
+bgrnc,0.0283,0.0283,retain,
+employee stock option plan,0.0283,0.0283,retain,
+infrastructure,0.0281,0.0281,retain,
+understanding,0.0281,0.02248,penalize,common word with low domain score
+held to maturity,0.0281,0.0281,retain,
+independence,0.028,0.0224,penalize,common word with low domain score
+reporting,0.028,0.0224,penalize,common word with low domain score
+certificate,0.0278,0.0278,retain,
+future,0.0277,0.02216,penalize,common word with low domain score
+law,0.0277,0.02216,penalize,common word with low domain score
+alco,0.0276,0.0276,retain,
+integration,0.0274,0.0274,retain,
+auditor report,0.0274,0.0274,retain,
+user,0.0271,0.02168,penalize,common word with low domain score
+consideration,0.027,0.027,retain,
+farmer,0.0269,0.0269,retain,
+aspect,0.0269,0.0269,retain,
+guidance,0.0269,0.0269,retain,
+adequate internal financial control,0.0269,0.0269,retain,
+benefit,0.0268,0.02144,penalize,common word with low domain score
+education,0.0268,0.02144,penalize,common word with low domain score
+resolution,0.0267,0.02136,penalize,common word with low domain score
+progress,0.0267,0.02136,penalize,common word with low domain score
+knowledge,0.0263,0.02104,penalize,common word with low domain score
+measure,0.0261,0.02088,penalize,common word with low domain score
+oversight,0.0261,0.0261,retain,
+mechanism,0.0258,0.0258,retain,
+ethic,0.0258,0.0258,retain,
+trading,0.0257,0.02056,penalize,common word with low domain score
+quality,0.0257,0.02056,penalize,common word with low domain score
+note,0.0252,0.02016,penalize,common word with low domain score
+decision making,0.0251,0.0251,retain,
+centre,0.0249,0.01992,penalize,common word with low domain score
+instance,0.0249,0.01992,penalize,common word with low domain score
+msme,0.0248,0.0248,retain,
+company secretary,0.0248,0.0248,retain,
+ongoing basis,0.0246,0.0246,retain,
+indian institute,0.0246,0.0246,retain,
+power,0.0245,0.0196,penalize,common word with low domain score
+response,0.0244,0.01952,penalize,common word with low domain score
+accrual basis,0.0244,0.0244,retain,
+leadership,0.0243,0.01944,penalize,common word with low domain score
+core,0.0243,0.01944,penalize,common word with low domain score
+transfer,0.024,0.0192,penalize,common word with low domain score
+foreign office,0.0239,0.0239,retain,
+business correspondent,0.0238,0.0238,retain,
+reinsurance,0.0238,0.0238,retain,
+exercise,0.0237,0.01896,penalize,common word with low domain score
+position,0.0237,0.01896,penalize,common word with low domain score
+improvement,0.0236,0.0236,retain,
+practice,0.0236,0.01888,penalize,common word with low domain score
+availability,0.0236,0.0236,retain,
+derivative transaction,0.0236,0.0236,retain,
+profitability,0.0235,0.0235,retain,
+fee,0.0235,0.0188,penalize,common word with low domain score
+partner,0.0234,0.01872,penalize,common word with low domain score
+input,0.0234,0.0234,retain,
+class,0.0231,0.01848,penalize,common word with low domain score
+rate,0.0231,0.01848,penalize,common word with low domain score
+actuarial valuation,0.023,0.023,retain,
+view,0.0228,0.01824,penalize,common word with low domain score
+affair,0.0228,0.0228,retain,
+accuracy,0.0227,0.0227,retain,
+livelihood,0.0227,0.0227,retain,
+exercise price,0.0227,0.0227,retain,
+host country regulation,0.0227,0.0227,retain,
+adoption,0.0226,0.0226,retain,
+arrangement,0.0226,0.0226,retain,
+reward,0.0223,0.0223,retain,
+work,0.0223,0.01784,penalize,common word with low domain score
+evaluation,0.0222,0.0222,retain,
+future viability,0.0222,0.0222,retain,
+recommendation,0.0221,0.0221,retain,
+expertise,0.022,0.022,retain,
+healthcare,0.0218,0.0218,retain,
+group entity,0.0218,0.0218,retain,
+discussion,0.0215,0.0172,penalize,common word with low domain score
+stock option,0.0213,0.0213,retain,
+material related party transaction,0.0213,0.0213,retain,
+defined contribution plan,0.0213,0.0213,retain,
+exchange,0.0212,0.01696,penalize,common word with low domain score
+relationship,0.0212,0.01696,penalize,common word with low domain score
+treasury,0.0212,0.0212,retain,
+basis point,0.0211,0.0211,retain,
+tool,0.021,0.0168,penalize,common word with low domain score
+debt,0.021,0.0168,penalize,common word with low domain score
+range,0.0209,0.01672,penalize,common word with low domain score
+pillar,0.0207,0.0207,retain,
+work related hazard,0.0205,0.0205,retain,
+importance,0.0203,0.01624,penalize,common word with low domain score
+presence,0.0203,0.01624,penalize,common word with low domain score
+safety,0.0202,0.01616,penalize,common word with low domain score
+debenture,0.0201,0.0201,retain,
+foreign exchange,0.02,0.02,retain,
+accessibility,0.0199,0.0199,retain,
+right,0.0199,0.01592,penalize,common word with low domain score
+aggregate,0.0199,0.0199,retain,
+provisioning,0.0198,0.0198,retain,
+central government,0.0198,0.0198,retain,
+employee stock option,0.0197,0.0197,retain,
+action,0.0196,0.01568,penalize,common word with low domain score
+institution,0.0196,0.0196,retain,
+accounting,0.0196,0.0196,retain,
+notice,0.0195,0.0156,penalize,common word with low domain score
+new york stock exchange,0.0195,0.0195,retain,
+operating effectiveness,0.0195,0.0195,retain,
+job band,0.0194,0.0194,retain,
+material respect,0.0194,0.0194,retain,
+relationship manager,0.0193,0.0193,retain,
+succession planning,0.0193,0.0193,retain,
+deputy managing director,0.0193,0.0193,retain,
+ministry,0.0192,0.01536,penalize,common word with low domain score
+integral part,0.0192,0.0192,retain,
+health,0.0191,0.01528,penalize,common word with low domain score
+diminution,0.0191,0.0191,retain,
+financial reporting,0.0191,0.0191,retain,
+accounting policy,0.019,0.019,retain,
+amalgamation,0.0188,0.0188,retain,
+digitalisation,0.0188,0.0188,retain,
+reach,0.0188,0.01504,penalize,common word with low domain score
+finance,0.0188,0.01504,penalize,common word with low domain score
+facility,0.0187,0.01496,penalize,common word with low domain score
+integrated annual report,0.0187,0.0187,retain,
+upi,0.0186,0.0186,retain,
+society,0.0186,0.01488,penalize,common word with low domain score
+holistic rural development programme,0.0186,0.0186,retain,
+diversity,0.0185,0.0185,retain,
+insurance,0.0185,0.0148,penalize,common word with low domain score
+decade,0.0184,0.01472,penalize,common word with low domain score
+decision,0.0184,0.01472,penalize,common word with low domain score
+reliability,0.0184,0.0184,retain,
+emission,0.0183,0.0183,retain,
+behalf,0.0183,0.0183,retain,
+vendor,0.0183,0.0183,retain,
+capability,0.0182,0.0182,retain,
+grievance,0.0182,0.0182,retain,
+ethical requirement,0.0182,0.0182,retain,
+analysis,0.0181,0.01448,penalize,common word with low domain score
+woman,0.0181,0.01448,penalize,common word with low domain score
+record,0.0181,0.01448,penalize,common word with low domain score
+aif,0.0181,0.0181,retain,
+concern,0.0179,0.01432,penalize,common word with low domain score
+fair,0.0179,0.01432,penalize,common word with low domain score
+design,0.0179,0.01432,penalize,common word with low domain score
+method,0.0179,0.01432,penalize,common word with low domain score
+secretarial record,0.0179,0.0179,retain,
+postal ballot,0.0179,0.0179,retain,
+cash,0.0178,0.01424,penalize,common word with low domain score
+economic decision,0.0178,0.0178,retain,
+key managerial personnel,0.0178,0.0178,retain,
+limit,0.0177,0.01416,penalize,common word with low domain score
+accretion,0.0177,0.0177,retain,
+program,0.0176,0.01408,penalize,common word with low domain score
+convenience,0.0176,0.0176,retain,
+atm,0.0176,0.0176,retain,
+self help group,0.0176,0.0176,retain,
+comprehensive suite,0.0176,0.0176,retain,
+manner,0.0175,0.014,penalize,common word with low domain score
+step,0.0175,0.014,penalize,common word with low domain score
+environmental impact,0.0174,0.0174,retain,
+operational resilience,0.0174,0.0174,retain,
+policy rate,0.0173,0.0173,retain,
+hedging instrument,0.0172,0.0172,retain,
+multiple channel,0.0172,0.0172,retain,
+participation,0.0171,0.0171,retain,
+productivity,0.0171,0.0171,retain,
+parameter,0.017,0.017,retain,
+amortisation,0.017,0.017,retain,
+competitive advantage,0.0169,0.0169,retain,
+inflation,0.0167,0.0167,retain,
+defined benefit plan,0.0166,0.0166,retain,
+restricted stock units,0.0166,0.0166,retain,
+automation,0.0165,0.0165,retain,
+quantum,0.0165,0.0165,retain,
+simplicity,0.0163,0.0163,retain,
+kaizad bharucha,0.0163,0.0163,retain,
+contract period,0.0163,0.0163,retain,
+relation,0.0162,0.0162,retain,
+graded manner,0.0162,0.0162,retain,
+collateral,0.0161,0.0161,retain,
+merchant,0.0161,0.0161,retain,
+strength,0.0161,0.01288,penalize,common word with low domain score
+indian economy,0.0161,0.0161,retain,
+maintenance,0.0161,0.01288,penalize,common word with low domain score
+material uncertainty,0.0161,0.0161,retain,
+corruption,0.016,0.016,retain,
+verification,0.016,0.016,retain,
+amendment,0.016,0.016,retain,
+bhavesh zaveri,0.016,0.016,retain,
+purchase,0.0159,0.01272,penalize,common word with low domain score
+impairment,0.0159,0.0159,retain,
+appropriateness,0.0159,0.0159,retain,
+payzapp,0.0158,0.0158,retain,
+document,0.0158,0.01264,penalize,common word with low domain score
+business unit,0.0158,0.0158,retain,
+normal course,0.0158,0.0158,retain,
+professional judgment,0.0158,0.0158,retain,
+execution,0.0157,0.0157,retain,
+remaining period,0.0157,0.0157,retain,
+depreciation,0.0156,0.0156,retain,
+transition,0.0155,0.0155,retain,
+annual general meeting,0.0155,0.0155,retain,
+commercial paper,0.0155,0.0155,retain,
+learning,0.0154,0.01232,penalize,common word with low domain score
+village,0.0154,0.01232,penalize,common word with low domain score
+stress testing,0.0154,0.0154,retain,
+cash variable pay,0.0154,0.0154,retain,
+entire amount,0.0154,0.0154,retain,
+financial reporting process,0.0154,0.0154,retain,
+agriculture,0.0153,0.0153,retain,
+content,0.0153,0.01224,penalize,common word with low domain score
+national stock exchange,0.0153,0.0153,retain,
+employee welfare trust,0.0153,0.0153,retain,
+capacity,0.0152,0.01216,penalize,common word with low domain score
+small and marginal farmer,0.0152,0.0152,retain,
+auditor judgement,0.0152,0.0152,retain,
+auditor,0.0151,0.0151,retain,
+trade,0.015,0.012,penalize,common word with low domain score
+complexity,0.015,0.015,retain,
+ease,0.015,0.015,retain,
+trade finance,0.015,0.015,retain,
+annum,0.015,0.015,retain,
+consistency,0.0149,0.0149,retain,
+specified period,0.0149,0.0149,retain,
+chakraborty,0.0148,0.0148,retain,
+session,0.0148,0.01184,penalize,common word with low domain score
+goal,0.0147,0.01176,penalize,common word with low domain score
+price,0.0147,0.01176,penalize,common word with low domain score
+chairperson,0.0147,0.0147,retain,
+financial service,0.0147,0.0147,retain,
+depository participant,0.0147,0.0147,retain,
+human right,0.0147,0.0147,retain,
+low carbon economy,0.0147,0.0147,retain,
+card,0.0146,0.01168,penalize,common word with low domain score
+statutory auditor,0.0146,0.0146,retain,
+adjustment,0.0145,0.0145,retain,
+financed emission,0.0145,0.0145,retain,
+attention,0.0145,0.0116,penalize,common word with low domain score
+external agency,0.0145,0.0145,retain,
+carbon neutrality,0.0145,0.0145,retain,
+scope 2 emission,0.0145,0.0145,retain,
+constant yield basis,0.0145,0.0145,retain,
+realisation basis,0.0145,0.0145,retain,
+protection,0.0144,0.01152,penalize,common word with low domain score
+corrective action,0.0144,0.0144,retain,
+declaration,0.0144,0.0144,retain,
+miscellaneous provisions act,0.0144,0.0144,retain,
+norm,0.0144,0.0144,retain,
+party,0.0143,0.01144,penalize,common word with low domain score
+pension,0.0143,0.0143,retain,
+conflict,0.0143,0.01144,penalize,common word with low domain score
+performance rating,0.0143,0.0143,retain,
+emphasis,0.0142,0.0142,retain,
+physical form,0.0142,0.0142,retain,
+public disclosure,0.0141,0.0141,retain,
+choice,0.014,0.0112,penalize,common word with low domain score
+product offering,0.014,0.014,retain,
+app,0.0139,0.01112,penalize,common word with low domain score
+resource,0.0139,0.0139,retain,
+completion,0.0139,0.0139,retain,
+defence,0.0139,0.01112,penalize,common word with low domain score
+good practice,0.0139,0.0139,retain,
+grant date,0.0139,0.0139,retain,
+remuneration policy,0.0139,0.0139,retain,
+exercise period,0.0139,0.0139,retain,
+currency,0.0138,0.0138,retain,
+rpmc,0.0137,0.0137,retain,
+continuous improvement,0.0137,0.0137,retain,
+constitution,0.0137,0.01096,penalize,common word with low domain score
+service first culture,0.0137,0.0137,retain,
+institute,0.0136,0.01088,penalize,common word with low domain score
+principal,0.0136,0.01088,penalize,common word with low domain score
+annual contribution,0.0136,0.0136,retain,
+business continuity programme,0.0136,0.0136,retain,
+unpublished price sensitive information,0.0136,0.0136,retain,
+house,0.0135,0.0108,penalize,common word with low domain score
+context,0.0135,0.0108,penalize,common word with low domain score
+hereinafter,0.0135,0.0135,retain,
+high trading volume,0.0135,0.0135,retain,
+synergy,0.0134,0.0134,retain,
+department,0.0134,0.01072,penalize,common word with low domain score
+data centre,0.0134,0.0134,retain,
+applicable regulation,0.0134,0.0134,retain,
+interactive voice response,0.0134,0.0134,retain,
+contingency,0.0133,0.0133,retain,
+cash recycler machine,0.0133,0.0133,retain,
+city,0.0132,0.01056,penalize,common word with low domain score
+talent,0.0132,0.01056,penalize,common word with low domain score
+renewable energy,0.0132,0.0132,retain,
+reverse repo,0.0132,0.0132,retain,
+staff,0.0132,0.01056,penalize,common word with low domain score
+going concern,0.0132,0.0132,retain,
+workshop,0.0131,0.0131,retain,
+gain,0.0131,0.01048,penalize,common word with low domain score
+local regulation,0.0131,0.0131,retain,
+foundation,0.013,0.0104,penalize,common word with low domain score
+material topic,0.013,0.013,retain,
+mitigation,0.013,0.013,retain,
+guiding principle,0.013,0.013,retain,
+overseas location,0.013,0.013,retain,
+money,0.0129,0.01032,penalize,common word with low domain score
+geography,0.0129,0.0129,retain,
+minute,0.0129,0.01032,penalize,common word with low domain score
+agenda,0.0129,0.0129,retain,
+functioning,0.0129,0.0129,retain,
+skill development,0.0129,0.0129,retain,
+qualification,0.0129,0.0129,retain,
+training,0.0128,0.01024,penalize,common word with low domain score
+chartered accountant,0.0128,0.0128,retain,
+reporting date,0.0128,0.0128,retain,
+industry good practice,0.0128,0.0128,retain,
+citizen,0.0127,0.0127,retain,
+assumption,0.0127,0.0127,retain,
+machine learning,0.0127,0.0127,retain,
+reduction,0.0127,0.0127,retain,
+related disclosure,0.0127,0.0127,retain,
+auditing,0.0127,0.0127,retain,
+lease term,0.0127,0.0127,retain,
+wholetime director,0.0127,0.0127,retain,
+methodology,0.0126,0.0126,retain,
+vulnerability,0.0126,0.0126,retain,
+water conservation,0.0126,0.0126,retain,
+domestic operation,0.0126,0.0126,retain,
+explanation,0.0126,0.0126,retain,
+requisite approval,0.0126,0.0126,retain,
+genai,0.0125,0.0125,retain,
+factor,0.0125,0.01,penalize,common word with low domain score
+care,0.0125,0.01,penalize,common word with low domain score
+pensioner,0.0124,0.0124,retain,
+excess,0.0124,0.0124,retain,
+global headwind,0.0124,0.0124,retain,
+multi national corporations,0.0124,0.0124,retain,
+unrealised gain,0.0124,0.0124,retain,
+economy,0.0123,0.00984,penalize,common word with low domain score
+enterprise,0.0123,0.0123,retain,
+diverse range,0.0123,0.0123,retain,
+group company,0.0123,0.0123,retain,
+incident,0.0122,0.00976,penalize,common word with low domain score
+moderation,0.0122,0.0122,retain,
+sub,0.0122,0.00976,penalize,common word with low domain score
+deferral arrangement,0.0122,0.0122,retain,
+key role,0.0122,0.0122,retain,
+micromarket,0.0122,0.0122,retain,
+business line,0.0122,0.0122,retain,
+chief data officer,0.0122,0.0122,retain,
+default,0.0121,0.0121,retain,
+key assumption,0.0121,0.0121,retain,
+reasonable basis,0.0121,0.0121,retain,
+master direction,0.0121,0.0121,retain,
+nse,0.012,0.012,retain,
+launch,0.012,0.0096,penalize,common word with low domain score
+hand,0.012,0.0096,penalize,common word with low domain score
+touchpoint,0.012,0.012,retain,
+confirmation,0.012,0.012,retain,
+target,0.012,0.0096,penalize,common word with low domain score
+cash flow,0.012,0.012,retain,
+financial result,0.012,0.012,retain,
+prudent basis,0.012,0.012,retain,
+challenge,0.0119,0.00952,penalize,common word with low domain score
+agility,0.0119,0.0119,retain,
+relevance,0.0119,0.0119,retain,
+movement,0.0119,0.00952,penalize,common word with low domain score
+business activity,0.0119,0.0119,retain,
+operational excellence,0.0119,0.0119,retain,
+supervision,0.0119,0.0119,retain,
+turnaround time,0.0117,0.0117,retain,
+measurement,0.0117,0.0117,retain,
+candidate,0.0116,0.00928,penalize,common word with low domain score
+voice,0.0116,0.00928,penalize,common word with low domain score
+creation,0.0116,0.00928,penalize,common word with low domain score
+extended producer responsibility,0.0116,0.0116,retain,
+financial sector,0.0116,0.0116,retain,
+private player,0.0116,0.0116,retain,
+new product,0.0116,0.0116,retain,
+valuation date,0.0116,0.0116,retain,
+qualitative factor,0.0116,0.0116,retain,
+website,0.0115,0.0092,penalize,common word with low domain score
+consultation,0.0115,0.0115,retain,
+continuity,0.0115,0.0115,retain,
+source,0.0115,0.0092,penalize,common word with low domain score
+duty,0.0115,0.0092,penalize,common word with low domain score
+dubai international financial centre,0.0115,0.0115,retain,
+email,0.0114,0.00912,penalize,common word with low domain score
+introduction,0.0114,0.00912,penalize,common word with low domain score
+ind as,0.0114,0.0114,retain,
+marginal standing facility,0.0114,0.0114,retain,
+monthly basis,0.0114,0.0114,retain,
+redemption,0.0113,0.0113,retain,
+head,0.0113,0.00904,penalize,common word with low domain score
+regional language,0.0113,0.0113,retain,
+speed,0.0113,0.00904,penalize,common word with low domain score
+saving,0.0113,0.00904,penalize,common word with low domain score
+national company law tribunal,0.0113,0.0113,retain,
+feature,0.0112,0.00896,penalize,common word with low domain score
+belief,0.0112,0.0112,retain,
+topic,0.0112,0.0112,retain,
+financing,0.0112,0.0112,retain,
+correctness,0.0112,0.0112,retain,
+csp,0.0112,0.0112,retain,
+email address,0.0112,0.0112,retain,
+connection,0.0112,0.00896,penalize,common word with low domain score
+size,0.0112,0.00896,penalize,common word with low domain score
+brand,0.0111,0.00888,penalize,common word with low domain score
+leadership development,0.0111,0.0111,retain,
+query,0.0111,0.0111,retain,
+consolidation,0.0111,0.0111,retain,
+looking statement,0.0111,0.0111,retain,
+loss limit,0.0111,0.0111,retain,
+necessary action,0.0111,0.0111,retain,
+remote area,0.0111,0.0111,retain,
+senior citizen,0.0111,0.0111,retain,
+agreement,0.011,0.0088,penalize,common word with low domain score
+cash management,0.011,0.011,retain,
+frequency,0.011,0.011,retain,
+structure,0.011,0.0088,penalize,common word with low domain score
+comprehensive bouquet,0.011,0.011,retain,
+foreign exchange contract,0.011,0.011,retain,
+subsequent revision,0.011,0.011,retain,
+hqla,0.0109,0.0109,retain,
+hdbfsl,0.0109,0.0109,retain,
+ceo,0.0109,0.0109,retain,
+financial stability,0.0109,0.0109,retain,
+assurance function,0.0109,0.0109,retain,
+santhosh keshavan,0.0109,0.0109,retain,
+virtue,0.0109,0.0109,retain,
+delivery,0.0108,0.00864,penalize,common word with low domain score
+interaction,0.0108,0.0108,retain,
+influence,0.0108,0.00864,penalize,common word with low domain score
+ipo,0.0108,0.0108,retain,
+appreciation,0.0108,0.0108,retain,
+atal pension yojana,0.0108,0.0108,retain,
+regular basis,0.0108,0.0108,retain,
+counterparty,0.0107,0.0107,retain,
+forefront,0.0107,0.0107,retain,
+material,0.0107,0.00856,penalize,common word with low domain score
+rural development,0.0107,0.0107,retain,
+onboarding,0.0106,0.0106,retain,
+workplace,0.0106,0.0106,retain,
+datum privacy,0.0106,0.0106,retain,
+marketing,0.0106,0.00848,penalize,common word with low domain score
+business segment,0.0106,0.0106,retain,
+critical area,0.0106,0.0106,retain,
+certification,0.0105,0.0105,retain,
+revaluation,0.0105,0.0105,retain,
+settlement,0.0105,0.0105,retain,
+automated teller machine,0.0105,0.0105,retain,
+forward rate agreement,0.0105,0.0105,retain,
+policyholder,0.0105,0.0105,retain,
+commencement,0.0105,0.0105,retain,
+efficacy,0.0105,0.0105,retain,
+essential service,0.0105,0.0105,retain,
+respective country,0.0105,0.0105,retain,
+st august,0.0105,0.0105,exclude,malformed ordinal fragment
+maharashtra,0.0104,0.0104,retain,
+reporting bank,1.0,1.0,retain,protected structural concept

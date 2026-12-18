@@ -1,0 +1,13 @@
+﻿metric,concept,match_type,matched_label,score,status,mapping_type,reason
+advances,advance,exact_name,advances,100.0,accepted,lexical_match,Automatic lexical alignment
+borrowings,borrowing,exact_name,borrowings,100.0,accepted,lexical_match,Automatic lexical alignment
+crar,capital adequacy ratio,kpi_variant,capital adequacy ratio,100.0,accepted,lexical_match,Automatic lexical alignment
+deposits,deposit,exact_name,deposits,100.0,accepted,lexical_match,Automatic lexical alignment
+investments,investment,exact_name,investments,100.0,accepted,lexical_match,Automatic lexical alignment
+lcr,liquidity coverage ratio,exact_name,lcr,100.0,accepted,lexical_match,Automatic lexical alignment
+net_interest_income,net interest income,exact_name,net_interest_income,100.0,accepted,lexical_match,Automatic lexical alignment
+net_profit,net profit,exact_name,net_profit,100.0,accepted,lexical_match,Automatic lexical alignment
+nim,net interest margin,exact_name,nim,100.0,accepted,lexical_match,Automatic lexical alignment
+nsfr,net stable funding ratio,exact_name,nsfr,100.0,accepted,lexical_match,Automatic lexical alignment
+provisions,provision,exact_name,provisions,100.0,accepted,lexical_match,Automatic lexical alignment
+total_assets,total asset,exact_name,total_assets,100.0,accepted,lexical_match,Automatic lexical alignment

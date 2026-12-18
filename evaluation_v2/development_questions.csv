@@ -1,0 +1,26 @@
+id,category,question
+D01,numeric,What was SBI standalone net profit in FY2025?
+D02,numeric,What was HDFC Bank FY2025 net interest margin?
+D03,numeric,What was ICICI Bank FY2025 standalone profit after tax in crore?
+D04,numeric,What was SBI CASA ratio at March 2025?
+D05,numeric,What was HDFC Bank capital adequacy ratio at March 2025?
+D06,narrative,How does SBI deliver last-mile financial services?
+D07,narrative,What is the purpose of HDFC Bank Hollow the Core programme?
+D08,narrative,How does ICICI Bank describe its Customer 360 approach?
+D09,narrative,How does SBI plan to improve operational efficiency?
+D10,narrative,What environmental projects does HDFC Bank exclude from financing?
+D11,cross_bank,Compare SBI and HDFC Bank FY2025 net profit in crore.
+D12,cross_bank,Compare ICICI and HDFC FY2025 net interest margins.
+D13,cross_bank,Compare SBI and HDFC approaches to reaching underserved customers.
+D14,cross_bank,Compare SBI and ICICI approaches to digital customer service.
+D15,cross_bank,Compare SBI and HDFC gross NPA ratios at March 2025.
+D16,multi_hop,How do SBI customer service points connect government account opening with last-mile access?
+D17,multi_hop,How did HDFC Bank loan growth strategy support its post-merger funding adjustment?
+D18,multi_hop,How does ICICI SHG lending connect banking access to women entrepreneurship?
+D19,multi_hop,How do HDFC security testing and monitoring support operational resilience?
+D20,multi_hop,How does SBI green financing connect to its sustainability goals?
+D21,numeric_narrative,What was SBI FY2025 capital adequacy ratio and what factors supported capital ratios?
+D22,numeric_narrative,What was HDFC credit-deposit ratio at March 2025 and how did it change after merger?
+D23,numeric_narrative,How many women had ICICI SHG lending reached and what services were offered?
+D24,numeric_narrative,How many YONO feature enhancements did SBI report and name two examples.
+D25,numeric_narrative,What was HDFC FY2025 deposit growth and what was its loan growth strategy?

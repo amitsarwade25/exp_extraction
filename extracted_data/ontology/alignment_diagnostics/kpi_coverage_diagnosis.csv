@@ -1,0 +1,42 @@
+﻿metric,alignment_status,raw_hits,table_hits,non_table_hits,evidence_hits,SBI_hits,ICICI_hits,HDFC_hits,candidate_matches,candidate_statuses,probable_cause
+advances,accepted,586,280,306,103,185,211,190,,,aligned
+book_value_per_share,unmapped,4,3,1,0,1,2,1,,,preprocessing_or_sentence_filter
+borrowings,accepted,143,75,68,31,36,68,39,borrowing,retained,aligned
+casa_ratio,unmapped,22,2,20,4,8,10,4,casa,below_min_freq,minimum_frequency
+cash_from_financing,unmapped,0,0,0,0,0,0,0,,,no_literal_occurrence
+cash_from_investing,unmapped,0,0,0,0,0,0,0,,,no_literal_occurrence
+cash_from_operations,unmapped,0,0,0,0,0,0,0,,,no_literal_occurrence
+cet1,unmapped,22,15,7,4,16,6,0,cet 1 ratio,below_min_freq,minimum_frequency
+cost_to_income,unmapped,13,4,9,4,2,2,9,,,candidate_extraction_or_normalization
+cost_to_income_reported,unmapped,23,6,17,8,4,2,17,,,candidate_extraction_or_normalization
+crar,accepted,62,21,41,16,15,34,13,capital adequacy ratio | car | crar | total capital adequacy ratio,below_min_freq | retained,aligned
+credit_cost,unmapped,1,0,1,1,1,0,0,credit cost,below_min_freq,minimum_frequency
+credit_deposit_ratio,unmapped,3,0,3,1,0,0,3,credit deposit ratio,below_min_freq,minimum_frequency
+credit_deposit_ratio_reported,unmapped,7,0,7,3,3,0,4,credit deposit ratio,below_min_freq,minimum_frequency
+deposits,accepted,444,204,239,89,152,135,157,deposit,retained,aligned
+dividend_per_share,unmapped,9,5,4,0,1,1,7,,,preprocessing_or_sentence_filter
+eps_basic,unmapped,33,12,21,1,10,15,8,basic earning per share,below_min_freq,minimum_frequency
+eps_diluted,unmapped,30,17,13,1,10,12,8,,,candidate_extraction_or_normalization
+gross_npa_ratio,unmapped,14,7,7,2,3,3,8,gross npa ratio,below_min_freq,minimum_frequency
+interest_earned,unmapped,31,13,18,2,7,8,16,,,candidate_extraction_or_normalization
+interest_expended,unmapped,17,13,4,0,5,8,4,,,preprocessing_or_sentence_filter
+investments,accepted,1066,453,613,159,320,353,393,investment,retained,aligned
+lcr,accepted,59,10,49,21,21,10,28,liquidity coverage ratio,retained,aligned
+leverage_ratio,unmapped,14,9,5,1,9,2,3,leverage ratio,below_min_freq,minimum_frequency
+net_interest_income,accepted,46,15,31,10,10,24,12,net interest income,retained,aligned
+net_npa_amount,unmapped,36,19,17,4,15,13,8,net non performing assets | net npa,below_min_freq,minimum_frequency
+net_npa_ratio,unmapped,14,7,7,1,4,6,4,,,candidate_extraction_or_normalization
+net_profit,accepted,127,57,70,8,51,50,26,net profit,retained,aligned
+nim,accepted,28,9,19,6,2,17,9,net interest margin | nim,below_min_freq | retained,aligned
+nsfr,review,57,28,29,15,45,0,12,net stable funding ratio | nsfr,retained,ambiguous_alignment
+operating_expenses,unmapped,48,20,28,1,10,32,6,operating expense,below_min_freq,minimum_frequency
+operating_profit,unmapped,31,17,14,3,7,22,2,operating profit,below_min_freq,minimum_frequency
+other_income,unmapped,43,16,27,4,13,12,18,,,candidate_extraction_or_normalization
+pcr_excl_auca,unmapped,19,10,9,1,11,5,3,provision coverage ratio,below_min_freq,minimum_frequency
+profit_before_tax,unmapped,29,8,21,6,1,25,3,,,candidate_extraction_or_normalization
+provision_coverage_ratio,unmapped,14,6,8,1,6,5,3,provision coverage ratio,below_min_freq,minimum_frequency
+provisions,accepted,703,198,503,119,197,283,223,provision,retained,aligned
+roa,unmapped,24,10,14,2,8,7,9,return on asset,below_min_freq,minimum_frequency
+roe,unmapped,17,8,9,2,3,6,8,roe,below_min_freq,minimum_frequency
+tier1,unmapped,8,4,4,0,3,4,1,,,preprocessing_or_sentence_filter
+total_assets,accepted,67,33,34,7,17,31,19,total asset,retained,aligned
