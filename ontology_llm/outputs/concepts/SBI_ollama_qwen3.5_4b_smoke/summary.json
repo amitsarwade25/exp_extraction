@@ -1,0 +1,11 @@
+{
+ "model": "ollama:qwen3.5:4b",
+ "chunks_ok": 3,
+ "chunks_failed": [],
+ "mentions": 26,
+ "distinct_names": 26,
+ "quotes_verified": 15,
+ "mean_seconds_prose": 639.0,
+ "mean_seconds_table": 264.9,
+ "estimated_hours_whole_bank": 46.4
+}

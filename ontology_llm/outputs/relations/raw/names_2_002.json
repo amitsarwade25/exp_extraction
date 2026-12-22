@@ -1,0 +1,9 @@
+{
+ "hash": "8e09492886db93598f5eab4ce48aa804a412502bd90adfbdc478931e2e80e6f9",
+ "response": "{\n  \"groups\": [\n    {\n      \"canonical\": \"raises\",\n      \"members\": [\n        \"raises\"\n      ]\n    },\n    {\n      \"canonical\": \"receives\",\n      \"members\": [\n        \"receives\"\n      ]\n    },\n    {\n      \"canonical\": \"recognises\",\n      \"members\": [\n        \"recognises\"\n      ]\n    },\n    {\n      \"canonical\": \"relates to\",\n      \"members\": [\n        \"relates to\"\n      ]\n    },\n    {\n      \"canonical\": \"reports\",\n      \"members\": [\n        \"reports\"\n      ]\n    },\n    {\n      \"canonical\": \"reversed\",\n      \"members\": [\n        \"reversed\",\n        \"reversed to\"\n      ]\n    },\n    {\n      \"canonical\": \"sold\",\n      \"members\": [\n        \"sold\"\n      ]\n    },\n    {\n      \"canonical\": \"supports\",\n      \"members\": [\n        \"supports\"\n      ]\n    },\n    {\n      \"canonical\": \"undergo\",\n      \"members\": [\n        \"undergo\"\n      ]\n    },\n    {\n      \"canonical\": \"uses\",\n      \"members\": [\n        \"uses\"\n      ]\n    },\n    {\n      \"canonical\": \"was paid\",\n      \"members\": [\n        \"was paid\"\n      ]\n    }\n  ]\n}",
+ "stats": {
+  "input_tokens": 147,
+  "output_tokens": 338,
+  "seconds": 6.2
+ }
+}

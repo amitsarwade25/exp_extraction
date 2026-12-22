@@ -1,0 +1,9 @@
+{
+ "prompt_hash": "362ef3776c8b80252d2a304db50387029f1950bfe0050cfb695614a5b0840b81",
+ "response": "{\n  \"concepts\": [\n    {\n      \"name\": \"defined benefit obligation\",\n      \"definition\": \"The Bank has recognised long-term defined benefit obligations for its employees on actuarial basis.\",\n      \"evidence_id\": \"SBI-03911\",\n      \"quote\": \"Valuation of employees’ defined benefit obligations\"\n    },\n    {\n      \"name\": \"actuarial valuation\",\n      \"definition\": \"The Bank makes periodic contributions to fund administered by Trustees based on an independent external actuarial valuation carried out annually.\",\n      \"evidence_id\": \"SBI-03911\",\n      \"quote\": \"actuarial valuation\"\n    },\n    {\n      \"name\": \"projected unit credit method\",\n      \"definition\": \"The cost of providing unfunded long-term benefits is determined using the projected unit credit method with actuarial valuations being carried out at each Balance Sheet date.\",\n      \"evidence_id\": \"SBI-03911\",\n      \"quote\": \"projected unit credit method\"\n    },\n    {\n      \"name\": \"information technology system\",\n      \"definition\": \"\",\n      \"evidence_id\": \"SBI-03911\",\n      \"quote\": \"Information Technology systems and controls (IT Controls)\"\n    }\n  ]\n}",
+ "stats": {
+  "input_tokens": 1557,
+  "output_tokens": 292,
+  "seconds": 1.7
+ }
+}

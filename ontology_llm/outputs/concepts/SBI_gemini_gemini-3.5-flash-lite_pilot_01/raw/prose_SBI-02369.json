@@ -1,0 +1,9 @@
+{
+ "prompt_hash": "2f1d9cca57bd8cb6178d3d2307ee7dfcf459863cb28eb91a2f5f3e25d61bc89c",
+ "response": "{\n  \"concepts\": [\n    {\n      \"name\": \"financial statement\",\n      \"definition\": \"The preparation of financial statements requires the management to make estimates and assumptions that are considered in the reported amount of assets and liabilities (including contingent liabilities) as of the date of the financial statements and the reported income and expenses during the reporting period.\",\n      \"evidence_id\": \"SBI-02369\",\n      \"quote\": \"The preparation of financial statements requires the management to make estimates and assumptions that are considered in the reported amount of assets and liabilities (including contingent liabilities) as of the date of the financial statements and the reported income and expenses during the reporting period.\"\n    },\n    {\n      \"name\": \"accounting estimate\",\n      \"definition\": \"Any revision to the accounting estimates is recognised prospectively from the period of change unless otherwise stated.\",\n      \"evidence_id\": \"SBI-02369\",\n      \"quote\": \"Any revision to the accounting estimates is recognised prospectively from the period of change unless otherwise stated.\"\n    },\n    {\n      \"name\": \"investment\",\n      \"definition\": \"Investments are accounted for in accordance with the extant RBI guidelines on investment classification and valuation, as given below.\",\n      \"evidence_id\": \"SBI-02386\",\n      \"quote\": \"Investments are accounted for in accordance with the extant RBI guidelines on investment classification and valuation, as given below:\"\n    }\n  ]\n}",
+ "stats": {
+  "input_tokens": 3256,
+  "output_tokens": 318,
+  "seconds": 1.6
+ }
+}

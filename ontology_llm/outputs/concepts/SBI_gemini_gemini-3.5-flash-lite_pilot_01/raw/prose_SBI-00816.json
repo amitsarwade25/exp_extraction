@@ -1,0 +1,9 @@
+{
+ "prompt_hash": "916f0e03383bbc35e4ee0e0783cc4f9517df942138da88ed2002798f22c2d32e",
+ "response": "{\n  \"concepts\": [\n    {\n      \"name\": \"current account deposit\",\n      \"definition\": \"Current account deposits are low-cost and boost our net interest margins and profitability.\",\n      \"evidence_id\": \"SBI-00816\",\n      \"quote\": \"Current account deposits are low-cost and boost our net interest margins and profitability.\"\n    }\n  ]\n}",
+ "stats": {
+  "input_tokens": 3108,
+  "output_tokens": 88,
+  "seconds": 1.3
+ }
+}

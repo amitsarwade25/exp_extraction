@@ -1,0 +1,9 @@
+{
+ "prompt_hash": "ca4e921293adf9d3e949dd192e59681b4b5cfba33b02396218c01e33f6565949",
+ "response": "{\n  \"concepts\": [\n    {\n      \"name\": \"human capital\",\n      \"definition\": \"Continuously investing in human capital is critical for achieving consistency in performance, employee productivity and overall resilience.\",\n      \"evidence_id\": \"SBI-00229\",\n      \"quote\": \"Continuously investing in human capital is critical for achieving consistency in performance, employee productivity and overall resilience.\"\n    },\n    {\n      \"name\": \"corporate social responsibility\",\n      \"definition\": \"Your Bank pioneered corporate social responsibility as ‘Innovative Banking’ nearly five decades ago, establishing a legacy of empowering marginalised communities.\",\n      \"evidence_id\": \"SBI-00231\",\n      \"quote\": \"Your Bank pioneered corporate social responsibility as ‘Innovative Banking’ nearly five decades ago, establishing a legacy of empowering marginalised communities.\"\n    }\n  ]\n}",
+ "stats": {
+  "input_tokens": 2730,
+  "output_tokens": 187,
+  "seconds": 2.0
+ }
+}

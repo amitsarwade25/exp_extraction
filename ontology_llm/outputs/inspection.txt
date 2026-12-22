@@ -1,0 +1,243 @@
+===== HDFC_AR_25.md =====
+characters 2,023,083 | lines 18,510 | rough tokens 505,770
+undecodable characters 0
+headings by level {2: 851, 3: 661, 4: 405, 5: 23, 6: 3}
+  ## **HDFC BANK LIMITED**
+  #### **ORDINARY BUSINESS:**
+  ## **SPECIAL BUSINESS:**
+  ## **N O T I C E**
+  ### **NOTES**
+  #### **1. Explanatory Statement and Regulatory disclosures**
+  #### **2. Availability of Notice and Integrated Annual Report for FY 2024-25**
+  #### **3. Queries on Financial Statements**
+  #### **4. Receipt of Notice and Integrated Annual Report**
+  #### **5. Meeting through Video Conference**
+  ## **6. Deemed Venue**
+  ## **7. Procedure for registration of e-mail address by shareholder**
+  ## **8. Dividend Related Information**
+  ## **9. Tax Deducted at Source (TDS) on Dividend**
+  ## **10. E-voting and participation at the AGM through VC**
+  ### • **E-voting**
+  ## **Process and manner for remote e-voting and voting during the AGM and participation at th
+  ### **I. Process for e-voting**
+  ## **II. Process and manner of e-voting during the AGM**
+  ## **III. Process for Participation at the AGM through VC**
+  ## **IV. Password for e-voting:**
+  ## **N O T I C E**
+  ## **11. Inspection of Documents**
+  ## **NOTICE**
+  ### **12. Equity Shares of HDFC Limited transferred to escrow demat account**
+  ### **13. Updation of details**
+  ### **14. Nomination Facility**
+  ### **15. Dispute Resolution**
+  ## **EXPLANATORY STATEMENT PURSUANT TO SECTION 102(1) OF THE COMPANIES ACT, 2013 AND OTHER AP
+  ### **Resolution No. 4**
+  ### **Resolution No. 5**
+  ### **Resolution No. 6**
+  ## **N O T I C E**
+  ### **Profile of B S R & Co. LLP.**
+  ### **Profile of Batliboi & Purohit**
+  ### **Resolution No. 7**
+  ## **Resolution No. 8**
+  ## **N O T I C E**
+  ### **Profile of Bhandari & Associates**
+  ## **Additional information about Directors pursuant to Regulation 36 of the SEBI Listing Reg
+html comment: 0 []
+'page N' line: 0 []
+{N}---- marker: 0 []
+form feed: 0 []
+number alone on a line: 4 ['41', '121', '209']
+horizontal rule: 156 ['----', '----', '----']
+images 0
+HTML tables 516 (with merged cells 275) | pipe tables 0
+--- HTML table sample, preceding text ---
+same on the website of the RTA at the link <u>*https://hbemailregistration.datamaticsbpm.com*</u> so as to receive this Notice and Integrated Annual Report through electronic mode.
+
+It is clarified that for permanent registration, Members are requested to register their e-mail address as follows:
+--- table (first 1500 characters) ---
+<table><tr><td>Physical Mode</td><td>By sending the relevant documents to the RTA in Form ISR-1 available on the Bank’s website at https://www.hdfcbank.com/personal/about-<u>us/corporate-governance/shareholders-</u><u>information-and-helpdesk</u> and also on the website of the RTA at https://www.<u>datamaticsbpm.com/register-and-transfer-</u><u>agent/information-to-shareholders/</u></td></tr><tr><td>Electronic Mode</td><td>By contacting the Depository Participant (“DP”) and registering e-mail address and mobile number in demat account, as per the process advised by DP.</td></tr></table>
+--- HTML table sample, preceding text ---
+of total asset.*
+* *The Bank has presented gross unrealised gain on foreign exchange and derivative contracts under other assets and gross unrealised loss on foreign exchange and derivative contracts under other liabilities.*
+
+### **23. Non-banking assets acquired in satisfaction of claims (NBA)**
+--- table (first 1500 characters) ---
+<table><thead><tr><th colspan="3">(₹ crore)</th></tr><tr><th>Particulars</th><th>March 31, 2025</th><th>March 31, 2024</th></tr></thead><tbody><tr><td>Opening balance</td><td>1,248.92</td><td>63.06</td></tr><tr><td>Addition on amalgamation (Refer Schedule 18(1))</td><td>-</td><td>1,224.70</td></tr><tr><td>Additions during the year</td><td>3.90</td><td>17.93</td></tr><tr><td>Reductions during the year</td><td>153.22</td><td>56.77</td></tr><tr><td>Closing balance</td><td>1,099.60</td><td>1,248.92</td></tr><tr><td>Provision held at the beginning of the year</td><td>108.36</td><td>16.60</td></tr><tr><td>Addition on amalgamation (Refer Schedule 18(1))</td><td>-</td><td>92.03</td></tr><tr><td>Provision made during the year</td><td>-</td><td>-</td></tr><tr><td>Provision reversed during the year</td><td>-</td><td>0.27</td></tr><tr><td>Provision held at the end of the year</td><td>108.36</td><td>108.36</td></tr></tbody></table>
+--- HTML table sample, preceding text ---
+investor grievance redressal process and other matters concerning shareholders have been provided in detail under the Shareholders’ Information and Helpdesk on the Bank’s website.
+
+Further, details on the following matters are hosted on Bank’s website and can be accessed using the links mentioned:
+--- table (first 1500 characters) ---
+<table><thead><tr><th>Particulars</th><th>Weblink</th></tr></thead><tbody><tr><td>Investors' Grievances Contact and Escalation Matrix</td><td>https://www.hdfcbank.com/personal/about-us/corporate-governance/<u>shareholders-information-and-helpdesk/investors-grievances-contacts--</u><u>escalation-matrix</u></td></tr><tr><td>Shareholder Correspondence</td><td>https://www.hdfcbank.com/personal/about-us/corporate-governance/<u>shareholders-information-and-helpdesk/shareholders-helpdesk</u></td></tr><tr><td>Shareholder’s Rights</td><td>https://www.hdfcbank.com/personal/about-us/corporate-governance/<u>shareholders-information-and-helpdesk/shareholders-rights</u></td></tr><tr><td>Shareholder’s FAQ’s</td><td>https://www.hdfcbank.com/content/bbp/repositories/723fb80a-2dde-42a3-9793-7ae1be57c87f/?path=/Footer/About%20Us/Other%20stakeholders%27%20Information/2025/july/Shareholders-FAQ.pdf</td></tr><tr><td>General guidelines on Dematerialization</td><td>https://www.hdfcbank.com/content/bbp/repositories/723fb80a-2dde-42a3-9793-7ae1be57c87f/?path=/Footer/About%20Us/Corporate%20Governance/Shareholders%27%20Information%20and%20Help/pdf/Mandatory-<u>dematerialization-of-securities.pdf</u></td></tr><tr><td>Codes and Policies</td><td><u>https://www.hdfcbank.com/personal/about-us/corporate-governance/codes-</u><u>and-policies</u></td></tr></tbody></table>
+
+===== ICICI_AR_25.md =====
+characters 1,566,647 | lines 12,732 | rough tokens 391,661
+undecodable characters 0
+headings by level {2: 486, 3: 540, 4: 447, 5: 54}
+  ## **Brief details of the businesses to be transacted at the Thirty-First AGM of the Bank thr
+  ## ICICI Bank
+  ### NOTICE
+  ## **NOTICE**
+  ### **ORDINARY BUSINESS**
+  #### **Basic Salary:**
+  #### **Perquisites:**
+  ## **NOTICE**
+  #### **Supplementary Allowance:**
+  #### **Bonus:**
+  #### **Stock Options:**
+  #### **Basic Salary:**
+  #### **Perquisites:**
+  ## **NOTICE**
+  #### **Supplementary Allowance:**
+  #### **Bonus:**
+  #### **Stock Options:**
+  #### **Basic Salary:**
+  #### **Perquisites:**
+  #### **Supplementary Allowance:**
+  #### **Bonus:**
+  #### **Stock Options:**
+  ## **NOTICE**
+  ## **NOTICE**
+  #### **Basic Salary:**
+  #### **Perquisites:**
+  #### **Supplementary allowance:**
+  #### **Bonus:**
+  #### **Stock Options:**
+  ## **NOTICE**
+  ## **NOTICE**
+  ## **NOTICE**
+  ## **NOTICE**
+  ## **NOTICE**
+  ## **NOTICE**
+  ## **NOTICE**
+  ## **NOTICE**
+  ## **NOTICE**
+  ### **NOTES:**
+  ## **NOTICE**
+html comment: 0 []
+'page N' line: 0 []
+{N}---- marker: 0 []
+form feed: 0 []
+number alone on a line: 8 ['614', '614', '614']
+horizontal rule: 41 ['----', '----', '----']
+images 0
+HTML tables 455 (with merged cells 267) | pipe tables 0
+--- HTML table sample, preceding text ---
+E)
+(ii) Singapore Stock Exchange
+(iii) Japan Securities Dealers Association
+(iv) SIX Swiss Exchange Ltd.
+
+logo: ICICI Bank
+
+**Annexure**
+
+## **Brief details of the businesses to be transacted at the Thirty-First AGM of the Bank through remote e-voting prior to the AGM and e-voting during the AGM**
+--- table (first 1500 characters) ---
+<table><thead><tr><th>Sr. No.</th><th>Resolution</th><th>Type of Resolution (Ordinary/ Special)</th></tr></thead><tbody><tr><td colspan="3">Ordinary Business</td></tr><tr><td>1</td><td>Adoption of audited standalone and consolidated financial statements for the financial year ended March 31, 2025</td><td>Ordinary</td></tr><tr><td>2</td><td>Declaration of dividend on equity shares for the year ended March 31, 2025</td><td>Ordinary</td></tr><tr><td>3</td><td>Re-appointment of Mr. Sandeep Batra as a Director (DIN: 03620913), who retires by rotation and, being eligible, offers himself for re-appointment</td><td>Ordinary</td></tr><tr><td>4</td><td>Re-appointment of M/s. B S R &#x26; Co. LLP, Chartered Accountants (Registration No. 101248W/W100022) as one of the Joint Statutory Auditors of the Bank, to hold office from the conclusion of Thirty-First AGM till the conclusion of the Thirty-Third AGM of the Bank</td><td>Ordinary</td></tr><tr><td>5</td><td>Re-appointment of M/s. C N K &#x26; Associates LLP, Chartered Accountants (Registration No. 101961W/W100036) as one of the Joint Statutory Auditors of the Bank, to hold office from the conclusion of Thirty-First AGM till the conclusion of the Thirty-Third AGM of the Bank</td><td>Ordinary</td></tr><tr><td colspan="3">Special Business</td></tr><tr><td>6</td><td>Appointment of M/s. Parikh Parekh &#x26; Associates, Companies Secretaries (Firm Unique Code: P1987MH010000) as Secretarial Auditor of the Bank, to hold office for a term of five
+--- HTML table sample, preceding text ---
+, 2024: United States of America), the Bank held a provision of ₹ 470.0 million on country exposure at March 31, 2025 (March 31, 2024: ₹ 280.0 million) based on RBI guidelines.
+
+The following table sets forth, for the periods indicated, the details of exposure (net) and provision held by the Bank.
+--- table (first 1500 characters) ---
+<table><thead><tr><th colspan="5">₹ in million</th></tr><tr><th>Risk category</th><th>Exposure (net) at March 31, 2025</th><th>Provision held at March 31, 2025</th><th>Exposure (net) at March 31, 2024</th><th>Provision held at March 31, 2024</th></tr></thead><tbody><tr><td>Insignificant</td><td>1,212,855.8</td><td>470.0</td><td>823,260.5</td><td>280.0</td></tr><tr><td>Low</td><td>286,682.7</td><td>-</td><td>309,763.9</td><td>-</td></tr><tr><td>Moderately Low</td><td>99,762.5</td><td>-</td><td>123,670.0</td><td>-</td></tr><tr><td>Moderate</td><td>14,077.1</td><td>-</td><td>12,562.2</td><td>-</td></tr><tr><td>Moderately High</td><td>10,101.9</td><td>-</td><td>11,796.3</td><td>-</td></tr><tr><td>High</td><td>-</td><td>-</td><td>0.5</td><td>-</td></tr><tr><td>Very High</td><td>203.1</td><td>-</td><td>135.2</td><td>-</td></tr><tr><td>Total</td><td>1,623,683.1</td><td>470.0</td><td>1,281,188.6</td><td>280.0</td></tr></tbody></table>
+--- HTML table sample, preceding text ---
+d office at L-41, Connaught Circus, Outer Circle, New Delhi - 110001.
+Offices in Ahmedabad, Bengaluru, Chandigarh, Chennai, Dehradun, Goa, Gurugram, Hyderabad, Indore, Kochi, Kolkata, Mumbai, New Delhi, Noida and Pune
+
+**www.grantthornton.in**
+
+logo: GrantThornton
+logo: #GTtharot THE VERDANT INDIA
+--- table (first 1500 characters) ---
+<table><thead><tr><th>Attribute</th><th>Principle</th><th>Key Performance Indicator</th></tr></thead><tbody><tr><td>Greenhouse (GHG) footprint</td><td>Principle 6 – 7</td><td>• Greenhouse gas emissions (Scope 1 and Scope 2 emissions) • GHG Emission Intensity (Scope 1 + 2)</td></tr><tr><td>Embracing circularity - details related to waste management by the entity</td><td>Principle 6 – 9</td><td>• Details related to waste generated by the entity (category wise) • Waste intensity • Each category of waste generated, total waste recovered through recycling, re-using or other recovery operations • For each category of waste generated, total waste disposed by nature of disposal method</td></tr><tr><td rowspan="2">Enhancing Employee Wellbeing and Safety</td><td>Principle 3 – 1(c)</td><td>Spending on measures towards well-being of employees and workers (including permanent and other than permanent) – cost incurred as a % of total revenue of the company</td></tr><tr><td>Principle 3 – 11</td><td>Details of safety related incidents: • Lost Time Injury Frequency Rate (LTIFR) (per one million-person hours worked) • Total recordable work-related injuries • No. of fatalities • High consequence work-related injury or ill-health (excluding fatalities)</td></tr><tr><td rowspan="2">Enabling Gender Diversity in Business</td><td>Principle 5 – 3(b)</td><td>Gross wages paid to females as % of total wages paid by the entity</td></tr><tr><td>Principle 5 – 7</td><td>Complaints filed under the Sexual Har
+
+===== SBI_AR_25.md =====
+characters 1,265,941 | lines 10,382 | rough tokens 316,485
+undecodable characters 0
+headings by level {2: 517, 3: 572, 4: 217, 5: 24, 6: 1}
+  ## **भारतीय स्टेट बैंक**
+  ## **STATE BANK OF INDIA**
+  ### **The pillars of our excellence**
+  ## **CONSISTENCY**
+  ## **PRODUCTIVITY**
+  ## **RESILIENCE**
+  ## **2024-25**
+  ## Contents
+  ## The Pillars of our Excellence are
+  ### **Consistency through Trust**
+  ### **Productivity Driving Progress**
+  ### **Resilience as Response**
+  ## **Financial**
+  ## **Non-financial**
+  ## **Redefining Banking for More than Two Centuries**
+  #### **Vision**
+  #### **Mission**
+  ## **Banking Highlights**
+  ## **CSR Highlights**
+  ## **Empowering Every Customer**
+  ### **Personal Banking**
+  #### **Key Milestones**
+  ### **Rural Banking**
+  ### **International Banking Group**
+  ## **SME Banking**
+  ### **Key Milestones**
+  ## **Corporate Banking**
+  ## **Government Business**
+  ## **Leadership Excellence**
+  ## **Ratings**
+  ### **Bank Rating**
+  ### **AT-1 Bonds**
+  ### **Tier II Bonds**
+  ### **Long Term Bonds (LTB)**
+  ### **Certificate of Deposits**
+  ### **Fixed Deposit**
+  ## **Celebrating Milestones**
+  ## FINIXX Awards 2024
+  ## **BW Merit Awards 2024**
+  ## **9<sup>th</sup> DIGIXX Awards 2025**
+html comment: 0 []
+'page N' line: 0 []
+{N}---- marker: 0 []
+form feed: 0 []
+number alone on a line: 1 ['143']
+horizontal rule: 12 ['----', '----', '----']
+images 0
+HTML tables 339 (with merged cells 193) | pipe tables 0
+--- HTML table sample, preceding text ---
+eedi Bachao Beedi Padao
+
+## **भारतीय स्टेट बैंक**
+## **STATE BANK OF INDIA**
+
+### **The pillars of our excellence**
+
+## **CONSISTENCY**
+## **PRODUCTIVITY**
+## **RESILIENCE**
+
+photo: SBI head office building
+
+<u>**Annual Report**</u>
+## **2024-25**
+
+logo: SBI The banker to every Indian
+
+## Contents
+--- table (first 1500 characters) ---
+<table><tr><td>Company Overview</td><td></td></tr><tr><td>SBI at a Glance</td><td>2</td></tr><tr><td>Products and Services</td><td>4</td></tr><tr><td>Financial Legacy</td><td>6</td></tr><tr><td>Ratings</td><td>7</td></tr><tr><td>Awards and Recognitions</td><td>8</td></tr><tr><td>Presence</td><td>12</td></tr><tr><td>Chairman’s Message</td><td>14</td></tr><tr><td>Responsible Approach</td><td></td></tr><tr><td>Environment</td><td>20</td></tr><tr><td>Customers</td><td>22</td></tr><tr><td>People</td><td>24</td></tr><tr><td>Community</td><td>26</td></tr><tr><td>Governance</td><td></td></tr><tr><td>Central Board of Directors</td><td>29</td></tr><tr><td>Committees of the Board</td><td>30</td></tr><tr><td>Members of the Central Management Committee</td><td>32</td></tr><tr><td>Members of Local Boards</td><td>33</td></tr><tr><td>Bank’s Auditors</td><td>33</td></tr><tr><td>Group Structure</td><td>34</td></tr><tr><td>Statutory Reports</td><td></td></tr><tr><td>Directors’ Report</td><td>38</td></tr><tr><td>Corporate Governance Report</td><td>128</td></tr><tr><td>Business Responsibility and Sustainability Report</td><td>164</td></tr><tr><td>Financial Statements</td><td></td></tr><tr><td>Standalone</td><td>166</td></tr><tr><td>Consolidated</td><td>256</td></tr><tr><td>Pillar 3 Disclosures (Consolidated)</td><td>319</td></tr><tr><td>Notice</td><td>355</td></tr><tr><td>Green Initiative in Corporate Governance</td><td>363</td></tr></table>
+--- HTML table sample, preceding text ---
+e Bank for any country does not exceed 1% of its total assets except on USA, hence provision for the country exposure on USA has been made.
+
+## **Schedules**
+forming part of the Balance Sheet and Profit and Loss Account for the year ended 31<sup>st</sup> March 2025
+
+#### **d) Unsecured Advances:**
+--- table (first 1500 characters) ---
+<table><thead><tr><th colspan="3">(₹ in Crore)</th></tr><tr><th>Particulars</th><th>Current Year</th><th>Previous Year</th></tr></thead><tbody><tr><td>Total Unsecured Advances of the bank</td><td>12,06,046.47</td><td>11,19,048.81</td></tr><tr><td>Of which number of advances outstanding against charge over intangible securities such as rights, licences, authority etc.</td><td>Nil</td><td>Nil</td></tr><tr><td>The estimated value of such intangible securities given above</td><td>Nil</td><td>Nil</td></tr></tbody></table>
+--- HTML table sample, preceding text ---
+curities particulars of which are given hereunder wish to make nomination and do hereby nominate the following persons to whom shall vest, all the rights in respect of such securities in the event of my/our death.**:
+
+(1) PARTICULARS OF THE SECURITIES (in respect of which nomination is being made)
+--- table (first 1500 characters) ---
+<table><thead><tr><th>Nature of securities</th><th>Folio No.</th><th>No. of securities</th><th>Certificate No.</th><th>Distinctive No.</th></tr></thead><tbody><tr><td></td><td></td><td></td><td></td><td></td></tr></tbody></table>

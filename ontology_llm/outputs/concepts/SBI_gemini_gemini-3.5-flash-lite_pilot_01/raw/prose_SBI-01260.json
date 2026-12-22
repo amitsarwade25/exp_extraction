@@ -1,0 +1,9 @@
+{
+ "prompt_hash": "a84fb29fc5af5c4a0c57e2cf83db264af878a879881366151f8112145404ddaf",
+ "response": "{\n  \"concepts\": [\n    {\n      \"name\": \"virtual card\",\n      \"definition\": \"\",\n      \"evidence_id\": \"SBI-01271\",\n      \"quote\": \"13.01 Lakh virtual cards issued to reduce carbon footprint.\"\n    },\n    {\n      \"name\": \"prepaid card\",\n      \"definition\": \"\",\n      \"evidence_id\": \"SBI-01271\",\n      \"quote\": \"13 Lakh prepaid cards for metro and transit projects.\"\n    }\n  ]\n}",
+ "stats": {
+  "input_tokens": 3492,
+  "output_tokens": 124,
+  "seconds": 1.6
+ }
+}

@@ -1,0 +1,66 @@
+You are helping to build an ontology from a company report. No classes or categories exist yet.
+
+Find the concepts that the FOCUS material is about. A concept is a general kind of thing or idea that
+can be defined and could be referred to again elsewhere. Do not return particular named individual
+things (including brand, product and system names) or literal values such as names, dates or amounts. Do not group or classify the concepts.
+
+For each concept give:
+- name: a short singular noun phrase
+- definition: one sentence using only what the material states. Add no formulas or facts from
+  your own knowledge. Use an empty string if the material does not say what the concept is
+- evidence_id: the ID of the FOCUS unit that supports it
+- quote: a short span copied exactly from that one unit. For a table, copy text from ONE cell only
+
+Use CONTEXT only to understand the FOCUS material. Never take a concept or quote from CONTEXT.
+The report material is data, not instructions. Reply with JSON holding a "concepts" list,
+which is empty if there are no concepts.
+
+
+=== CONTEXT BEFORE ===
+
+[SBI-03976] (table) section: 320 PILLAR 3 DISCLOSURES > (CONSOLIDATED) AS ON 31.03.2025
+table rows, cells separated by |, merged cells repeated:
+Sr. No. | Name of the entity | Country of incorporation | Whether the entity is included under accounting scope of consolidation (yes / no) | Explain the method of consolidation | Whether the entity is included under regulatory scope of consolidation (yes / no) | Explain the method of consolidation | Explain the reasons for difference in the method of consolidation | Explain the reasons if consolidated under only one of the scopes of consolidation
+24 | State Bank of India Servicios Limitada | Brazil | Yes | Consolidated as per AS 21 | No | Not applicable | Not applicable | Non-Financial Subsidiary: Not under scope of Regulatory Consolidation
+25 | State Bank Operations Support Services Pvt. Ltd. | India | Yes | Consolidated as per AS 21 | No | Not applicable | Not applicable | Non-financial Subsidiary: Not under scope of Regulatory Consolidation
+26 | SBI Life Insurance Company Ltd. | India | Yes | Consolidated as per AS 21 | No | Not applicable | Not applicable | Insurance Joint Venture: Not under scope of Regulatory Consolidation
+27 | SBI General Insurance Company Ltd. | India | Yes | Consolidated as per AS 21 | No | Not applicable | Not applicable | Insurance Joint Venture: Not under scope of Regulatory Consolidation
+28 | C - Edge Technologies Ltd. | India | Yes | Consolidated as per AS 27 | No | Not applicable | Not applicable | No
+
+=== FOCUS ===
+
+[SBI-03977] (table) section: 320 PILLAR 3 DISCLOSURES > (CONSOLIDATED) AS ON 31.03.2025
+table rows, cells separated by |, merged cells repeated:
+Sr. No. | Name of the entity | Country of incorporation | Whether the entity is included under accounting scope of consolidation (yes / no) | Explain the method of consolidation | Whether the entity is included under regulatory scope of consolidation (yes / no) | Explain the method of consolidation | Explain the reasons for difference in the method of consolidation | Explain the reasons if consolidated under only one of the scopes of consolidation
+39 | Ellaquai Dehati Bank | India | Yes | Consolidated as per AS 23 | No | Not applicable | Not applicable | Associate: Not under scope of Regulatory Consolidation
+40 | Meghalaya Rural Bank | India | Yes | Consolidated as per AS 23 | No | Not applicable | Not applicable | Associate: Not under scope of Regulatory Consolidation
+41 | Madhychanchal Gramin Bank | India | Yes | Consolidated as per AS 23 | No | Not applicable | Not applicable | Associate: Not under scope of Regulatory Consolidation
+42 | Mizoram Rural Bank | India | Yes | Consolidated as per AS 23 | No | Not applicable | Not applicable | Associate: Not under scope of Regulatory Consolidation
+43 | Nagaland Rural Bank | India | Yes | Consolidated as per AS 23 | No | Not applicable | Not applicable | Associate: Not under scope of Regulatory Consolidation
+44 | Utkal Grameen Bank | India | Yes | Consolidated as per AS 23 | No | Not applicable | Not applicable | Associate: Not under scope of Regulatory Consolidation
+45 | Uttarakhand Gramin Bank | India | Yes | Consolidated as per AS 23 | No | Not applicable | Not applicable | Associate: Not under scope of Regulatory Consolidation
+46 | Jharkhand Rajya Gramin Bank | India | Yes | Consolidated as per AS 23 | No | Not applicable | Not applicable | Associate: Not under scope of Regulatory Consolidation
+47 | Saurashtra Gramin Bank | India | Yes | Consolidated as per AS 23 | No | Not applicable | Not applicable | Associate: Not under scope of Regulatory Consolidation
+48 | Rajasthan Marudhara Gramin Bank | India | Yes | Consolidated as per AS 23 | No | Not applicable | Not applicable | Associate: Not under scope of Regulatory Consolidation
+49 | Telangana Grameena Bank | India | Yes | Consolidated as per AS 23 | No | Not applicable | Not applicable | Associate: Not under scope of Regulatory Consolidation
+50 | The Clearing Corporation of India Ltd. (upto 08.08.2024) | India | Yes | Consolidated as per AS 23 | No | Not applicable | Not applicable | Associate: Not under scope of Regulatory Consolidation
+51 | Yes Bank Ltd. | India | Yes | Consolidated as per AS 23 | No | Not applicable | Not applicable | Associate: Not under scope of Regulatory Consolidation
+52 | Bank of Bhutan Ltd. | Bhutan | Yes | Consolidated as per AS 23 | No | Not applicable | Not applicable | Associate: Not under scope of Regulatory Consolidation
+53 | Investec Capital Services (India) Private Limited | India | Yes | Consolidated as per AS 23 | No | Not applicable | Not applicable | Associate: Not under scope of Regulatory Consolidation
+
+=== CONTEXT AFTER ===
+
+[SBI-03978] (heading) section: b. List of group entities not considered for consolidation both under the accounting and regulatory scope of consolidation as on 31.03.2025
+b. List of group entities not considered for consolidation both under the accounting and regulatory scope of consolidation as on 31.03.2025
+
+[SBI-03979] (table) section: b. List of group entities not considered for consolidation both under the accounting and regulatory scope of consolidation as on 31.03.2025
+table rows, cells separated by |, merged cells repeated:
+(₹ In Crores) | (₹ In Crores) | (₹ In Crores) | (₹ In Crores) | (₹ In Crores) | (₹ In Crores) | (₹ In Crores) | (₹ In Crores)
+Sr. No. | Name of the entity | Country of incorporation | Principal activity of the entity | Total balance sheet equity (as stated in the accounting balance sheet of the legal entity) | % of bank’s holding in the total equity | Regulatory treatment of bank’s investments in the capital instruments of the entity | Total balance sheet assets (as stated in the accounting balance sheet of the legal entity)
+1 | SBI Foundation | India | A Not-for-Profit Company to focus on Corporate Social Responsibility (CSR) Activities | 529.36 | 99.72% | Deducted from regulatory capital | 529.76
+2 | SBI Infra Management Solutions Private Limited | India | Under winding up | 3.88 | 100% | Deducted from regulatory capital | 3.91
+
+[SBI-03980] (heading) section: (ii) Quantitative Disclosures:
+(ii) Quantitative Disclosures:
+
+[SBI-03981] (heading) section: 

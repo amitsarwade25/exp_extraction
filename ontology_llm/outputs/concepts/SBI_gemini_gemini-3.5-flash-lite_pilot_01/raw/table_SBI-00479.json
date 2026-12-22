@@ -1,0 +1,9 @@
+{
+ "prompt_hash": "d56f057cf39350a39c74161098288a48239483f6c8ff49ed6fd512ec1a72565d",
+ "response": "{\n  \"concepts\": [\n    {\n      \"name\": \"net interest income\",\n      \"definition\": \"\",\n      \"evidence_id\": \"SBI-00479\",\n      \"quote\": \"Net Interest Income (₹ in Crore)\"\n    }\n  ]\n}",
+ "stats": {
+  "input_tokens": 1360,
+  "output_tokens": 64,
+  "seconds": 1.6
+ }
+}

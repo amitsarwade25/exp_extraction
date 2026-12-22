@@ -1,0 +1,21 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "pairs": 897,
+ "statuses": {
+  "rejected": 715,
+  "accepted": 182
+ },
+ "not_accepted_because": {
+  "not stated in the sentences": 680,
+  "relation name is a fragment": 30,
+  "quote not found in the sentence": 4,
+  "unusable relation name": 1
+ },
+ "subclass_accepted": 29,
+ "raw_names": 111,
+ "canonical_names": 87,
+ "calls": 117,
+ "cached_calls": 0,
+ "failed_batches": [],
+ "minutes": 26.1
+}

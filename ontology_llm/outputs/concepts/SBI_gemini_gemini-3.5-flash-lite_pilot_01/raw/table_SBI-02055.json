@@ -1,0 +1,9 @@
+{
+ "prompt_hash": "a586a6cfa18c7f3457ab9314c848ad143f375d81dd45a0506328e9f9a309d624",
+ "response": "{\n  \"concepts\": [\n    {\n      \"name\": \"director\",\n      \"definition\": \"\",\n      \"evidence_id\": \"SBI-02055\",\n      \"quote\": \"Director\"\n    }\n  ]\n}",
+ "stats": {
+  "input_tokens": 1261,
+  "output_tokens": 56,
+  "seconds": 1.7
+ }
+}

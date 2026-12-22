@@ -1,0 +1,9 @@
+{
+ "prompt_hash": "9f624cdcb725f48a992041dd8dc3653730a5cc87b8bb014132e4114d298f1d83",
+ "response": "{\n  \"concepts\": [\n    {\n      \"name\": \"foreign currency non-monetary item\",\n      \"definition\": \"Foreign currency non-monetary items, which are carried at historical cost, are reported using the exchange rate on the date of the transaction.\",\n      \"evidence_id\": \"SBI-02509\",\n      \"quote\": \"Foreign currency non-monetary items, which are carried at historical cost, are reported using the exchange rate on the date of the transaction.\"\n    },\n    {\n      \"name\": \"contingent liability\",\n      \"definition\": \"Contingent liabilities denominated in foreign currency are reported using the FEDAI closing spot rates.\",\n      \"evidence_id\": \"SBI-02510\",\n      \"quote\": \"Contingent liabilities denominated in foreign currency are reported using the FEDAI closing spot rates.\"\n    },\n    {\n      \"name\": \"short-term employee benefit\",\n      \"definition\": \"The undiscounted amounts of short-term employee benefits, such as medical benefits which are expected to be paid in exchange for the services rendered by employees, are recognised during the period when the employee renders the service.\",\n      \"evidence_id\": \"SBI-02529\",\n      \"quote\": \"The undiscounted amounts of short-term employee benefits, such as medical benefits which are expected to be paid in exchange for the services rendered by employees, are recognised during the period when the employee renders the service.\"\n    }\n  ]\n}",
+ "stats": {
+  "input_tokens": 3114,
+  "output_tokens": 327,
+  "seconds": 2.1
+ }
+}

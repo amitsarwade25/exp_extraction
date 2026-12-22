@@ -1,0 +1,9 @@
+{
+ "prompt_hash": "e0f56696a95ded846dda013403b45179c776a5ebdd18df03a1cab7c44960070f",
+ "response": "{\n  \"concepts\": []\n}",
+ "stats": {
+  "input_tokens": 4309,
+  "output_tokens": 9,
+  "seconds": 1.2
+ }
+}

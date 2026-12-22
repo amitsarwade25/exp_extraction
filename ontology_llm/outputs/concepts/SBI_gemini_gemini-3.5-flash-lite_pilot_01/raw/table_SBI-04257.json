@@ -1,0 +1,9 @@
+{
+ "prompt_hash": "659c14030ba46a994f17ef728d52ac911929911f775a0720552bd81e521432d2",
+ "response": "{\n  \"concepts\": [\n    {\n      \"name\": \"login type\",\n      \"definition\": \"\",\n      \"evidence_id\": \"SBI-04257\",\n      \"quote\": \"Login type\"\n    }\n  ]\n}",
+ "stats": {
+  "input_tokens": 1127,
+  "output_tokens": 58,
+  "seconds": 2.0
+ }
+}

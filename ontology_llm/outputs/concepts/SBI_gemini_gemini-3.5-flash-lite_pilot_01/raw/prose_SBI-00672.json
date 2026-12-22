@@ -1,0 +1,9 @@
+{
+ "prompt_hash": "e419cd6324d9cbc986cbd07d6287855bf9fb7df2b775a67f3c9401d774e4848f",
+ "response": "{\n  \"concepts\": [\n    {\n      \"name\": \"life insurance product\",\n      \"definition\": \"Life insurance products are tailored to diverse customer needs.\",\n      \"evidence_id\": \"SBI-00678\",\n      \"quote\": \"your Bank offers a comprehensive range of life insurance products tailored to diverse customer needs.\"\n    },\n    {\n      \"name\": \"general insurance product\",\n      \"definition\": \"General insurance products include health, accident, property and loan insurance.\",\n      \"evidence_id\": \"SBI-00682\",\n      \"quote\": \"your Bank, as a corporate distributor of SBI General Insurance, offers a wide array of general insurance products, including health, accident, property and loan insurance.\"\n    },\n    {\n      \"name\": \"credit card solution\",\n      \"definition\": \"Credit card solutions are offered to support evolving customer spending patterns.\",\n      \"evidence_id\": \"SBI-00684\",\n      \"quote\": \"your Bank partners with SBI Cards to offer credit card solutions.\"\n    },\n    {\n      \"name\": \"credit risk model\",\n      \"definition\": \"A credit risk model is used for SME loans up to ₹5 Crore that automates and accelerates processing.\",\n      \"evidence_id\": \"SBI-00706\",\n      \"quote\": \"BRE is a credit risk model for SME loans up to ₹5 Crore that automates and accelerates processing.\"\n    }\n  ]\n}",
+ "stats": {
+  "input_tokens": 3674,
+  "output_tokens": 324,
+  "seconds": 2.1
+ }
+}

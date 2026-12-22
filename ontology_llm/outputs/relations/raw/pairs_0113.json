@@ -1,0 +1,9 @@
+{
+ "hash": "a6c9464feaf5d3ef88ac477a7997f844e6bee3c6651d86292c092c40861903e2",
+ "response": "{\n  \"judgements\": [\n    {\n      \"pair\": 1,\n      \"supported\": false,\n      \"source\": \"workshop\",\n      \"relation\": \"\",\n      \"target\": \"programme\",\n      \"subclass\": false,\n      \"sentence\": 0,\n      \"quote\": \"\"\n    }\n  ]\n}",
+ "stats": {
+  "input_tokens": 326,
+  "output_tokens": 79,
+  "seconds": 1.0
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "prompt_hash": "91a31402a0cbcce9b96804abd3a5061c616343030e9a2c9656ea8e3810bef8cc",
+ "response": "{\n  \"concepts\": [\n    {\n      \"name\": \"Green Car Loans\",\n      \"definition\": \"To promote sustainability and protecting the environment, your Bank offers ‘Green Car Loans’ for EVs at concessional rates, with extended loan tenor.\",\n      \"evidence_id\": \"SBI-00553\",\n      \"quote\": \"your Bank offers ‘Green Car Loans’ for EVs at concessional rates, with extended loan tenor\"\n    }\n  ]\n}",
+ "stats": {
+  "input_tokens": 3796,
+  "output_tokens": 104,
+  "seconds": 1.8
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "prompt_hash": "026b448a700260ed391a5e64de79579ea9132afcddd5469747dc8faae720d9b9",
+ "response": "{\n  \"concepts\": [\n    {\n      \"name\": \"Key Audit Matters\",\n      \"definition\": \"Key Audit Matters are those matters that in our professional judgment were of most significance in our audit of the Standalone Financial Statements for the year ended March 31, 2025.\",\n      \"evidence_id\": \"SBI-03138\",\n      \"quote\": \"Key Audit Matters are those matters that in our professional judgment were of most significance in our audit of the Standalone Financial Statements for the year ended March 31, 2025.\"\n    }\n  ]\n}",
+ "stats": {
+  "input_tokens": 3431,
+  "output_tokens": 134,
+  "seconds": 1.7
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "prompt_hash": "a06551e46016f7e2aa98290f7448b172d9ec445f2ae039cd3ecf9977be847a16",
+ "response": "{\n  \"concepts\": [\n    {\n      \"name\": \"special mention account sub-category\",\n      \"definition\": \"\",\n      \"evidence_id\": \"SBI-04025\",\n      \"quote\": \"SMA Sub-categories\"\n    }\n  ]\n}",
+ "stats": {
+  "input_tokens": 1120,
+  "output_tokens": 64,
+  "seconds": 2.9
+ }
+}

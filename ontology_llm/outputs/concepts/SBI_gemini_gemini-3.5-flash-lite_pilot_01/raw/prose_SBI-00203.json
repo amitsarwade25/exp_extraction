@@ -1,0 +1,9 @@
+{
+ "prompt_hash": "3d05f1c130512f55a4e2924c1a730fca141d8b278c362d802c768c02d6cc9fb2",
+ "response": "{\n  \"concepts\": [\n    {\n      \"name\": \"financial inclusion\",\n      \"definition\": \"Financial inclusion is deepened through an extensive network of Business Correspondents and Customer Service Points, ensuring last-mile access to essential financial services.\",\n      \"evidence_id\": \"SBI-00209\",\n      \"quote\": \"Your Bank remains committed to deepening financial inclusion through its extensive network of Business Correspondents (BCs) and Customer Service Points (CSPs), ensuring last-mile access to essential financial services — transactions, savings, credit, insurance and pensions, etc.\"\n    },\n    {\n      \"name\": \"wealth management service\",\n      \"definition\": \"Wealth management services cater to affluent customers through a wide range of investment products duly aligned with individual risk profiles.\",\n      \"evidence_id\": \"SBI-00222\",\n      \"quote\": \"Your Bank is the first Public Sector Bank to offer dedicated wealth management services, catering to affluent customers through a wide range of investment products (MF/Insurance/PMS/Bonds and AIFs, etc), duly aligned with individual risk profiles.\"\n    }\n  ]\n}",
+ "stats": {
+  "input_tokens": 2914,
+  "output_tokens": 246,
+  "seconds": 3.9
+ }
+}

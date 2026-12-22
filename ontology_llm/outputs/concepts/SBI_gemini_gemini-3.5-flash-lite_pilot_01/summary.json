@@ -1,0 +1,11 @@
+{
+ "model": "gemini:gemini-3.5-flash-lite",
+ "chunks_ok": 30,
+ "chunks_failed": [],
+ "mentions": 79,
+ "distinct_names": 76,
+ "quotes_verified": 79,
+ "mean_seconds_prose": 1.8,
+ "mean_seconds_table": 2.2,
+ "estimated_hours_whole_bank": 0.3
+}

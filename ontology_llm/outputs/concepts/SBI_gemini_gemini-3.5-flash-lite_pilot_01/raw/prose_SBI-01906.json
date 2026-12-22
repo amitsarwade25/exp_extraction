@@ -1,0 +1,9 @@
+{
+ "prompt_hash": "a27ccebe65af14e1a8cbda9cf00fcb6f6ee715aaeee87fa2a7bbaa91c6d46e5e",
+ "response": "{\n  \"concepts\": [\n    {\n      \"name\": \"sitting fee\",\n      \"definition\": \"Non-Executive Non-Official Directors of the Bank are paid Sitting Fees to attend the meetings of the Board/ Board Level Committees.\",\n      \"evidence_id\": \"SBI-01906\",\n      \"quote\": \"Non-Executive Non-Official Directors of the Bank are paid Sitting Fees to attend the meetings of the Board/ Board Level Committees.\"\n    },\n    {\n      \"name\": \"annual general meeting\",\n      \"definition\": \"The Annual General Meeting (AGM) of the Bank is generally held in Mumbai at the Corporate Centre of the Bank.\",\n      \"evidence_id\": \"SBI-01917\",\n      \"quote\": \"The Annual General Meeting (AGM) of the Bank is generally held in Mumbai at the Corporate Centre of the Bank.\"\n    }\n  ]\n}",
+ "stats": {
+  "input_tokens": 2696,
+  "output_tokens": 199,
+  "seconds": 1.4
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "prompt_hash": "b8fcf9e03da7d23610114573b7ed590256bbbed45cada5de3776e62d90a7e747",
+ "response": "{\n  \"concepts\": [\n    {\n      \"name\": \"country of incorporation\",\n      \"definition\": \"\",\n      \"evidence_id\": \"SBI-03977\",\n      \"quote\": \"Country of incorporation\"\n    },\n    {\n      \"name\": \"method of consolidation\",\n      \"definition\": \"\",\n      \"evidence_id\": \"SBI-03977\",\n      \"quote\": \"Explain the method of consolidation\"\n    }\n  ]\n}",
+ "stats": {
+  "input_tokens": 1760,
+  "output_tokens": 110,
+  "seconds": 5.0
+ }
+}

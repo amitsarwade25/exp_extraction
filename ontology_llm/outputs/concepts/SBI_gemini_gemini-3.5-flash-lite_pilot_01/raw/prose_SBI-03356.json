@@ -1,0 +1,9 @@
+{
+ "prompt_hash": "4ccd8e701a762a46b7658cac1c6953f63ae93a1d1de4f1b604bac8303d1ae1ff",
+ "response": "{\n  \"concepts\": [\n    {\n      \"name\": \"minority interest\",\n      \"definition\": \"Minority interest in the net assets of the consolidated subsidiaries consists of: a. The amount of equity attributable to the minority shareholders at the date on which the investment in the equity shares of the subsidiary is made, and b. The minority share of movements in revenue reserves/ loss (equity) since the date the parent-subsidiary relationship came into existence.\",\n      \"evidence_id\": \"SBI-03399\",\n      \"quote\": \"Minority interest in the net assets of the consolidated subsidiaries consists of:\"\n    }\n  ]\n}",
+ "stats": {
+  "input_tokens": 4054,
+  "output_tokens": 142,
+  "seconds": 1.8
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "prompt_hash": "b362c712f67976c8eaea878fb9bdd4930200086da1fb2c03800ffc480c08d426",
+ "response": "{\n  \"concepts\": [\n    {\n      \"name\": \"positivity\",\n      \"definition\": \"Positivity strengthens staff resilience and coping skills, benefitting both employees and the organisation.\",\n      \"evidence_id\": \"SBI-01165\",\n      \"quote\": \"Corporate Office in Mumbai, receiving Certificates of Excellence from the Chairman and Top Management, while other notable contributors were recognised at Circle/Local Head Office levels.\"\n    }\n  ]\n}",
+ "stats": {
+  "input_tokens": 4464,
+  "output_tokens": 102,
+  "seconds": 1.6
+ }
+}

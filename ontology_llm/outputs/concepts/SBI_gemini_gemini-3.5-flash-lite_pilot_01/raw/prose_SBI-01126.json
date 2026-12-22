@@ -1,0 +1,9 @@
+{
+ "prompt_hash": "45f45a7aa573c7d7d93b5fe06e298c2c5ee95333d1add1260bec10cb7b69b973",
+ "response": "{\n  \"concepts\": [\n    {\n      \"name\": \"leadership programme\",\n      \"definition\": \"A two-stage leadership programme for Regional Managers, AGMs, Branch/CPC Heads, and AGMs (BOPM) at SBIL Kolkata and SBSC Hyderabad.\",\n      \"evidence_id\": \"SBI-01126\",\n      \"quote\": \"Abhivridhhi: A two-stage leadership programme for Regional Managers, AGMs, Branch/CPC Heads, and AGMs (BOPM) at SBIL Kolkata and SBSC Hyderabad.\"\n    }\n  ]\n}",
+ "stats": {
+  "input_tokens": 2741,
+  "output_tokens": 131,
+  "seconds": 1.4
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "prompt_hash": "e49aee3e66ab7fccdebc86160e79a98f55c74e46d10463074ce7555790c7db10",
+ "response": "{\n  \"concepts\": [\n    {\n      \"name\": \"wealth management service\",\n      \"definition\": \"SBI is the first Public Sector Bank to offer dedicated wealth management services, catering to affluent customers through a wide range of investment products such as mutual funds, insurance, PMS, bonds and AIFs, aligned with individual risk profiles.\",\n      \"evidence_id\": \"SBI-00636\",\n      \"quote\": \"SBI is the first Public Sector Bank to offer dedicated wealth management services, catering to affluent customers through a wide range of investment products such as mutual funds, insurance, PMS, bonds and AIFs, aligned with individual risk profiles.\"\n    },\n    {\n      \"name\": \"ATM network\",\n      \"definition\": \"Your Bank operates one of India’s largest ATM networks, with 63,791 ATMs, including 13,366 Automated Deposit cum Withdrawal Machines (ADWMs) as of March 31, 2025.\",\n      \"evidence_id\": \"SBI-00649\",\n      \"quote\": \"Your Bank operates one of India’s largest ATM networks, with 63,791 ATMs, including 13,366 Automated Deposit cum Withdrawal Machines (ADWMs) as of March 31, 2025.\"\n    }\n  ]\n}",
+ "stats": {
+  "input_tokens": 3464,
+  "output_tokens": 297,
+  "seconds": 1.9
+ }
+}

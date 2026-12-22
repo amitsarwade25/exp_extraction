@@ -1,0 +1,9 @@
+{
+ "prompt_hash": "2e6e1f589a207341180470ffe801cecdfdfb250b520db5759288929ae193971d",
+ "response": "{\n  \"concepts\": [\n    {\n      \"name\": \"borrowing\",\n      \"definition\": \"\",\n      \"evidence_id\": \"SBI-03331\",\n      \"quote\": \"Borrowings in India\"\n    },\n    {\n      \"name\": \"capital instrument\",\n      \"definition\": \"\",\n      \"evidence_id\": \"SBI-03331\",\n      \"quote\": \"Capital Instruments:\"\n    },\n    {\n      \"name\": \"innovative perpetual debt instrument\",\n      \"definition\": \"\",\n      \"evidence_id\": \"SBI-03331\",\n      \"quote\": \"Innovative Perpetual Debt Instruments (IPDI)\"\n    },\n    {\n      \"name\": \"subordinated debt\",\n      \"definition\": \"\",\n      \"evidence_id\": \"SBI-03331\",\n      \"quote\": \"Subordinated Debt\"\n    },\n    {\n      \"name\": \"secured borrowing\",\n      \"definition\": \"\",\n      \"evidence_id\": \"SBI-03331\",\n      \"quote\": \"Secured Borrowings included in I & II above\"\n    }\n  ]\n}",
+ "stats": {
+  "input_tokens": 2318,
+  "output_tokens": 262,
+  "seconds": 1.8
+ }
+}

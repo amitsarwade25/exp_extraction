@@ -1,0 +1,9 @@
+{
+ "prompt_hash": "e86ec12a7636a757423b47f85f724db12168b767a4db418f8ba68c154db32803",
+ "response": "{\n  \"concepts\": [\n    {\n      \"name\": \"green deposit\",\n      \"definition\": \"\",\n      \"evidence_id\": \"SBI-02879\",\n      \"quote\": \"The cumulative figures denote the cumulative amount since 11th January 2024 being the date from which Bank started raising green deposits.\"\n    },\n    {\n      \"name\": \"investment\",\n      \"definition\": \"\",\n      \"evidence_id\": \"SBI-02887\",\n      \"quote\": \"With effect from 1st April 2024 the Bank adopted the revised framework of classification and valuation of investments issued by RBI vide Master Direction No. RBI/DOR/2023-24/104 DOR.MRG.36/21.04.141/2023-24 on Classification, Valuation and Operation of Investment Portfolio of Commercial Banks (Directions), 2023 dated 12th September 2023.\"\n    }\n  ]\n}",
+ "stats": {
+  "input_tokens": 4242,
+  "output_tokens": 231,
+  "seconds": 1.6
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "prompt_hash": "958ae14832ec5ec4df0a22b39d8a12944ae17a0f07ae2ff48c46aa3611b877bc",
+ "response": "{\n  \"concepts\": [\n    {\n      \"name\": \"customer experience\",\n      \"definition\": \"\",\n      \"evidence_id\": \"SBI-01396\",\n      \"quote\": \"Your Bank is committed to enhance Customer Experience and is adopting new tools and techniques to measure the level of customer experience and satisfaction at various touch points.\"\n    },\n    {\n      \"name\": \"risk management\",\n      \"definition\": \"Risk Management at your Bank includes risk identification, risk assessment, risk measurement and risk mitigation with its main objective being to minimise negative impact on profitability and capital.\",\n      \"evidence_id\": \"SBI-01413\",\n      \"quote\": \"Risk Management at your Bank includes risk identification, risk assessment, risk measurement and risk mitigation with its main objective being to minimise negative impact on profitability and capital.\"\n    }\n  ]\n}",
+ "stats": {
+  "input_tokens": 2424,
+  "output_tokens": 189,
+  "seconds": 1.4
+ }
+}

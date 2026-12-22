@@ -1,0 +1,9 @@
+{
+ "prompt_hash": "ff9c1efd33db50c7ae747dfa33069c8211b4f0d3cd48c4add83c2db4c50badf4",
+ "response": "{\n  \"concepts\": [\n    {\n      \"name\": \"Interest earned\",\n      \"definition\": \"\",\n      \"evidence_id\": \"SBI-03036\",\n      \"quote\": \"Interest earned\"\n    },\n    {\n      \"name\": \"Other income\",\n      \"definition\": \"\",\n      \"evidence_id\": \"SBI-03036\",\n      \"quote\": \"Other income\"\n    },\n    {\n      \"name\": \"Interest expended\",\n      \"definition\": \"\",\n      \"evidence_id\": \"SBI-03036\",\n      \"quote\": \"Interest expended\"\n    },\n    {\n      \"name\": \"Operating expenses\",\n      \"definition\": \"\",\n      \"evidence_id\": \"SBI-03036\",\n      \"quote\": \"Operating expenses\"\n    },\n    {\n      \"name\": \"Profit\",\n      \"definition\": \"\",\n      \"evidence_id\": \"SBI-03036\",\n      \"quote\": \"Profit\"\n    }\n  ]\n}",
+ "stats": {
+  "input_tokens": 1375,
+  "output_tokens": 240,
+  "seconds": 2.2
+ }
+}

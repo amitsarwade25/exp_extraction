@@ -1,0 +1,9 @@
+{
+ "prompt_hash": "f486d0e7a661bf197dace41baff6d384c024b74258b892922971b024d21c7c15",
+ "response": "{\n  \"concepts\": [\n    {\n      \"name\": \"leadership resilience\",\n      \"definition\": \"leadership resilience and mindfulness\",\n      \"evidence_id\": \"SBI-01138\",\n      \"quote\": \"focused on leadership resilience and mindfulness.\"\n    },\n    {\n      \"name\": \"learning environment\",\n      \"definition\": \"Your Bank remains committed to fostering an inclusive learning environment while addressing key challenges in ethics, sustainability, diversity, and safety.\",\n      \"evidence_id\": \"SBI-01140\",\n      \"quote\": \"Your Bank remains committed to fostering an inclusive learning environment while addressing key challenges in ethics, sustainability, diversity, and safety.\"\n    },\n    {\n      \"name\": \"soft skill\",\n      \"definition\": \"\",\n      \"evidence_id\": \"SBI-01148\",\n      \"quote\": \"your Bank prioritises tailored soft skills programmes across all levels to strengthen both internal collaboration and external stakeholder engagement.\"\n    },\n    {\n      \"name\": \"learner-driven culture\",\n      \"definition\": \"\",\n      \"evidence_id\": \"SBI-01155\",\n      \"quote\": \"To strengthen the learner-driven culture, your Bank introduced the following initiatives:\"\n    }\n  ]\n}",
+ "stats": {
+  "input_tokens": 2961,
+  "output_tokens": 282,
+  "seconds": 1.6
+ }
+}

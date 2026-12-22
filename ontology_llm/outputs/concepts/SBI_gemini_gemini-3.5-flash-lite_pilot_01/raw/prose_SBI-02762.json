@@ -1,0 +1,9 @@
+{
+ "prompt_hash": "bb34b2eebede478f10fe526664651b0e8b6779b9a5e755fee202bfc3bace43d9",
+ "response": "{\n  \"concepts\": [\n    {\n      \"name\": \"factoring exposure\",\n      \"definition\": \"The total factoring exposure as at 31st March 2025 is ₹59,068.84 Crore.\",\n      \"evidence_id\": \"SBI-02762\",\n      \"quote\": \"The total factoring exposure as at 31st March 2025 is ₹59,068.84 Crore.\"\n    },\n    {\n      \"name\": \"currency induced credit risk\",\n      \"definition\": \"Capital allocated for Currency Induced Credit Risk amounts to ₹574.69 Crore.\",\n      \"evidence_id\": \"SBI-02766\",\n      \"quote\": \"Capital allocated for Currency Induced Credit Risk amounts to ₹574.69 Crore (Previous Year ₹533.46 Crore).\"\n    },\n    {\n      \"name\": \"market risk\",\n      \"definition\": \"Derivative transactions carry market risk i.e. the probable loss the Bank may incur as a result of adverse movements in interest rates/exchange rates and credit risk i.e. the probable loss the Bank may incur if the counterparties fail to meet their obligations.\",\n      \"evidence_id\": \"SBI-02796\",\n      \"quote\": \"Derivative transactions carry market risk i.e. the probable loss the Bank may incur as a result of adverse movements in interest rates/exchange rates and credit risk i.e. the probable loss the Bank may incur if the counterparties fail to meet their obligations.\"\n    }\n  ]\n}",
+ "stats": {
+  "input_tokens": 3790,
+  "output_tokens": 353,
+  "seconds": 1.9
+ }
+}

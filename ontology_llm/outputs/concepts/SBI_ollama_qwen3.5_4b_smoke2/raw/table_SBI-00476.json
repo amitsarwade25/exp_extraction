@@ -1,0 +1,9 @@
+{
+ "prompt_hash": "581d77b3215d52e51a849d732326e77efb5c341d1a33d8be9aba71a4f05c9c91",
+ "response": "{\n  \"concepts\": [\n    {\n      \"name\": \"Net Profit\",\n      \"definition\": \"The profit amount for a specific fiscal year.\",\n      \"evidence_id\": \"SBI-00476\",\n      \"quote\": \"FY2025 | 70,901\"\n    },\n    {\n      \"name\": \"Fiscal Year\",\n      \"definition\": \"A time period designated by a specific year code.\",\n      \"evidence_id\": \"SBI-00476\",\n      \"quote\": \"FY2025\"\n    }\n  ]\n}",
+ "stats": {
+  "input_tokens": 1389,
+  "output_tokens": 142,
+  "seconds": 28.6
+ }
+}
