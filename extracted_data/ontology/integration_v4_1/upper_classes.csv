@@ -1,0 +1,17 @@
+﻿upper_class,parent,origin,definition,concepts
+Concept,,"manual, since V3",,649
+Metric,Concept,"manual, since V3",,70
+Entity,Concept,"manual, since V3",,106
+Regulator,Entity,"manual, since V3",,8
+Scheme,Entity,"manual, since V3",,2
+Company,,"manual, since V3",,2
+FiscalYear,,"manual, since V3",,0
+Report,,"manual, since V3",,5
+Finding,,"manual, since V3",,0
+Category,,"manual, since V3",,0
+Observation,,"manual, since V3",,0
+Policy,Concept,"manual, new in V4.1","A rule, law, standard, framework, code or formal requirement that says how something must be done. Not an amount set aside (Metric) and not a named government or employee scheme (Scheme).",39
+Process,Concept,"manual, new in V4.1","An activity, procedure, function or programme that is carried out over time. Not the committee or department that carries it out (Entity).",36
+Risk,Concept,"manual, new in V4.1","A possible loss, threat or harmful exposure. Not the work of managing it (Process) or the rule about it (Policy).",16
+Product,Concept,"manual, new in V4.1","A product, service or financial instrument that is offered, issued, bought or held. Not an amount or ratio (Metric) and not a delivery channel or internal system.",28
+Event,Concept,"manual, new in V4.1","Something that happens at a point in time, such as a merger, a meeting, an appointment or a penalty.",8

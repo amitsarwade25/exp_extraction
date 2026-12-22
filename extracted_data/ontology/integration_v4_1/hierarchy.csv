@@ -1,0 +1,664 @@
+﻿child,parent,relation,status,reason,method,support,v3_child,v3_parent,example
+banking regulation act,act,instanceOf,accepted,same head word,subsumption,1,banking regulation act,act,head word of 'banking regulation act' is 'act'
+basel committee,committee,instanceOf,accepted,same head word,subsumption,1,basel committee,committee,head word of 'basel committee' is 'committee'
+central government,government,instanceOf,accepted,same head word,subsumption,1,central government,government,head word of 'central government' is 'government'
+companies act,act,instanceOf,accepted,same head word,subsumption,1,companies act,act,head word of 'companies act' is 'act'
+kisan credit card,credit card,instanceOf,accepted,same head word,subsumption,1,kisan credit card,credit card,head word of 'kisan credit card' is 'credit card'
+national stock exchange,stock exchange,instanceOf,accepted,same head word,subsumption,1,national stock exchange,stock exchange,head word of 'national stock exchange' is 'stock exchange'
+new york stock exchange,stock exchange,instanceOf,accepted,same head word,subsumption,1,new york stock exchange,stock exchange,head word of 'new york stock exchange' is 'stock exchange'
+fund,scheme,partOf,accepted,'X includes Y' in 3 sentence(s),partof,3,fund,scheme,"Other Agri schemes, where your Bank has significantly contributed include Agri Marketing Infrastructure Fund (AMIF), Animal Husbandry Infrastructure Fund (AHIDF), Credit Guarantee Fund for Micro Units"
+accounting policy,policy,subclass,accepted,same head word,subsumption,1,accounting policy,policy,head word of 'accounting policy' is 'policy'
+accounting standard,standard,subclass,accepted,same head word,subsumption,1,accounting standard,standard,head word of 'accounting standard' is 'standard'
+accrued interest,interest,subclass,accepted,same head word,subsumption,1,accrued interest,interest,head word of 'accrued interest' is 'interest'
+acquisition cost,cost,subclass,accepted,same head word,subsumption,1,acquisition cost,cost,head word of 'acquisition cost' is 'cost'
+actuarial valuation,valuation,subclass,accepted,same head word,subsumption,1,actuarial valuation,valuation,head word of 'actuarial valuation' is 'valuation'
+additional gross npa,gross non performing asset,subclass,accepted,same head word,subsumption,1,additional gross npa,gross npa,head word of 'additional gross npa' is 'gross npa'
+additional provision,provision,subclass,accepted,same head word,subsumption,1,additional provision,provision,head word of 'additional provision' is 'provision'
+adequate internal financial control,internal financial control,subclass,accepted,same head word,subsumption,1,adequate internal financial control,internal financial control,head word of 'adequate internal financial control' is 'internal financial control'
+affluent customer,customer,subclass,accepted,same head word,subsumption,1,affluent customer,customer,head word of 'affluent customer' is 'customer'
+agile risk management approach,approach,subclass,accepted,same head word,subsumption,1,agile risk management approach,approach,head word of 'agile risk management approach' is 'approach'
+alternative investment fund,fund,subclass,accepted,same head word,subsumption,1,alternative investment fund,fund,head word of 'alternative investment fund' is 'fund'
+amalgamation reserve,reserve,subclass,accepted,same head word,subsumption,1,amalgamation reserve,reserve,head word of 'amalgamation reserve' is 'reserve'
+annual contribution,contribution,subclass,accepted,same head word,subsumption,1,annual contribution,contribution,head word of 'annual contribution' is 'contribution'
+annual general meeting,meeting,subclass,accepted,same head word,subsumption,1,annual general meeting,meeting,head word of 'annual general meeting' is 'meeting'
+annual report,report,subclass,accepted,same head word,subsumption,1,annual report,report,head word of 'annual report' is 'report'
+applicable law,law,subclass,accepted,same head word,subsumption,1,applicable law,law,head word of 'applicable law' is 'law'
+applicable regulation,regulation,subclass,accepted,same head word,subsumption,1,applicable regulation,regulation,head word of 'applicable regulation' is 'regulation'
+applicable statutory provision,provision,subclass,accepted,same head word,subsumption,1,applicable statutory provision,provision,head word of 'applicable statutory provision' is 'provision'
+asset classification,classification,subclass,accepted,same head word,subsumption,1,asset classification,classification,head word of 'asset classification' is 'classification'
+asset liability management,management,subclass,accepted,same head word,subsumption,1,asset liability management,management,head word of 'asset liability management' is 'management'
+asset liability management committee,committee,subclass,accepted,same head word,subsumption,1,asset liability management committee,committee,head word of 'asset liability management committee' is 'committee'
+asset liability management policy,policy,subclass,accepted,same head word,subsumption,1,asset liability management policy,policy,head word of 'asset liability management policy' is 'policy'
+asset quality,quality,subclass,accepted,same head word,subsumption,1,asset quality,quality,head word of 'asset quality' is 'quality'
+asset reconstruction company,company,subclass,accepted,same head word,subsumption,1,asset reconstruction company,company,head word of 'asset reconstruction company' is 'company'
+audit committee,committee,subclass,accepted,same head word,subsumption,1,audit committee,committee,head word of 'audit committee' is 'committee'
+audit function,function,subclass,accepted,same head word,subsumption,1,audit function,function,head word of 'audit function' is 'function'
+audit opinion,opinion,subclass,accepted,same head word,subsumption,1,audit opinion,opinion,head word of 'audit opinion' is 'opinion'
+audit procedure,procedure,subclass,accepted,same head word,subsumption,1,audit procedure,procedure,head word of 'audit procedure' is 'procedure'
+auditor report,report,subclass,accepted,same head word,subsumption,1,auditor report,report,head word of 'auditor report' is 'report'
+available for sale reserve,reserve,subclass,accepted,same head word,subsumption,1,available for sale reserve,reserve,head word of 'available for sale reserve' is 'reserve'
+balance sheet date,date,subclass,accepted,same head word,subsumption,1,balance sheet date,date,head word of 'balance sheet date' is 'date'
+bank account,account,subclass,accepted,same head word,subsumption,1,bank account,account,head word of 'bank account' is 'account'
+bank guarantee,guarantee,subclass,accepted,same head word,subsumption,1,bank guarantee,guarantee,head word of 'bank guarantee' is 'guarantee'
+banking book,book,subclass,accepted,same head word,subsumption,1,banking book,book,head word of 'banking book' is 'book'
+banking product,product,subclass,accepted,same head word,subsumption,1,banking product,product,head word of 'banking product' is 'product'
+banking sector,sector,subclass,accepted,same head word,subsumption,1,banking sector,sector,head word of 'banking sector' is 'sector'
+banking service,service,subclass,accepted,same head word,subsumption,1,banking service,service,head word of 'banking service' is 'service'
+basel iii framework,framework,subclass,accepted,same head word,subsumption,1,basel iii framework,framework,head word of 'basel iii framework' is 'framework'
+basel iii guideline,guideline,subclass,accepted,same head word,subsumption,1,basel iii guideline,guideline,head word of 'basel iii guideline' is 'guideline'
+basel iii ratio,ratio,subclass,accepted,same head word,subsumption,1,basel iii ratio,ratio,head word of 'basel iii ratio' is 'ratio'
+board committee,committee,subclass,accepted,same head word,subsumption,1,board committee,committee,head word of 'board committee' is 'committee'
+board governance,governance,subclass,accepted,same head word,subsumption,1,board governance,governance,head word of 'board governance' is 'governance'
+board level committee,committee,subclass,accepted,same head word,subsumption,1,board level committee,committee,head word of 'board level committee' is 'committee'
+board meeting,meeting,subclass,accepted,same head word,subsumption,1,board meeting,meeting,head word of 'board meeting' is 'meeting'
+board member,member,subclass,accepted,same head word,subsumption,1,board member,member,head word of 'board member' is 'member'
+branch auditor,auditor,subclass,accepted,same head word,subsumption,1,branch auditor,auditor,head word of 'branch auditor' is 'auditor'
+brokerage income,income,subclass,accepted,same head word,subsumption,1,brokerage income,income,head word of 'brokerage income' is 'income'
+bullion borrowing,borrowing,subclass,accepted,same head word,subsumption,1,bullion borrowing,borrowing,head word of 'bullion borrowing' is 'borrowing'
+business,group,subclass,accepted,'such as/including' and WordNet agree,hearst,1,business,group,"CCRC has representation from relevant internal stakeholder groups including customer service, business, channels, technology, corporate brand and communications, risk, credit monitoring, etc. Further,"
+business centre,centre,subclass,accepted,same head word,subsumption,1,business centre,centre,head word of 'business centre' is 'centre'
+business continuity programme,programme,subclass,accepted,same head word,subsumption,1,business continuity programme,programme,head word of 'business continuity programme' is 'programme'
+business strategy,strategy,subclass,accepted,same head word,subsumption,1,business strategy,strategy,head word of 'business strategy' is 'strategy'
+business unit,unit,subclass,accepted,same head word,subsumption,1,business unit,unit,head word of 'business unit' is 'unit'
+capex investment,investment,subclass,accepted,same head word,subsumption,1,capex investment,investment,head word of 'capex investment' is 'investment'
+capital adequacy,adequacy,subclass,accepted,same head word,subsumption,1,capital adequacy,adequacy,head word of 'capital adequacy' is 'adequacy'
+capital adequacy ratio,ratio,subclass,accepted,same head word,subsumption,1,capital adequacy ratio,ratio,head word of 'capital adequacy ratio' is 'ratio'
+cash credit,credit,subclass,accepted,same head word,subsumption,1,cash credit,credit,head word of 'cash credit' is 'credit'
+cash variable pay,variable pay,subclass,accepted,same head word,subsumption,1,cash variable pay,variable pay,head word of 'cash variable pay' is 'variable pay'
+central board,board,subclass,accepted,same head word,subsumption,1,central board,board,head word of 'central board' is 'board'
+climate change,change,subclass,accepted,same head word,subsumption,1,climate change,change,head word of 'climate change' is 'change'
+climate related risk,risk,subclass,accepted,same head word,subsumption,1,climate related risk,risk,head word of 'climate related risk' is 'risk'
+climate resilience,resilience,subclass,accepted,same head word,subsumption,1,climate resilience,resilience,head word of 'climate resilience' is 'resilience'
+climate risk,risk,subclass,accepted,same head word,subsumption,1,climate risk,risk,head word of 'climate risk' is 'risk'
+climate risk assessment,risk assessment,subclass,accepted,same head word,subsumption,1,climate risk assessment,risk assessment,head word of 'climate risk assessment' is 'risk assessment'
+closing price,price,subclass,accepted,same head word,subsumption,1,closing price,price,head word of 'closing price' is 'price'
+commission,acquisition cost,subclass,accepted,'such as/including' and WordNet agree,hearst,1,commission,acquisition cost,"Acquisition costs such as commission, medical fees, etc. are costs that are primarily related to the acquisition of new and renewal insurance contracts."
+compensation policy,policy,subclass,accepted,same head word,subsumption,1,compensation policy,policy,head word of 'compensation policy' is 'policy'
+consolidated balance sheet,balance sheet,subclass,accepted,same head word,subsumption,1,consolidated balance sheet,balance sheet,head word of 'consolidated balance sheet' is 'balance sheet'
+consolidated financial statement,financial statement,subclass,accepted,same head word,subsumption,1,consolidated financial statement,financial statement,head word of 'consolidated financial statement' is 'financial statement'
+consolidated profit,profit,subclass,accepted,same head word,subsumption,1,consolidated profit,profit,head word of 'consolidated profit' is 'profit'
+contingency provision,provision,subclass,accepted,same head word,subsumption,1,contingency provision,provision,head word of 'contingency provision' is 'provision'
+continuous improvement,improvement,subclass,accepted,same head word,subsumption,1,continuous improvement,improvement,head word of 'continuous improvement' is 'improvement'
+contract period,period,subclass,accepted,same head word,subsumption,1,contract period,period,head word of 'contract period' is 'period'
+core banking system,system,subclass,accepted,same head word,subsumption,1,core banking system,system,head word of 'core banking system' is 'system'
+core value,value,subclass,accepted,same head word,subsumption,1,core value,value,head word of 'core value' is 'value'
+corporate banking,banking,subclass,accepted,same head word,subsumption,1,corporate banking,banking,head word of 'corporate banking' is 'banking'
+corporate borrower,borrower,subclass,accepted,same head word,subsumption,1,corporate borrower,borrower,head word of 'corporate borrower' is 'borrower'
+corporate governance,governance,subclass,accepted,same head word,subsumption,1,corporate governance,governance,head word of 'corporate governance' is 'governance'
+corporate social responsibility,responsibility,subclass,accepted,same head word,subsumption,1,corporate social responsibility,responsibility,head word of 'corporate social responsibility' is 'responsibility'
+corporate social responsibility activity,activity,subclass,accepted,same head word,subsumption,1,corporate social responsibility activity,activity,head word of 'corporate social responsibility activity' is 'activity'
+corporate social responsibility committee,committee,subclass,accepted,same head word,subsumption,1,corporate social responsibility committee,committee,head word of 'corporate social responsibility committee' is 'committee'
+corporate social responsibility fund,fund,subclass,accepted,same head word,subsumption,1,corporate social responsibility fund,fund,head word of 'corporate social responsibility fund' is 'fund'
+corporate social responsibility initiative,initiative,subclass,accepted,same head word,subsumption,1,corporate social responsibility initiative,initiative,head word of 'corporate social responsibility initiative' is 'initiative'
+corporate social responsibility policy,policy,subclass,accepted,same head word,subsumption,1,corporate social responsibility policy,policy,head word of 'corporate social responsibility policy' is 'policy'
+corporate social responsibility project,project,subclass,accepted,same head word,subsumption,1,corporate social responsibility project,project,head word of 'corporate social responsibility project' is 'project'
+corporate social responsibility rule,rule,subclass,accepted,same head word,subsumption,1,corporate social responsibility rule,rule,head word of 'corporate social responsibility rule' is 'rule'
+corrective action,action,subclass,accepted,same head word,subsumption,1,corrective action,action,head word of 'corrective action' is 'action'
+counterparty credit risk,credit risk,subclass,accepted,same head word,subsumption,1,counterparty credit risk,credit risk,head word of 'counterparty credit risk' is 'credit risk'
+credit card,card,subclass,accepted,same head word,subsumption,1,credit card,card,head word of 'credit card' is 'card'
+credit facility,facility,subclass,accepted,same head word,subsumption,1,credit facility,facility,head word of 'credit facility' is 'facility'
+credit growth,growth,subclass,accepted,same head word,subsumption,1,credit growth,growth,head word of 'credit growth' is 'growth'
+credit risk,risk,subclass,accepted,same head word,subsumption,1,credit risk,risk,head word of 'credit risk' is 'risk'
+customer,stakeholder,subclass,accepted,agents: both 'such as/including' and 'X includes Y' in the text,hearst,1,customer,stakeholder,"The Integrated Annual Report for FY 2024-25 reflects HDFC Bank’s (referred to as ‘We’, ‘Us’, or ‘the Bank’) commitment to create meaningful value for a diverse array of stakeholders including customer"
+customer appropriateness,appropriateness,subclass,accepted,same head word,subsumption,1,customer appropriateness,appropriateness,head word of 'customer appropriateness' is 'appropriateness'
+customer centric action,action,subclass,accepted,same head word,subsumption,1,customer centric action,action,head word of 'customer centric action' is 'action'
+customer centric approach,approach,subclass,accepted,same head word,subsumption,1,customer centric approach,approach,head word of 'customer centric approach' is 'approach'
+customer complaint,complaint,subclass,accepted,same head word,subsumption,1,customer complaint,complaint,head word of 'customer complaint' is 'complaint'
+customer convenience,convenience,subclass,accepted,same head word,subsumption,1,customer convenience,convenience,head word of 'customer convenience' is 'convenience'
+customer datum,datum,subclass,accepted,same head word,subsumption,1,customer datum,datum,head word of 'customer datum' is 'datum'
+customer engagement,engagement,subclass,accepted,same head word,subsumption,1,customer engagement,engagement,head word of 'customer engagement' is 'engagement'
+customer experience,experience,subclass,accepted,same head word,subsumption,1,customer experience,experience,head word of 'customer experience' is 'experience'
+customer feedback,feedback,subclass,accepted,same head word,subsumption,1,customer feedback,feedback,head word of 'customer feedback' is 'feedback'
+customer focus,focus,subclass,accepted,same head word,subsumption,1,customer focus,focus,head word of 'customer focus' is 'focus'
+customer grievance,grievance,subclass,accepted,same head word,subsumption,1,customer grievance,grievance,head word of 'customer grievance' is 'grievance'
+customer journey,journey,subclass,accepted,same head word,subsumption,1,customer journey,journey,head word of 'customer journey' is 'journey'
+customer need,need,subclass,accepted,same head word,subsumption,1,customer need,need,head word of 'customer need' is 'need'
+customer relationship,relationship,subclass,accepted,same head word,subsumption,1,customer relationship,relationship,head word of 'customer relationship' is 'relationship'
+customer segment,segment,subclass,accepted,same head word,subsumption,1,customer segment,segment,head word of 'customer segment' is 'segment'
+customer service,service,subclass,accepted,same head word,subsumption,1,customer service,service,head word of 'customer service' is 'service'
+customer service committee,committee,subclass,accepted,same head word,subsumption,1,customer service committee,committee,head word of 'customer service committee' is 'committee'
+customer trust,trust,subclass,accepted,same head word,subsumption,1,customer trust,trust,head word of 'customer trust' is 'trust'
+cyber resilience,resilience,subclass,accepted,same head word,subsumption,1,cyber resilience,resilience,head word of 'cyber resilience' is 'resilience'
+data centre,centre,subclass,accepted,same head word,subsumption,1,data centre,centre,head word of 'data centre' is 'centre'
+datum governance,governance,subclass,accepted,same head word,subsumption,1,datum governance,governance,head word of 'datum governance' is 'governance'
+datum security,security,subclass,accepted,same head word,subsumption,1,datum security,security,head word of 'datum security' is 'security'
+debt security,security,subclass,accepted,same head word,subsumption,1,debt security,security,head word of 'debt security' is 'security'
+deferred tax asset,asset,subclass,accepted,same head word,subsumption,1,deferred tax asset,asset,head word of 'deferred tax asset' is 'asset'
+defined benefit plan,plan,subclass,accepted,same head word,subsumption,1,defined benefit plan,plan,head word of 'defined benefit plan' is 'plan'
+defined contribution plan,plan,subclass,accepted,same head word,subsumption,1,defined contribution plan,plan,head word of 'defined contribution plan' is 'plan'
+deposit growth,growth,subclass,accepted,same head word,subsumption,1,deposit growth,growth,head word of 'deposit growth' is 'growth'
+deputy managing director,managing director,subclass,accepted,same head word,subsumption,1,deputy managing director,managing director,head word of 'deputy managing director' is 'managing director'
+derivative contract,contract,subclass,accepted,same head word,subsumption,1,derivative contract,contract,head word of 'derivative contract' is 'contract'
+derivative transaction,transaction,subclass,accepted,same head word,subsumption,1,derivative transaction,transaction,head word of 'derivative transaction' is 'transaction'
+digital adoption,adoption,subclass,accepted,same head word,subsumption,1,digital adoption,adoption,head word of 'digital adoption' is 'adoption'
+digital banking,banking,subclass,accepted,same head word,subsumption,1,digital banking,banking,head word of 'digital banking' is 'banking'
+digital channel,channel,subclass,accepted,same head word,subsumption,1,digital channel,channel,head word of 'digital channel' is 'channel'
+digital innovation,innovation,subclass,accepted,same head word,subsumption,1,digital innovation,innovation,head word of 'digital innovation' is 'innovation'
+digital journey,journey,subclass,accepted,same head word,subsumption,1,digital journey,journey,head word of 'digital journey' is 'journey'
+digital onboarding journey,journey,subclass,accepted,same head word,subsumption,1,digital onboarding journey,journey,head word of 'digital onboarding journey' is 'journey'
+digital platform,platform,subclass,accepted,same head word,subsumption,1,digital platform,platform,head word of 'digital platform' is 'platform'
+digital public infrastructure,infrastructure,subclass,accepted,same head word,subsumption,1,digital public infrastructure,infrastructure,head word of 'digital public infrastructure' is 'infrastructure'
+digital solution,solution,subclass,accepted,same head word,subsumption,1,digital solution,solution,head word of 'digital solution' is 'solution'
+digital tool,tool,subclass,accepted,same head word,subsumption,1,digital tool,tool,head word of 'digital tool' is 'tool'
+disclosure requirement,requirement,subclass,accepted,same head word,subsumption,1,disclosure requirement,requirement,head word of 'disclosure requirement' is 'requirement'
+diversified portfolio,portfolio,subclass,accepted,same head word,subsumption,1,diversified portfolio,portfolio,head word of 'diversified portfolio' is 'portfolio'
+doorstep banking,banking,subclass,accepted,same head word,subsumption,1,doorstep banking,banking,head word of 'doorstep banking' is 'banking'
+doorstep banking service,banking service,subclass,accepted,same head word,subsumption,1,doorstep banking service,banking service,head word of 'doorstep banking service' is 'banking service'
+economic decision,decision,subclass,accepted,same head word,subsumption,1,economic decision,decision,head word of 'economic decision' is 'decision'
+economic growth,growth,subclass,accepted,same head word,subsumption,1,economic growth,growth,head word of 'economic growth' is 'growth'
+effective risk management,risk management,subclass,accepted,same head word,subsumption,1,effective risk management,risk management,head word of 'effective risk management' is 'risk management'
+eligible employee,employee,subclass,accepted,same head word,subsumption,1,eligible employee,employee,head word of 'eligible employee' is 'employee'
+employee,stakeholder,subclass,accepted,agents: both 'such as/including' and 'X includes Y' in the text,hearst,1,employee,stakeholder,"The Integrated Annual Report for FY 2024-25 reflects HDFC Bank’s (referred to as ‘We’, ‘Us’, or ‘the Bank’) commitment to create meaningful value for a diverse array of stakeholders including customer"
+employee stock option,stock option,subclass,accepted,same head word,subsumption,1,employee stock option,stock option,head word of 'employee stock option' is 'stock option'
+employee stock option plan,plan,subclass,accepted,same head word,subsumption,1,employee stock option plan,plan,head word of 'employee stock option plan' is 'plan'
+employee welfare trust,trust,subclass,accepted,same head word,subsumption,1,employee welfare trust,trust,head word of 'employee welfare trust' is 'trust'
+employees provident fund,provident fund,subclass,accepted,same head word,subsumption,1,employees provident fund,provident fund,head word of 'employees provident fund' is 'provident fund'
+enhanced customer experience,customer experience,subclass,accepted,same head word,subsumption,1,enhanced customer experience,customer experience,head word of 'enhanced customer experience' is 'customer experience'
+enterprise risk management,risk management,subclass,accepted,same head word,subsumption,1,enterprise risk management,risk management,head word of 'enterprise risk management' is 'risk management'
+environmental impact,impact,subclass,accepted,same head word,subsumption,1,environmental impact,impact,head word of 'environmental impact' is 'impact'
+esg agenda,agenda,subclass,accepted,same head word,subsumption,1,esg agenda,agenda,head word of 'esg agenda' is 'agenda'
+esg committee,committee,subclass,accepted,same head word,subsumption,1,esg committee,committee,head word of 'esg committee' is 'committee'
+esg disclosure,disclosure,subclass,accepted,same head word,subsumption,1,esg disclosure,disclosure,head word of 'esg disclosure' is 'disclosure'
+esg framework,framework,subclass,accepted,same head word,subsumption,1,esg framework,framework,head word of 'esg framework' is 'framework'
+esg function,function,subclass,accepted,same head word,subsumption,1,esg function,function,head word of 'esg function' is 'function'
+esg performance,performance,subclass,accepted,same head word,subsumption,1,esg performance,performance,head word of 'esg performance' is 'performance'
+esg principle,principle,subclass,accepted,same head word,subsumption,1,esg principle,principle,head word of 'esg principle' is 'principle'
+esg risk,risk,subclass,accepted,same head word,subsumption,1,esg risk,risk,head word of 'esg risk' is 'risk'
+esg risk management framework,risk management framework,subclass,accepted,same head word,subsumption,1,esg risk management framework,risk management framework,head word of 'esg risk management framework' is 'risk management framework'
+esg strategy,strategy,subclass,accepted,same head word,subsumption,1,esg strategy,strategy,head word of 'esg strategy' is 'strategy'
+esop reserve,reserve,subclass,accepted,same head word,subsumption,1,esop reserve,reserve,head word of 'esop reserve' is 'reserve'
+ethical requirement,requirement,subclass,accepted,same head word,subsumption,1,ethical requirement,requirement,head word of 'ethical requirement' is 'requirement'
+excess provision,provision,subclass,accepted,same head word,subsumption,1,excess provision,provision,head word of 'excess provision' is 'provision'
+executive director,director,subclass,accepted,same head word,subsumption,1,executive director,director,head word of 'executive director' is 'director'
+exercise period,period,subclass,accepted,same head word,subsumption,1,exercise period,period,head word of 'exercise period' is 'period'
+exercise price,price,subclass,accepted,same head word,subsumption,1,exercise price,price,head word of 'exercise price' is 'price'
+extant regulatory guideline,regulatory guideline,subclass,accepted,same head word,subsumption,1,extant regulatory guideline,regulatory guideline,head word of 'extant regulatory guideline' is 'regulatory guideline'
+face value,value,subclass,accepted,same head word,subsumption,1,face value,value,head word of 'face value' is 'value'
+fair value,value,subclass,accepted,same head word,subsumption,1,fair value,value,head word of 'fair value' is 'value'
+fee income,income,subclass,accepted,same head word,subsumption,1,fee income,income,head word of 'fee income' is 'income'
+financed emission,emission,subclass,accepted,same head word,subsumption,1,financed emission,emission,head word of 'financed emission' is 'emission'
+financial asset,asset,subclass,accepted,same head word,subsumption,1,financial asset,asset,head word of 'financial asset' is 'asset'
+financial inclusion,inclusion,subclass,accepted,same head word,subsumption,1,financial inclusion,inclusion,head word of 'financial inclusion' is 'inclusion'
+financial institution,institution,subclass,accepted,same head word,subsumption,1,financial institution,institution,head word of 'financial institution' is 'institution'
+financial reporting,reporting,subclass,accepted,same head word,subsumption,1,financial reporting,reporting,head word of 'financial reporting' is 'reporting'
+financial reporting process,process,subclass,accepted,same head word,subsumption,1,financial reporting process,process,head word of 'financial reporting process' is 'process'
+financial service,service,subclass,accepted,same head word,subsumption,1,financial service,service,head word of 'financial service' is 'service'
+fixed asset,asset,subclass,accepted,same head word,subsumption,1,fixed asset,asset,head word of 'fixed asset' is 'asset'
+floating provision,provision,subclass,accepted,same head word,subsumption,1,floating provision,provision,head word of 'floating provision' is 'provision'
+foreign exchange,exchange,subclass,accepted,same head word,subsumption,1,foreign exchange,exchange,head word of 'foreign exchange' is 'exchange'
+foreign office,office,subclass,accepted,same head word,subsumption,1,foreign office,office,head word of 'foreign office' is 'office'
+future growth,growth,subclass,accepted,same head word,subsumption,1,future growth,growth,head word of 'future growth' is 'growth'
+general provision,provision,subclass,accepted,same head word,subsumption,1,general provision,provision,head word of 'general provision' is 'provision'
+general reserve,reserve,subclass,accepted,same head word,subsumption,1,general reserve,reserve,head word of 'general reserve' is 'reserve'
+global growth,growth,subclass,accepted,same head word,subsumption,1,global growth,growth,head word of 'global growth' is 'growth'
+going concern,concern,subclass,accepted,same head word,subsumption,1,going concern,concern,head word of 'going concern' is 'concern'
+gold loan,loan,subclass,accepted,same head word,subsumption,1,gold loan,loan,head word of 'gold loan' is 'loan'
+good practice,practice,subclass,accepted,same head word,subsumption,1,good practice,practice,head word of 'good practice' is 'practice'
+governance framework,framework,subclass,accepted,same head word,subsumption,1,governance framework,framework,head word of 'governance framework' is 'framework'
+government security,security,subclass,accepted,same head word,subsumption,1,government security,security,head word of 'government security' is 'security'
+graded manner,manner,subclass,accepted,same head word,subsumption,1,graded manner,manner,head word of 'graded manner' is 'manner'
+grant date,date,subclass,accepted,same head word,subsumption,1,grant date,date,head word of 'grant date' is 'date'
+gratuity liability,liability,subclass,accepted,same head word,subsumption,1,gratuity liability,liability,head word of 'gratuity liability' is 'liability'
+gross non performing asset,non performing asset,subclass,accepted,same head word,subsumption,1,gross non performing asset,non performing asset,head word of 'gross non performing asset' is 'non performing asset'
+gross premium valuation method,method,subclass,accepted,same head word,subsumption,1,gross premium valuation method,method,head word of 'gross premium valuation method' is 'method'
+group chief risk officer,chief risk officer,subclass,accepted,same head word,subsumption,1,group chief risk officer,chief risk officer,head word of 'group chief risk officer' is 'chief risk officer'
+group entity,entity,subclass,accepted,same head word,subsumption,1,group entity,entity,head word of 'group entity' is 'entity'
+group risk management committee,risk management committee,subclass,accepted,same head word,subsumption,1,group risk management committee,risk management committee,head word of 'group risk management committee' is 'risk management committee'
+guidance note,note,subclass,accepted,same head word,subsumption,1,guidance note,note,head word of 'guidance note' is 'note'
+guiding principle,principle,subclass,accepted,same head word,subsumption,1,guiding principle,principle,head word of 'guiding principle' is 'principle'
+healthy capital adequacy,capital adequacy,subclass,accepted,same head word,subsumption,1,healthy capital adequacy,capital adequacy,head word of 'healthy capital adequacy' is 'capital adequacy'
+hedging instrument,instrument,subclass,accepted,same head word,subsumption,1,hedging instrument,instrument,head word of 'hedging instrument' is 'instrument'
+high net worth,net worth,subclass,accepted,same head word,subsumption,1,high net worth,net worth,head word of 'high net worth' is 'net worth'
+high standard,standard,subclass,accepted,same head word,subsumption,1,high standard,standard,head word of 'high standard' is 'standard'
+historical cost,cost,subclass,accepted,same head word,subsumption,1,historical cost,cost,head word of 'historical cost' is 'cost'
+holistic rural development programme,programme,subclass,accepted,same head word,subsumption,1,holistic rural development programme,programme,head word of 'holistic rural development programme' is 'programme'
+home loan,loan,subclass,accepted,same head word,subsumption,1,home loan,loan,head word of 'home loan' is 'loan'
+host country regulation,regulation,subclass,accepted,same head word,subsumption,1,host country regulation,regulation,head word of 'host country regulation' is 'regulation'
+human capital,capital,subclass,accepted,same head word,subsumption,1,human capital,capital,head word of 'human capital' is 'capital'
+human right,right,subclass,accepted,same head word,subsumption,1,human right,right,head word of 'human right' is 'right'
+identified sustainability information,information,subclass,accepted,same head word,subsumption,1,identified sustainability information,information,head word of 'identified sustainability information' is 'information'
+ifsc banking unit,unit,subclass,accepted,same head word,subsumption,1,ifsc banking unit,unit,head word of 'ifsc banking unit' is 'unit'
+inclusive growth,growth,subclass,accepted,same head word,subsumption,1,inclusive growth,growth,head word of 'inclusive growth' is 'growth'
+incremental home loan customer,customer,subclass,accepted,same head word,subsumption,1,incremental home loan customer,customer,head word of 'incremental home loan customer' is 'customer'
+independent director,director,subclass,accepted,same head word,subsumption,1,independent director,director,head word of 'independent director' is 'director'
+indian economy,economy,subclass,accepted,same head word,subsumption,1,indian economy,economy,head word of 'indian economy' is 'economy'
+indian institute,institute,subclass,accepted,same head word,subsumption,1,indian institute,institute,head word of 'indian institute' is 'institute'
+information security,security,subclass,accepted,same head word,subsumption,1,information security,security,head word of 'information security' is 'security'
+information security group,group,subclass,accepted,same head word,subsumption,1,information security group,group,head word of 'information security group' is 'group'
+information technology,technology,subclass,accepted,same head word,subsumption,1,information technology,technology,head word of 'information technology' is 'technology'
+institutional shareholder,shareholder,subclass,accepted,same head word,subsumption,1,institutional shareholder,shareholder,head word of 'institutional shareholder' is 'shareholder'
+insurance company,company,subclass,accepted,same head word,subsumption,1,insurance company,company,head word of 'insurance company' is 'company'
+insurance subsidiary,subsidiary,subclass,accepted,same head word,subsumption,1,insurance subsidiary,subsidiary,head word of 'insurance subsidiary' is 'subsidiary'
+integrated annual report,annual report,subclass,accepted,same head word,subsumption,1,integrated annual report,annual report,head word of 'integrated annual report' is 'annual report'
+interactive voice response,response,subclass,accepted,same head word,subsumption,1,interactive voice response,response,head word of 'interactive voice response' is 'response'
+interest expense,expense,subclass,accepted,same head word,subsumption,1,interest expense,expense,head word of 'interest expense' is 'expense'
+interest income,income,subclass,accepted,same head word,subsumption,1,interest income,income,head word of 'interest income' is 'income'
+interest payment,payment,subclass,accepted,same head word,subsumption,1,interest payment,payment,head word of 'interest payment' is 'payment'
+interest rate,rate,subclass,accepted,same head word,subsumption,1,interest rate,rate,head word of 'interest rate' is 'rate'
+interest rate derivative,derivative,subclass,accepted,same head word,subsumption,1,interest rate derivative,derivative,head word of 'interest rate derivative' is 'derivative'
+interest rate risk,risk,subclass,accepted,same head word,subsumption,1,interest rate risk,risk,head word of 'interest rate risk' is 'risk'
+internal audit,audit,subclass,accepted,same head word,subsumption,1,internal audit,audit,head word of 'internal audit' is 'audit'
+internal audit function,audit function,subclass,accepted,same head word,subsumption,1,internal audit function,audit function,head word of 'internal audit function' is 'audit function'
+internal audit group,group,subclass,accepted,same head word,subsumption,1,internal audit group,group,head word of 'internal audit group' is 'group'
+internal control,control,subclass,accepted,same head word,subsumption,1,internal control,control,head word of 'internal control' is 'control'
+internal financial control,control,subclass,accepted,same head word,subsumption,1,internal financial control,control,head word of 'internal financial control' is 'control'
+international banking,banking,subclass,accepted,same head word,subsumption,1,international banking,banking,head word of 'international banking' is 'banking'
+international banking group,group,subclass,accepted,same head word,subsumption,1,international banking group,group,head word of 'international banking group' is 'group'
+internet banking,banking,subclass,accepted,same head word,subsumption,1,internet banking,banking,head word of 'internet banking' is 'banking'
+intrinsic value method,method,subclass,accepted,same head word,subsumption,1,intrinsic value method,method,head word of 'intrinsic value method' is 'method'
+investment fluctuation reserve,reserve,subclass,accepted,same head word,subsumption,1,investment fluctuation reserve,reserve,head word of 'investment fluctuation reserve' is 'reserve'
+investment portfolio,portfolio,subclass,accepted,same head word,subsumption,1,investment portfolio,portfolio,head word of 'investment portfolio' is 'portfolio'
+investor,stakeholder,subclass,accepted,agents: both 'such as/including' and 'X includes Y' in the text,hearst,1,investor,stakeholder,"The Integrated Annual Report for FY 2024-25 reflects HDFC Bank’s (referred to as ‘We’, ‘Us’, or ‘the Bank’) commitment to create meaningful value for a diverse array of stakeholders including customer"
+late balance sheet,balance sheet,subclass,accepted,same head word,subsumption,1,late balance sheet,balance sheet,head word of 'late balance sheet' is 'balance sheet'
+lending portfolio,portfolio,subclass,accepted,same head word,subsumption,1,lending portfolio,portfolio,head word of 'lending portfolio' is 'portfolio'
+liquidity adjustment facility,facility,subclass,accepted,same head word,subsumption,1,liquidity adjustment facility,facility,head word of 'liquidity adjustment facility' is 'facility'
+liquidity condition,condition,subclass,accepted,same head word,subsumption,1,liquidity condition,condition,head word of 'liquidity condition' is 'condition'
+liquidity coverage ratio,ratio,subclass,accepted,same head word,subsumption,1,liquidity coverage ratio,ratio,head word of 'liquidity coverage ratio' is 'ratio'
+liquidity management,management,subclass,accepted,same head word,subsumption,1,liquidity management,management,head word of 'liquidity management' is 'management'
+liquidity need,need,subclass,accepted,same head word,subsumption,1,liquidity need,need,head word of 'liquidity need' is 'need'
+liquidity position,position,subclass,accepted,same head word,subsumption,1,liquidity position,position,head word of 'liquidity position' is 'position'
+liquidity requirement,requirement,subclass,accepted,same head word,subsumption,1,liquidity requirement,requirement,head word of 'liquidity requirement' is 'requirement'
+liquidity risk,risk,subclass,accepted,same head word,subsumption,1,liquidity risk,risk,head word of 'liquidity risk' is 'risk'
+loan asset,asset,subclass,accepted,same head word,subsumption,1,loan asset,asset,head word of 'loan asset' is 'asset'
+loan portfolio,portfolio,subclass,accepted,same head word,subsumption,1,loan portfolio,portfolio,head word of 'loan portfolio' is 'portfolio'
+local regulation,regulation,subclass,accepted,same head word,subsumption,1,local regulation,regulation,head word of 'local regulation' is 'regulation'
+long term value,value,subclass,accepted,same head word,subsumption,1,long term value,value,head word of 'long term value' is 'value'
+loss account,account,subclass,accepted,same head word,subsumption,1,loss account,account,head word of 'loss account' is 'account'
+low carbon economy,economy,subclass,accepted,same head word,subsumption,1,low carbon economy,economy,head word of 'low carbon economy' is 'economy'
+machine learning,learning,subclass,accepted,same head word,subsumption,1,machine learning,learning,head word of 'machine learning' is 'learning'
+managing director,director,subclass,accepted,same head word,subsumption,1,managing director,director,head word of 'managing director' is 'director'
+market repurchase transaction,transaction,subclass,accepted,same head word,subsumption,1,market repurchase transaction,transaction,head word of 'market repurchase transaction' is 'transaction'
+market risk,risk,subclass,accepted,same head word,subsumption,1,market risk,risk,head word of 'market risk' is 'risk'
+market value,value,subclass,accepted,same head word,subsumption,1,market value,value,head word of 'market value' is 'value'
+material related party transaction,related party transaction,subclass,accepted,same head word,subsumption,1,material related party transaction,related party transaction,head word of 'material related party transaction' is 'related party transaction'
+material risk,risk,subclass,accepted,same head word,subsumption,1,material risk,risk,head word of 'material risk' is 'risk'
+miscellaneous provisions act,act,subclass,accepted,same head word,subsumption,1,miscellaneous provisions act,act,head word of 'miscellaneous provisions act' is 'act'
+monetary policy committee,committee,subclass,accepted,same head word,subsumption,1,monetary policy committee,committee,head word of 'monetary policy committee' is 'committee'
+multiple channel,channel,subclass,accepted,same head word,subsumption,1,multiple channel,channel,head word of 'multiple channel' is 'channel'
+mutual fund,fund,subclass,accepted,same head word,subsumption,1,mutual fund,fund,head word of 'mutual fund' is 'fund'
+net asset value,value,subclass,accepted,same head word,subsumption,1,net asset value,value,head word of 'net asset value' is 'value'
+net book value,value,subclass,accepted,same head word,subsumption,1,net book value,value,head word of 'net book value' is 'value'
+net interest income,interest income,subclass,accepted,same head word,subsumption,1,net interest income,interest income,head word of 'net interest income' is 'interest income'
+net npa,non performing asset,subclass,accepted,same head word,subsumption,1,net npa,npa,head word of 'net npa' is 'npa'
+net profit,profit,subclass,accepted,same head word,subsumption,1,net profit,profit,head word of 'net profit' is 'profit'
+net stable funding ratio,ratio,subclass,accepted,same head word,subsumption,1,net stable funding ratio,ratio,head word of 'net stable funding ratio' is 'ratio'
+new digital onboarding platform,platform,subclass,accepted,same head word,subsumption,1,new digital onboarding platform,platform,head word of 'new digital onboarding platform' is 'platform'
+nomination and remuneration committee,committee,subclass,accepted,same head word,subsumption,1,nomination and remuneration committee,committee,head word of 'nomination and remuneration committee' is 'committee'
+non banking finance company,company,subclass,accepted,same head word,subsumption,1,non banking finance company,company,head word of 'non banking finance company' is 'company'
+non contractual asset,asset,subclass,accepted,same head word,subsumption,1,non contractual asset,asset,head word of 'non contractual asset' is 'asset'
+non convertible debenture,debenture,subclass,accepted,same head word,subsumption,1,non convertible debenture,debenture,head word of 'non convertible debenture' is 'debenture'
+non cooperative borrower,borrower,subclass,accepted,same head word,subsumption,1,non cooperative borrower,borrower,head word of 'non cooperative borrower' is 'borrower'
+non deliverable option,option,subclass,accepted,same head word,subsumption,1,non deliverable option,option,head word of 'non deliverable option' is 'option'
+non performing advance,advance,subclass,accepted,same head word,subsumption,1,non performing advance,advance,head word of 'non performing advance' is 'advance'
+non performing asset,asset,subclass,accepted,same head word,subsumption,1,non performing asset,asset,head word of 'non performing asset' is 'asset'
+non performing investment,investment,subclass,accepted,same head word,subsumption,1,non performing investment,investment,head word of 'non performing investment' is 'investment'
+non performing loan,loan,subclass,accepted,same head word,subsumption,1,non performing loan,loan,head word of 'non performing loan' is 'loan'
+non proportional reinsurance cost,cost,subclass,accepted,same head word,subsumption,1,non proportional reinsurance cost,cost,head word of 'non proportional reinsurance cost' is 'cost'
+normal banking business,business,subclass,accepted,same head word,subsumption,1,normal banking business,business,head word of 'normal banking business' is 'business'
+nri customer,customer,subclass,accepted,same head word,subsumption,1,nri customer,customer,head word of 'nri customer' is 'customer'
+offshore banking unit,unit,subclass,accepted,same head word,subsumption,1,offshore banking unit,unit,head word of 'offshore banking unit' is 'unit'
+operating effectiveness,effectiveness,subclass,accepted,same head word,subsumption,1,operating effectiveness,effectiveness,head word of 'operating effectiveness' is 'effectiveness'
+operational efficiency,efficiency,subclass,accepted,same head word,subsumption,1,operational efficiency,efficiency,head word of 'operational efficiency' is 'efficiency'
+operational resilience,resilience,subclass,accepted,same head word,subsumption,1,operational resilience,resilience,head word of 'operational resilience' is 'resilience'
+operational risk,risk,subclass,accepted,same head word,subsumption,1,operational risk,risk,head word of 'operational risk' is 'risk'
+outstanding balance,balance,subclass,accepted,same head word,subsumption,1,outstanding balance,balance,head word of 'outstanding balance' is 'balance'
+overseas branch,branch,subclass,accepted,same head word,subsumption,1,overseas branch,branch,head word of 'overseas branch' is 'branch'
+overseas location,location,subclass,accepted,same head word,subsumption,1,overseas location,location,head word of 'overseas location' is 'location'
+owned subsidiary,subsidiary,subclass,accepted,same head word,subsumption,1,owned subsidiary,subsidiary,head word of 'owned subsidiary' is 'subsidiary'
+pension fund manager,fund manager,subclass,accepted,same head word,subsumption,1,pension fund manager,fund manager,head word of 'pension fund manager' is 'fund manager'
+personal loan,loan,subclass,accepted,same head word,subsumption,1,personal loan,loan,head word of 'personal loan' is 'loan'
+physical form,form,subclass,accepted,same head word,subsumption,1,physical form,form,head word of 'physical form' is 'form'
+policy rate,rate,subclass,accepted,same head word,subsumption,1,policy rate,rate,head word of 'policy rate' is 'rate'
+premium income,income,subclass,accepted,same head word,subsumption,1,premium income,income,head word of 'premium income' is 'income'
+priority sector lending,lending,subclass,accepted,same head word,subsumption,1,priority sector lending,lending,head word of 'priority sector lending' is 'lending'
+priority sector lending certificate,certificate,subclass,accepted,same head word,subsumption,1,priority sector lending certificate,certificate,head word of 'priority sector lending certificate' is 'certificate'
+pristine asset quality,asset quality,subclass,accepted,same head word,subsumption,1,pristine asset quality,asset quality,head word of 'pristine asset quality' is 'asset quality'
+private equity,equity,subclass,accepted,same head word,subsumption,1,private equity,equity,head word of 'private equity' is 'equity'
+private investment,investment,subclass,accepted,same head word,subsumption,1,private investment,investment,head word of 'private investment' is 'investment'
+profit and loss account,loss account,subclass,accepted,same head word,subsumption,1,profit and loss account,loss account,head word of 'profit and loss account' is 'loss account'
+projected unit credit method,method,subclass,accepted,same head word,subsumption,1,projected unit credit method,method,head word of 'projected unit credit method' is 'method'
+pronged strategy,strategy,subclass,accepted,same head word,subsumption,1,pronged strategy,strategy,head word of 'pronged strategy' is 'strategy'
+provident fund,fund,subclass,accepted,same head word,subsumption,1,provident fund,fund,head word of 'provident fund' is 'fund'
+provident fund balance,balance,subclass,accepted,same head word,subsumption,1,provident fund balance,balance,head word of 'provident fund balance' is 'balance'
+provident fund scheme,scheme,subclass,accepted,same head word,subsumption,1,provident fund scheme,scheme,head word of 'provident fund scheme' is 'scheme'
+prudent risk management,risk management,subclass,accepted,same head word,subsumption,1,prudent risk management,risk management,head word of 'prudent risk management' is 'risk management'
+public disclosure,disclosure,subclass,accepted,same head word,subsumption,1,public disclosure,disclosure,head word of 'public disclosure' is 'disclosure'
+reasonable assurance,assurance,subclass,accepted,same head word,subsumption,1,reasonable assurance,assurance,head word of 'reasonable assurance' is 'assurance'
+regulatory compliance,compliance,subclass,accepted,same head word,subsumption,1,regulatory compliance,compliance,head word of 'regulatory compliance' is 'compliance'
+regulatory compliance stakeholder relationship,relationship,subclass,accepted,same head word,subsumption,1,regulatory compliance stakeholder relationship,relationship,head word of 'regulatory compliance stakeholder relationship' is 'relationship'
+regulatory framework,framework,subclass,accepted,same head word,subsumption,1,regulatory framework,framework,head word of 'regulatory framework' is 'framework'
+regulatory guideline,guideline,subclass,accepted,same head word,subsumption,1,regulatory guideline,guideline,head word of 'regulatory guideline' is 'guideline'
+regulatory requirement,requirement,subclass,accepted,same head word,subsumption,1,regulatory requirement,requirement,head word of 'regulatory requirement' is 'requirement'
+regulatory standard,standard,subclass,accepted,same head word,subsumption,1,regulatory standard,standard,head word of 'regulatory standard' is 'standard'
+related party transaction,transaction,subclass,accepted,same head word,subsumption,1,related party transaction,transaction,head word of 'related party transaction' is 'transaction'
+remaining period,period,subclass,accepted,same head word,subsumption,1,remaining period,period,head word of 'remaining period' is 'period'
+remuneration policy,policy,subclass,accepted,same head word,subsumption,1,remuneration policy,policy,head word of 'remuneration policy' is 'policy'
+reporting date,date,subclass,accepted,same head word,subsumption,1,reporting date,date,head word of 'reporting date' is 'date'
+requisite approval,approval,subclass,accepted,same head word,subsumption,1,requisite approval,approval,head word of 'requisite approval' is 'approval'
+resilient balance sheet,balance sheet,subclass,accepted,same head word,subsumption,1,resilient balance sheet,balance sheet,head word of 'resilient balance sheet' is 'balance sheet'
+respective shareholder,shareholder,subclass,accepted,same head word,subsumption,1,respective shareholder,shareholder,head word of 'respective shareholder' is 'shareholder'
+retail banking,banking,subclass,accepted,same head word,subsumption,1,retail banking,banking,head word of 'retail banking' is 'banking'
+retail customer,customer,subclass,accepted,same head word,subsumption,1,retail customer,customer,head word of 'retail customer' is 'customer'
+retail loan,loan,subclass,accepted,same head word,subsumption,1,retail loan,loan,head word of 'retail loan' is 'loan'
+revaluation reserve,reserve,subclass,accepted,same head word,subsumption,1,revaluation reserve,reserve,head word of 'revaluation reserve' is 'reserve'
+risk and compliance culture,culture,subclass,accepted,same head word,subsumption,1,risk and compliance culture,culture,head word of 'risk and compliance culture' is 'culture'
+risk appetite framework,framework,subclass,accepted,same head word,subsumption,1,risk appetite framework,framework,head word of 'risk appetite framework' is 'framework'
+risk assessment,assessment,subclass,accepted,same head word,subsumption,1,risk assessment,assessment,head word of 'risk assessment' is 'assessment'
+risk category,category,subclass,accepted,same head word,subsumption,1,risk category,category,head word of 'risk category' is 'category'
+risk committee,committee,subclass,accepted,same head word,subsumption,1,risk committee,committee,head word of 'risk committee' is 'committee'
+risk management,management,subclass,accepted,same head word,subsumption,1,risk management,management,head word of 'risk management' is 'management'
+risk management committee,committee,subclass,accepted,same head word,subsumption,1,risk management committee,committee,head word of 'risk management committee' is 'committee'
+risk management framework,framework,subclass,accepted,same head word,subsumption,1,risk management framework,framework,head word of 'risk management framework' is 'framework'
+risk management group,group,subclass,accepted,same head word,subsumption,1,risk management group,group,head word of 'risk management group' is 'group'
+risk management policy,policy,subclass,accepted,same head word,subsumption,1,risk management policy,policy,head word of 'risk management policy' is 'policy'
+risk management practice,practice,subclass,accepted,same head word,subsumption,1,risk management practice,practice,head word of 'risk management practice' is 'practice'
+risk mitigation,mitigation,subclass,accepted,same head word,subsumption,1,risk mitigation,mitigation,head word of 'risk mitigation' is 'mitigation'
+risk mitigation measure,measure,subclass,accepted,same head word,subsumption,1,risk mitigation measure,measure,head word of 'risk mitigation measure' is 'measure'
+rural customer,customer,subclass,accepted,same head word,subsumption,1,rural customer,customer,head word of 'rural customer' is 'customer'
+scope 2 emission,emission,subclass,accepted,same head word,subsumption,1,scope 2 emission,emission,head word of 'scope 2 emission' is 'emission'
+seamless banking,banking,subclass,accepted,same head word,subsumption,1,seamless banking,banking,head word of 'seamless banking' is 'banking'
+seamless banking experience,experience,subclass,accepted,same head word,subsumption,1,seamless banking experience,experience,head word of 'seamless banking experience' is 'experience'
+seamless customer experience,customer experience,subclass,accepted,same head word,subsumption,1,seamless customer experience,customer experience,head word of 'seamless customer experience' is 'customer experience'
+secretarial audit,audit,subclass,accepted,same head word,subsumption,1,secretarial audit,audit,head word of 'secretarial audit' is 'audit'
+secretarial audit report,report,subclass,accepted,same head word,subsumption,1,secretarial audit report,report,head word of 'secretarial audit report' is 'report'
+secretarial record,record,subclass,accepted,same head word,subsumption,1,secretarial record,record,head word of 'secretarial record' is 'record'
+security receipt,receipt,subclass,accepted,same head word,subsumption,1,security receipt,receipt,head word of 'security receipt' is 'receipt'
+self help group,group,subclass,accepted,same head word,subsumption,1,self help group,group,head word of 'self help group' is 'group'
+senior management,management,subclass,accepted,same head word,subsumption,1,senior management,management,head word of 'senior management' is 'management'
+service first culture,culture,subclass,accepted,same head word,subsumption,1,service first culture,culture,head word of 'service first culture' is 'culture'
+share linked instrument,instrument,subclass,accepted,same head word,subsumption,1,share linked instrument,instrument,head word of 'share linked instrument' is 'instrument'
+sitting fee,fee,subclass,accepted,same head word,subsumption,1,sitting fee,fee,head word of 'sitting fee' is 'fee'
+skill development,development,subclass,accepted,same head word,subsumption,1,skill development,development,head word of 'skill development' is 'development'
+slr investment,investment,subclass,accepted,same head word,subsumption,1,slr investment,investment,head word of 'slr investment' is 'investment'
+small and marginal farmer,farmer,subclass,accepted,same head word,subsumption,1,small and marginal farmer,farmer,head word of 'small and marginal farmer' is 'farmer'
+specialised branch,branch,subclass,accepted,same head word,subsumption,1,specialised branch,branch,head word of 'specialised branch' is 'branch'
+specific provision,provision,subclass,accepted,same head word,subsumption,1,specific provision,provision,head word of 'specific provision' is 'provision'
+specified period,period,subclass,accepted,same head word,subsumption,1,specified period,period,head word of 'specified period' is 'period'
+standalone balance sheet,balance sheet,subclass,accepted,same head word,subsumption,1,standalone balance sheet,balance sheet,head word of 'standalone balance sheet' is 'balance sheet'
+standalone financial statement,financial statement,subclass,accepted,same head word,subsumption,1,standalone financial statement,financial statement,head word of 'standalone financial statement' is 'financial statement'
+standalone profit,profit,subclass,accepted,same head word,subsumption,1,standalone profit,profit,head word of 'standalone profit' is 'profit'
+standard asset,asset,subclass,accepted,same head word,subsumption,1,standard asset,asset,head word of 'standard asset' is 'asset'
+standing committee,committee,subclass,accepted,same head word,subsumption,1,standing committee,committee,head word of 'standing committee' is 'committee'
+standing liquidity facility,facility,subclass,accepted,same head word,subsumption,1,standing liquidity facility,facility,head word of 'standing liquidity facility' is 'facility'
+statutory auditor,auditor,subclass,accepted,same head word,subsumption,1,statutory auditor,auditor,head word of 'statutory auditor' is 'auditor'
+statutory liquidity ratio,ratio,subclass,accepted,same head word,subsumption,1,statutory liquidity ratio,ratio,head word of 'statutory liquidity ratio' is 'ratio'
+statutory liquidity ratio security,security,subclass,accepted,same head word,subsumption,1,statutory liquidity ratio security,security,head word of 'statutory liquidity ratio security' is 'security'
+stock exchange,exchange,subclass,accepted,same head word,subsumption,1,stock exchange,exchange,head word of 'stock exchange' is 'exchange'
+stock option,option,subclass,accepted,same head word,subsumption,1,stock option,option,head word of 'stock option' is 'option'
+strategic investment,investment,subclass,accepted,same head word,subsumption,1,strategic investment,investment,head word of 'strategic investment' is 'investment'
+stressed assets resolution group,group,subclass,accepted,same head word,subsumption,1,stressed assets resolution group,group,head word of 'stressed assets resolution group' is 'group'
+subsidiary company,company,subclass,accepted,same head word,subsumption,1,subsidiary company,company,head word of 'subsidiary company' is 'company'
+sufficient liquidity,liquidity,subclass,accepted,same head word,subsumption,1,sufficient liquidity,liquidity,head word of 'sufficient liquidity' is 'liquidity'
+superannuation fund,fund,subclass,accepted,same head word,subsumption,1,superannuation fund,fund,head word of 'superannuation fund' is 'fund'
+sustainability goal,goal,subclass,accepted,same head word,subsumption,1,sustainability goal,goal,head word of 'sustainability goal' is 'goal'
+sustainable growth,growth,subclass,accepted,same head word,subsumption,1,sustainable growth,growth,head word of 'sustainable growth' is 'growth'
+systemic liquidity,liquidity,subclass,accepted,same head word,subsumption,1,systemic liquidity,liquidity,head word of 'systemic liquidity' is 'liquidity'
+term loan,loan,subclass,accepted,same head word,subsumption,1,term loan,loan,head word of 'term loan' is 'loan'
+time director,director,subclass,accepted,same head word,subsumption,1,time director,director,head word of 'time director' is 'director'
+total asset,asset,subclass,accepted,same head word,subsumption,1,total asset,asset,head word of 'total asset' is 'asset'
+total deposit,deposit,subclass,accepted,same head word,subsumption,1,total deposit,deposit,head word of 'total deposit' is 'deposit'
+total variable pay,variable pay,subclass,accepted,same head word,subsumption,1,total variable pay,variable pay,head word of 'total variable pay' is 'variable pay'
+trade credit,credit,subclass,accepted,same head word,subsumption,1,trade credit,credit,head word of 'trade credit' is 'credit'
+trade finance,finance,subclass,accepted,same head word,subsumption,1,trade finance,finance,head word of 'trade finance' is 'finance'
+unallocable asset,asset,subclass,accepted,same head word,subsumption,1,unallocable asset,asset,head word of 'unallocable asset' is 'asset'
+unclaimed dividend,dividend,subclass,accepted,same head word,subsumption,1,unclaimed dividend,dividend,head word of 'unclaimed dividend' is 'dividend'
+unforeseen performance risk,risk,subclass,accepted,same head word,subsumption,1,unforeseen performance risk,risk,head word of 'unforeseen performance risk' is 'risk'
+unpublished price sensitive information,information,subclass,accepted,same head word,subsumption,1,unpublished price sensitive information,information,head word of 'unpublished price sensitive information' is 'information'
+unquoted equity share,equity share,subclass,accepted,same head word,subsumption,1,unquoted equity share,equity share,head word of 'unquoted equity share' is 'equity share'
+unquoted government security,government security,subclass,accepted,same head word,subsumption,1,unquoted government security,government security,head word of 'unquoted government security' is 'government security'
+unsecured asset,asset,subclass,accepted,same head word,subsumption,1,unsecured asset,asset,head word of 'unsecured asset' is 'asset'
+value chain partner,partner,subclass,accepted,same head word,subsumption,1,value chain partner,partner,head word of 'value chain partner' is 'partner'
+venture capital fund,fund,subclass,accepted,same head word,subsumption,1,venture capital fund,fund,head word of 'venture capital fund' is 'fund'
+whatsapp banking,banking,subclass,accepted,same head word,subsumption,1,whatsapp banking,banking,head word of 'whatsapp banking' is 'banking'
+xpress car loan,loan,subclass,accepted,same head word,subsumption,1,xpress car loan,loan,head word of 'xpress car loan' is 'loan'
+credit risk,risk,subclass,duplicate,already accepted as subclass,hearst,2,credit risk,risk,"Your Bank’s historical focus on Pillar 1 risks, including Credit Risk, Market Risk and Operational Risk has been expanded in response to the evolving banking landscape."
+customer,stakeholder,subclass,duplicate,already accepted as subclass,partof,1,customer,stakeholder,"The feedback on perceived importance of each material topic was sought through a materiality survey shared with stakeholders comprising employees, customers, investors, vendors and industry partners, "
+employee,stakeholder,subclass,duplicate,already accepted as subclass,partof,1,employee,stakeholder,"The feedback on perceived importance of each material topic was sought through a materiality survey shared with stakeholders comprising employees, customers, investors, vendors and industry partners, "
+gross non performing asset,non performing asset,subclass,duplicate,already accepted as subclass,subsumption,1,gross npa,npa,head word of 'gross npa' is 'npa'
+independent director,director,subclass,duplicate,already accepted as subclass,hearst,1,independent director,director,"Formulation of criteria and specifying manner for evaluation of performance of individual Directors including Independent Directors, the Board of Directors and its Committees."
+investor,stakeholder,subclass,duplicate,already accepted as subclass,partof,1,investor,stakeholder,"The feedback on perceived importance of each material topic was sought through a materiality survey shared with stakeholders comprising employees, customers, investors, vendors and industry partners, "
+market risk,risk,subclass,duplicate,already accepted as subclass,hearst,2,market risk,risk,"Your Bank’s historical focus on Pillar 1 risks, including Credit Risk, Market Risk and Operational Risk has been expanded in response to the evolving banking landscape."
+non banking finance company,company,subclass,duplicate,already accepted as subclass,subsumption,1,non banking financial company,company,head word of 'non banking financial company' is 'company'
+risk management group,group,subclass,duplicate,already accepted as subclass,hearst,1,risk management group,group,"The Bank has dedicated groups, namely, the Risk Management Group, Compliance Group, Corporate Legal Group, Internal Audit Group, Information Security Group and the Financial Crime Prevention Group, wi"
+accrued interest,balance,,rejected,'including' after a generic word,hearst,1,accrued interest,balance,The liabilities for the group non-linked savings products are determined as the higher of policy account balances (including accrued interest / bonuses) and reserves calculated by gross premium valuat
+acquisition,practice,,rejected,'including' after a generic word,hearst,1,acquisition,practice,"The Bank has been able to institutionalise the DE&I Framework in all major people practices including Talent Acquisition, Talent Management and growth."
+and domestic subsidiary,subsidiary,,rejected,an endpoint is noise,subsumption,1,and domestic subsidiary,subsidiary,head word of 'and domestic subsidiary' is 'subsidiary'
+approach,approach,,rejected,both sides are now one concept,subsumption,1,bank approach,approach,head word of 'bank approach' is 'approach'
+asset,asset,,rejected,both sides are now one concept,subsumption,1,bank asset,asset,head word of 'bank asset' is 'asset'
+atm,service,,rejected,'including' after a generic word,hearst,1,atm,service,"ICICI Bank has always been at the forefront of embracing technology and played a pioneering role in introducing and driving the adoption of services such as internet banking, ATMs and mobile apps."
+awareness,development,,rejected,'including' after a generic word,hearst,1,awareness,development,"The CSR activities are primarily in the areas of healthcare and sanitation, environment and ecology, livelihoods and community development including financial literacy, fraud awareness and other activ"
+board,board,,rejected,both sides are now one concept,subsumption,1,bank board,board,head word of 'bank board' is 'board'
+bond,life,,rejected,'including' after a generic word,hearst,1,bond,life,"With the client at the centre, cross-functional teams across the Bank work in a coordinated manner to deliver end-to-end integrated solutions to wholesale clients across their business life cycle incl"
+branch,branch,,rejected,both sides are now one concept,subsumption,1,bank branch,branch,head word of 'bank branch' is 'branch'
+business centre,action,,rejected,'including' after a generic word,hearst,1,business centre,action,Business centres and other offices are mapped to respective infra facility managers/zonal infra facility head/branch manager and deputy branch manager to report work related hazards and initiate neces
+card,collection,,rejected,'including' after a generic word,hearst,1,card,collection,It also introduced additional modes of collections such as cards and UPI for paying GST and Customs Duty bringing convenience to customers and augmenting collections for the Government.
+cent,lending,,rejected,an endpoint is noise,partof,1,cent,lending,The Bank's PSL lending comprises 40.4 per cent of our total book net of PSLC and organic book is 41.7 per cent.
+channel,group,,rejected,'including' after a generic word,hearst,1,channel,group,"CCRC has representation from relevant internal stakeholder groups including customer service, business, channels, technology, corporate brand and communications, risk, credit monitoring, etc. Further,"
+climate related risk,matter,,rejected,'including' after a generic word,hearst,1,climate related risk,matter,"The CSR & ESG Committee of the Board provides strategic oversight on environmental matters, including climate-related risks, emissions management, and resource efficiency."
+collection,service,,rejected,'including' after a generic word,hearst,1,collection,service,"The Bank extends diverse and comprehensive end to end financial products and services, such as loans, deposits, payments, collections, tax solutions, trade finance, cash management solutions and corpo"
+commercial paper,life,,rejected,'including' after a generic word,hearst,1,commercial paper,life,"With the client at the centre, cross-functional teams across the Bank work in a coordinated manner to deliver end-to-end integrated solutions to wholesale clients across their business life cycle incl"
+commitment,commitment,,rejected,both sides are now one concept,subsumption,1,bank commitment,commitment,head word of 'bank commitment' is 'commitment'
+communication,group,,rejected,'including' after a generic word,hearst,1,communication,group,"CCRC has representation from relevant internal stakeholder groups including customer service, business, channels, technology, corporate brand and communications, risk, credit monitoring, etc. Further,"
+community,inter alia,,rejected,an endpoint is noise,partof,1,community,inter alia,"This inter alia includes communities, investors, employees, customers, value chain partners, regulators and the government."
+compliance,group,,rejected,'including' after a generic word,hearst,1,compliance,group,"The Bank has dedicated groups, namely, the Risk Management Group, Compliance Group, Corporate Legal Group, Internal Audit Group, Information Security Group and the Financial Crime Prevention Group, wi"
+corporate,finance,,rejected,'including' after a generic word,hearst,1,corporate,finance,"The Wholesale Banking business of HDFC Bank caters to a wide spectrum of clientele, including Large Corporates, Multinational Corporations, Government, Public Sector Enterprises, Emerging Corporates a"
+corporate,group,,rejected,'including' after a generic word,hearst,1,corporate,group,"CCRC has representation from relevant internal stakeholder groups including customer service, business, channels, technology, corporate brand and communications, risk, credit monitoring, etc. Further,"
+coverage,policy,,rejected,'including' after a generic word,hearst,1,coverage,policy,"During the year, significant enhancements were introduced to the Group Mediclaim Policy, including higher coverage, simplified digital enrolment through the HRMS portal, increase in capping of certain"
+customer,customer,,rejected,both sides are now one concept,subsumption,1,bank customer,customer,head word of 'bank customer' is 'customer'
+customer,inter alia,,rejected,an endpoint is noise,partof,1,customer,inter alia,"This inter alia includes communities, investors, employees, customers, value chain partners, regulators and the government."
+customer service,group,,rejected,'including' after a generic word,hearst,1,customer service,group,"CCRC has representation from relevant internal stakeholder groups including customer service, business, channels, technology, corporate brand and communications, risk, credit monitoring, etc. Further,"
+cybersecurity,measure,,rejected,'including' after a generic word,hearst,1,cybersecurity,measure,"It also aims at constantly upgrading controls and security measures, including cyber security measures, to ensure avoidance or mitigation of various risks."
+cybersecurity,policy,,rejected,'including' after a generic word,hearst,2,cybersecurity,policy,"The Bank maintains a comprehensive suite of policies including the Information Security Policy, Cyber Security Policy and Information Security Standards and Procedures."
+employee,employee,,rejected,both sides are now one concept,subsumption,1,bank employee,employee,head word of 'bank employee' is 'employee'
+employee,inter alia,,rejected,an endpoint is noise,partof,1,employee,inter alia,"This inter alia includes communities, investors, employees, customers, value chain partners, regulators and the government."
+financial literacy,development,,rejected,'including' after a generic word,hearst,1,financial literacy,development,"The CSR activities are primarily in the areas of healthcare and sanitation, environment and ecology, livelihoods and community development including financial literacy, fraud awareness and other activ"
+government,inter alia,,rejected,an endpoint is noise,partof,1,government,inter alia,"This inter alia includes communities, investors, employees, customers, value chain partners, regulators and the government."
+information security,policy,,rejected,'including' after a generic word,hearst,2,information security,policy,"The Bank maintains a comprehensive suite of policies including the Information Security Policy, Cyber Security Policy and Information Security Standards and Procedures."
+information technology,learning,,rejected,'including' after a generic word,hearst,1,information technology,learning,"The focus of skill development initiatives is on functional and behavioural learning including trends in IT, data privacy, fraud management."
+insurance,service,,rejected,'including' after a generic word,hearst,1,insurance,service,"This includes opening of savings bank accounts to inculcate the savings habit/ transactions, extending credit for productive, personal and other purposes and offering value added services such as micr"
+internet banking,channel,,rejected,'including' after a generic word,hearst,2,internet banking,channel,"The security feature of iMobile SmartLock allows its customers to temporarily block/unblock various banking channels such as UPI, internet banking, iMobile app and debit/credit cards – all with a sing"
+internet banking,service,,rejected,'including' after a generic word,hearst,1,internet banking,service,"ICICI Bank has always been at the forefront of embracing technology and played a pioneering role in introducing and driving the adoption of services such as internet banking, ATMs and mobile apps."
+investor,inter alia,,rejected,an endpoint is noise,partof,1,investor,inter alia,"This inter alia includes communities, investors, employees, customers, value chain partners, regulators and the government."
+leadership,programme,,rejected,'including' after a generic word,hearst,1,leadership,programme,"Under the umbrella of Leadership Academy, the Bank organises formal leadership development programmes on identified themes such as Leadership, Technology, Data Science and Design Thinking."
+lending,category,,rejected,'including' after a generic word,hearst,1,lending,category,"The Bank’s retail business offers wide range of products and services across assets and liabilities category including lending, savings, investments along with payment and transaction banking services"
+loan,service,,rejected,'including' after a generic word,hearst,1,loan,service,"The Bank extends diverse and comprehensive end to end financial products and services, such as loans, deposits, payments, collections, tax solutions, trade finance, cash management solutions and corpo"
+operation,operation,,rejected,both sides are now one concept,subsumption,1,bank operation,operation,head word of 'bank operation' is 'operation'
+partner,right,,rejected,'including' after a generic word,hearst,1,partner,right,The Bank continues the approach of quality onboarding by selecting right counterparties including partners and service providers.
+payment,service,,rejected,'including' after a generic word,hearst,1,payment,service,"The Bank extends diverse and comprehensive end to end financial products and services, such as loans, deposits, payments, collections, tax solutions, trade finance, cash management solutions and corpo"
+pmjdy account opening,service,,rejected,'including' after a generic word,hearst,2,pmjdy account opening,service,"Functioning as ‘mini branches’ with ATM facilities, CSPs offer 33 products and services, including PMJDY account opening, cash/fund transfers, and doorstep banking with flexible hours."
+policy,policy,,rejected,both sides are now one concept,subsumption,1,bank policy,policy,head word of 'bank policy' is 'policy'
+product,quality,,rejected,'including' after a generic word,hearst,1,product,quality,"HDFC Bank has implemented robust processes to monitor and measure service quality levels across touchpoints, including at product and process level through the efforts of the Quality Initiatives Group"
+range,framework,,rejected,an endpoint is noise,partof,1,range,framework,The stress testing framework includes a range of Bank-specific market (systemic) and combined scenarios.
+regulator,inter alia,,rejected,an endpoint is noise,partof,1,regulator,inter alia,"This inter alia includes communities, investors, employees, customers, value chain partners, regulators and the government."
+regulatory body,inter alia,,rejected,an endpoint is noise,hearst,1,regulatory body,inter alia,"Complaints are also inter alia received through external sources including regulatory bodies, RBI Ombudsman, National Consumer Help Line and Centralised Public Grievance Redress and Monitoring System "
+regulatory compliance,context,,rejected,'including' after a generic word,hearst,1,regulatory compliance,context,"This evaluation considered our operational context, including regulatory compliances, evolving industry trends, and our risk landscape."
+regulatory compliance,policy,,rejected,'including' after a generic word,hearst,1,regulatory compliance,policy,"ICICI Bank has adopted security policies including cyber security, regulatory compliance, risk management etc. based on inputs from extant global frameworks like NIST, ISO 27001 guidelines of Gopalakr"
+reserve bank of india,inter alia,,rejected,an endpoint is noise,hearst,1,reserve bank of india,inter alia,"Complaints are also inter alia received through external sources including regulatory bodies, RBI Ombudsman, National Consumer Help Line and Centralised Public Grievance Redress and Monitoring System "
+retail banking,function,,rejected,'including' after a generic word,hearst,1,retail banking,function,"These partnerships span a wide range of business functions including retail banking, non-resident Indian (NRI) banking, corporate banking, treasury services, customer service, internal risk management"
+risk,group,,rejected,'including' after a generic word,hearst,1,risk,group,"CCRC has representation from relevant internal stakeholder groups including customer service, business, channels, technology, corporate brand and communications, risk, credit monitoring, etc. Further,"
+role,factor,,rejected,'including' after a generic word,hearst,1,role,factor,"The compensation system also takes into account factors such as roles, skills / competencies, experience and grade / seniority to differentiate pay appropriately on the basis of contribution, expertis"
+solution,service,,rejected,'including' after a generic word,hearst,1,solution,service,"The Bank extends diverse and comprehensive end to end financial products and services, such as loans, deposits, payments, collections, tax solutions, trade finance, cash management solutions and corpo"
+stakeholder,stakeholder,,rejected,both sides are now one concept,subsumption,1,bank stakeholder,stakeholder,head word of 'bank stakeholder' is 'stakeholder'
+support,business,,rejected,'including' after a generic word,hearst,1,support,business,It adopts a three-line defence system: the business line (including support and operations) constitute the first line of defence; the Operational Risk Management Department (ORMD) serves as the second
+technology,group,,rejected,'including' after a generic word,hearst,1,technology,group,"CCRC has representation from relevant internal stakeholder groups including customer service, business, channels, technology, corporate brand and communications, risk, credit monitoring, etc. Further,"
+technology,programme,,rejected,'including' after a generic word,hearst,1,technology,programme,"Under the umbrella of Leadership Academy, the Bank organises formal leadership development programmes on identified themes such as Leadership, Technology, Data Science and Design Thinking."
+trade,life,,rejected,'including' after a generic word,hearst,1,trade,life,"With the client at the centre, cross-functional teams across the Bank work in a coordinated manner to deliver end-to-end integrated solutions to wholesale clients across their business life cycle incl"
+trade finance,service,,rejected,'including' after a generic word,hearst,1,trade finance,service,"The Bank extends diverse and comprehensive end to end financial products and services, such as loans, deposits, payments, collections, tax solutions, trade finance, cash management solutions and corpo"
+treasury,life,,rejected,'including' after a generic word,hearst,1,treasury,life,"With the client at the centre, cross-functional teams across the Bank work in a coordinated manner to deliver end-to-end integrated solutions to wholesale clients across their business life cycle incl"
+upi,application,,rejected,'including' after a generic word,hearst,1,upi,application,"We provide last-mile access through mobile applications such as UPI, Aadhaar and RuPay-enabled Micro-ATMs."
+upi,channel,,rejected,'including' after a generic word,hearst,2,upi,channel,"The security feature of iMobile SmartLock allows its customers to temporarily block/unblock various banking channels such as UPI, internet banking, iMobile app and debit/credit cards – all with a sing"
+value chain partner,inter alia,,rejected,an endpoint is noise,partof,1,value chain partner,inter alia,"This inter alia includes communities, investors, employees, customers, value chain partners, regulators and the government."
+wide range,portfolio,,rejected,an endpoint is noise,partof,1,wide range,portfolio,"Our extensive portfolio encompasses a wide range of offerings—from personal loans, credit cards and mortgages for individuals to working capital, trade finance, and cash management solutions for MSMEs"
+wide range,range,,rejected,an endpoint is noise,subsumption,1,wide range,range,head word of 'wide range' is 'range'
+available for sale,sale,subclass,rejected,the parent is not the head of 'available for sale',subsumption,1,available for sale,sale,head word of 'available for sale' is 'sale'
+deposit,product,subclass,rejected,class conflict: Metric under Product,hearst,1,deposit,product,"The team also rolled out targeted marketing campaigns for key products such as Home Loans, Personal Loans, NRI Services, Deposits, and Digital Offerings."
+deposit,service,subclass,rejected,class conflict: Metric under Product,hearst,1,deposit,service,"The Bank extends diverse and comprehensive end to end financial products and services, such as loans, deposits, payments, collections, tax solutions, trade finance, cash management solutions and corpo"
+held to maturity,maturity,subclass,rejected,the parent is not the head of 'held to maturity',subsumption,1,held to maturity,maturity,head word of 'held to maturity' is 'maturity'
+know your customer,customer,subclass,rejected,a set phrase: its last word does not say what it is,subsumption,1,know your customer,customer,head word of 'know your customer' is 'customer'
+market value of equity,equity,subclass,rejected,the parent is not the head of 'market value of equity',subsumption,1,market value of equity,equity,head word of 'market value of equity' is 'equity'
+non executive director,executive director,subclass,rejected,'non X' is not a kind of X,subsumption,1,non executive director,executive director,head word of 'non executive director' is 'executive director'
+procedure,policy,subclass,rejected,class conflict: Process under Policy,hearst,1,procedure,policy,"The Bank maintains a comprehensive suite of policies including the Information Security Policy, Cyber Security Policy and Information Security Standards and Procedures."
+revenue,service,subclass,rejected,class conflict: Metric under Product,hearst,1,revenue,service,"The revenue, in case of Group's merchant acquiring business (MAB), is measured on basis of consideration received or receivable for the services provided, excluding discounts, GST and other applicable"
+chairman,board,memberOf,uncertain,'including' between agents: member or kind,hearst,1,chairman,board,"The Bank has put in place a mechanism for performance evaluation of the Board, Committees of the Board and the individual members of the Board (including the Chairman)."
+citizen,stakeholder,memberOf,uncertain,'including' between agents: member or kind,hearst,1,citizen,stakeholder,"The Bank offers government customers integrated plug-n-play digital solutions, to assist them in effective delivery of services to stakeholders including citizens."
+director,board,memberOf,uncertain,"'X includes Y' between agents, 1 sentence(s)",partof,1,director,board,"The Board comprises directors that bring a wide range of skills, expertise and experience which enhances overall Board effectiveness."
+director,employee,memberOf,uncertain,'including' between agents: member or kind,hearst,1,director,employee,"The policy comprehensively provides an opportunity for any employee (including directors), secondees or stakeholders of the Bank to raise any issue concerning breaches of law, accounting policies or a"
+key managerial personnel,employee,memberOf,uncertain,'including' between agents: member or kind,hearst,1,key managerial personnel,employee,"The remuneration of all employees of the Bank, including Whole Time Directors, Material Risk Takers, Key Managerial Personnel, Senior Management and other employees is governed by the Compensation Pol"
+material risk taker,employee,memberOf,uncertain,'including' between agents: member or kind,hearst,1,material risk taker,employee,"The remuneration of all employees of the Bank, including Whole Time Directors, Material Risk Takers, Key Managerial Personnel, Senior Management and other employees is governed by the Compensation Pol"
+non banking finance company,subsidiary,memberOf,uncertain,'including' between agents: member or kind,hearst,1,non banking finance company,subsidiary,"Your Bank has diverse set of subsidiaries including NBFC, AMC, Life Insurance, General Insurance, Venture Capital entities, amongst others."
+partner,stakeholder,memberOf,uncertain,"'X includes Y' between agents, 1 sentence(s)",partof,1,partner,stakeholder,"The feedback on perceived importance of each material topic was sought through a materiality survey shared with stakeholders comprising employees, customers, investors, vendors and industry partners, "
+shareholder,stakeholder,memberOf,uncertain,'including' between agents: member or kind,hearst,1,shareholder,stakeholder,"The Integrated Annual Report for FY 2024-25 reflects HDFC Bank’s (referred to as ‘We’, ‘Us’, or ‘the Bank’) commitment to create meaningful value for a diverse array of stakeholders including customer"
+time director,employee,memberOf,uncertain,'including' between agents: member or kind,hearst,1,time director,employee,"The remuneration of all employees of the Bank, including Whole Time Directors, Material Risk Takers, Key Managerial Personnel, Senior Management and other employees is governed by the Compensation Pol"
+vendor,stakeholder,memberOf,uncertain,"'X includes Y' between agents, 1 sentence(s)",partof,1,vendor,stakeholder,"The feedback on perceived importance of each material topic was sought through a materiality survey shared with stakeholders comprising employees, customers, investors, vendors and industry partners, "
+account,programme,partOf,uncertain,a generic word on one side,partof,1,account,program,"GIGA Program includes a specialised savings account with relaxed quarterly balance requirements, debit and credit cards with value added offers, affordable health insurance for themselves and their fa"
+acquisition,service,partOf,uncertain,a generic word on one side,partof,1,acquisition,service,"These services include Project Advisory, Loan Syndication, Structured Debt Placement, Mergers and Acquisitions, Private Equity, Restructuring Advisory, Stressed Assets Resolution, IPO, FPO, Rights Iss"
+adoption,policy,partOf,uncertain,a generic word on one side,partof,1,adoption,policy,"Policies for women include maternity, childcare, adoption and fertility leave, alongside a Travel Accompaniment Policy."
+approval,function,partOf,uncertain,a generic word on one side,partof,1,approval,function,"The functions of the Committee, inter alia, includes review of developments in key industrial sectors, major credit portfolios and approval of credit proposals as per the authorisation approved by the"
+assessment,responsibility,partOf,uncertain,a generic word on one side,partof,1,assessment,responsibility,"Key responsibilities of the team include policy and framework development, risk identification and assessment, data and metrics, and capacity building."
+assessment,risk management,partOf,uncertain,'X includes Y' in 1 sentence(s),partof,1,assessment,risk management,"Credit Risk Management encompasses identification, assessment, measurement, monitoring and control of the credit risk in exposures."
+asset quality,performance,partOf,uncertain,a generic word on one side,partof,1,asset quality,performance,"Business Performance – This includes business growth, profitability, asset quality and shareholder value. 2."
+assumption,input,partOf,uncertain,'X includes Y' in 2 sentence(s),partof,2,assumption,input,"The Bank uses Black-Scholes model to fair value the options/units on the grant date and the inputs used in the valuation model include assumptions such as the expected life of the share option/units, "
+atm,segment,partOf,uncertain,'X includes Y' in 1 sentence(s),partof,1,atm,segment,This segment also includes agency business and ATMs.
+bank guarantee,obligation,partOf,uncertain,'X includes Y' in 1 sentence(s),partof,1,bank guarantee,obligation,The other contingent funding obligations primarily included bank guarantees (BGs) and letters of credit (LCs) issued on behalf of the Bank’s clients.
+branch,operation,partOf,uncertain,a generic word on one side,partof,4,branch,operation,Domestic operations comprise branches in India.
+business,segment,partOf,uncertain,a generic word on one side,partof,1,business,segment,This segment also includes agency business and ATMs.
+capital,portfolio,partOf,uncertain,'X includes Y' in 1 sentence(s),partof,1,capital,portfolio,"Its portfolio includes SLR and Non-SLR securities, equities, mutual funds, private equity, venture capital and strategic investments."
+capital,ratio,partOf,uncertain,'X includes Y' in 1 sentence(s),partof,1,capital,ratio,The above minimum ratios include Capital Conservation Buffer (CCB) and additional capital applicable to the Bank being Domestic-Systemically Important Bank (D-SIB).
+capital,segment,partOf,uncertain,'X includes Y' in 1 sentence(s),partof,1,capital,segment,"Treasury segment includes share capital, employees’ stock options/units outstanding and reserves and surplus."
+cash,coverage,partOf,uncertain,'X includes Y' in 1 sentence(s),partof,1,cash,coverage,"Insurance coverage includes cash and valuables, properties of the Bank, fraudulent transactions under Debit Card/ Electronic banking, Cyber Risk, amongst others."
+channel,value proposition,partOf,uncertain,a generic word on one side,partof,1,channel,value proposition,"The value proposition includes flexible delivery channels, open architecture, and research-backed advisory services."
+composition,factor,partOf,uncertain,a generic word on one side,partof,1,composition,factor,"Internal factors include the composition of the Bank’s assets and liabilities, quality, maturity, existing rates and re-pricing period of deposits, borrowings, loans and investments."
+control,risk management,partOf,uncertain,a generic word on one side,partof,1,control,risk management,"Credit Risk Management encompasses identification, assessment, measurement, monitoring and control of the credit risk in exposures."
+credit card,portfolio,partOf,uncertain,'X includes Y' in 1 sentence(s),partof,1,credit card,portfolio,"Our extensive portfolio encompasses a wide range of offerings—from personal loans, credit cards and mortgages for individuals to working capital, trade finance, and cash management solutions for MSMEs"
+datum,responsibility,partOf,uncertain,a generic word on one side,partof,1,datum,responsibility,"Key responsibilities of the team include policy and framework development, risk identification and assessment, data and metrics, and capacity building."
+deposit,service,partOf,uncertain,a generic word on one side,partof,1,deposit,service,"GCC services include cash withdrawal, cash deposit, fund transfers within SBI accounts, balance inquiries, Green PIN generation or changes and mini statements, all facilitated on EMV-compliant termina"
+design,responsibility,partOf,uncertain,a generic word on one side,partof,2,design,responsibility,"This responsibility also includes the design, implementation and maintenance of internal controls and procedures to ensure compliance with the conditions of the Corporate Governance stipulated in the "
+detail,regulation,partOf,uncertain,a generic word on one side,partof,1,detail,regulation,"In compliance with Regulation 34 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, separate Section of this Annual Report includes details on the state of affairs of the Ban"
+development,responsibility,partOf,uncertain,a generic word on one side,partof,1,development,responsibility,"Key responsibilities of the team include policy and framework development, risk identification and assessment, data and metrics, and capacity building."
+equity,portfolio,partOf,uncertain,'X includes Y' in 1 sentence(s),partof,1,equity,portfolio,"Its portfolio includes SLR and Non-SLR securities, equities, mutual funds, private equity, venture capital and strategic investments."
+expense,result,partOf,uncertain,a generic word on one side,partof,1,expense,result,"Segment result includes revenue less interest expense less operating expense and provisions, if any, for that segment."
+exposure,portfolio,partOf,uncertain,'X includes Y' in 1 sentence(s),partof,1,exposure,portfolio,The business banking portfolio comprises exposures to companies with a turnover of up to ₹7.50 billion.
+exposure,retail banking,partOf,uncertain,'X includes Y' in 1 sentence(s),partof,1,exposure,retail banking,"Retail Banking includes exposures of the Bank which satisfy the four criteria of orientation, product, granularity and low value of individual exposures for retail exposures as per RBI guidelines."
+feedback,discussion,partOf,uncertain,a generic word on one side,partof,1,feedback,discussion,"The discussion includes feedback on performance, competencies, development needs and career aspirations, post which the appraiser records his/ her evaluation and overall feedback in the document."
+feedback,framework,partOf,uncertain,'X includes Y' in 1 sentence(s),partof,1,feedback,framework,"This framework includes regular feedback from product, business and operation teams via self-certifications and ongoing monitoring."
+finance,industry,partOf,uncertain,a generic word on one side,partof,1,finance,industry,"Other industries primarily include textile, metal and metal products, shipping, food and beverages, chemical and fertilizers, services-finance, cement, drugs and pharmaceuticals, FMCG, automobiles, de"
+financial statement,consolidated financial statement,partOf,uncertain,'X includes Y' in 1 sentence(s),partof,1,financial statement,consolidated financial statement,The consolidated financial statements comprise the financial statements of the Bank and its subsidiaries constituting the ‘Group’.
+fixed pay,compensation,partOf,uncertain,'X includes Y' in 1 sentence(s),partof,1,fixed pay,compensation,"Compensation comprises fixed pay, reflecting role responsibilities, and variable pay, including cash bonuses and share-linked instruments."
+function,remuneration policy,partOf,uncertain,a generic word on one side,partof,1,function,remuneration policy,"The Remuneration Policy of the Bank includes within its scope all business lines and functions, and all permanent staff in the Bank’s domestic as well as international offices."
+governance framework,implementation,partOf,uncertain,'X includes Y' in 1 sentence(s),partof,1,governance framework,implementation,"The effective implementation of the policy includes a governance framework that defines the roles and responsibilities of the Board, MD & CEO, Executive Directors, and the Risk and Compliance Culture "
+grant,initiative,partOf,uncertain,'X includes Y' in 1 sentence(s),partof,1,grant,initiative,Notable initiatives include TDCA grants with IIT Madras and Swanari Techsprint for women-focused fintech.
+growth,performance,partOf,uncertain,a generic word on one side,partof,1,growth,performance,"Business Performance – This includes business growth, profitability, asset quality and shareholder value. 2."
+guideline,ethic,partOf,uncertain,'X includes Y' in 1 sentence(s),partof,1,guideline,ethic,"Further, the Bank’s Code of Business Conduct and Ethics includes guidelines on customer privacy and confidentiality of data."
+identification,responsibility,partOf,uncertain,a generic word on one side,partof,1,identification,responsibility,"Key responsibilities of the team include policy and framework development, risk identification and assessment, data and metrics, and capacity building."
+identification,risk management,partOf,uncertain,'X includes Y' in 2 sentence(s),partof,2,identification,risk management,"Risk Management at your Bank includes risk identification, risk assessment, risk measurement and risk mitigation with its main objective being to minimise negative impact on profitability and capital."
+implementation,responsibility,partOf,uncertain,a generic word on one side,partof,2,implementation,responsibility,"This responsibility also includes the design, implementation and maintenance of internal controls and procedures to ensure compliance with the conditions of the Corporate Governance stipulated in the "
+information,report,partOf,uncertain,a generic word on one side,partof,1,information,report,This report includes information which is material to all stakeholders of the Bank and provides an overview of its business and related activities.
+interest expense,result,partOf,uncertain,a generic word on one side,partof,1,interest expense,result,"Segment result includes revenue less interest expense less operating expense and provisions, if any, for that segment."
+joint venture,operation,partOf,uncertain,a generic word on one side,partof,2,joint venture,operation,Domestic operations comprise branches and subsidiaries/joint ventures in India. - Foreign operations comprise branches and subsidiaries/joint ventures outside India and offshore banking units in India
+letter,obligation,partOf,uncertain,a generic word on one side,partof,1,letter,obligation,The other contingent funding obligations primarily included bank guarantees (BGs) and letters of credit (LCs) issued on behalf of the Bank’s clients.
+loan syndication,service,partOf,uncertain,a generic word on one side,partof,1,loan syndication,service,"These services include Project Advisory, Loan Syndication, Structured Debt Placement, Mergers and Acquisitions, Private Equity, Restructuring Advisory, Stressed Assets Resolution, IPO, FPO, Rights Iss"
+maintenance,responsibility,partOf,uncertain,a generic word on one side,partof,2,maintenance,responsibility,"This responsibility also includes the design, implementation and maintenance of internal controls and procedures to ensure compliance with the conditions of the Corporate Governance stipulated in the "
+market,sector,partOf,uncertain,a generic word on one side,partof,1,market,sector,The sensitive sectors include capital markets and real estate.
+merger,service,partOf,uncertain,a generic word on one side,partof,1,merger,service,"These services include Project Advisory, Loan Syndication, Structured Debt Placement, Mergers and Acquisitions, Private Equity, Restructuring Advisory, Stressed Assets Resolution, IPO, FPO, Rights Iss"
+monitoring,risk management,partOf,uncertain,'X includes Y' in 1 sentence(s),partof,1,monitoring,risk management,"Credit Risk Management encompasses identification, assessment, measurement, monitoring and control of the credit risk in exposures."
+mutual fund,portfolio,partOf,uncertain,'X includes Y' in 1 sentence(s),partof,1,mutual fund,portfolio,"Its portfolio includes SLR and Non-SLR securities, equities, mutual funds, private equity, venture capital and strategic investments."
+obligation,contract,partOf,uncertain,a generic word on one side,partof,1,obligation,contract,These contracts include a single performance obligation (series of distinct services) that is satisfied over time and the management fees and/or advisory fees earned are considered as variable conside
+operation,consolidated profit,partOf,uncertain,a generic word on one side,partof,1,operation,consolidated profit,"The Consolidated Profit and Loss Account for the year ended March 31, 2025 include the operations of eHDFC Limited and its subsidiaries (which became subsidiaries of the Bank on amalgamation) effectiv"
+operation,financial statement,partOf,uncertain,a generic word on one side,partof,1,operation,financial statement,"Accordingly, the financial statements of the Bank included operations of eHDFC Limited, eHDFC Investments and eHDFC Holdings from July 01, 2023 onwards."
+operation,loss account,partOf,uncertain,a generic word on one side,partof,2,operation,loss account,"The Profit and Loss Account for the year ended March 31, 2025 include the operations of eHDFC Limited which amalgamated with and into HDFC Bank on July 01, 2023 and hence are not comparable with the P"
+operation,profit,partOf,uncertain,a generic word on one side,partof,1,operation,profit,"The Profit and Loss Account for the year ended March 31, 2025 include the operations of eHDFC Limited which amalgamated with and into HDFC Bank on July 01, 2023 and hence are not comparable with the P"
+operation,segment,partOf,uncertain,a generic word on one side,partof,1,operation,segment,This segment also includes the operations of all the Non-Banking Subsidiaries/Joint Ventures other than SBI Life Insurance Co. Ltd. and SBI General Insurance Co. Ltd. of the group.
+plan,benefit,partOf,uncertain,a generic word on one side,partof,1,plan,benefit,Other long term employee benefits include accumulated long term compensated absences and long term incentive plans which can be carried to future periods and are expected to be availed / encashed in m
+portfolio,function,partOf,uncertain,a generic word on one side,partof,1,portfolio,function,"The functions of the Committee, inter alia, includes review of developments in key industrial sectors, major credit portfolios and approval of credit proposals as per the authorisation approved by the"
+practice,initiative,partOf,uncertain,a generic word on one side,partof,1,practice,initiative,"These initiatives include comprehensive training for our employees on anti-corruption, anti-bribery, and anti-money laundering practices."
+private equity,portfolio,partOf,uncertain,'X includes Y' in 1 sentence(s),partof,1,private equity,portfolio,"Its portfolio includes SLR and Non-SLR securities, equities, mutual funds, private equity, venture capital and strategic investments."
+private equity,service,partOf,uncertain,a generic word on one side,partof,1,private equity,service,"These services include Project Advisory, Loan Syndication, Structured Debt Placement, Mergers and Acquisitions, Private Equity, Restructuring Advisory, Stressed Assets Resolution, IPO, FPO, Rights Iss"
+product,industry,partOf,uncertain,'X includes Y' in 2 sentence(s),partof,2,product,industry,"Other industries primarily include textile, metal and metal products, shipping, food and beverages, chemical and fertilizers, services-finance, cement, drugs and pharmaceuticals, FMCG, automobiles, de"
+product,innovation,partOf,uncertain,'X includes Y' in 1 sentence(s),partof,1,product,innovation,"Key innovations include a two-user product for startups, MSME Sahaj for GST invoice-based financing, UPI transfers, auto-upgraded current accounts, and accessibility features."
+product,portfolio,partOf,uncertain,'X includes Y' in 1 sentence(s),partof,1,product,portfolio,"It offers a broad range of individual and group plans across the Protection, Pension, Savings, Investment, Annuity, and Health categories, with a portfolio comprising over 70 products and optional rid"
+profitability,performance,partOf,uncertain,a generic word on one side,partof,1,profitability,performance,"Business Performance – This includes business growth, profitability, asset quality and shareholder value. 2."
+project,programme,partOf,uncertain,a generic word on one side,partof,1,project,programme,"Community development programmes included local need-based projects, supporting disaster relief and rehabilitation, and promoting financial literacy."
+provision,result,partOf,uncertain,a generic word on one side,partof,1,provision,result,"Segment result includes revenue less interest expense less operating expense and provisions, if any, for that segment."
+reserve,segment,partOf,uncertain,'X includes Y' in 1 sentence(s),partof,1,reserve,segment,"Treasury segment includes share capital, employees’ stock options/units outstanding and reserves and surplus."
+resolution,service,partOf,uncertain,a generic word on one side,partof,1,resolution,service,"These services include Project Advisory, Loan Syndication, Structured Debt Placement, Mergers and Acquisitions, Private Equity, Restructuring Advisory, Stressed Assets Resolution, IPO, FPO, Rights Iss"
+review,function,partOf,uncertain,a generic word on one side,partof,2,review,function,"The functions of the Committee, inter alia, includes review of developments in key industrial sectors, major credit portfolios and approval of credit proposals as per the authorisation approved by the"
+risk assessment,risk management,partOf,uncertain,'X includes Y' in 1 sentence(s),partof,1,risk assessment,risk management,"Risk Management at your Bank includes risk identification, risk assessment, risk measurement and risk mitigation with its main objective being to minimise negative impact on profitability and capital."
+risk mitigation,risk management,partOf,uncertain,'X includes Y' in 1 sentence(s),partof,1,risk mitigation,risk management,"Risk Management at your Bank includes risk identification, risk assessment, risk measurement and risk mitigation with its main objective being to minimise negative impact on profitability and capital."
+security,portfolio,partOf,uncertain,'X includes Y' in 1 sentence(s),partof,1,security,portfolio,"Its portfolio includes SLR and Non-SLR securities, equities, mutual funds, private equity, venture capital and strategic investments."
+service,value proposition,partOf,uncertain,a generic word on one side,partof,1,service,value proposition,"The value proposition includes flexible delivery channels, open architecture, and research-backed advisory services."
+session,activity,partOf,uncertain,a generic word on one side,partof,1,session,activity,"New activities included online sessions on financial literacy, corporate culture, and management & sustainable living sessions to promote education and sustainability."
+strategic investment,portfolio,partOf,uncertain,'X includes Y' in 1 sentence(s),partof,1,strategic investment,portfolio,"Its portfolio includes SLR and Non-SLR securities, equities, mutual funds, private equity, venture capital and strategic investments."
+subsidiary,operation,partOf,uncertain,a generic word on one side,partof,2,subsidiary,operation,Domestic operations comprise branches and subsidiaries/joint ventures in India. - Foreign operations comprise branches and subsidiaries/joint ventures outside India and offshore banking units in India
+surplus,segment,partOf,uncertain,'X includes Y' in 1 sentence(s),partof,1,surplus,segment,"Treasury segment includes share capital, employees’ stock options/units outstanding and reserves and surplus."
+tax,asset,partOf,uncertain,'X includes Y' in 1 sentence(s),partof,1,tax,asset,Segment assets do not include tax paid in advance/tax deducted at source (net) and deferred tax assets (net).
+tax,cost,partOf,uncertain,'X includes Y' in 1 sentence(s),partof,1,tax,cost,"Cost includes freight, duties, taxes and incidental expenses related to the acquisition and installation of the asset."
+team,framework,partOf,uncertain,'X includes Y' in 1 sentence(s),partof,1,team,framework,"This framework includes a designated data privacy officer (DPO), cross-functional privacy teams and a clear chain of responsibility for privacy-related matters."
+team,governance framework,partOf,uncertain,'X includes Y' in 1 sentence(s),partof,1,team,governance framework,"Our robust governance framework includes a designated privacy officer, cross-functional privacy teams and clear responsibility chains for privacy matters."
+training,initiative,partOf,uncertain,a generic word on one side,partof,1,training,initiative,"These initiatives include comprehensive training for our employees on anti-corruption, anti-bribery, and anti-money laundering practices."
+transfer,service,partOf,uncertain,a generic word on one side,partof,1,transfer,service,"GCC services include cash withdrawal, cash deposit, fund transfers within SBI accounts, balance inquiries, Green PIN generation or changes and mini statements, all facilitated on EMV-compliant termina"
+value,performance,partOf,uncertain,a generic word on one side,partof,1,value,performance,"Business Performance – This includes business growth, profitability, asset quality and shareholder value. 2."
+workshop,initiative,partOf,uncertain,'X includes Y' in 1 sentence(s),partof,1,workshop,initiative,"Awareness initiatives on official language compliance include workshops, circulars, and publications."
+workshop,programme,partOf,uncertain,a generic word on one side,partof,1,workshop,programme,"Such programmes include inter alia workshop on Climate Change Risk & Sustainability, Program on KYC & AML etc."
+accrued interest,market,related,uncertain,"only 'such as/including', not confirmed as a kind",hearst,2,accrued interest,market,Fair value represents mark- to-market including accrued interest.
+artificial intelligence,capability,related,uncertain,"only 'such as/including', not confirmed as a kind",hearst,1,artificial intelligence,capability,The model has matured to include specialised units for next-gen capabilities including Generative AI and secure-by-design engineering laying the foundation for future-facing innovation.
+bond,instrument,related,uncertain,"only 'such as/including', not confirmed as a kind",hearst,2,bond,instrument,Debt instruments such as bonds or debentures are recognised as NPIs where interest/ instalment (including maturity proceeds) is due and remains unpaid for more than 90 days.
+business,senior management,related,uncertain,"only 'such as/including', not confirmed as a kind",hearst,1,business,senior management,"Succession planning at Senior Management level, including business and assurance functions, is continuously reviewed to ensure continuity and depth of leadership at two levels below the Managing Direc"
+business centre,multiple channel,related,uncertain,"only 'such as/including', not confirmed as a kind",hearst,2,business centre,multiple channel,"The Bank has made it easy and seamless for customers to raise complaints through multiple channels including the business centres, voice and digital channels."
+business centre,stakeholder,related,uncertain,"only 'such as/including', not confirmed as a kind",hearst,1,business centre,stakeholder,"Customer Relationship Management (CRM) platform in line with evolving customer needs, industry innovation and technology enhancements. iCRM platform is a comprehensive cross-functional unified platfor"
+composition,parameter,related,uncertain,"only 'such as/including', not confirmed as a kind",hearst,1,composition,parameter,"The Committees were evaluated inter-alia on parameters such as composition, terms of reference, quality of discussions, contribution to Board decisions and balance of agenda between the Committees and"
+credit,risk,related,uncertain,"only 'such as/including', not confirmed as a kind",hearst,2,credit,risk,"The Risk Committee of the Board (RCB) reviews the Bank’s risk management policy in relation to various risks including credit and recovery policy, investment policy, derivative policy, asset liability"
+customer service,aspect,related,uncertain,"only 'such as/including', not confirmed as a kind",hearst,1,customer service,aspect,"For example, in FY2025, in addition to profit before tax excluding treasury, performance indicators also included aspects such as, risk management framework, regulatory compliance stakeholder relation"
+datum,aspect,related,uncertain,"only 'such as/including', not confirmed as a kind",hearst,1,datum,aspect,"The general insurance subsidiary conducted gap assessment during the year covering aspects such as data, systems, resources, and other implementation-related requirements."
+debt,investment,related,uncertain,"only 'such as/including', not confirmed as a kind",hearst,2,debt,investment,"All investments (i.e., including debt and equity) in subsidiaries, associates and joint ventures are held at acquisition cost."
+digital offering,product,related,uncertain,"only 'such as/including', not confirmed as a kind",hearst,1,digital offering,product,"The team also rolled out targeted marketing campaigns for key products such as Home Loans, Personal Loans, NRI Services, Deposits, and Digital Offerings."
+digital transformation,employee,related,uncertain,"only 'such as/including', not confirmed as a kind",hearst,1,digital transformation,employee,"The ‘Ignite’ series is an ongoing initiative designed to keep the employees abreast with breakthroughs in the domains such as leadership, digital transformation, data science and behavioural economics"
+disclosure,consolidated financial statement,related,uncertain,"only 'such as/including', not confirmed as a kind",hearst,1,disclosure,consolidated financial statement,"Evaluate the overall presentation, structure and content of the Consolidated Financial Statements, including the disclosures, and whether the Consolidated Financial Statements represent the underlying"
+disclosure,standalone financial statement,related,uncertain,"only 'such as/including', not confirmed as a kind",hearst,2,disclosure,standalone financial statement,"However, future events or conditions may cause the Bank to cease to continue as a going concern. - Evaluate the overall presentation, structure and content of the Standalone Financial Statements, incl"
+employee,ecosystem,related,uncertain,"only 'such as/including', not confirmed as a kind",hearst,1,employee,ecosystem,"Additionally, the Bank is also extending its banking services to stakeholders within the government ecosystem, including employees and vendors for providing them convenience and seamless digital banki"
+exchange,partner,related,uncertain,"only 'such as/including', not confirmed as a kind",hearst,1,exchange,partner,"Strategic tie-ups with partners such as Lulu Exchange, Flywire and PayMyTuition have enabled secure, efficient cross-border transfers—especially for purposes such as education, family support and medi"
+financial statement,integrated annual report,related,uncertain,"only 'such as/including', not confirmed as a kind",hearst,1,financial statement,integrated annual report,"In accordance with the provisions of Section 136 of the Act, the Integrated Annual report of the Bank including the annual financial statements and related documents of the Bank’s subsidiary companies"
+gold loan,product,related,uncertain,"only 'such as/including', not confirmed as a kind",hearst,1,gold loan,product,"Products such as gold loans, microcredit, and deposits were offered through assisted apps, ensuring financial inclusion while maintaining the speed and simplicity of digital fulfilment."
+government,customer,related,uncertain,"only 'such as/including', not confirmed as a kind",hearst,1,government,customer,"The Wholesale Banking business focuses on institutional customers such as the Government, PSUs, Large and Emerging Corporates and SMEs."
+government security,debt security,related,uncertain,"only 'such as/including', not confirmed as a kind",hearst,3,government security,debt security,"All debt securities, including government securities and money market securities are stated at historical cost subject to amortisation of premium or accretion of discount. - Listed equity shares, equi"
+guideline,framework,related,uncertain,"only 'such as/including', not confirmed as a kind",hearst,1,guideline,framework,"The Bank shall continue to expand the scope of overall climate risk assessment, and refine the methodologies basis the finalisation of the disclosure frameworks in India, including the guidelines and "
+health,benefit,related,uncertain,"only 'such as/including', not confirmed as a kind",hearst,1,health,benefit,"In addition to offering a secure avenue to park retirement funds, the product is bundled with a host of benefits including health, travel and cyber insurance."
+health,product,related,uncertain,"only 'such as/including', not confirmed as a kind",hearst,2,health,product,"HDFC ERGO General Insurance Company Limited (HDFC ERGO), in which the Bank holds a 50.3 per cent stake, offers a comprehensive bouquet of general insurance products - such as Health, Motor, Travel, Ho"
+home loan,product,related,uncertain,"only 'such as/including', not confirmed as a kind",hearst,1,home loan,product,"The team also rolled out targeted marketing campaigns for key products such as Home Loans, Personal Loans, NRI Services, Deposits, and Digital Offerings."
+income,tax,related,uncertain,"only 'such as/including', not confirmed as a kind",hearst,1,income,tax,"The Bank also supports the government in collection of direct & indirect taxes including income tax, service tax, customs duty, GST payments and state taxes through its business centres and digital ch"
+individual,customer base,related,uncertain,"only 'such as/including', not confirmed as a kind",hearst,1,individual,customer base,"HDFC Bank's Retail business serves a wide and diverse customer base, including individuals, salaried professionals, and small businesses such as Kirana stores, Self Help Groups (SHGs), and Non-Residen"
+infrastructure,lending,related,uncertain,"only 'such as/including', not confirmed as a kind",hearst,1,infrastructure,lending,Our sector-specific risk frameworks are designed to strengthen asset quality and support responsible lending in priority areas including MSMEs and infrastructure.
+infrastructure,technology,related,uncertain,"only 'such as/including', not confirmed as a kind",hearst,1,infrastructure,technology,Our continuing investments in technology including computing infrastructure and AI capabilities are designed to drive operational effectiveness and seamless customer experience.
+insurance,product,related,uncertain,"only 'such as/including', not confirmed as a kind",hearst,1,insurance,product,"SBI is the first Public Sector Bank to offer dedicated wealth management services, catering to affluent customers through a wide range of investment products such as mutual funds, insurance, PMS, bond"
+integration,multiple channel,related,uncertain,"only 'such as/including', not confirmed as a kind",hearst,1,integration,multiple channel,"The Company has improved Application Processing Capability and Digital Processing by Integrating with multiple channels such as Telco integration, EPFO with OTP, GST with OTP, GST without OTP, Form 26"
+know your customer,digital tool,related,uncertain,"only 'such as/including', not confirmed as a kind",hearst,1,know your customer,digital tool,"This framework combines relationship expertise with a suite of digital tools including Video KYC, web chat, EVA (the Bank’s AI-enabled chatbot) and service interfaces on platforms such as Facebook Mes"
+know your customer,initiative,related,uncertain,"only 'such as/including', not confirmed as a kind",hearst,1,know your customer,initiative,The Bank is leveraging the changing technological landscape and the power of subtraction to give a Customer-360° product onboarding experience to customers along with simplifying customer journeys thr
+leadership,employee,related,uncertain,"only 'such as/including', not confirmed as a kind",hearst,1,leadership,employee,"The ‘Ignite’ series is an ongoing initiative designed to keep the employees abreast with breakthroughs in the domains such as leadership, digital transformation, data science and behavioural economics"
+liability,datum,related,uncertain,"only 'such as/including', not confirmed as a kind",hearst,1,liability,datum,"The Bank utilises multiple data points including liability and asset relationships, transaction behaviour and bureau checks along with proprietary machine learning and statistical models for credit de"
+liquidity,risk,related,uncertain,"only 'such as/including', not confirmed as a kind",hearst,1,liquidity,risk,"Given the nature of our business and the regulatory landscape, we are exposed to a spectrum of risks—including credit, market, liquidity, operational, model, cybersecurity, and technology risks as wel"
+management,skill,related,uncertain,"only 'such as/including', not confirmed as a kind",hearst,1,management,skill,"Held at SBIL, Kolkata and SBSC, Hyderabad, the programme focused on enhancing leadership and corporate culture skills such as time management, strategic delegation, communication, risk and compliance,"
+market,risk,related,uncertain,"only 'such as/including', not confirmed as a kind",hearst,1,market,risk,"Given the nature of our business and the regulatory landscape, we are exposed to a spectrum of risks—including credit, market, liquidity, operational, model, cybersecurity, and technology risks as wel"
+msme,lending,related,uncertain,"only 'such as/including', not confirmed as a kind",hearst,1,msme,lending,Our sector-specific risk frameworks are designed to strengthen asset quality and support responsible lending in priority areas including MSMEs and infrastructure.
+mutual fund,product,related,uncertain,"only 'such as/including', not confirmed as a kind",hearst,2,mutual fund,product,"SBI is the first Public Sector Bank to offer dedicated wealth management services, catering to affluent customers through a wide range of investment products such as mutual funds, insurance, PMS, bond"
+non banking finance company,corporate,related,uncertain,"only 'such as/including', not confirmed as a kind",hearst,1,non banking financial company,corporate,"Excludes equity shares, units of equity-oriented mutual fund, units of venture capital fund, pass through certificates, security receipts, commercial papers, certificates of deposit, non-convertible d"
+overseas branch,investment,related,uncertain,"only 'such as/including', not confirmed as a kind",hearst,2,overseas branch,investment,"The Bank classifies its loans and investments, including at overseas branches and overdues arising from crystallised derivative contracts, into performing and NPAs in accordance with RBI guidelines."
+payzapp,platform,related,uncertain,"only 'such as/including', not confirmed as a kind",hearst,1,payzapp,platform,Flagship platforms such as PayZapp 2.0 and Pixel Credit Card saw strong adoption.
+personal loan,product,related,uncertain,"only 'such as/including', not confirmed as a kind",hearst,1,personal loan,product,"The team also rolled out targeted marketing campaigns for key products such as Home Loans, Personal Loans, NRI Services, Deposits, and Digital Offerings."
+regulator,stakeholder,related,uncertain,"only 'such as/including', not confirmed as a kind",hearst,1,regulator,stakeholder,"The Integrated Annual Report for FY 2024-25 reflects HDFC Bank’s (referred to as ‘We’, ‘Us’, or ‘the Bank’) commitment to create meaningful value for a diverse array of stakeholders including customer"
+regulatory compliance stakeholder relationship,aspect,related,uncertain,"only 'such as/including', not confirmed as a kind",hearst,1,regulatory compliance stakeholder relationship,aspect,"For example, in FY2025, in addition to profit before tax excluding treasury, performance indicators also included aspects such as, risk management framework, regulatory compliance stakeholder relation"
+relationship,datum,related,uncertain,"only 'such as/including', not confirmed as a kind",hearst,1,relationship,datum,"The Bank utilises multiple data points including liability and asset relationships, transaction behaviour and bureau checks along with proprietary machine learning and statistical models for credit de"
+resource,aspect,related,uncertain,"only 'such as/including', not confirmed as a kind",hearst,1,resource,aspect,"The general insurance subsidiary conducted gap assessment during the year covering aspects such as data, systems, resources, and other implementation-related requirements."
+retail banking,financial service,related,uncertain,"only 'such as/including', not confirmed as a kind",hearst,1,retail banking,financial service,"HDFC BANK Limited (‘HDFC Bank’ or the ‘Bank’), incorporated in Mumbai, India is a publicly held banking company engaged in providing a range of banking and financial services including retail banking,"
+risk management framework,aspect,related,uncertain,"only 'such as/including', not confirmed as a kind",hearst,2,risk management framework,aspect,"The annual Key Performance Indicators and performance evaluation incorporated both financial and non- financial aspects including, risk management framework, stakeholder relationships, timely complian"
+senior management,employee,related,uncertain,"only 'such as/including', not confirmed as a kind",hearst,1,senior management,employee,"The remuneration of all employees of the Bank, including Whole Time Directors, Material Risk Takers, Key Managerial Personnel, Senior Management and other employees is governed by the Compensation Pol"
+service,product,related,uncertain,"only 'such as/including', not confirmed as a kind",hearst,1,service,product,"The team also rolled out targeted marketing campaigns for key products such as Home Loans, Personal Loans, NRI Services, Deposits, and Digital Offerings."
+service,tax,related,uncertain,"only 'such as/including', not confirmed as a kind",hearst,1,service,tax,"The Bank also supports the government in collection of direct & indirect taxes including income tax, service tax, customs duty, GST payments and state taxes through its business centres and digital ch"
+system,aspect,related,uncertain,"only 'such as/including', not confirmed as a kind",hearst,1,system,aspect,"The general insurance subsidiary conducted gap assessment during the year covering aspects such as data, systems, resources, and other implementation-related requirements."
+trade credit,product,related,uncertain,"only 'such as/including', not confirmed as a kind",hearst,1,trade credit,product,GIFT City branch offers products such as trade credits and foreign currency term loans (including external commercial borrowings).
+evaluation,assessment,subclass,uncertain,"'X includes Y', but WordNet has Y as a kind of X",partof,1,evaluation,assessment,"Assessment of ESG risks include social and environmental evaluation of project financing proposals, integrating climate change and ESG issues into the credit evaluation process, establishing framework"
+expense,cost,subclass,uncertain,"'X includes Y', but WordNet has Y as a kind of X",partof,1,expense,cost,"Cost includes freight, duties, taxes and incidental expenses related to the acquisition and installation of the asset."
+fixed pay,remuneration,subclass,uncertain,WordNet allows both directions,hearst,1,fixed pay,remuneration,"The Bank follows a comprehensive framework that includes within its ambit the key dimensions of remuneration such as fixed pay, variable pay and long term incentives (i.e."
+independent director,non executive director,subclass,uncertain,WordNet allows both directions,hearst,1,independent director,non executive director,All the non-executive directors including the Independent Directors and the Chairman receive sitting fees and reimbursement of out of pocket expenses for attending each meeting of the Board and its va
+independent director,non executive director,subclass,uncertain,WordNet allows both directions,hearst,1,independent director,non executive directors,"Pursuant to the relevant RBI guidelines and approval of the Members, the NEDs including Independent Directors, are paid fixed remuneration as detailed in the Report on Corporate Governance."
+limit,measure,subclass,uncertain,"'X includes Y', but WordNet has Y as a kind of X",partof,2,limit,measure,"The risk measures include position limits, tenor restrictions, sensitivity limits, namely, PV01, Modified Duration of Hold to Maturity Portfolio and Option Greeks, Value-at-Risk (VaR) Limit, Stop Loss"
+report,information,subclass,uncertain,"'X includes Y', but WordNet has Y as a kind of X",partof,2,report,information,The Other Information comprises the Corporate Governance Report which we obtained at the time of issue of this report.
+variable pay,remuneration,subclass,uncertain,WordNet allows both directions,hearst,1,variable pay,remuneration,"The Bank follows a comprehensive framework that includes within its ambit the key dimensions of remuneration such as fixed pay, variable pay and long term incentives (i.e."

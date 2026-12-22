@@ -279,7 +279,8 @@ def write_report(v4, checks, record):
               f"{count['pass']} checks passed, {count['FAIL']} failed, {count['warning']} warnings.", "", "| Area | Check | Result | Details |", "|---|---|---|---|"]
     for c in checks:
         d = c["detail"] or ("; ".join(c["examples"][:3]) if c["count"] else "")
-        lines.append(f"| {c['area']} | {c['check']} | {c['status']}{f' ({c['count']})' if c['count'] else ''} | {d.replace('|', '/')[:170]} |")
+        number = f" ({c['count']})" if c["count"] else ""
+        lines.append(f"| {c['area']} | {c['check']} | {c['status']}{number} | {d.replace('|', '/')[:170]} |")
     lines += ["", "## Method", "",
               "1. **Cleaning.** Noise: function-word fragments, adverbs, measure nouns, units after \"per\", verbs parsed as nouns, nouns used mainly in fixed "
               "phrases. Merged: dominant abbreviation expansions, plurals, \"the Bank's X\", exact WordNet synonyms. Terms of art with a defined abbreviation are protected.",
