@@ -1,0 +1,30 @@
+﻿merged,canonical,support,wordnet_sense,signature_cosine,shared_arguments
+renders,provides,4,supply.v.01,0.864,service
+backs,supports,5,back.v.01,0.969,engagement
+recognized in,recognised in,1,spot.v.02,0.953,loss; profit and loss account
+recognizes,recognises,1,spot.v.02,0.957,importance
+evaluates,assesses,12,measure.v.04,0.831,exercise; investment; risk
+supervises,oversees,1,oversee.v.01,0.925,implementation; risk management committee
+sets up,establishes,10,establish.v.01,0.741,digital banking units; limit; system
+pertains to,relates to,11,refer.v.02,0.965,credit; liability; operational risk; risk
+encourages,promotes,5,promote.v.01,0.652,practice
+limits,sets,2,specify.v.02,0.896,policy
+leads,guides,4,lead.v.01,0.987,effort
+constitutes,comprises,8,constitute.v.01,0.669,board
+linked to,related to,3,associate.v.01,0.99,system
+nurtures,fosters,2,foster.v.03,0.994,resilience
+puts in,introduces,3,insert.v.02,0.629,policy
+devises,formulates,3,invent.v.01,0.791,strategy
+describes,reports,2,report.v.01,0.514,matter
+affects,impacts,6,affect.v.01,0.99,risk
+presents,demonstrates,6,show.v.01,0.98,company
+amortized on,amortised on,1,amortize.v.01,1.0,straight line basis
+reckoned for,considered for,1,see.v.05,0.981,valuation
+forecasts,estimates,1,calculate.v.02,0.832,reserve bank of india
+specifies,stipulates,2,stipulate.v.01,1.0,reserve bank of india
+underscores,emphasises,2,underscore.v.01,1.0,principle
+levies,imposes,1,levy.v.01,1.0,penalty
+places,lays,4,put.v.01,0.9,emphasis
+procures,secures,2,procure.v.01,0.671,credit
+conveyed to,communicated to,1,convey.v.03,0.949,feedback
+satisfies,fulfills,1,meet.v.04,1.0,criterion

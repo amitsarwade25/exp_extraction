@@ -1,0 +1,9 @@
+{
+ "hash": "aaabe269e397a143d6181220bd44d21aef19d2af1a3223bfbf717344bcf7ed4d",
+ "response": "{\n  \"verdicts\": [\n    {\n      \"item\": 1,\n      \"verdict\": \"correct\"\n    },\n    {\n      \"item\": 2,\n      \"verdict\": \"correct\"\n    },\n    {\n      \"item\": 3,\n      \"verdict\": \"wrong\"\n    },\n    {\n      \"item\": 4,\n      \"verdict\": \"reversed\"\n    },\n    {\n      \"item\": 5,\n      \"verdict\": \"correct\"\n    },\n    {\n      \"item\": 6,\n      \"verdict\": \"correct\"\n    },\n    {\n      \"item\": 7,\n      \"verdict\": \"wrong\"\n    },\n    {\n      \"item\": 8,\n      \"verdict\": \"correct\"\n    }\n  ]\n}",
+ "stats": {
+  "input_tokens": 545,
+  "output_tokens": 197,
+  "seconds": 3.0
+ }
+}

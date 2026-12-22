@@ -1,0 +1,3851 @@
+[
+  {
+    "type": "PROVIDES",
+    "name": "provides",
+    "domain": [
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 89
+  },
+  {
+    "type": "INCLUDES",
+    "name": "includes",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 66
+  },
+  {
+    "type": "BASED_ON",
+    "name": "basedOn",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 57
+  },
+  {
+    "type": "ENHANCES",
+    "name": "enhances",
+    "domain": [
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 45
+  },
+  {
+    "type": "SUPPORTS",
+    "name": "supports",
+    "domain": [
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 44
+  },
+  {
+    "type": "ENSURES",
+    "name": "ensures",
+    "domain": [
+      "Concept",
+      "Company",
+      "Entity"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 44
+  },
+  {
+    "type": "OFFERS",
+    "name": "offers",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 44
+  },
+  {
+    "type": "CONDUCTS",
+    "name": "conducts",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 44
+  },
+  {
+    "type": "APPROVES",
+    "name": "approves",
+    "domain": [
+      "Entity",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 43
+  },
+  {
+    "type": "PROVIDED_TO",
+    "name": "providedTo",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 39
+  },
+  {
+    "type": "RECOGNISED_IN",
+    "name": "recognisedIn",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept",
+      "Metric"
+    ],
+    "aliases": [],
+    "support": 38
+  },
+  {
+    "type": "STRENGTHENS",
+    "name": "strengthens",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 35
+  },
+  {
+    "type": "ISSUES",
+    "name": "issues",
+    "domain": [
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 34
+  },
+  {
+    "type": "MAINTAINS",
+    "name": "maintains",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 32
+  },
+  {
+    "type": "ADOPTS",
+    "name": "adopts",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 32
+  },
+  {
+    "type": "IMPLEMENTS",
+    "name": "implements",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 31
+  },
+  {
+    "type": "ENABLES",
+    "name": "enables",
+    "domain": [
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 30
+  },
+  {
+    "type": "RECOGNISED_ON",
+    "name": "recognisedOn",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 29
+  },
+  {
+    "type": "RECOGNISES",
+    "name": "recognises",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept",
+      "Metric"
+    ],
+    "aliases": [],
+    "support": 29
+  },
+  {
+    "type": "MANAGES",
+    "name": "manages",
+    "domain": [
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 28
+  },
+  {
+    "type": "ASSESSES",
+    "name": "assesses",
+    "domain": [
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept",
+      "Metric"
+    ],
+    "aliases": [],
+    "support": 26
+  },
+  {
+    "type": "COMPLIES_WITH",
+    "name": "compliesWith",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept",
+      "Metric"
+    ],
+    "aliases": [],
+    "support": 25
+  },
+  {
+    "type": "DRIVES",
+    "name": "drives",
+    "domain": [
+      "Concept",
+      "Company",
+      "Metric"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 24
+  },
+  {
+    "type": "REVIEWS",
+    "name": "reviews",
+    "domain": [
+      "Entity",
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 24
+  },
+  {
+    "type": "COVERS",
+    "name": "covers",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 23
+  },
+  {
+    "type": "IMPROVES",
+    "name": "improves",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 22
+  },
+  {
+    "type": "LEVERAGES",
+    "name": "leverages",
+    "domain": [
+      "Company",
+      "Concept",
+      "Entity"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 21
+  },
+  {
+    "type": "USES",
+    "name": "uses",
+    "domain": [
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 21
+  },
+  {
+    "type": "OFFERED_TO",
+    "name": "offeredTo",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 21
+  },
+  {
+    "type": "OVERSEES",
+    "name": "oversees",
+    "domain": [
+      "Entity",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 20
+  },
+  {
+    "type": "IDENTIFIES",
+    "name": "identifies",
+    "domain": [
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 20
+  },
+  {
+    "type": "UNDERTAKES",
+    "name": "undertakes",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 20
+  },
+  {
+    "type": "FOCUSES_ON",
+    "name": "focusesOn",
+    "domain": [
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 19
+  },
+  {
+    "type": "MONITORS",
+    "name": "monitors",
+    "domain": [
+      "Entity",
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 19
+  },
+  {
+    "type": "CREATES",
+    "name": "creates",
+    "domain": [
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 19
+  },
+  {
+    "type": "ADMINISTERS",
+    "name": "administers",
+    "domain": [
+      "Concept",
+      "Entity"
+    ],
+    "range": [
+      "Concept",
+      "Entity"
+    ],
+    "aliases": [],
+    "support": 19
+  },
+  {
+    "type": "FOLLOWS",
+    "name": "follows",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 17
+  },
+  {
+    "type": "ALIGNED_WITH",
+    "name": "alignedWith",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 16
+  },
+  {
+    "type": "ESTABLISHES",
+    "name": "establishes",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 16
+  },
+  {
+    "type": "EMPOWERS",
+    "name": "empowers",
+    "domain": [
+      "Concept",
+      "Company",
+      "Entity"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 16
+  },
+  {
+    "type": "INCLUDED_IN",
+    "name": "includedIn",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 16
+  },
+  {
+    "type": "FACILITATES",
+    "name": "facilitates",
+    "domain": [
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 15
+  },
+  {
+    "type": "CATERS_TO",
+    "name": "catersTo",
+    "domain": [
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 15
+  },
+  {
+    "type": "ASSOCIATED_WITH",
+    "name": "associatedWith",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 15
+  },
+  {
+    "type": "RELATES_TO",
+    "name": "relatesTo",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 15
+  },
+  {
+    "type": "SERVES",
+    "name": "serves",
+    "domain": [
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 15
+  },
+  {
+    "type": "PROMOTES",
+    "name": "promotes",
+    "domain": [
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 14
+  },
+  {
+    "type": "INVESTS_IN",
+    "name": "investsIn",
+    "domain": [
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 14
+  },
+  {
+    "type": "MEETS",
+    "name": "meets",
+    "domain": [
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 14
+  },
+  {
+    "type": "EXPANDS",
+    "name": "expands",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 14
+  },
+  {
+    "type": "INCREASES",
+    "name": "increases",
+    "domain": [
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 14
+  },
+  {
+    "type": "RESULTS_IN",
+    "name": "resultsIn",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 13
+  },
+  {
+    "type": "DELIVERS",
+    "name": "delivers",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 13
+  },
+  {
+    "type": "INTEGRATED_INTO",
+    "name": "integratedInto",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 13
+  },
+  {
+    "type": "SETS",
+    "name": "sets",
+    "domain": [
+      "Concept",
+      "Company",
+      "Entity"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 13
+  },
+  {
+    "type": "OBTAINS",
+    "name": "obtains",
+    "domain": [
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 13
+  },
+  {
+    "type": "MAKES_CONTRIBUTION_TO",
+    "name": "makesContributionTo",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept",
+      "Entity"
+    ],
+    "aliases": [],
+    "support": 13
+  },
+  {
+    "type": "GUIDES",
+    "name": "guides",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept",
+      "Entity"
+    ],
+    "aliases": [],
+    "support": 12
+  },
+  {
+    "type": "GOVERNS",
+    "name": "governs",
+    "domain": [
+      "Concept",
+      "Metric"
+    ],
+    "range": [
+      "Concept",
+      "Company"
+    ],
+    "aliases": [],
+    "support": 12
+  },
+  {
+    "type": "CONTRIBUTES_TO",
+    "name": "contributesTo",
+    "domain": [
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 12
+  },
+  {
+    "type": "EVALUATES",
+    "name": "evaluates",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 12
+  },
+  {
+    "type": "GRANTED_TO",
+    "name": "grantedTo",
+    "domain": [
+      "Concept",
+      "Metric"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 12
+  },
+  {
+    "type": "GRANTS",
+    "name": "grants",
+    "domain": [
+      "Company",
+      "Entity",
+      "Concept"
+    ],
+    "range": [
+      "Concept",
+      "Metric"
+    ],
+    "aliases": [],
+    "support": 12
+  },
+  {
+    "type": "REQUIRES",
+    "name": "requires",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept",
+      "Company"
+    ],
+    "aliases": [],
+    "support": 12
+  },
+  {
+    "type": "PERFORMS",
+    "name": "performs",
+    "domain": [
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 12
+  },
+  {
+    "type": "PERTAINS_TO",
+    "name": "pertainsTo",
+    "domain": [
+      "Concept",
+      "Entity"
+    ],
+    "range": [
+      "Concept",
+      "Metric"
+    ],
+    "aliases": [],
+    "support": 11
+  },
+  {
+    "type": "COMPRISES",
+    "name": "comprises",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 11
+  },
+  {
+    "type": "REPRESENTS",
+    "name": "represents",
+    "domain": [
+      "Concept",
+      "Metric"
+    ],
+    "range": [
+      "Concept",
+      "Metric"
+    ],
+    "aliases": [],
+    "support": 11
+  },
+  {
+    "type": "BUILDS",
+    "name": "builds",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept",
+      "Entity"
+    ],
+    "aliases": [],
+    "support": 11
+  },
+  {
+    "type": "ENTERS_INTO",
+    "name": "entersInto",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 11
+  },
+  {
+    "type": "EXPRESSES",
+    "name": "expresses",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 11
+  },
+  {
+    "type": "RELATED_TO",
+    "name": "relatedTo",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 10
+  },
+  {
+    "type": "REINFORCES",
+    "name": "reinforces",
+    "domain": [
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 10
+  },
+  {
+    "type": "ADHERES_TO",
+    "name": "adheresTo",
+    "domain": [
+      "Company",
+      "Concept",
+      "Metric"
+    ],
+    "range": [
+      "Concept",
+      "Entity"
+    ],
+    "aliases": [],
+    "support": 10
+  },
+  {
+    "type": "DEVELOPS",
+    "name": "develops",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 10
+  },
+  {
+    "type": "LAUNCHES",
+    "name": "launches",
+    "domain": [
+      "Company",
+      "Concept",
+      "Regulator"
+    ],
+    "range": [
+      "Concept",
+      "Scheme"
+    ],
+    "aliases": [],
+    "support": 10
+  },
+  {
+    "type": "MAKES_PROVISION_ON",
+    "name": "makesProvisionOn",
+    "domain": [
+      "Company",
+      "Entity"
+    ],
+    "range": [
+      "Concept",
+      "Metric"
+    ],
+    "aliases": [],
+    "support": 10
+  },
+  {
+    "type": "ENGAGES_WITH",
+    "name": "engagesWith",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 10
+  },
+  {
+    "type": "EXTENDED_TO",
+    "name": "extendedTo",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 10
+  },
+  {
+    "type": "SETS_UP",
+    "name": "setsUp",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept",
+      "Entity"
+    ],
+    "aliases": [],
+    "support": 10
+  },
+  {
+    "type": "RECEIVES",
+    "name": "receives",
+    "domain": [
+      "Concept",
+      "Company",
+      "Entity"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 10
+  },
+  {
+    "type": "TRANSFERRED_TO",
+    "name": "transferredTo",
+    "domain": [
+      "Concept",
+      "Metric"
+    ],
+    "range": [
+      "Concept",
+      "Metric"
+    ],
+    "aliases": [],
+    "support": 10
+  },
+  {
+    "type": "EXERCISES",
+    "name": "exercises",
+    "domain": [
+      "Company",
+      "Entity",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 10
+  },
+  {
+    "type": "FORMS",
+    "name": "forms",
+    "domain": [
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 9
+  },
+  {
+    "type": "DISCLOSES",
+    "name": "discloses",
+    "domain": [
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept",
+      "Metric"
+    ],
+    "aliases": [],
+    "support": 9
+  },
+  {
+    "type": "INTRODUCES",
+    "name": "introduces",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 9
+  },
+  {
+    "type": "FOSTERS",
+    "name": "fosters",
+    "domain": [
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 9
+  },
+  {
+    "type": "ACCEPTS",
+    "name": "accepts",
+    "domain": [
+      "Company",
+      "Entity",
+      "Concept"
+    ],
+    "range": [
+      "Concept",
+      "Metric"
+    ],
+    "aliases": [],
+    "support": 9
+  },
+  {
+    "type": "PUTS",
+    "name": "puts",
+    "domain": [
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 9
+  },
+  {
+    "type": "COMMUNICATES",
+    "name": "communicates",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 9
+  },
+  {
+    "type": "PROVIDES_FOR",
+    "name": "providesFor",
+    "domain": [
+      "Concept",
+      "Company",
+      "Scheme"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 9
+  },
+  {
+    "type": "UNDERPINS",
+    "name": "underpins",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 8
+  },
+  {
+    "type": "PARTICIPATES_IN",
+    "name": "participatesIn",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 8
+  },
+  {
+    "type": "ALIGNS",
+    "name": "aligns",
+    "domain": [
+      "Company",
+      "Entity",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 8
+  },
+  {
+    "type": "ARISES_FROM",
+    "name": "arisesFrom",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept",
+      "Entity"
+    ],
+    "aliases": [],
+    "support": 8
+  },
+  {
+    "type": "CLASSIFIED_UNDER",
+    "name": "classifiedUnder",
+    "domain": [
+      "Concept",
+      "Metric"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 8
+  },
+  {
+    "type": "RAISES",
+    "name": "raises",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 8
+  },
+  {
+    "type": "UNDERGOES",
+    "name": "undergoes",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 8
+  },
+  {
+    "type": "CONSTITUTES",
+    "name": "constitutes",
+    "domain": [
+      "Entity",
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Entity",
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 8
+  },
+  {
+    "type": "FORMULATES",
+    "name": "formulates",
+    "domain": [
+      "Concept",
+      "Company",
+      "Entity"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 8
+  },
+  {
+    "type": "HEADS",
+    "name": "heads",
+    "domain": [
+      "Concept",
+      "Entity"
+    ],
+    "range": [
+      "Concept",
+      "Entity"
+    ],
+    "aliases": [],
+    "support": 8
+  },
+  {
+    "type": "OUTLINES",
+    "name": "outlines",
+    "domain": [
+      "Concept",
+      "Entity"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 8
+  },
+  {
+    "type": "PRESCRIBES",
+    "name": "prescribes",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 8
+  },
+  {
+    "type": "ALIGNS_WITH",
+    "name": "alignsWith",
+    "domain": [
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 8
+  },
+  {
+    "type": "CONTINUES",
+    "name": "continues",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 8
+  },
+  {
+    "type": "EXTENDS",
+    "name": "extends",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 8
+  },
+  {
+    "type": "REDUCES",
+    "name": "reduces",
+    "domain": [
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 8
+  },
+  {
+    "type": "REPORTED_TO",
+    "name": "reportedTo",
+    "domain": [
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept",
+      "Entity"
+    ],
+    "aliases": [],
+    "support": 8
+  },
+  {
+    "type": "REPORTS",
+    "name": "reports",
+    "domain": [
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 8
+  },
+  {
+    "type": "AVAILS",
+    "name": "avails",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 8
+  },
+  {
+    "type": "PAYS",
+    "name": "pays",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 8
+  },
+  {
+    "type": "DEALS_IN",
+    "name": "dealsIn",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 8
+  },
+  {
+    "type": "CONDUCTED_IN",
+    "name": "conductedIn",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 8
+  },
+  {
+    "type": "ALIGNED_TO",
+    "name": "alignedTo",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept",
+      "Metric"
+    ],
+    "aliases": [],
+    "support": 7
+  },
+  {
+    "type": "DEFINES",
+    "name": "defines",
+    "domain": [
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 7
+  },
+  {
+    "type": "CONSIDERS",
+    "name": "considers",
+    "domain": [
+      "Entity",
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 7
+  },
+  {
+    "type": "SAFEGUARDS",
+    "name": "safeguards",
+    "domain": [
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 7
+  },
+  {
+    "type": "CHARGED_TO",
+    "name": "chargedTo",
+    "domain": [
+      "Concept",
+      "Metric"
+    ],
+    "range": [
+      "Concept",
+      "Metric"
+    ],
+    "aliases": [],
+    "support": 7
+  },
+  {
+    "type": "LEADS_TO",
+    "name": "leadsTo",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 7
+  },
+  {
+    "type": "IMPACTS",
+    "name": "impacts",
+    "domain": [
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 7
+  },
+  {
+    "type": "INTEGRATES",
+    "name": "integrates",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 7
+  },
+  {
+    "type": "DECLARES",
+    "name": "declares",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept",
+      "Metric"
+    ],
+    "aliases": [],
+    "support": 7
+  },
+  {
+    "type": "DRAWN_UP_IN",
+    "name": "drawnUpIn",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 7
+  },
+  {
+    "type": "PAID_TO",
+    "name": "paidTo",
+    "domain": [
+      "Concept",
+      "Metric"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 7
+  },
+  {
+    "type": "SUBMITS",
+    "name": "submits",
+    "domain": [
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 7
+  },
+  {
+    "type": "CARRIES_OUT",
+    "name": "carriesOut",
+    "domain": [
+      "Company",
+      "Entity",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 7
+  },
+  {
+    "type": "DELIVERED_TO",
+    "name": "deliveredTo",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 7
+  },
+  {
+    "type": "DRAWS",
+    "name": "draws",
+    "domain": [
+      "Company",
+      "Concept",
+      "Entity"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 7
+  },
+  {
+    "type": "OPERATES_IN",
+    "name": "operatesIn",
+    "domain": [
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 7
+  },
+  {
+    "type": "PRESENTS",
+    "name": "presents",
+    "domain": [
+      "Concept",
+      "Metric",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 6
+  },
+  {
+    "type": "AFFECTS",
+    "name": "affects",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 6
+  },
+  {
+    "type": "INTEGRATED_WITH",
+    "name": "integratedWith",
+    "domain": [
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 6
+  },
+  {
+    "type": "ACHIEVES",
+    "name": "achieves",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 6
+  },
+  {
+    "type": "FORMS_PART_OF",
+    "name": "formsPartOf",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 6
+  },
+  {
+    "type": "RECORDS",
+    "name": "records",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 6
+  },
+  {
+    "type": "COMPLETES",
+    "name": "completes",
+    "domain": [
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 6
+  },
+  {
+    "type": "EMBEDS",
+    "name": "embeds",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 6
+  },
+  {
+    "type": "HARNESSES",
+    "name": "harnesses",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 6
+  },
+  {
+    "type": "LAYS_DOWN",
+    "name": "laysDown",
+    "domain": [
+      "Entity",
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 6
+  },
+  {
+    "type": "MEASURES",
+    "name": "measures",
+    "domain": [
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 6
+  },
+  {
+    "type": "PRIORITISES",
+    "name": "prioritises",
+    "domain": [
+      "Company",
+      "Entity",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 6
+  },
+  {
+    "type": "AMORTISED_ON",
+    "name": "amortisedOn",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 6
+  },
+  {
+    "type": "CHAIRS",
+    "name": "chairs",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Entity",
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 6
+  },
+  {
+    "type": "DEMONSTRATES",
+    "name": "demonstrates",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 6
+  },
+  {
+    "type": "PROVIDED_IN",
+    "name": "providedIn",
+    "domain": [
+      "Metric",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 6
+  },
+  {
+    "type": "RUNS",
+    "name": "runs",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept",
+      "Company"
+    ],
+    "aliases": [],
+    "support": 6
+  },
+  {
+    "type": "CONSIDERED_FOR",
+    "name": "consideredFor",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept",
+      "Metric"
+    ],
+    "aliases": [],
+    "support": 6
+  },
+  {
+    "type": "DETERMINES",
+    "name": "determines",
+    "domain": [
+      "Company",
+      "Entity"
+    ],
+    "range": [
+      "Concept",
+      "Entity",
+      "Metric"
+    ],
+    "aliases": [],
+    "support": 6
+  },
+  {
+    "type": "GROWS",
+    "name": "grows",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept",
+      "Company"
+    ],
+    "aliases": [],
+    "support": 6
+  },
+  {
+    "type": "REQUIRED_FOR",
+    "name": "requiredFor",
+    "domain": [
+      "Concept",
+      "Metric"
+    ],
+    "range": [
+      "Concept",
+      "Metric"
+    ],
+    "aliases": [],
+    "support": 6
+  },
+  {
+    "type": "READS",
+    "name": "reads",
+    "domain": [
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 6
+  },
+  {
+    "type": "ENCOMPASSES",
+    "name": "encompasses",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 5
+  },
+  {
+    "type": "EMBEDDED_INTO",
+    "name": "embeddedInto",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 5
+  },
+  {
+    "type": "RECEIVED_FROM",
+    "name": "receivedFrom",
+    "domain": [
+      "Concept",
+      "Metric"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 5
+  },
+  {
+    "type": "SHAPES",
+    "name": "shapes",
+    "domain": [
+      "Concept",
+      "Metric",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 5
+  },
+  {
+    "type": "BACKS",
+    "name": "backs",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept",
+      "Company",
+      "Entity"
+    ],
+    "aliases": [],
+    "support": 5
+  },
+  {
+    "type": "RETAINS",
+    "name": "retains",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept",
+      "Entity"
+    ],
+    "aliases": [],
+    "support": 5
+  },
+  {
+    "type": "SENT_TO",
+    "name": "sentTo",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 5
+  },
+  {
+    "type": "UPDATES",
+    "name": "updates",
+    "domain": [
+      "Concept",
+      "Company",
+      "Entity"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 5
+  },
+  {
+    "type": "UPHOLDS",
+    "name": "upholds",
+    "domain": [
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 5
+  },
+  {
+    "type": "ADVANCES",
+    "name": "advances",
+    "domain": [
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 5
+  },
+  {
+    "type": "AMORTISED_OVER",
+    "name": "amortisedOver",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 5
+  },
+  {
+    "type": "DEEPENS",
+    "name": "deepens",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 5
+  },
+  {
+    "type": "ENCOURAGES",
+    "name": "encourages",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 5
+  },
+  {
+    "type": "PROVIDES_BASIS_FOR",
+    "name": "providesBasisFor",
+    "domain": [
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 5
+  },
+  {
+    "type": "REPORTS_TO",
+    "name": "reportsTo",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Entity",
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 5
+  },
+  {
+    "type": "VALUED_IN",
+    "name": "valuedIn",
+    "domain": [
+      "Metric",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 5
+  },
+  {
+    "type": "WITNESSES",
+    "name": "witnesses",
+    "domain": [
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 5
+  },
+  {
+    "type": "ASSISTS",
+    "name": "assists",
+    "domain": [
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept",
+      "Company"
+    ],
+    "aliases": [],
+    "support": 5
+  },
+  {
+    "type": "COLLABORATES_WITH",
+    "name": "collaboratesWith",
+    "domain": [
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 5
+  },
+  {
+    "type": "GUARANTEES",
+    "name": "guarantees",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 5
+  },
+  {
+    "type": "ESTIMATES",
+    "name": "estimates",
+    "domain": [
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 5
+  },
+  {
+    "type": "LOCATED_IN",
+    "name": "locatedIn",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 5
+  },
+  {
+    "type": "STIPULATES",
+    "name": "stipulates",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 5
+  },
+  {
+    "type": "SPANS",
+    "name": "spans",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 4
+  },
+  {
+    "type": "BRINGS",
+    "name": "brings",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 4
+  },
+  {
+    "type": "COMBINED_WITH",
+    "name": "combinedWith",
+    "domain": [
+      "Concept",
+      "Metric"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 4
+  },
+  {
+    "type": "ISSUED_ON",
+    "name": "issuedOn",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 4
+  },
+  {
+    "type": "BUILT_ON",
+    "name": "builtOn",
+    "domain": [
+      "Concept",
+      "Metric"
+    ],
+    "range": [
+      "Concept",
+      "Entity"
+    ],
+    "aliases": [],
+    "support": 4
+  },
+  {
+    "type": "CAPTURES",
+    "name": "captures",
+    "domain": [
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 4
+  },
+  {
+    "type": "PUT_IN",
+    "name": "putIn",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 4
+  },
+  {
+    "type": "ADJUSTED_FOR",
+    "name": "adjustedFor",
+    "domain": [
+      "Concept",
+      "Metric"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 4
+  },
+  {
+    "type": "CLASSIFIED_IN",
+    "name": "classifiedIn",
+    "domain": [
+      "Metric",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 4
+  },
+  {
+    "type": "EMPHASISES",
+    "name": "emphasises",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 4
+  },
+  {
+    "type": "EXPLORES",
+    "name": "explores",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 4
+  },
+  {
+    "type": "HAS_OVERSIGHT_ON",
+    "name": "hasOversightOn",
+    "domain": [
+      "Entity",
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 4
+  },
+  {
+    "type": "TAILORED_TO",
+    "name": "tailoredTo",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 4
+  },
+  {
+    "type": "ACCESSES",
+    "name": "accesses",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 4
+  },
+  {
+    "type": "ACKNOWLEDGES",
+    "name": "acknowledges",
+    "domain": [
+      "Entity",
+      "Concept"
+    ],
+    "range": [
+      "Concept",
+      "Entity"
+    ],
+    "aliases": [],
+    "support": 4
+  },
+  {
+    "type": "ACQUIRES",
+    "name": "acquires",
+    "domain": [
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept",
+      "Metric"
+    ],
+    "aliases": [],
+    "support": 4
+  },
+  {
+    "type": "ARTICULATES",
+    "name": "articulates",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 4
+  },
+  {
+    "type": "CONTAINS",
+    "name": "contains",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept",
+      "Metric"
+    ],
+    "aliases": [],
+    "support": 4
+  },
+  {
+    "type": "HAS_ACCESS_TO",
+    "name": "hasAccessTo",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 4
+  },
+  {
+    "type": "HAS_IMPACT_ON",
+    "name": "hasImpactOn",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept",
+      "Metric"
+    ],
+    "aliases": [],
+    "support": 4
+  },
+  {
+    "type": "HELPS",
+    "name": "helps",
+    "domain": [
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 4
+  },
+  {
+    "type": "INCREASES_TO",
+    "name": "increasesTo",
+    "domain": [
+      "Metric",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 4
+  },
+  {
+    "type": "LEADS",
+    "name": "leads",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 4
+  },
+  {
+    "type": "PREPARED_IN",
+    "name": "preparedIn",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 4
+  },
+  {
+    "type": "RECOGNISED_OVER",
+    "name": "recognisedOver",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 4
+  },
+  {
+    "type": "SECURES",
+    "name": "secures",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept",
+      "Metric"
+    ],
+    "aliases": [],
+    "support": 4
+  },
+  {
+    "type": "STREAMLINES",
+    "name": "streamlines",
+    "domain": [
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 4
+  },
+  {
+    "type": "TRACKS",
+    "name": "tracks",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 4
+  },
+  {
+    "type": "TRANSFERS",
+    "name": "transfers",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 4
+  },
+  {
+    "type": "ATTENDS",
+    "name": "attends",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 4
+  },
+  {
+    "type": "CLASSIFIES",
+    "name": "classifies",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Metric",
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 4
+  },
+  {
+    "type": "CONSTITUTED_IN",
+    "name": "constitutedIn",
+    "domain": [
+      "Entity"
+    ],
+    "range": [
+      "Company",
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 4
+  },
+  {
+    "type": "ENTERS",
+    "name": "enters",
+    "domain": [
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 4
+  },
+  {
+    "type": "FACES",
+    "name": "faces",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 4
+  },
+  {
+    "type": "INCLUDED_UNDER",
+    "name": "includedUnder",
+    "domain": [
+      "Metric",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 4
+  },
+  {
+    "type": "INITIATES",
+    "name": "initiates",
+    "domain": [
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 4
+  },
+  {
+    "type": "INVOLVES",
+    "name": "involves",
+    "domain": [
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 4
+  },
+  {
+    "type": "JOINS",
+    "name": "joins",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Company",
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 4
+  },
+  {
+    "type": "MANDATES",
+    "name": "mandates",
+    "domain": [
+      "Concept",
+      "Metric"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 4
+  },
+  {
+    "type": "MARKED_TO",
+    "name": "markedTo",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 4
+  },
+  {
+    "type": "OBTAINED_IN",
+    "name": "obtainedIn",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 4
+  },
+  {
+    "type": "PAID_ON",
+    "name": "paidOn",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 4
+  },
+  {
+    "type": "PURSUES",
+    "name": "pursues",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 4
+  },
+  {
+    "type": "RECORDED_IN",
+    "name": "recordedIn",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 4
+  },
+  {
+    "type": "RESULTS_FROM",
+    "name": "resultsFrom",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 4
+  },
+  {
+    "type": "UNLOCKS",
+    "name": "unlocks",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 4
+  },
+  {
+    "type": "FULFILS",
+    "name": "fulfils",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 4
+  },
+  {
+    "type": "GENERATED_FROM",
+    "name": "generatedFrom",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 4
+  },
+  {
+    "type": "GRANTED_UNDER",
+    "name": "grantedUnder",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Scheme"
+    ],
+    "aliases": [],
+    "support": 4
+  },
+  {
+    "type": "HAS_PROCESS_IN",
+    "name": "hasProcessIn",
+    "domain": [
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 4
+  },
+  {
+    "type": "IMPOSES",
+    "name": "imposes",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 4
+  },
+  {
+    "type": "LAYS",
+    "name": "lays",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 4
+  },
+  {
+    "type": "PLACES",
+    "name": "places",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept",
+      "Company"
+    ],
+    "aliases": [],
+    "support": 4
+  },
+  {
+    "type": "RENDERS",
+    "name": "renders",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 4
+  },
+  {
+    "type": "CARRIES",
+    "name": "carries",
+    "domain": [
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "CONTINUES_THROUGH",
+    "name": "continuesThrough",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "HANDLES",
+    "name": "handles",
+    "domain": [
+      "Regulator",
+      "Concept"
+    ],
+    "range": [
+      "Concept",
+      "Metric"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "HOLDS_PROVISION_AGAINST",
+    "name": "holdsProvisionAgainst",
+    "domain": [
+      "Company",
+      "Entity"
+    ],
+    "range": [
+      "Concept",
+      "Metric"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "LINKED_TO",
+    "name": "linkedTo",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "PROTECTS",
+    "name": "protects",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "APPLIES_TO",
+    "name": "appliesTo",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "COMMUNICATED_TO",
+    "name": "communicatedTo",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept",
+      "Entity"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "COVERED_UNDER",
+    "name": "coveredUnder",
+    "domain": [
+      "Concept",
+      "Metric"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "ENTAILS",
+    "name": "entails",
+    "domain": [
+      "Concept",
+      "Metric"
+    ],
+    "range": [
+      "Metric",
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "EQUIPPED_WITH",
+    "name": "equippedWith",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "HAS_POLICY_ON",
+    "name": "hasPolicyOn",
+    "domain": [
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "INFLUENCES",
+    "name": "influences",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "KEEPS",
+    "name": "keeps",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "MAKES_INVESTMENT_IN",
+    "name": "makesInvestmentIn",
+    "domain": [
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "MITIGATES",
+    "name": "mitigates",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "OFFERED_THROUGH",
+    "name": "offeredThrough",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "PROVIDES_TO",
+    "name": "providesTo",
+    "domain": [
+      "Scheme",
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "PUTS_IN",
+    "name": "putsIn",
+    "domain": [
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "SUBMITTED_TO",
+    "name": "submittedTo",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept",
+      "Entity"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "TRADED_ON",
+    "name": "tradedOn",
+    "domain": [
+      "Concept",
+      "Metric"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "UNDERSTANDS",
+    "name": "understands",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "USED_FOR",
+    "name": "usedFor",
+    "domain": [
+      "Concept",
+      "Metric"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "WORKS_WITH",
+    "name": "worksWith",
+    "domain": [
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "ACCOUNTED_ON",
+    "name": "accountedOn",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "ADDRESSES",
+    "name": "addresses",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "APPLIES_FOR",
+    "name": "appliesFor",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept",
+      "Metric"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "APPROPRIATED_TO",
+    "name": "appropriatedTo",
+    "domain": [
+      "Metric",
+      "Concept"
+    ],
+    "range": [
+      "Metric"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "BENEFITS",
+    "name": "benefits",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "BENEFITS_FROM",
+    "name": "benefitsFrom",
+    "domain": [
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "CALLS",
+    "name": "calls",
+    "domain": [
+      "Concept",
+      "Metric"
+    ],
+    "range": [
+      "Metric",
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "CONSOLIDATES",
+    "name": "consolidates",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "CONTINUES_IN",
+    "name": "continuesIn",
+    "domain": [
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "CREDITED_TO",
+    "name": "creditedTo",
+    "domain": [
+      "Concept",
+      "Metric"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "DEVISES",
+    "name": "devises",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "EMBEDDED_IN",
+    "name": "embeddedIn",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "ENGAGES",
+    "name": "engages",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "GENERATED_IN",
+    "name": "generatedIn",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "GENERATES",
+    "name": "generates",
+    "domain": [
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "INCORPORATES",
+    "name": "incorporates",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept",
+      "Entity"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "INDICATES",
+    "name": "indicates",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "INFORMS",
+    "name": "informs",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "INTEGRATES_WITH",
+    "name": "integratesWith",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "MAKES_USE_OF",
+    "name": "makesUseOf",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "NAVIGATES",
+    "name": "navigates",
+    "domain": [
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "OPERATES",
+    "name": "operates",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Scheme"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "REACHES_OUT_THROUGH",
+    "name": "reachesOutThrough",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "REACHES_OUT_TO",
+    "name": "reachesOutTo",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "RECOMMENDS",
+    "name": "recommends",
+    "domain": [
+      "Entity",
+      "Concept"
+    ],
+    "range": [
+      "Concept",
+      "Metric"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "RECOVERED_FROM",
+    "name": "recoveredFrom",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "REFINES",
+    "name": "refines",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "REFLECTS",
+    "name": "reflects",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "SEEKS",
+    "name": "seeks",
+    "domain": [
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "SELECTS",
+    "name": "selects",
+    "domain": [
+      "Concept",
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "STEERS",
+    "name": "steers",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept",
+      "Metric"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "TRANSFORMS",
+    "name": "transforms",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "ACCELERATES",
+    "name": "accelerates",
+    "domain": [
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "ALLOTTED_TO",
+    "name": "allottedTo",
+    "domain": [
+      "Metric"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "ASSUMES",
+    "name": "assumes",
+    "domain": [
+      "Company",
+      "Entity"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "AUDITS",
+    "name": "audits",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "AUTOMATES",
+    "name": "automates",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "CATEGORISED_UNDER",
+    "name": "categorisedUnder",
+    "domain": [
+      "Metric",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "CONSTITUTED_WITH",
+    "name": "constitutedWith",
+    "domain": [
+      "Entity"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "HAS_LIABILITY_TOWARDS",
+    "name": "hasLiabilityTowards",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "PLANS",
+    "name": "plans",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "RECEIVED_ON",
+    "name": "receivedOn",
+    "domain": [
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "SELLS",
+    "name": "sells",
+    "domain": [
+      "Company"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "SUSTAINS",
+    "name": "sustains",
+    "domain": [
+      "Company",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "VALUED_ON",
+    "name": "valuedOn",
+    "domain": [
+      "Metric",
+      "Concept"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  },
+  {
+    "type": "WRITTEN_OFF_IN",
+    "name": "writtenOffIn",
+    "domain": [
+      "Metric"
+    ],
+    "range": [
+      "Concept"
+    ],
+    "aliases": [],
+    "support": 3
+  }
+]

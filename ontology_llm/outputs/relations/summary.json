@@ -2,20 +2,28 @@
  "model": "gemini:gemini-3.5-flash-lite",
  "pairs": 897,
  "statuses": {
-  "rejected": 715,
-  "accepted": 182
+  "rejected": 688,
+  "accepted": 209
  },
  "not_accepted_because": {
   "not stated in the sentences": 680,
-  "relation name is a fragment": 30,
   "quote not found in the sentence": 4,
+  "relation name is a fragment": 3,
   "unusable relation name": 1
  },
- "subclass_accepted": 29,
- "raw_names": 111,
- "canonical_names": 87,
+ "subclass_accepted": 39,
+ "raw_names": 119,
+ "canonical_names": 105,
+ "subclass_pairs": 39,
+ "order_check": {
+  "unclear": 22,
+  "ok": 122,
+  "check": 65
+ },
+ "direction_verified": {},
+ "mode": "first pass",
  "calls": 117,
- "cached_calls": 0,
+ "cached_calls": 113,
  "failed_batches": [],
- "minutes": 26.1
+ "minutes": 0.3
 }

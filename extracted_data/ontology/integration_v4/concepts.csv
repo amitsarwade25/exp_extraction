@@ -1,0 +1,970 @@
+﻿concept,kind,upper_class,class_confidence,class_evidence,v3_class,semantic_field,generic,parents,alt_labels,freq,valued_sentences,banks,note,iri
+ability,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,1,,,23,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Ability
+access,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,1,,,39,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Access
+accessibility,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,,,,14,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Accessibility
+account,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,1,,accounts,71,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Account
+accountability,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,,,,20,0,HDFC;SBI,,http://bankkg.local/onto#Accountability
+accounting,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,,,12,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Accounting
+accounting policy,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,policy,,8,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#AccountingPolicy
+accounting standard,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,standard,AS; accounting standards,5,0,HDFC;ICICI,,http://bankkg.local/onto#AccountingStandard
+accretion,class,Concept,unclassified,no evidence for a more specific manual class,Concept,process,,,,7,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Accretion
+accrual basis,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,,,13,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#AccrualBasis
+accrued interest,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,interest,,6,0,HDFC;ICICI,,http://bankkg.local/onto#AccruedInterest
+accuracy,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,,,,15,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Accuracy
+acquisition,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,,acquisitions,18,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Acquisition
+acquisition cost,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,cost,,13,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#AcquisitionCost
+act,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,1,,,40,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Act
+action,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,1,,,15,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Action
+activity,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,1,,,35,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Activity
+actuarial valuation,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,valuation,,14,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#ActuarialValuation
+additional gross npa,class,Metric,low,V3 metric word as head only: no sentence gives it a value,Metric,group,,gross non performing asset,,2,0,HDFC,,http://bankkg.local/onto#AdditionalGrossNpa
+additional provision,class,Metric,low,V3 metric word as head only: no sentence gives it a value,Metric,communication,,provision,,7,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#AdditionalProvision
+adequacy,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,,,,10,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Adequacy
+adequate internal financial control,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,,internal financial control,adequate internal financial controls,7,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#AdequateInternalFinancialControl
+adherence,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,,,24,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Adherence
+adjustment,class,Concept,unclassified,no evidence for a more specific manual class,Concept,event,,,,10,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Adjustment
+adoption,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,,,15,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Adoption
+advance,class,Metric,high,label in the KPI dictionary,Metric,event,,,advances,67,1,HDFC;ICICI;SBI,,http://bankkg.local/onto#Advance
+affair,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,,,10,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Affair
+affluent customer,class,Entity,medium,"WordNet: person, organisation or social group",Concept,person,,customer,,2,0,SBI,,http://bankkg.local/onto#AffluentCustomer
+agenda,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,,,9,0,HDFC;SBI,,http://bankkg.local/onto#Agenda
+aggregate,class,Concept,unclassified,no evidence for a more specific manual class,Concept,artifact,,,,13,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Aggregate
+agile risk management approach,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,approach,,2,0,ICICI,,http://bankkg.local/onto#AgileRiskManagementApproach
+agriculture,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,,,11,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Agriculture
+aif,class,Concept,unclassified,no evidence for a more specific manual class,Concept,,,,aifs,10,1,HDFC;ICICI,"ambiguous abbreviation, best expansion 'alternative investment funds' has only 36%: not merged",http://bankkg.local/onto#Aif
+alignment,class,Concept,unclassified,no evidence for a more specific manual class,Concept,group,,,,24,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Alignment
+alternative investment fund,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,fund,alternative investment funds,10,0,HDFC;SBI,,http://bankkg.local/onto#AlternativeInvestmentFund
+amalgamation,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,,,15,0,HDFC,,http://bankkg.local/onto#Amalgamation
+amalgamation reserve,class,Metric,high,V3 metric word as head only: no sentence gives it a value,Metric,attribute,,reserve,,3,0,HDFC,,http://bankkg.local/onto#AmalgamationReserve
+amendment,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,,,10,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Amendment
+amortisation,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,,,7,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Amortisation
+analysis,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,1,,,13,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Analysis
+annual contribution,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,contribution,,7,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#AnnualContribution
+annual general meeting,class,Concept,unclassified,no evidence for a more specific manual class,Concept,group,,meeting,AGM,8,0,HDFC;ICICI,,http://bankkg.local/onto#AnnualGeneralMeeting
+annual report,class,Report,high,head word 'report',Concept,communication,,report,,21,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#AnnualReport
+app,class,Concept,unclassified,no evidence for a more specific manual class,Concept,,,,,12,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#App
+applicable law,class,Concept,unclassified,no evidence for a more specific manual class,Concept,group,,law,,23,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#ApplicableLaw
+applicable regulation,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,regulation,,7,0,HDFC;SBI,,http://bankkg.local/onto#ApplicableRegulation
+applicable statutory provision,class,Metric,low,V3 metric word as head only: no sentence gives it a value,Metric,communication,,provision,,2,0,HDFC;SBI,,http://bankkg.local/onto#ApplicableStatutoryProvision
+application,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,1,,applications,23,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Application
+appointment,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,,,30,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Appointment
+approach,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,1,,bank approach,47,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Approach
+appropriateness,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,,,,9,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Appropriateness
+approval,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,1,,,38,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Approval
+arrangement,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,,,12,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Arrangement
+artificial intelligence,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,,AI,27,0,HDFC;ICICI,,http://bankkg.local/onto#ArtificialIntelligence
+aspect,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,,,19,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Aspect
+assessment,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,,,40,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Assessment
+asset,class,Metric,low,V3 metric word as head only: no sentence gives it a value,Metric,attribute,,,assets; bank asset,87,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Asset
+asset classification,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,classification,,17,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#AssetClassification
+asset liability management,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,management,ALM,6,0,ICICI;SBI,,http://bankkg.local/onto#AssetLiabilityManagement
+asset liability management committee,class,Entity,high,"V3 organisation word as head, confirmed by WordNet",Entity,group,,committee,ALCO; alco,27,0,ICICI;SBI,,http://bankkg.local/onto#AssetLiabilityManagementCommittee
+asset liability management policy,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,policy,,6,0,HDFC;SBI,,http://bankkg.local/onto#AssetLiabilityManagementPolicy
+asset quality,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,,quality,,13,0,HDFC;SBI,,http://bankkg.local/onto#AssetQuality
+asset reconstruction company,class,Entity,medium,"WordNet: person, organisation or social group",Concept,group,,company,ARC; asset reconstruction companies,8,0,ICICI;SBI,,http://bankkg.local/onto#AssetReconstructionCompany
+associate,class,Entity,medium,"WordNet: person, organisation or social group",Concept,person,,,associates,23,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Associate
+assumption,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,,,9,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Assumption
+assurance,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,,,15,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Assurance
+atm,class,Concept,unclassified,no evidence for a more specific manual class,Concept,quantity,,,,11,0,ICICI;SBI,,http://bankkg.local/onto#Atm
+attention,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,1,,,9,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Attention
+audit,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,,audits,103,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Audit
+audit committee,class,Entity,high,"V3 organisation word as head, confirmed by WordNet",Entity,group,,committee,,27,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#AuditCommittee
+audit evidence,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,,,21,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#AuditEvidence
+audit function,class,Concept,unclassified,no evidence for a more specific manual class,Concept,relation,,function,,5,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#AuditFunction
+audit opinion,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,opinion,,6,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#AuditOpinion
+audit procedure,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,procedure,,7,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#AuditProcedure
+auditor,class,Entity,medium,"WordNet: person, organisation or social group",Concept,person,,,,10,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Auditor
+auditor judgement,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,,,5,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#AuditorJudgement
+auditor report,class,Report,high,head word 'report',Concept,communication,,report,,12,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#AuditorReport
+automation,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,,,12,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Automation
+availability,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,,,,14,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Availability
+available for sale,class,Concept,unclassified,no evidence for a more specific manual class,Concept,,,,AFS,16,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#AvailableForSale
+available for sale reserve,class,Metric,high,V3 metric word as head only: no sentence gives it a value,Metric,attribute,,reserve,,11,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#AvailableForSaleReserve
+awareness,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,,,21,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Awareness
+balance,class,Concept,unclassified,no evidence for a more specific manual class,Concept,state,1,,,20,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Balance
+balance sheet,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,,,35,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#BalanceSheet
+balance sheet date,class,Concept,unclassified,no evidence for a more specific manual class,Concept,time,,date,,23,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#BalanceSheetDate
+balance sheet size,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,,,,6,2,HDFC;ICICI,,http://bankkg.local/onto#BalanceSheetSize
+bank account,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,account,,5,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#BankAccount
+bank complie,class,Concept,unclassified,no evidence for a more specific manual class,Concept,,,,,4,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#BankComplie
+bank endeavour,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,,,7,0,HDFC;ICICI,,http://bankkg.local/onto#BankEndeavour
+bank guarantee,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,guarantee,BG; bank guarantees,5,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#BankGuarantee
+bank intranet,class,Concept,unclassified,no evidence for a more specific manual class,Concept,artifact,,,,3,0,ICICI,,http://bankkg.local/onto#BankIntranet
+bank preparedness,class,Concept,unclassified,no evidence for a more specific manual class,Concept,state,,,,2,0,HDFC,,http://bankkg.local/onto#BankPreparedness
+bank website,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,,,17,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#BankWebsite
+banking,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,,,21,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Banking
+banking book,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,book,,6,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#BankingBook
+banking product,class,Concept,unclassified,no evidence for a more specific manual class,Concept,artifact,,product,,7,0,HDFC;ICICI,,http://bankkg.local/onto#BankingProduct
+banking regulation act,instance,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,act,,28,0,HDFC;ICICI;SBI,"proper name (LAW, 28 of 28 mentions)",http://bankkg.local/onto#BankingRegulationAct
+banking sector,class,Concept,unclassified,no evidence for a more specific manual class,Concept,shape,,sector,,8,0,HDFC;SBI,,http://bankkg.local/onto#BankingSector
+banking service,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,service,,13,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#BankingService
+basel committee,instance,Entity,high,"V3 organisation word as head, confirmed by WordNet",Entity,group,,committee,,2,0,ICICI;SBI,"proper name (ORG, 1 of 1 mentions)",http://bankkg.local/onto#BaselCommittee
+basel iii,class,Concept,unclassified,no evidence for a more specific manual class,Metric,quantity,,,,2,0,HDFC;SBI,,http://bankkg.local/onto#BaselIii
+basel iii capital regulations,class,Concept,unclassified,no evidence for a more specific manual class,Metric,communication,,,,2,0,ICICI;SBI,,http://bankkg.local/onto#BaselIiiCapitalRegulations
+basel iii framework,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,framework,,3,0,HDFC;ICICI,,http://bankkg.local/onto#BaselIiiFramework
+basel iii guideline,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,guideline,,3,0,ICICI;SBI,,http://bankkg.local/onto#BaselIiiGuideline
+basel iii ratio,class,Concept,unclassified,no evidence for a more specific manual class,Concept,relation,,ratio,,2,0,HDFC,,http://bankkg.local/onto#BaselIiiRatio
+basis point,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,,,11,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#BasisPoint
+benefit,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,,,19,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Benefit
+bgrnc,class,Entity,medium,"WordNet: person, organisation or social group",Concept,,,,,15,0,ICICI,,http://bankkg.local/onto#Bgrnc
+bhavesh zaveri,instance,Entity,high,person name,Concept,,,,,8,0,HDFC,"proper name (PERSON, 8 of 8 mentions)",http://bankkg.local/onto#BhaveshZaveri
+board,class,Entity,high,"V3 organisation word as head, confirmed by name labels",Entity,group,,,bank board; boards,320,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Board
+board committee,class,Entity,high,"V3 organisation word as head, confirmed by WordNet",Entity,group,,committee,,5,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#BoardCommittee
+board governance,class,Concept,unclassified,no evidence for a more specific manual class,Concept,group,,governance,,5,0,HDFC;ICICI,,http://bankkg.local/onto#BoardGovernance
+board level committee,class,Entity,high,"V3 organisation word as head, confirmed by WordNet",Entity,group,,committee,board level committees,11,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#BoardLevelCommittee
+board meeting,class,Concept,unclassified,no evidence for a more specific manual class,Concept,group,,meeting,board meetings,12,0,HDFC;SBI,,http://bankkg.local/onto#BoardMeeting
+board member,class,Entity,medium,"WordNet: person, organisation or social group",Concept,person,,member,board members,11,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#BoardMember
+bond,class,Concept,unclassified,no evidence for a more specific manual class,Concept,phenomenon,,,bonds,14,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Bond
+book,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,1,,,8,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Book
+borrower,class,Entity,medium,"WordNet: person, organisation or social group",Concept,person,,,,26,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Borrower
+borrowing,class,Metric,high,label in the KPI dictionary,Metric,act,,,borrowings,14,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Borrowing
+branch,class,Concept,unclassified,no evidence for a more specific manual class,Concept,group,,,bank branch; bank branches; branches,91,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Branch
+branch auditor,class,Entity,medium,"WordNet: person, organisation or social group",Concept,person,,auditor,,3,0,SBI,,http://bankkg.local/onto#BranchAuditor
+branch network,class,Concept,unclassified,no evidence for a more specific manual class,Concept,group,,,,8,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#BranchNetwork
+brokerage income,class,Metric,low,V3 metric word as head only: no sentence gives it a value,Concept,possession,,income,,3,0,ICICI;SBI,,http://bankkg.local/onto#BrokerageIncome
+bullion borrowing,class,Metric,low,V3 metric word as head only: no sentence gives it a value,Metric,act,,borrowing,,2,0,ICICI,,http://bankkg.local/onto#BullionBorrowing
+business,class,Concept,unclassified,no evidence for a more specific manual class,Concept,group,1,group,,94,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Business
+business centre,class,Concept,unclassified,no evidence for a more specific manual class,Concept,location,,centre,,28,0,ICICI,,http://bankkg.local/onto#BusinessCentre
+business continuity programme,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,programme,,6,0,HDFC,,http://bankkg.local/onto#BusinessContinuityProgramme
+business correspondent,class,Entity,high,"WordNet: person, organisation or social group",Concept,person,,,BC; business correspondents,15,0,HDFC;SBI,,http://bankkg.local/onto#BusinessCorrespondent
+business strategy,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,strategy,,7,0,HDFC;ICICI,,http://bankkg.local/onto#BusinessStrategy
+business unit,class,Concept,unclassified,no evidence for a more specific manual class,Concept,quantity,,unit,business units,8,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#BusinessUnit
+capability,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,,,,14,0,HDFC;ICICI,,http://bankkg.local/onto#Capability
+capacity,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,1,,,11,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Capacity
+capex investment,class,Metric,low,V3 metric word as head only: no sentence gives it a value,Metric,act,,investment,,2,0,HDFC;ICICI,,http://bankkg.local/onto#CapexInvestment
+capital,class,Metric,high,label in the KPI dictionary,Metric,possession,,,,30,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Capital
+capital adequacy,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,,adequacy,,4,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#CapitalAdequacy
+capital adequacy projection,class,Concept,unclassified,no evidence for a more specific manual class,Metric,cognition,,,,3,0,HDFC,,http://bankkg.local/onto#CapitalAdequacyProjection
+capital adequacy ratio,class,Metric,high,label in the KPI dictionary,Concept,relation,,ratio,CAR,7,1,HDFC;ICICI;SBI,,http://bankkg.local/onto#CapitalAdequacyRatio
+carbon neutrality,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,,,7,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#CarbonNeutrality
+card,class,Concept,unclassified,no evidence for a more specific manual class,Concept,artifact,,,cards,12,0,HDFC,,http://bankkg.local/onto#Card
+cash,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,,,14,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Cash
+cash credit,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,credit,cash credits,6,0,SBI,,http://bankkg.local/onto#CashCredit
+cash recycler machine,class,Concept,unclassified,no evidence for a more specific manual class,Concept,artifact,,,cash recycler machines,6,0,HDFC;ICICI,,http://bankkg.local/onto#CashRecyclerMachine
+cash variable pay,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,variable pay,,8,1,HDFC,,http://bankkg.local/onto#CashVariablePay
+category,class,Concept,unclassified,no evidence for a more specific manual class,Concept,group,1,,,32,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Category_
+central board,class,Entity,high,"V3 organisation word as head, confirmed by name labels",Entity,group,,board,,29,0,HDFC;SBI,,http://bankkg.local/onto#CentralBoard
+central government,instance,Regulator,high,"V3 regulator word as head, and WordNet: organisation",Concept,group,,government,,10,0,HDFC;ICICI;SBI,"proper name (ORG, 10 of 10 mentions)",http://bankkg.local/onto#CentralGovernment
+centre,class,Concept,unclassified,no evidence for a more specific manual class,Concept,location,1,,,18,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Centre
+certificate,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,,certificates,16,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Certificate
+chairman,class,Entity,medium,"WordNet: person, organisation or social group",Entity,person,,,chairperson,42,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Chairman
+chakraborty,instance,Entity,high,person name,Concept,,,,,11,0,HDFC,"proper name (PERSON, 11 of 11 mentions)",http://bankkg.local/onto#Chakraborty
+change,class,Concept,unclassified,no evidence for a more specific manual class,Concept,event,1,,changes,59,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Change
+channel,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,1,,channels,24,0,HDFC;ICICI,,http://bankkg.local/onto#Channel
+chief risk officer,class,Entity,medium,"WordNet: person, organisation or social group",Concept,person,,,chief risk officers,6,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#ChiefRiskOfficer
+choice,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,1,,,8,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Choice
+citizen,class,Entity,medium,"WordNet: person, organisation or social group",Concept,person,,,,10,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Citizen
+city,class,Concept,unclassified,no evidence for a more specific manual class,Concept,location,1,,,10,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#City
+claim,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,1,,claims,24,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Claim
+class,class,Concept,unclassified,no evidence for a more specific manual class,Concept,group,1,,,18,0,HDFC;SBI,,http://bankkg.local/onto#Class
+classification,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,,,16,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Classification
+client,class,Entity,medium,"WordNet: person, organisation or social group",Concept,person,,,,26,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Client
+climate change,class,Concept,unclassified,no evidence for a more specific manual class,Concept,process,,change,,23,0,HDFC;ICICI,,http://bankkg.local/onto#ClimateChange
+climate related risk,class,Concept,unclassified,no evidence for a more specific manual class,Concept,state,,risk,,8,0,HDFC,,http://bankkg.local/onto#ClimateRelatedRisk
+climate resilience,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,,resilience,,5,0,HDFC,,http://bankkg.local/onto#ClimateResilience
+climate risk,class,Concept,unclassified,no evidence for a more specific manual class,Concept,state,,risk,,8,0,HDFC;ICICI,,http://bankkg.local/onto#ClimateRisk
+climate risk assessment,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,risk assessment,,5,0,HDFC;ICICI,,http://bankkg.local/onto#ClimateRiskAssessment
+closing price,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,price,,9,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#ClosingPrice
+code,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,1,,,28,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Code
+collaboration,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,,,27,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Collaboration
+collateral,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,,,14,0,ICICI;SBI,,http://bankkg.local/onto#Collateral
+collection,class,Concept,unclassified,no evidence for a more specific manual class,Concept,group,1,,,22,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Collection
+commercial paper,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,,commercial papers,6,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#CommercialPaper
+commission,class,Entity,medium,"WordNet: person, organisation or social group",Concept,group,,acquisition cost,commissions,17,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Commission
+commitment,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,,,bank commitment,52,1,HDFC;ICICI;SBI,,http://bankkg.local/onto#Commitment
+committee,class,Entity,high,"V3 organisation word as head, confirmed by WordNet",Entity,group,,,committees,93,1,HDFC;ICICI;SBI,,http://bankkg.local/onto#Committee
+communication,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,1,,,21,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Communication
+community,class,Concept,unclassified,no evidence for a more specific manual class,Concept,group,1,,,32,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Community
+companies act,instance,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,act,,25,0,HDFC;ICICI,"proper name (LAW, 25 of 25 mentions)",http://bankkg.local/onto#CompaniesAct
+company,class,Entity,medium,"WordNet: person, organisation or social group",Concept,group,,,companies,101,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Company_
+company secretary,class,Entity,medium,"WordNet: person, organisation or social group",Concept,person,,,company secretaries,12,0,HDFC;ICICI,,http://bankkg.local/onto#CompanySecretary
+compensation,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,,,23,0,HDFC;ICICI,,http://bankkg.local/onto#Compensation
+compensation policy,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,policy,,23,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#CompensationPolicy
+competitive advantage,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,,,,9,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#CompetitiveAdvantage
+complaint,class,Concept,unclassified,no evidence for a more specific manual class,Concept,state,,,,27,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Complaint
+completion,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,,,9,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Completion
+complexity,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,,,,11,0,HDFC;ICICI,,http://bankkg.local/onto#Complexity
+compliance,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,,,125,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Compliance
+composition,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,,,,17,1,HDFC;ICICI;SBI,,http://bankkg.local/onto#Composition
+concern,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,1,,,13,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Concern
+condition,class,Concept,unclassified,no evidence for a more specific manual class,Concept,state,1,,,19,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Condition
+conduct,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,1,,,17,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Conduct
+conflict,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,1,,,8,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Conflict
+consideration,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,,,17,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Consideration
+consistency,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,,,,10,0,HDFC;SBI,,http://bankkg.local/onto#Consistency
+consolidated balance sheet,class,Concept,unclassified,no evidence for a more specific manual class,Concept,object,,balance sheet,,10,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#ConsolidatedBalanceSheet
+consolidated financial statement,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,financial statement,consolidated financial statements,56,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#ConsolidatedFinancialStatement
+consolidated profit,class,Metric,high,V3 metric word as head only: no sentence gives it a value,Metric,possession,,profit,,24,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#ConsolidatedProfit
+constant yield basis,class,Concept,unclassified,no evidence for a more specific manual class,Concept,relation,,,,5,0,HDFC;ICICI,,http://bankkg.local/onto#ConstantYieldBasis
+constitution,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,1,,,7,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Constitution
+content,class,Concept,unclassified,no evidence for a more specific manual class,Concept,group,1,,,9,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Content
+context,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,1,,,9,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Context
+contingency,class,Concept,unclassified,no evidence for a more specific manual class,Concept,event,,,,7,0,HDFC;ICICI,,http://bankkg.local/onto#Contingency
+contingency provision,class,Metric,low,V3 metric word as head only: no sentence gives it a value,Metric,communication,,provision,,4,0,ICICI,,http://bankkg.local/onto#ContingencyProvision
+continuous improvement,class,Concept,unclassified,no evidence for a more specific manual class,Concept,event,,improvement,,8,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#ContinuousImprovement
+contract,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,1,,,26,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Contract
+contract period,class,Concept,unclassified,no evidence for a more specific manual class,Concept,time,,period,,6,0,ICICI;SBI,,http://bankkg.local/onto#ContractPeriod
+contribution,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,,,38,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Contribution
+control,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,1,,controls,35,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Control
+convenience,class,Concept,unclassified,no evidence for a more specific manual class,Concept,state,,,,14,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Convenience
+core,class,Concept,unclassified,no evidence for a more specific manual class,Concept,group,1,,,16,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Core
+core banking system,class,Concept,unclassified,no evidence for a more specific manual class,Concept,artifact,,system,,10,0,HDFC;ICICI,,http://bankkg.local/onto#CoreBankingSystem
+core value,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,value,,8,0,HDFC;ICICI,,http://bankkg.local/onto#CoreValue
+corporate,class,Concept,unclassified,no evidence for a more specific manual class,Concept,,,,corporates,13,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Corporate
+corporate affairs,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,,,10,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#CorporateAffairs
+corporate banking,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,banking,,6,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#CorporateBanking
+corporate borrower,class,Entity,medium,"WordNet: person, organisation or social group",Concept,person,,borrower,,2,0,HDFC,,http://bankkg.local/onto#CorporateBorrower
+corporate governance,class,Concept,unclassified,no evidence for a more specific manual class,Concept,group,,governance,,29,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#CorporateGovernance
+corporate social responsibility,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,responsibility,CSR,33,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#CorporateSocialResponsibility
+corporate social responsibility activity,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,activity,,17,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#CorporateSocialResponsibilityActivity
+corporate social responsibility committee,class,Entity,high,"V3 organisation word as head, confirmed by WordNet",Entity,group,,committee,,6,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#CorporateSocialResponsibilityCommittee
+corporate social responsibility fund,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,fund,,5,0,HDFC;ICICI,,http://bankkg.local/onto#CorporateSocialResponsibilityFund
+corporate social responsibility initiative,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,,initiative,,11,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#CorporateSocialResponsibilityInitiative
+corporate social responsibility policy,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,policy,,14,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#CorporateSocialResponsibilityPolicy
+corporate social responsibility project,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,project,corporate social responsibility projects,7,0,HDFC;ICICI,,http://bankkg.local/onto#CorporateSocialResponsibilityProject
+corporate social responsibility rule,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,rule,corporate social responsibility rules,9,0,HDFC;ICICI,,http://bankkg.local/onto#CorporateSocialResponsibilityRule
+corrective action,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,action,,8,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#CorrectiveAction
+corruption,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,,,,12,0,HDFC;ICICI,,http://bankkg.local/onto#Corruption
+cost,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,,,59,4,HDFC;ICICI;SBI,,http://bankkg.local/onto#Cost
+counterparty credit risk,class,Concept,unclassified,no evidence for a more specific manual class,Concept,state,,credit risk,,4,0,HDFC;SBI,,http://bankkg.local/onto#CounterpartyCreditRisk
+country,class,Concept,unclassified,no evidence for a more specific manual class,Concept,group,1,,,66,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Country
+coverage,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,,,11,0,HDFC;ICICI,,http://bankkg.local/onto#Coverage
+credit,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,,,41,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Credit
+credit appetite memorandum,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,,credit appetite memorandums,4,0,HDFC,,http://bankkg.local/onto#CreditAppetiteMemorandum
+credit appraisal,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,,credit appraisals,3,0,HDFC,,http://bankkg.local/onto#CreditAppraisal
+credit card,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,card,credit cards,12,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#CreditCard
+credit facility,class,Concept,unclassified,no evidence for a more specific manual class,Concept,artifact,,facility,,6,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#CreditFacility
+credit growth,class,Concept,unclassified,no evidence for a more specific manual class,Concept,process,,growth,,6,1,HDFC;ICICI;SBI,,http://bankkg.local/onto#CreditGrowth
+credit guarantors,class,Entity,medium,"WordNet: person, organisation or social group",Concept,person,,,,2,0,HDFC,,http://bankkg.local/onto#CreditGuarantors
+credit risk,class,Concept,unclassified,no evidence for a more specific manual class,Concept,state,,risk,credit risks,24,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#CreditRisk
+credit risk mitigant,class,Concept,unclassified,no evidence for a more specific manual class,Concept,,,,,2,0,SBI,,http://bankkg.local/onto#CreditRiskMitigant
+credit support annex,class,Concept,unclassified,no evidence for a more specific manual class,Concept,artifact,,,CSA,6,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#CreditSupportAnnex
+credit underwriting,class,Concept,unclassified,no evidence for a more specific manual class,Concept,,,,,2,0,SBI,,http://bankkg.local/onto#CreditUnderwriting
+criterion,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,,criteria,25,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Criterion
+culture,class,Concept,unclassified,no evidence for a more specific manual class,Concept,group,1,,,32,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Culture
+currency,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,,,10,0,HDFC;ICICI,,http://bankkg.local/onto#Currency
+customer,class,Entity,medium,"WordNet: person, organisation or social group",Concept,person,,stakeholder,bank customer,347,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Customer
+customer appropriateness,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,,appropriateness,,2,0,SBI,,http://bankkg.local/onto#CustomerAppropriateness
+customer base,class,Concept,unclassified,no evidence for a more specific manual class,Concept,artifact,,,,7,0,HDFC;SBI,,http://bankkg.local/onto#CustomerBase
+customer centric action,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,action,,2,0,HDFC,,http://bankkg.local/onto#CustomerCentricAction
+customer centric approach,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,approach,,4,0,HDFC;ICICI,,http://bankkg.local/onto#CustomerCentricApproach
+customer centric ethos,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,,,,2,0,ICICI;SBI,,http://bankkg.local/onto#CustomerCentricEthos
+customer centricity,class,Concept,unclassified,no evidence for a more specific manual class,Concept,,,,,8,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#CustomerCentricity
+customer complaint,class,Concept,unclassified,no evidence for a more specific manual class,Concept,state,,complaint,,5,0,HDFC;ICICI,,http://bankkg.local/onto#CustomerComplaint
+customer convenience,class,Concept,unclassified,no evidence for a more specific manual class,Concept,state,,convenience,,5,0,HDFC;SBI,,http://bankkg.local/onto#CustomerConvenience
+customer datum,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,datum,,7,0,HDFC;ICICI,,http://bankkg.local/onto#CustomerDatum
+customer delight,class,Concept,unclassified,no evidence for a more specific manual class,Concept,feeling,,,,5,0,HDFC;ICICI,,http://bankkg.local/onto#CustomerDelight
+customer effort score,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,,CES,5,0,SBI,,http://bankkg.local/onto#CustomerEffortScore
+customer engagement,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,engagement,,16,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#CustomerEngagement
+customer expectation,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,,,5,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#CustomerExpectation
+customer experience,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,experience,,44,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#CustomerExperience
+customer feedback,class,Concept,unclassified,no evidence for a more specific manual class,Concept,process,,feedback,,8,0,HDFC;ICICI,,http://bankkg.local/onto#CustomerFeedback
+customer focus,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,focus,,6,0,HDFC,,http://bankkg.local/onto#CustomerFocus
+customer grievance,class,Concept,unclassified,no evidence for a more specific manual class,Concept,feeling,,grievance,,4,0,HDFC,,http://bankkg.local/onto#CustomerGrievance
+customer journey,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,journey,,10,0,HDFC;ICICI,,http://bankkg.local/onto#CustomerJourney
+customer lifecycle,class,Concept,unclassified,no evidence for a more specific manual class,Concept,,,,,2,0,HDFC;ICICI,,http://bankkg.local/onto#CustomerLifecycle
+customer need,class,Concept,unclassified,no evidence for a more specific manual class,Concept,state,,need,,10,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#CustomerNeed
+customer onboarding,class,Concept,unclassified,no evidence for a more specific manual class,Concept,,,,,3,0,HDFC;ICICI,,http://bankkg.local/onto#CustomerOnboarding
+customer relationship,class,Concept,unclassified,no evidence for a more specific manual class,Concept,relation,,relationship,,7,0,HDFC;ICICI,,http://bankkg.local/onto#CustomerRelationship
+customer satisfaction,class,Concept,unclassified,no evidence for a more specific manual class,Concept,feeling,,,,6,0,HDFC;SBI,,http://bankkg.local/onto#CustomerSatisfaction
+customer segment,class,Concept,unclassified,no evidence for a more specific manual class,Concept,artifact,,segment,,12,0,HDFC;ICICI,,http://bankkg.local/onto#CustomerSegment
+customer service,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,service,customer services,20,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#CustomerService
+customer service committee,class,Entity,high,"V3 organisation word as head, confirmed by WordNet",Entity,group,,committee,,6,0,HDFC;ICICI,,http://bankkg.local/onto#CustomerServiceCommittee
+customer touchpoint,class,Concept,unclassified,no evidence for a more specific manual class,Concept,,,,,2,0,HDFC,,http://bankkg.local/onto#CustomerTouchpoint
+customer trust,class,Concept,uncertain,"possible Entity: V3 organisation word, but nothing shows an organisation",Entity,possession,,trust,,5,0,HDFC;ICICI,,http://bankkg.local/onto#CustomerTrust
+cyber frauds,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,,,2,0,HDFC;SBI,,http://bankkg.local/onto#CyberFrauds
+cyber resilience,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,,resilience,,2,0,HDFC,,http://bankkg.local/onto#CyberResilience
+cyber threat,class,Concept,unclassified,no evidence for a more specific manual class,Concept,state,,,,9,0,HDFC;ICICI,,http://bankkg.local/onto#CyberThreat
+cybersecurity,class,Concept,unclassified,no evidence for a more specific manual class,Concept,,,,cyber security,25,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Cybersecurity
+data centre,class,Concept,unclassified,no evidence for a more specific manual class,Concept,location,,centre,data centres,8,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#DataCentre
+date,class,Concept,unclassified,no evidence for a more specific manual class,Concept,time,1,,,94,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Date
+datum,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,,data,31,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Datum
+datum governance,class,Concept,unclassified,no evidence for a more specific manual class,Concept,group,,governance,,2,0,HDFC;ICICI,,http://bankkg.local/onto#DatumGovernance
+datum security,class,Concept,unclassified,no evidence for a more specific manual class,Concept,state,,security,,3,0,HDFC,,http://bankkg.local/onto#DatumSecurity
+debenture,class,Metric,high,given a value with a unit in 7 of 13 sentences,Concept,possession,,,,14,7,HDFC;ICICI;SBI,,http://bankkg.local/onto#Debenture
+debt,class,Concept,unclassified,no evidence for a more specific manual class,Metric,state,1,,debts,14,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Debt
+debt security,class,Concept,unclassified,no evidence for a more specific manual class,Concept,state,,security,,8,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#DebtSecurity
+decade,class,Concept,unclassified,no evidence for a more specific manual class,Concept,time,1,,,14,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Decade
+decision,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,1,,,12,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Decision
+decision making,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,,,15,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#DecisionMaking
+declaration,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,,,8,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Declaration
+defence,class,Concept,unclassified,no evidence for a more specific manual class,Concept,process,1,,,9,0,HDFC;ICICI,,http://bankkg.local/onto#Defence
+deferred tax asset,class,Metric,low,V3 metric word as head only: no sentence gives it a value,Metric,attribute,,asset,DTA,5,0,ICICI;SBI,,http://bankkg.local/onto#DeferredTaxAsset
+defined benefit plan,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,plan,,7,0,HDFC;ICICI,,http://bankkg.local/onto#DefinedBenefitPlan
+defined contribution plan,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,plan,,9,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#DefinedContributionPlan
+department,class,Entity,medium,"WordNet: person, organisation or social group",Concept,group,,,,9,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Department
+deposit,class,Metric,high,label in the KPI dictionary,Concept,phenomenon,,,,58,4,HDFC;ICICI;SBI,,http://bankkg.local/onto#Deposit
+deposit growth,class,Concept,unclassified,no evidence for a more specific manual class,Concept,process,,growth,,5,1,HDFC;ICICI,,http://bankkg.local/onto#DepositGrowth
+depository participant,class,Entity,medium,"WordNet: person, organisation or social group",Concept,person,,,DP,8,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#DepositoryParticipant
+depreciation,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,,,10,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Depreciation
+deputy managing director,class,Entity,medium,"WordNet: person, organisation or social group",Concept,person,,managing director,DMD,10,0,HDFC;SBI,,http://bankkg.local/onto#DeputyManagingDirector
+derivative,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,,,21,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Derivative
+derivative contract,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,contract,derivative contracts,20,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#DerivativeContract
+derivative transaction,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,transaction,,14,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#DerivativeTransaction
+design,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,1,,,10,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Design
+detail,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,1,,,54,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Detail
+development,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,1,,,32,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Development
+digital adoption,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,adoption,,5,0,HDFC,,http://bankkg.local/onto#DigitalAdoption
+digital banking,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,banking,,6,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#DigitalBanking
+digital banking units,class,Concept,unclassified,no evidence for a more specific manual class,Concept,quantity,,,,14,0,HDFC;ICICI,,http://bankkg.local/onto#DigitalBankingUnits
+digital channel,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,channel,,21,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#DigitalChannel
+digital footprint,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,,,3,0,HDFC;SBI,,http://bankkg.local/onto#DigitalFootprint
+digital fulfilment,class,Concept,unclassified,no evidence for a more specific manual class,Concept,feeling,,,,3,0,HDFC,,http://bankkg.local/onto#DigitalFulfilment
+digital innovation,class,Concept,unclassified,no evidence for a more specific manual class,Concept,artifact,,innovation,,6,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#DigitalInnovation
+digital journey,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,journey,,8,0,HDFC;ICICI,,http://bankkg.local/onto#DigitalJourney
+digital offering,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,,digital offerings,8,0,HDFC;SBI,,http://bankkg.local/onto#DigitalOffering
+digital onboarding,class,Concept,unclassified,no evidence for a more specific manual class,Concept,,,,,2,0,HDFC;ICICI,,http://bankkg.local/onto#DigitalOnboarding
+digital onboarding journey,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,journey,,2,0,HDFC,,http://bankkg.local/onto#DigitalOnboardingJourney
+digital platform,class,Concept,unclassified,no evidence for a more specific manual class,Concept,artifact,,platform,,17,0,HDFC;ICICI,,http://bankkg.local/onto#DigitalPlatform
+digital public infrastructure,class,Concept,unclassified,no evidence for a more specific manual class,Concept,artifact,,infrastructure,,5,0,ICICI,,http://bankkg.local/onto#DigitalPublicInfrastructure
+digital solution,class,Concept,unclassified,no evidence for a more specific manual class,Concept,substance,,solution,digital solutions,5,0,HDFC;ICICI,,http://bankkg.local/onto#DigitalSolution
+digital tool,class,Concept,unclassified,no evidence for a more specific manual class,Concept,artifact,,tool,,5,0,HDFC;ICICI,,http://bankkg.local/onto#DigitalTool
+digital transformation,class,Concept,unclassified,no evidence for a more specific manual class,Concept,event,,,,10,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#DigitalTransformation
+digitalisation,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,,,15,0,HDFC;SBI,,http://bankkg.local/onto#Digitalisation
+diminution,class,Concept,unclassified,no evidence for a more specific manual class,Concept,process,,,,9,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Diminution
+direction,class,Concept,unclassified,no evidence for a more specific manual class,Concept,location,1,,directions,15,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Direction
+director,class,Entity,medium,"WordNet: person, organisation or social group",Concept,person,,,directors,168,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Director
+disclosure,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,,,28,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Disclosure
+disclosure requirement,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,requirement,disclosure requirements,13,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#DisclosureRequirement
+discount,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,,,19,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Discount
+discussion,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,1,,,15,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Discussion
+diversified portfolio,class,Concept,unclassified,no evidence for a more specific manual class,Concept,artifact,,portfolio,,2,0,HDFC;SBI,,http://bankkg.local/onto#DiversifiedPortfolio
+diversity,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,,,,13,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Diversity
+dividend,class,Metric,medium,"V3 metric word as head, given a value in 2 sentences",Metric,possession,,,,19,2,HDFC;ICICI;SBI,,http://bankkg.local/onto#Dividend
+document,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,1,,,10,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Document
+doorstep banking,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,banking,,2,0,SBI,,http://bankkg.local/onto#DoorstepBanking
+doorstep banking service,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,banking service,doorstep banking services,3,0,HDFC;SBI,,http://bankkg.local/onto#DoorstepBankingService
+dow jones sustainability index,class,Concept,unclassified,no evidence for a more specific manual class,Concept,relation,,,,2,0,ICICI,,http://bankkg.local/onto#DowJonesSustainabilityIndex
+ease,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,,,,10,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Ease
+economic decision,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,decision,,7,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#EconomicDecision
+economic growth,class,Concept,unclassified,no evidence for a more specific manual class,Concept,process,,growth,,8,0,HDFC;SBI,,http://bankkg.local/onto#EconomicGrowth
+economy,class,Concept,unclassified,no evidence for a more specific manual class,Concept,group,1,,,12,1,HDFC;ICICI;SBI,,http://bankkg.local/onto#Economy
+ecosystem,class,Concept,unclassified,no evidence for a more specific manual class,Concept,group,,,,20,0,HDFC;ICICI,,http://bankkg.local/onto#Ecosystem
+education,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,1,,,16,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Education
+effect,class,Concept,unclassified,no evidence for a more specific manual class,Concept,phenomenon,1,,effects,60,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Effect
+effective risk management,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,risk management,,5,0,HDFC,,http://bankkg.local/onto#EffectiveRiskManagement
+effectiveness,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,,,,28,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Effectiveness
+efficiency,class,Concept,unclassified,no evidence for a more specific manual class,Concept,relation,,,,25,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Efficiency
+effort,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,1,,,39,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Effort
+ehdfc limited,class,Entity,high,"V3 organisation word as head, confirmed by name labels",Entity,artifact,,,,15,2,HDFC,,http://bankkg.local/onto#EhdfcLimited
+eligible employee,class,Entity,medium,"WordNet: person, organisation or social group",Concept,person,,employee,,26,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#EligibleEmployee
+emission,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,,,13,0,HDFC;ICICI,,http://bankkg.local/onto#Emission
+emphasis,class,Concept,unclassified,no evidence for a more specific manual class,Concept,state,,,,12,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Emphasis
+employee,class,Entity,medium,"WordNet: person, organisation or social group",Concept,person,,stakeholder,bank employee,316,2,HDFC;ICICI;SBI,,http://bankkg.local/onto#Employee
+employee stock option,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,stock option,employee stock options,13,0,HDFC;ICICI,,http://bankkg.local/onto#EmployeeStockOption
+employee stock option plan,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,plan,,11,0,HDFC,,http://bankkg.local/onto#EmployeeStockOptionPlan
+employee welfare trust,class,Entity,high,"V3 organisation word as head, confirmed by name labels",Entity,possession,,trust,,6,0,HDFC,,http://bankkg.local/onto#EmployeeWelfareTrust
+employees provident fund,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,provident fund,employees provident funds,4,0,HDFC;ICICI,,http://bankkg.local/onto#EmployeesProvidentFund
+engagement,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,,,31,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Engagement
+enhanced customer experience,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,customer experience,,6,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#EnhancedCustomerExperience
+enterprise risk management,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,risk management,ERM,5,0,ICICI,,http://bankkg.local/onto#EnterpriseRiskManagement
+entire amount,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,,,7,0,HDFC;ICICI,,http://bankkg.local/onto#EntireAmount
+entity,class,Entity,high,the learned concept is the manual class itself,Concept,Tops,,,,79,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Entity_
+environment,class,Concept,unclassified,no evidence for a more specific manual class,Concept,state,1,,,29,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Environment
+environmental impact,class,Concept,unclassified,no evidence for a more specific manual class,Concept,event,,impact,,10,0,HDFC;ICICI,,http://bankkg.local/onto#EnvironmentalImpact
+equity,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,,,22,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Equity
+equity share,class,Concept,unclassified,no evidence for a more specific manual class,Metric,possession,,,,44,4,HDFC;ICICI;SBI,,http://bankkg.local/onto#EquityShare
+error,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,1,,,23,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Error
+erstwhile bank,class,Concept,unclassified,no evidence for a more specific manual class,Concept,object,,,,4,0,ICICI,,http://bankkg.local/onto#ErstwhileBank
+erstwhile centurion bank,class,Concept,unclassified,no evidence for a more specific manual class,Concept,object,,,,2,0,HDFC,,http://bankkg.local/onto#ErstwhileCenturionBank
+erstwhile sangli bank,class,Concept,unclassified,no evidence for a more specific manual class,Concept,object,,,,2,0,ICICI,,http://bankkg.local/onto#ErstwhileSangliBank
+esg,class,Concept,unclassified,no evidence for a more specific manual class,Concept,,,,,15,0,HDFC,,http://bankkg.local/onto#Esg
+esg agenda,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,agenda,,4,0,HDFC,,http://bankkg.local/onto#EsgAgenda
+esg apex council,class,Entity,high,"V3 organisation word as head, confirmed by WordNet",Entity,group,,,,3,0,HDFC,,http://bankkg.local/onto#EsgApexCouncil
+esg committee,class,Entity,high,"V3 organisation word as head, confirmed by WordNet",Entity,group,,committee,,14,0,HDFC,,http://bankkg.local/onto#EsgCommittee
+esg disclosure,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,disclosure,,3,0,HDFC,,http://bankkg.local/onto#EsgDisclosure
+esg framework,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,framework,,3,0,HDFC,,http://bankkg.local/onto#EsgFramework
+esg function,class,Concept,unclassified,no evidence for a more specific manual class,Concept,relation,,function,,2,0,HDFC,,http://bankkg.local/onto#EsgFunction
+esg kpi,class,Concept,unclassified,no evidence for a more specific manual class,Concept,,,,,2,0,HDFC,,http://bankkg.local/onto#EsgKpi
+esg performance,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,performance,,2,0,HDFC,,http://bankkg.local/onto#EsgPerformance
+esg principle,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,principle,,4,0,HDFC,,http://bankkg.local/onto#EsgPrinciple
+esg priority,class,Concept,unclassified,no evidence for a more specific manual class,Concept,state,,,,3,0,HDFC,,http://bankkg.local/onto#EsgPriority
+esg risk,class,Concept,unclassified,no evidence for a more specific manual class,Concept,state,,risk,,3,0,HDFC,,http://bankkg.local/onto#EsgRisk
+esg risk management framework,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,risk management framework,,5,0,HDFC,,http://bankkg.local/onto#EsgRiskManagementFramework
+esg strategy,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,strategy,,4,0,HDFC,,http://bankkg.local/onto#EsgStrategy
+esop reserve,class,Metric,low,V3 metric word as head only: no sentence gives it a value,Metric,attribute,,reserve,,2,0,ICICI,,http://bankkg.local/onto#EsopReserve
+ethic,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,,ethics,15,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Ethic
+ethical requirement,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,requirement,,6,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#EthicalRequirement
+euromoney private banking awards,instance,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,,,2,0,HDFC,"proper name (ORG, 2 of 2 mentions)",http://bankkg.local/onto#EuromoneyPrivateBankingAwards
+evaluation,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,,,14,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Evaluation
+event,class,Concept,unclassified,no evidence for a more specific manual class,Concept,Tops,1,,,31,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Event
+excess provision,class,Metric,medium,"V3 metric word as head, given a value in 1 sentences",Metric,communication,,provision,,7,1,HDFC;ICICI;SBI,,http://bankkg.local/onto#ExcessProvision
+exchange,class,Concept,uncertain,"possible Regulator: V3 regulator word, but nothing shows an organisation",Concept,phenomenon,,,,16,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Exchange
+execution,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,,,12,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Execution
+executive director,class,Entity,medium,"WordNet: person, organisation or social group",Concept,person,,director,ED; executive directors,31,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#ExecutiveDirector
+exercise,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,1,,,19,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Exercise
+exercise period,class,Concept,unclassified,no evidence for a more specific manual class,Concept,time,,period,,5,0,ICICI,,http://bankkg.local/onto#ExercisePeriod
+exercise price,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,,price,,11,1,HDFC;ICICI,,http://bankkg.local/onto#ExercisePrice
+expense,class,Metric,low,V3 metric word as head only: no sentence gives it a value,Metric,possession,,,,34,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Expense
+experience,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,1,,,31,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Experience
+expertise,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,,,14,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Expertise
+exposure,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,,,,46,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Exposure
+extant regulatory guideline,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,regulatory guideline,,2,0,HDFC,,http://bankkg.local/onto#ExtantRegulatoryGuideline
+external agency,class,Entity,medium,"WordNet: person, organisation or social group",Concept,group,,,,8,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#ExternalAgency
+face value,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,value,FV,15,1,HDFC;ICICI;SBI,,http://bankkg.local/onto#FaceValue
+facility,class,Concept,unclassified,no evidence for a more specific manual class,Concept,artifact,,,facilities,16,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Facility
+factor,class,Concept,unclassified,no evidence for a more specific manual class,Concept,event,1,,,10,0,HDFC;SBI,,http://bankkg.local/onto#Factor
+fair,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,1,,,13,0,ICICI,,http://bankkg.local/onto#Fair
+fair value,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,value,,57,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#FairValue
+fair value hierarchy viz,class,Concept,unclassified,no evidence for a more specific manual class,Concept,,,,,3,0,HDFC;SBI,,http://bankkg.local/onto#FairValueHierarchyViz
+farmer,class,Entity,medium,"WordNet: person, organisation or social group",Concept,person,,,,21,0,HDFC;SBI,,http://bankkg.local/onto#Farmer
+fee,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,,fees,16,2,HDFC;ICICI;SBI,,http://bankkg.local/onto#Fee
+fee income,class,Metric,low,V3 metric word as head only: no sentence gives it a value,Concept,possession,,income,,6,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#FeeIncome
+feedback,class,Concept,unclassified,no evidence for a more specific manual class,Concept,process,,,,20,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Feedback
+finance,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,1,,,13,0,HDFC;SBI,,http://bankkg.local/onto#Finance
+financed emission,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,emission,,10,0,HDFC;ICICI,,http://bankkg.local/onto#FinancedEmission
+financial asset,class,Metric,low,V3 metric word as head only: no sentence gives it a value,Metric,attribute,,asset,,9,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#FinancialAsset
+financial inclusion,class,Concept,unclassified,no evidence for a more specific manual class,Concept,state,,inclusion,,18,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#FinancialInclusion
+financial institution,class,Entity,medium,"WordNet: person, organisation or social group",Concept,group,,institution,financial institutions,17,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#FinancialInstitution
+financial literacy,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,,,17,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#FinancialLiteracy
+financial market volatility,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,,,,4,0,HDFC,,http://bankkg.local/onto#FinancialMarketVolatility
+financial reporting,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,reporting,,8,0,HDFC;SBI,,http://bankkg.local/onto#FinancialReporting
+financial reporting process,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,process,,5,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#FinancialReportingProcess
+financial service,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,service,,9,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#FinancialService
+financial statement,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,,,25,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#FinancialStatement
+fixed asset,class,Metric,low,V3 metric word as head only: no sentence gives it a value,Metric,attribute,,asset,fixed assets,12,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#FixedAsset
+fixed pay,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,,,20,0,HDFC;ICICI,,http://bankkg.local/onto#FixedPay
+floating provision,class,Metric,low,V3 metric word as head only: no sentence gives it a value,Metric,communication,,provision,,9,0,HDFC;ICICI,,http://bankkg.local/onto#FloatingProvision
+focus,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,1,,,56,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Focus
+foreign exchange,class,Concept,uncertain,"possible Regulator: V3 regulator word, but nothing shows an organisation",Concept,possession,,exchange,,10,1,HDFC;ICICI,,http://bankkg.local/onto#ForeignExchange
+foreign office,class,Entity,medium,"WordNet: person, organisation or social group",Concept,group,,office,foreign offices,11,0,SBI,,http://bankkg.local/onto#ForeignOffice
+form,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,1,,,27,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Form
+foundation,class,Concept,unclassified,no evidence for a more specific manual class,Concept,relation,1,,,11,0,HDFC;ICICI,,http://bankkg.local/onto#Foundation
+framework,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,,,73,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Framework
+fraud,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,,frauds,41,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Fraud
+function,class,Concept,unclassified,no evidence for a more specific manual class,Concept,relation,1,,,25,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Function
+functioning,class,Concept,unclassified,no evidence for a more specific manual class,Concept,process,,,,8,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Functioning
+fund,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,,,42,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Fund
+fund manager,class,Entity,medium,"WordNet: person, organisation or social group",Concept,person,,,,5,0,HDFC,,http://bankkg.local/onto#FundManager
+funding,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,,,9,1,HDFC;SBI,,http://bankkg.local/onto#Funding
+future,class,Concept,unclassified,no evidence for a more specific manual class,Concept,time,1,,,20,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Future
+future growth,class,Concept,unclassified,no evidence for a more specific manual class,Concept,process,,growth,,5,0,HDFC;ICICI,,http://bankkg.local/onto#FutureGrowth
+future viability,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,,,,8,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#FutureViability
+gain,class,Concept,unclassified,no evidence for a more specific manual class,Concept,quantity,1,,,8,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Gain
+genai,class,Concept,unclassified,no evidence for a more specific manual class,Concept,,,,,12,0,HDFC,,http://bankkg.local/onto#Genai
+general provision,class,Metric,medium,"V3 metric word as head, given a value in 1 sentences",Metric,communication,,provision,general provisions,5,1,HDFC;ICICI,,http://bankkg.local/onto#GeneralProvision
+general reserve,class,Metric,high,V3 metric word as head only: no sentence gives it a value,Metric,attribute,,reserve,,9,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#GeneralReserve
+geography,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,,,10,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Geography
+global growth,class,Concept,unclassified,no evidence for a more specific manual class,Concept,process,,growth,,6,2,HDFC;SBI,,http://bankkg.local/onto#GlobalGrowth
+goal,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,1,,goals,11,0,HDFC;ICICI,,http://bankkg.local/onto#Goal
+going concern,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,concern,,7,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#GoingConcern
+gold loan,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,loan,gold loans,9,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#GoldLoan
+good practice,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,practice,,9,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#GoodPractice
+governance,class,Concept,unclassified,no evidence for a more specific manual class,Concept,group,,,,39,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Governance
+governance framework,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,framework,,7,0,HDFC;ICICI,,http://bankkg.local/onto#GovernanceFramework
+government,class,Regulator,high,"V3 regulator word as head, and WordNet: organisation",Concept,group,,,,47,1,HDFC;ICICI;SBI,,http://bankkg.local/onto#Government
+government security,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,security,,12,1,HDFC;ICICI;SBI,,http://bankkg.local/onto#GovernmentSecurity
+graded manner,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,,manner,,6,0,ICICI,,http://bankkg.local/onto#GradedManner
+grant,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,,,40,0,HDFC;ICICI,,http://bankkg.local/onto#Grant
+grant date,class,Concept,unclassified,no evidence for a more specific manual class,Concept,time,,date,,7,0,HDFC;ICICI,,http://bankkg.local/onto#GrantDate
+gratuity liability,class,Metric,low,V3 metric word as head only: no sentence gives it a value,Concept,state,,liability,,3,0,ICICI,,http://bankkg.local/onto#GratuityLiability
+grievance,class,Concept,unclassified,no evidence for a more specific manual class,Concept,feeling,,,,12,0,HDFC;ICICI,,http://bankkg.local/onto#Grievance
+gross non performing asset,class,Metric,high,label in the KPI dictionary,Metric,attribute,,non performing asset,GNPA; gross non performing assets; gross npa,11,2,HDFC;ICICI,,http://bankkg.local/onto#GrossNonPerformingAsset
+gross premium valuation method,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,method,,5,0,HDFC,,http://bankkg.local/onto#GrossPremiumValuationMethod
+group,class,Concept,unclassified,no evidence for a more specific manual class,Concept,Tops,1,,,87,3,HDFC;ICICI;SBI,,http://bankkg.local/onto#Group
+group chief risk officer,class,Entity,medium,"WordNet: person, organisation or social group",Concept,person,,chief risk officer,GCRO,9,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#GroupChiefRiskOfficer
+group entity,class,Entity,medium,inherited from 'entity',Concept,Tops,,entity,,11,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#GroupEntity
+group risk management committee,class,Entity,high,"V3 organisation word as head, confirmed by WordNet",Entity,group,,risk management committee,GRMC,11,0,HDFC;ICICI,,http://bankkg.local/onto#GroupRiskManagementCommittee
+growth,class,Concept,unclassified,no evidence for a more specific manual class,Concept,process,,,,73,8,HDFC;ICICI;SBI,,http://bankkg.local/onto#Growth
+guarantee,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,,guarantees,14,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Guarantee
+guidance,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,,,16,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Guidance
+guidance note,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,note,guidance notes,15,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#GuidanceNote
+guideline,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,,guidelines,35,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Guideline
+guiding principle,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,principle,,7,0,HDFC;ICICI,,http://bankkg.local/onto#GuidingPrinciple
+health,class,Concept,unclassified,no evidence for a more specific manual class,Concept,state,1,,,13,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Health
+healthcare,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,,,13,0,HDFC;ICICI,,http://bankkg.local/onto#Healthcare
+healthy capital adequacy,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,,capital adequacy,,2,0,ICICI,,http://bankkg.local/onto#HealthyCapitalAdequacy
+hedged item,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,,,12,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#HedgedItem
+hedging instrument,class,Concept,unclassified,no evidence for a more specific manual class,Concept,artifact,,instrument,,9,0,HDFC;SBI,,http://bankkg.local/onto#HedgingInstrument
+held to maturity,class,Concept,unclassified,no evidence for a more specific manual class,Concept,,,,HTM,10,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#HeldToMaturity
+high level,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,,,,15,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#HighLevel
+high net worth,class,Metric,medium,inherited from 'net worth',Metric,quantity,,net worth,,5,0,HDFC,,http://bankkg.local/onto#HighNetWorth
+high standard,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,standard,,11,0,HDFC;ICICI,,http://bankkg.local/onto#HighStandard
+high trading volume,class,Concept,unclassified,no evidence for a more specific manual class,Concept,quantity,,,,5,0,HDFC;ICICI,,http://bankkg.local/onto#HighTradingVolume
+historical cost,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,cost,,6,0,HDFC;ICICI,,http://bankkg.local/onto#HistoricalCost
+holistic rural development programme,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,programme,HRDP,9,0,HDFC,,http://bankkg.local/onto#HolisticRuralDevelopmentProgramme
+home loan,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,loan,home loans,8,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#HomeLoan
+host country regulation,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,regulation,,8,0,ICICI,,http://bankkg.local/onto#HostCountryRegulation
+house,class,Concept,unclassified,no evidence for a more specific manual class,Concept,artifact,,,,10,0,HDFC;SBI,,http://bankkg.local/onto#House
+human capital,class,Metric,low,V3 metric word as head only: no sentence gives it a value,Metric,possession,,capital,,8,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#HumanCapital
+human right,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,,right,human rights,8,0,HDFC;ICICI,,http://bankkg.local/onto#HumanRight
+identification,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,,,19,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Identification
+identified sustainability information,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,information,,6,0,ICICI,,http://bankkg.local/onto#IdentifiedSustainabilityInformation
+ifsc banking unit,class,Concept,unclassified,no evidence for a more specific manual class,Concept,quantity,,unit,IBU,9,0,HDFC;ICICI,,http://bankkg.local/onto#IfscBankingUnit
+impact,class,Concept,unclassified,no evidence for a more specific manual class,Concept,event,1,,,47,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Impact
+impairment,class,Concept,unclassified,no evidence for a more specific manual class,Concept,event,,,,10,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Impairment
+implementation,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,,,46,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Implementation
+importance,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,1,,,16,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Importance
+improvement,class,Concept,unclassified,no evidence for a more specific manual class,Concept,event,,,,17,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Improvement
+inception,class,Concept,unclassified,no evidence for a more specific manual class,Concept,event,,,,24,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Inception
+inclusion,class,Concept,unclassified,no evidence for a more specific manual class,Concept,state,,,,20,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Inclusion
+inclusive growth,class,Concept,unclassified,no evidence for a more specific manual class,Concept,process,,growth,,11,0,HDFC;ICICI,,http://bankkg.local/onto#InclusiveGrowth
+income,class,Metric,medium,"V3 metric word as head, given a value in 1 sentences",Concept,possession,,,,53,1,HDFC;ICICI;SBI,,http://bankkg.local/onto#Income
+increase,class,Concept,unclassified,no evidence for a more specific manual class,Concept,quantity,1,,,28,3,HDFC;ICICI;SBI,,http://bankkg.local/onto#Increase
+incremental home loan customer,class,Entity,medium,"WordNet: person, organisation or social group",Concept,person,,customer,,2,0,HDFC,,http://bankkg.local/onto#IncrementalHomeLoanCustomer
+independence,class,Concept,unclassified,no evidence for a more specific manual class,Concept,state,1,,,17,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Independence
+independent director,class,Entity,high,"WordNet: person, organisation or social group",Concept,person,,director,independent directors,44,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#IndependentDirector
+indian economy,class,Concept,unclassified,no evidence for a more specific manual class,Concept,group,,economy,,10,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#IndianEconomy
+indian institute,class,Entity,high,"WordNet: person, organisation or social group",Concept,group,,institute,,11,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#IndianInstitute
+individual,class,Entity,medium,"WordNet: person, organisation or social group",Concept,Tops,,,individuals,27,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Individual
+industry,class,Entity,medium,"WordNet: person, organisation or social group",Concept,group,,,,22,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Industry
+inflation,class,Concept,unclassified,no evidence for a more specific manual class,Concept,process,,,,12,1,HDFC;ICICI;SBI,,http://bankkg.local/onto#Inflation
+information,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,1,,,72,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Information
+information security,class,Concept,unclassified,no evidence for a more specific manual class,Concept,state,,security,,12,0,HDFC;ICICI,,http://bankkg.local/onto#InformationSecurity
+information security group,class,Concept,unclassified,no evidence for a more specific manual class,Concept,Tops,,group,ISG,8,0,HDFC;ICICI,,http://bankkg.local/onto#InformationSecurityGroup
+information technology,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,technology,IT,7,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#InformationTechnology
+infrastructure,class,Concept,unclassified,no evidence for a more specific manual class,Concept,artifact,,,,19,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Infrastructure
+initiative,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,,,,106,1,HDFC;ICICI;SBI,,http://bankkg.local/onto#Initiative
+innovation,class,Concept,unclassified,no evidence for a more specific manual class,Concept,artifact,,,,22,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Innovation
+input,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,,,16,0,HDFC;ICICI,,http://bankkg.local/onto#Input
+insight,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,,,20,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Insight
+instance,class,Concept,unclassified,no evidence for a more specific manual class,Concept,event,1,,,16,0,HDFC;ICICI,,http://bankkg.local/onto#Instance
+institute,class,Entity,high,"WordNet: person, organisation or social group",Concept,group,,,,10,0,HDFC;SBI,,http://bankkg.local/onto#Institute
+institution,class,Entity,medium,"WordNet: person, organisation or social group",Concept,group,,,,13,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Institution
+institutional shareholder,class,Entity,medium,"WordNet: person, organisation or social group",Concept,person,,shareholder,,4,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#InstitutionalShareholder
+instrument,class,Concept,unclassified,no evidence for a more specific manual class,Concept,artifact,,,,19,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Instrument
+insurance,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,,,12,0,HDFC;SBI,,http://bankkg.local/onto#Insurance
+insurance company,class,Entity,medium,"WordNet: person, organisation or social group",Concept,group,,company,,13,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#InsuranceCompany
+insurance subsidiary,class,Entity,high,"V3 organisation word as head, confirmed by WordNet",Entity,person,,subsidiary,,10,0,HDFC;ICICI,,http://bankkg.local/onto#InsuranceSubsidiary
+integral part,class,Concept,unclassified,no evidence for a more specific manual class,Concept,relation,,,,10,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#IntegralPart
+integrated annual report,class,Report,high,head word 'report',Concept,communication,,annual report,,8,0,HDFC,,http://bankkg.local/onto#IntegratedAnnualReport
+integration,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,,,18,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Integration
+integrity,class,Concept,unclassified,no evidence for a more specific manual class,Concept,state,,,,21,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Integrity
+interactive voice response,class,Concept,unclassified,no evidence for a more specific manual class,Concept,phenomenon,,response,IVR,7,0,HDFC;ICICI,,http://bankkg.local/onto#InteractiveVoiceResponse
+interest,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,,,60,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Interest
+interest capitalization,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,,,2,0,HDFC,,http://bankkg.local/onto#InterestCapitalization
+interest expense,class,Metric,low,V3 metric word as head only: no sentence gives it a value,Metric,possession,,expense,,5,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#InterestExpense
+interest income,class,Metric,low,V3 metric word as head only: no sentence gives it a value,Concept,possession,,income,,9,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#InterestIncome
+interest payment,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,payment,,8,0,HDFC;ICICI,,http://bankkg.local/onto#InterestPayment
+interest rate,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,rate,,21,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#InterestRate
+interest rate derivative,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,derivative,,5,0,ICICI;SBI,,http://bankkg.local/onto#InterestRateDerivative
+interest rate risk,class,Concept,unclassified,no evidence for a more specific manual class,Concept,state,,risk,,10,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#InterestRateRisk
+interest rate swap,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,,IRS; interest rate swaps,5,0,ICICI;SBI,,http://bankkg.local/onto#InterestRateSwap
+internal audit,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,audit,,5,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#InternalAudit
+internal audit function,class,Concept,unclassified,no evidence for a more specific manual class,Concept,relation,,audit function,,5,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#InternalAuditFunction
+internal audit group,class,Concept,unclassified,no evidence for a more specific manual class,Concept,Tops,,group,internal audit groups,7,0,ICICI,,http://bankkg.local/onto#InternalAuditGroup
+internal control,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,control,,23,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#InternalControl
+internal financial control,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,,control,internal financial controls,27,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#InternalFinancialControl
+international banking,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,banking,,5,0,SBI,,http://bankkg.local/onto#InternationalBanking
+international banking group,class,Concept,unclassified,no evidence for a more specific manual class,Concept,Tops,,group,IBG,5,0,SBI,,http://bankkg.local/onto#InternationalBankingGroup
+internet banking,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,banking,,6,0,ICICI,,http://bankkg.local/onto#InternetBanking
+intrinsic value method,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,method,,8,0,HDFC;ICICI,,http://bankkg.local/onto#IntrinsicValueMethod
+investment,class,Metric,high,label in the KPI dictionary,Metric,act,,,investments,125,2,HDFC;ICICI;SBI,,http://bankkg.local/onto#Investment
+investment fluctuation reserve,class,Metric,high,V3 metric word as head only: no sentence gives it a value,Metric,attribute,,reserve,IFR,4,0,ICICI,,http://bankkg.local/onto#InvestmentFluctuationReserve
+investment portfolio,class,Concept,unclassified,no evidence for a more specific manual class,Concept,artifact,,portfolio,,6,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#InvestmentPortfolio
+investor,class,Entity,medium,"WordNet: person, organisation or social group",Concept,person,,stakeholder,,24,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Investor
+issue,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,1,,issues,21,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Issue
+job band,class,Entity,medium,"WordNet: person, organisation or social group",Concept,group,,,job bands,10,0,HDFC,,http://bankkg.local/onto#JobBand
+joint venture,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,,joint ventures,15,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#JointVenture
+journey,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,1,,journeys,29,1,HDFC;ICICI,,http://bankkg.local/onto#Journey
+kaizad bharucha,instance,Entity,high,person name,Concept,,,,,8,0,HDFC,"proper name (PERSON, 8 of 8 mentions)",http://bankkg.local/onto#KaizadBharucha
+key managerial personnel,class,Entity,medium,"WordNet: person, organisation or social group",Concept,group,,,,7,0,HDFC;ICICI,,http://bankkg.local/onto#KeyManagerialPersonnel
+kisan credit card,instance,Concept,unclassified,no evidence for a more specific manual class,Concept,artifact,,credit card,KCC,4,0,HDFC;ICICI;SBI,"proper name (ORG, 3 of 4 mentions)",http://bankkg.local/onto#KisanCreditCard
+know your customer,class,Concept,unclassified,no evidence for a more specific manual class,Concept,person,,,KYC,8,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#KnowYourCustomer
+knowledge,class,Concept,unclassified,no evidence for a more specific manual class,Concept,Tops,1,,,16,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Knowledge
+large value frauds,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,,,2,0,SBI,,http://bankkg.local/onto#LargeValueFrauds
+late balance sheet,class,Concept,unclassified,no evidence for a more specific manual class,Concept,object,,balance sheet,,5,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#LateBalanceSheet
+law,class,Concept,unclassified,no evidence for a more specific manual class,Concept,group,1,,,16,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Law
+leadership,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,1,,,18,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Leadership
+learning,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,1,,,12,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Learning
+lease term,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,,,5,0,HDFC;SBI,,http://bankkg.local/onto#LeaseTerm
+lending,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,,,6,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Lending
+lending portfolio,class,Concept,unclassified,no evidence for a more specific manual class,Concept,artifact,,portfolio,,5,0,HDFC;ICICI,,http://bankkg.local/onto#LendingPortfolio
+letter,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,1,,letters,28,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Letter
+liability,class,Metric,low,V3 metric word as head only: no sentence gives it a value,Concept,state,,,liabilities,78,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Liability
+life,class,Concept,unclassified,no evidence for a more specific manual class,Concept,state,1,,,23,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Life
+limit,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,1,,,13,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Limit
+liquidity,class,Concept,unclassified,no evidence for a more specific manual class,Concept,state,,,,14,0,HDFC;ICICI,,http://bankkg.local/onto#Liquidity
+liquidity adjustment facility,class,Concept,unclassified,no evidence for a more specific manual class,Concept,artifact,,facility,LAF,12,0,ICICI;SBI,,http://bankkg.local/onto#LiquidityAdjustmentFacility
+liquidity characteristic,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,,,2,0,SBI,,http://bankkg.local/onto#LiquidityCharacteristic
+liquidity condition,class,Concept,unclassified,no evidence for a more specific manual class,Concept,state,,condition,,2,0,ICICI;SBI,,http://bankkg.local/onto#LiquidityCondition
+liquidity coverage ratio,class,Metric,high,label in the KPI dictionary,Concept,relation,,ratio,LCR,17,1,HDFC;ICICI;SBI,,http://bankkg.local/onto#LiquidityCoverageRatio
+liquidity management,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,management,,2,0,SBI,,http://bankkg.local/onto#LiquidityManagement
+liquidity need,class,Concept,unclassified,no evidence for a more specific manual class,Concept,state,,need,,4,0,HDFC;SBI,,http://bankkg.local/onto#LiquidityNeed
+liquidity position,class,Concept,unclassified,no evidence for a more specific manual class,Concept,location,,position,,4,0,HDFC;SBI,,http://bankkg.local/onto#LiquidityPosition
+liquidity requirement,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,requirement,,3,0,HDFC,,http://bankkg.local/onto#LiquidityRequirement
+liquidity risk,class,Concept,unclassified,no evidence for a more specific manual class,Concept,state,,risk,,7,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#LiquidityRisk
+listing regulations,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,,,25,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#ListingRegulations
+livelihood,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,,,14,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Livelihood
+loan,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,,loans,68,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Loan
+loan asset,class,Metric,low,V3 metric word as head only: no sentence gives it a value,Metric,attribute,,asset,,5,0,HDFC;SBI,,http://bankkg.local/onto#LoanAsset
+loan portfolio,class,Concept,unclassified,no evidence for a more specific manual class,Concept,artifact,,portfolio,,7,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#LoanPortfolio
+loan syndication,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,,,2,0,HDFC;SBI,,http://bankkg.local/onto#LoanSyndication
+local regulation,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,regulation,,5,0,HDFC;SBI,,http://bankkg.local/onto#LocalRegulation
+location,class,Concept,unclassified,no evidence for a more specific manual class,Concept,Tops,1,,,24,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Location
+long term value,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,value,,9,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#LongTermValue
+loss,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,,,54,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Loss
+loss account,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,account,,51,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#LossAccount
+low carbon economy,class,Concept,unclassified,no evidence for a more specific manual class,Concept,group,,economy,,7,0,HDFC;ICICI,,http://bankkg.local/onto#LowCarbonEconomy
+machine learning,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,learning,ML,9,0,HDFC;ICICI,,http://bankkg.local/onto#MachineLearning
+maintenance,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,1,,,9,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Maintenance
+management,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,1,,,88,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Management
+managing director,class,Entity,medium,"WordNet: person, organisation or social group",Concept,person,,director,managing directors,27,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#ManagingDirector
+manner,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,1,,,11,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Manner
+market,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,,,41,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Market
+market fluctuation,class,Concept,unclassified,no evidence for a more specific manual class,Concept,event,,,,2,0,HDFC,,http://bankkg.local/onto#MarketFluctuation
+market leader,class,Entity,medium,"WordNet: person, organisation or social group",Concept,person,,,,5,0,HDFC;SBI,,http://bankkg.local/onto#MarketLeader
+market repurchase transaction,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,transaction,,2,0,ICICI,,http://bankkg.local/onto#MarketRepurchaseTransaction
+market risk,class,Concept,unclassified,no evidence for a more specific manual class,Concept,state,,risk,,12,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#MarketRisk
+market share,class,Metric,high,given a value with a unit in 6 of 12 sentences,Concept,possession,,,,13,6,HDFC;SBI,,http://bankkg.local/onto#MarketShare
+market value,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,value,,14,0,HDFC;SBI,,http://bankkg.local/onto#MarketValue
+market value of equity,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,,MVE,5,0,HDFC;SBI,,http://bankkg.local/onto#MarketValueOfEquity
+material misstatement,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,,,27,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#MaterialMisstatement
+material related party transaction,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,related party transaction,material related party transactions,10,0,HDFC;ICICI,,http://bankkg.local/onto#MaterialRelatedPartyTransaction
+material respect,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,,,6,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#MaterialRespect
+material risk,class,Concept,unclassified,no evidence for a more specific manual class,Concept,state,,risk,,8,0,HDFC;ICICI,,http://bankkg.local/onto#MaterialRisk
+material risk taker,class,Entity,medium,"WordNet: person, organisation or social group",Concept,person,,,MRT; material risk takers,15,0,HDFC,,http://bankkg.local/onto#MaterialRiskTaker
+material topic,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,,,8,0,HDFC;ICICI,,http://bankkg.local/onto#MaterialTopic
+material uncertainty,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,,,,6,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#MaterialUncertainty
+matter,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,1,,matters,39,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Matter
+maturity,class,Concept,unclassified,no evidence for a more specific manual class,Concept,time,,,,17,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Maturity
+measure,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,1,,,19,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Measure
+mechanism,class,Concept,unclassified,no evidence for a more specific manual class,Concept,process,,,,16,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Mechanism
+meeting,class,Concept,unclassified,no evidence for a more specific manual class,Concept,group,1,,,60,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Meeting
+member,class,Entity,medium,"WordNet: person, organisation or social group",Concept,person,,,members,65,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Member
+merchant,class,Entity,medium,"WordNet: person, organisation or social group",Concept,person,,,merchants,11,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Merchant
+merger,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,,mergers,32,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Merger
+method,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,1,,,10,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Method
+ministry,class,Regulator,high,"V3 regulator word as head, and named as an organisation",Regulator,group,,,,13,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Ministry
+minute,class,Concept,unclassified,no evidence for a more specific manual class,Concept,time,1,,minutes,10,0,HDFC;SBI,,http://bankkg.local/onto#Minute
+miscellaneous provisions act,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,act,,6,0,HDFC;ICICI,,http://bankkg.local/onto#MiscellaneousProvisionsAct
+mitigation,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,,,8,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Mitigation
+monetary policy committee,class,Entity,high,"V3 organisation word as head, confirmed by WordNet",Entity,group,,committee,,7,1,ICICI,,http://bankkg.local/onto#MonetaryPolicyCommittee
+money,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,,,12,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Money
+monitoring,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,,,30,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Monitoring
+msme,class,Concept,unclassified,no evidence for a more specific manual class,Concept,,,,,17,0,HDFC;SBI,,http://bankkg.local/onto#Msme
+multi tier cropping,class,Concept,unclassified,no evidence for a more specific manual class,Concept,,,,,2,0,HDFC,,http://bankkg.local/onto#MultiTierCropping
+multiple channel,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,channel,,8,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#MultipleChannel
+mumbai,instance,Concept,unclassified,a place: no manual upper class for places,Concept,location,,,,26,0,HDFC;ICICI;SBI,"proper name (GPE, 20 of 21 mentions)",http://bankkg.local/onto#Mumbai
+mutual fund,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,fund,mutual funds,18,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#MutualFund
+national stock exchange,instance,Regulator,high,"V3 regulator word as head, and named as an organisation",Concept,phenomenon,,stock exchange,,8,0,ICICI;SBI,"proper name (ORG, 8 of 8 mentions)",http://bankkg.local/onto#NationalStockExchange
+nature,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,1,,,39,1,HDFC;ICICI;SBI,,http://bankkg.local/onto#Nature
+need,class,Concept,unclassified,no evidence for a more specific manual class,Concept,state,1,,,39,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Need
+net,class,Concept,unclassified,no evidence for a more specific manual class,Concept,artifact,,,,27,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Net
+net asset value,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,value,NAV,14,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#NetAssetValue
+net book value,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,value,NBV,5,0,SBI,,http://bankkg.local/onto#NetBookValue
+net interest income,class,Metric,high,label in the KPI dictionary,Concept,possession,,interest income,NII,9,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#NetInterestIncome
+net interest margin,class,Metric,high,label in the KPI dictionary,Metric,shape,,,NIM,7,2,HDFC;ICICI;SBI,,http://bankkg.local/onto#NetInterestMargin
+net npa,class,Metric,high,label in the KPI dictionary,Metric,group,,non performing asset,,2,0,HDFC;SBI,,http://bankkg.local/onto#NetNpa
+net profit,class,Metric,high,label in the KPI dictionary,Metric,possession,,profit,,7,1,HDFC;ICICI;SBI,,http://bankkg.local/onto#NetProfit
+net promoter score,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,,,9,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#NetPromoterScore
+net stable funding ratio,class,Metric,high,label in the KPI dictionary,Concept,relation,,ratio,NSFR; nsfr,13,0,HDFC;SBI,,http://bankkg.local/onto#NetStableFundingRatio
+net worth,class,Metric,high,label in the KPI dictionary,Metric,quantity,,,,5,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#NetWorth
+new digital onboarding platform,class,Concept,unclassified,no evidence for a more specific manual class,Concept,artifact,,platform,,2,0,ICICI,,http://bankkg.local/onto#NewDigitalOnboardingPlatform
+new york stock exchange,instance,Regulator,high,"V3 regulator word as head, and named as an organisation",Concept,artifact,,stock exchange,NYSE,9,0,HDFC;ICICI,"proper name (ORG, 8 of 8 mentions)",http://bankkg.local/onto#NewYorkStockExchange
+nomination and remuneration committee,class,Entity,high,"V3 organisation word as head, confirmed by WordNet",Entity,group,,committee,NRC,50,0,HDFC;SBI,,http://bankkg.local/onto#NominationAndRemunerationCommittee
+non banking finance company,class,Entity,medium,"WordNet: person, organisation or social group",Concept,group,,company,non banking financial company,12,0,HDFC,,http://bankkg.local/onto#NonBankingFinanceCompany
+non contractual asset,class,Metric,low,V3 metric word as head only: no sentence gives it a value,Metric,attribute,,asset,,3,0,HDFC;SBI,,http://bankkg.local/onto#NonContractualAsset
+non convertible debenture,class,Concept,unclassified,parent 'debenture' is a metric only through its own values,Concept,possession,,debenture,NCD,2,0,ICICI,,http://bankkg.local/onto#NonConvertibleDebenture
+non cooperative borrower,class,Entity,medium,"WordNet: person, organisation or social group",Concept,person,,borrower,non cooperative borrowers,3,0,HDFC;ICICI,,http://bankkg.local/onto#NonCooperativeBorrower
+non deliverable option,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,option,non deliverable options,2,0,SBI,,http://bankkg.local/onto#NonDeliverableOption
+non executive director,class,Entity,medium,"WordNet: person, organisation or social group",Concept,person,,,NED; non executive directors,21,0,HDFC;ICICI,,http://bankkg.local/onto#NonExecutiveDirector
+non performing advance,class,Metric,low,V3 metric word as head only: no sentence gives it a value,Metric,event,,advance,,8,0,HDFC;ICICI,,http://bankkg.local/onto#NonPerformingAdvance
+non performing asset,class,Metric,low,V3 metric word as head only: no sentence gives it a value,Metric,attribute,,asset,NNPA; NPA; non performing assets; npa,71,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#NonPerformingAsset
+non performing investment,class,Metric,low,V3 metric word as head only: no sentence gives it a value,Metric,act,,investment,NPI,26,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#NonPerformingInvestment
+non performing loan,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,loan,,6,0,ICICI,,http://bankkg.local/onto#NonPerformingLoan
+non proportional reinsurance cost,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,cost,,2,0,SBI,,http://bankkg.local/onto#NonProportionalReinsuranceCost
+norm,class,Concept,unclassified,no evidence for a more specific manual class,Concept,relation,,,,6,0,HDFC;SBI,,http://bankkg.local/onto#Norm
+normal banking business,class,Concept,unclassified,no evidence for a more specific manual class,Concept,group,,business,,5,0,HDFC;ICICI,,http://bankkg.local/onto#NormalBankingBusiness
+normal course,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,,,6,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#NormalCourse
+note,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,1,,,19,0,HDFC;ICICI,,http://bankkg.local/onto#Note
+notice,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,1,,,13,0,HDFC;ICICI,,http://bankkg.local/onto#Notice
+nps,class,Concept,unclassified,no evidence for a more specific manual class,Concept,substance,,,,20,0,HDFC;ICICI;SBI,"ambiguous abbreviation, best expansion 'net promoter score' has only 39%: not merged",http://bankkg.local/onto#Nps
+nri customer,class,Entity,medium,"WordNet: person, organisation or social group",Concept,person,,customer,,3,0,ICICI;SBI,,http://bankkg.local/onto#NriCustomer
+objective,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,,,38,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Objective
+obligation,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,,obligations,22,2,HDFC;ICICI;SBI,,http://bankkg.local/onto#Obligation
+office,class,Concept,unclassified,no evidence for a more specific manual class,Concept,artifact,,,offices,32,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Office
+offshore banking unit,class,Concept,unclassified,no evidence for a more specific manual class,Concept,quantity,,unit,OBU,6,0,HDFC;ICICI,,http://bankkg.local/onto#OffshoreBankingUnit
+ongoing basis,class,Concept,unclassified,no evidence for a more specific manual class,Concept,relation,,,,13,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#OngoingBasis
+operating effectiveness,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,,effectiveness,,8,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#OperatingEffectiveness
+operation,class,Concept,unclassified,no evidence for a more specific manual class,Concept,state,1,,bank operation,110,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Operation
+operational efficiency,class,Concept,unclassified,no evidence for a more specific manual class,Concept,relation,,efficiency,,19,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#OperationalEfficiency
+operational resilience,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,,resilience,,10,0,HDFC;ICICI,,http://bankkg.local/onto#OperationalResilience
+operational risk,class,Concept,unclassified,no evidence for a more specific manual class,Concept,state,,risk,,15,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#OperationalRisk
+opinion,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,1,,,57,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Opinion
+opportunity,class,Concept,unclassified,no evidence for a more specific manual class,Concept,state,1,,,57,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Opportunity
+option,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,,options,53,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Option
+organisation,class,Concept,unclassified,no evidence for a more specific manual class,Concept,group,,,,23,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Organisation
+outstanding balance,class,Concept,unclassified,no evidence for a more specific manual class,Concept,state,,balance,,8,0,HDFC;SBI,,http://bankkg.local/onto#OutstandingBalance
+overall cyber security posture,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,,,,2,0,HDFC,,http://bankkg.local/onto#OverallCyberSecurityPosture
+overseas branch,class,Concept,unclassified,no evidence for a more specific manual class,Concept,group,,branch,overseas branches,21,0,HDFC;ICICI,,http://bankkg.local/onto#OverseasBranch
+overseas location,class,Concept,unclassified,no evidence for a more specific manual class,Concept,Tops,,location,,6,0,HDFC;ICICI,,http://bankkg.local/onto#OverseasLocation
+oversight,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,,,19,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Oversight
+owned subsidiary,class,Entity,high,"V3 organisation word as head, confirmed by WordNet",Entity,person,,subsidiary,,9,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#OwnedSubsidiary
+parameter,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,,,10,0,HDFC;SBI,,http://bankkg.local/onto#Parameter
+parivartan,instance,Concept,unclassified,no evidence for a more specific manual class,Concept,,,,,24,0,HDFC,"proper name (name of unclear type, 25 of 25 mentions)",http://bankkg.local/onto#Parivartan
+participation,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,,,13,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Participation
+partner,class,Entity,medium,"WordNet: person, organisation or social group",Concept,person,,,,17,0,HDFC;ICICI,,http://bankkg.local/onto#Partner
+partnership,class,Entity,medium,"WordNet: person, organisation or social group",Concept,group,,,,22,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Partnership
+party,class,Entity,medium,"WordNet: person, organisation or social group",Concept,group,,,,11,0,HDFC;ICICI,,http://bankkg.local/onto#Party
+payment,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,,,39,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Payment
+payzapp,instance,Concept,unclassified,no evidence for a more specific manual class,Concept,,,,,13,0,HDFC,"proper name (ORG, 13 of 13 mentions)",http://bankkg.local/onto#Payzapp
+penalty,class,Metric,high,given a value with a unit in 6 of 14 sentences,Concept,act,,,,14,6,HDFC;ICICI;SBI,,http://bankkg.local/onto#Penalty
+pension,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,,,10,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Pension
+pension fund manager,class,Entity,medium,"WordNet: person, organisation or social group",Concept,person,,fund manager,PFM,6,0,SBI,,http://bankkg.local/onto#PensionFundManager
+performance,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,1,,,55,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Performance
+performance rating,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,,,8,0,HDFC,,http://bankkg.local/onto#PerformanceRating
+period,class,Concept,unclassified,no evidence for a more specific manual class,Concept,time,1,,,113,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Period
+person,class,Entity,medium,"WordNet: person, organisation or social group",Concept,Tops,,,persons,23,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Person
+personal loan,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,loan,personal loans,5,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#PersonalLoan
+physical form,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,form,,7,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#PhysicalForm
+pillar,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,,,15,0,HDFC;ICICI,,http://bankkg.local/onto#Pillar
+plan,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,1,,,20,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Plan
+platform,class,Concept,unclassified,no evidence for a more specific manual class,Concept,artifact,,,,58,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Platform
+pmjdy account opening,class,Concept,unclassified,no evidence for a more specific manual class,Concept,object,,,,2,0,SBI,,http://bankkg.local/onto#PmjdyAccountOpening
+policy,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,1,,bank policy,127,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Policy
+policy rate,class,Concept,unclassified,no evidence for a more specific manual class,Concept,time,,rate,,11,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#PolicyRate
+portfolio,class,Concept,unclassified,no evidence for a more specific manual class,Concept,artifact,,,,30,2,HDFC;ICICI;SBI,,http://bankkg.local/onto#Portfolio
+portfolio diversification,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,,,3,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#PortfolioDiversification
+position,class,Concept,unclassified,no evidence for a more specific manual class,Concept,location,1,,,19,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Position
+possible slippage,class,Metric,low,V3 metric word as head only: no sentence gives it a value,Concept,process,,,,3,0,HDFC,,http://bankkg.local/onto#PossibleSlippage
+postal ballot,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,,postal ballots,7,0,HDFC;ICICI,,http://bankkg.local/onto#PostalBallot
+power,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,1,,,16,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Power
+practice,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,1,,practices,16,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Practice
+preference share,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,,,8,0,HDFC;SBI,,http://bankkg.local/onto#PreferenceShare
+premise,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,,,24,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Premise
+premium,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,,,48,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Premium
+premium income,class,Metric,low,V3 metric word as head only: no sentence gives it a value,Concept,possession,,income,,5,0,ICICI;SBI,,http://bankkg.local/onto#PremiumIncome
+presence,class,Concept,unclassified,no evidence for a more specific manual class,Concept,state,1,,,15,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Presence
+price,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,1,,,11,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Price
+principal,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,,,8,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Principal
+principle,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,,,38,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Principle
+priority sector lending,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,lending,PSL,5,0,HDFC,,http://bankkg.local/onto#PrioritySectorLending
+priority sector lending certificate,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,certificate,PSLC; priority sector lending certificates,5,0,HDFC;ICICI,,http://bankkg.local/onto#PrioritySectorLendingCertificate
+pristine asset quality,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,,asset quality,,2,0,HDFC,,http://bankkg.local/onto#PristineAssetQuality
+private equity,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,equity,,5,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#PrivateEquity
+private investment,class,Metric,low,V3 metric word as head only: no sentence gives it a value,Metric,act,,investment,,5,0,HDFC;SBI,,http://bankkg.local/onto#PrivateInvestment
+procedure,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,,procedures,55,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Procedure
+process,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,1,,,104,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Process
+product,class,Concept,unclassified,no evidence for a more specific manual class,Concept,artifact,,,products,101,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Product
+product offering,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,,,8,0,HDFC;ICICI,,http://bankkg.local/onto#ProductOffering
+productivity,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,,,,12,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Productivity
+professional judgment,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,,,6,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#ProfessionalJudgment
+profit,class,Metric,high,"V3 metric word as head, given a value in 3 sentences",Metric,possession,,,,58,3,HDFC;ICICI;SBI,,http://bankkg.local/onto#Profit
+profit and loss account,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,loss account,,48,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#ProfitAndLossAccount
+profitability,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,,,,17,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Profitability
+programme,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,1,,program,38,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Programme
+progress,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,1,,,18,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Progress
+project,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,1,,,34,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Project
+projected unit credit method,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,method,,6,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#ProjectedUnitCreditMethod
+pronged strategy,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,strategy,,2,0,HDFC,,http://bankkg.local/onto#ProngedStrategy
+protection,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,1,,,10,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Protection
+provident fund,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,fund,,9,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#ProvidentFund
+provident fund balance,class,Concept,unclassified,no evidence for a more specific manual class,Concept,state,,balance,,4,0,ICICI;SBI,,http://bankkg.local/onto#ProvidentFundBalance
+provident fund scheme,class,Scheme,high,V3 scheme word as head,Scheme,cognition,,scheme,,2,0,SBI,,http://bankkg.local/onto#ProvidentFundScheme
+provision,class,Metric,high,label in the KPI dictionary,Metric,communication,,,provisions,130,1,HDFC;ICICI;SBI,,http://bankkg.local/onto#Provision
+provisioning,class,Concept,unclassified,no evidence for a more specific manual class,Concept,,,,,13,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Provisioning
+prudent risk management,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,risk management,,6,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#PrudentRiskManagement
+prudent risk taking,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,,,5,0,HDFC;ICICI,,http://bankkg.local/onto#PrudentRiskTaking
+public disclosure,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,disclosure,,7,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#PublicDisclosure
+purchase,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,1,,,11,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Purchase
+purpose,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,1,,,44,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Purpose
+qualification,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,,,,6,0,HDFC;ICICI,,http://bankkg.local/onto#Qualification
+quality,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,1,,qualities,16,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Quality
+quantum,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,,,9,0,HDFC;ICICI,,http://bankkg.local/onto#Quantum
+rate,class,Concept,unclassified,no evidence for a more specific manual class,Concept,time,1,,,15,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Rate
+ratio,class,Concept,unclassified,no evidence for a more specific manual class,Concept,relation,,,,9,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Ratio
+reach,class,Concept,unclassified,no evidence for a more specific manual class,Concept,location,1,,,14,0,HDFC;ICICI,,http://bankkg.local/onto#Reach
+realisation basis,class,Concept,unclassified,no evidence for a more specific manual class,Concept,relation,,,,5,0,SBI,,http://bankkg.local/onto#RealisationBasis
+reasonable assurance,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,assurance,,21,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#ReasonableAssurance
+receipt,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,,,21,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Receipt
+recommendation,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,,,12,0,HDFC;ICICI,,http://bankkg.local/onto#Recommendation
+record,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,1,,,11,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Record
+recovery,class,Concept,unclassified,no evidence for a more specific manual class,Concept,event,1,,,23,2,HDFC;ICICI;SBI,,http://bankkg.local/onto#Recovery
+reduction,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,,,9,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Reduction
+regional provident fund commissioner,class,Entity,medium,"WordNet: person, organisation or social group",Concept,person,,,,2,0,ICICI,,http://bankkg.local/onto#RegionalProvidentFundCommissioner
+regulation,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,,regulations,78,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Regulation
+regulator,class,Regulator,high,the learned concept is the manual class itself,Concept,artifact,,,,30,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Regulator_
+regulatory body,class,Concept,unclassified,no evidence for a more specific manual class,Concept,body,,,,5,0,HDFC,,http://bankkg.local/onto#RegulatoryBody
+regulatory compliance,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,compliance,,17,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#RegulatoryCompliance
+regulatory compliance stakeholder relationship,class,Concept,unclassified,no evidence for a more specific manual class,Concept,relation,,relationship,,2,0,ICICI,,http://bankkg.local/onto#RegulatoryComplianceStakeholderRelationship
+regulatory expectation,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,,,6,0,HDFC;ICICI,,http://bankkg.local/onto#RegulatoryExpectation
+regulatory framework,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,framework,,5,0,HDFC,,http://bankkg.local/onto#RegulatoryFramework
+regulatory guideline,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,guideline,,14,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#RegulatoryGuideline
+regulatory requirement,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,requirement,,14,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#RegulatoryRequirement
+regulatory standard,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,standard,,6,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#RegulatoryStandard
+reinsurance,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,,,14,0,ICICI;SBI,,http://bankkg.local/onto#Reinsurance
+related party transaction,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,transaction,related party transactions,23,0,HDFC;ICICI,,http://bankkg.local/onto#RelatedPartyTransaction
+relationship,class,Concept,unclassified,no evidence for a more specific manual class,Concept,relation,1,,,14,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Relationship
+relationship manager,class,Entity,medium,"WordNet: person, organisation or social group",Concept,person,,,RM; relationship managers,12,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#RelationshipManager
+reliability,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,,,,12,0,HDFC;ICICI,,http://bankkg.local/onto#Reliability
+remaining period,class,Concept,unclassified,no evidence for a more specific manual class,Concept,time,,period,,7,0,ICICI;SBI,,http://bankkg.local/onto#RemainingPeriod
+remuneration,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,,,22,1,HDFC;ICICI;SBI,,http://bankkg.local/onto#Remuneration
+remuneration policy,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,policy,,7,0,HDFC;ICICI,,http://bankkg.local/onto#RemunerationPolicy
+renewable energy,class,Concept,unclassified,no evidence for a more specific manual class,Concept,phenomenon,,,,8,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#RenewableEnergy
+report,class,Report,high,the learned concept is the manual class itself,Concept,communication,,,,54,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Report_
+reporting,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,1,,,17,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Reporting
+reporting bank,class,Company,high,the reporting bank,Company,object,,,,1940,13,HDFC;ICICI;SBI,"the reporting bank; replaced by SBI, ICICI or HDFC in every assertion",http://bankkg.local/onto#ReportingBank
+reporting date,class,Concept,unclassified,no evidence for a more specific manual class,Concept,time,,date,,7,0,HDFC;ICICI,,http://bankkg.local/onto#ReportingDate
+requirement,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,,,29,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Requirement
+requisite approval,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,approval,,5,0,HDFC;ICICI,,http://bankkg.local/onto#RequisiteApproval
+reserve,class,Metric,low,V3 metric word as head only: no sentence gives it a value,Metric,attribute,,,,14,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Reserve
+reserve bank of india,instance,Regulator,high,"V3 regulator word as head, and named as an organisation",Concept,object,,,RBI,162,2,HDFC;ICICI;SBI,"proper name (ORG, 160 of 161 mentions)",http://bankkg.local/onto#ReserveBankOfIndia
+resilience,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,,,,40,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Resilience
+resilient balance sheet,class,Concept,unclassified,no evidence for a more specific manual class,Concept,object,,balance sheet,,4,0,ICICI,,http://bankkg.local/onto#ResilientBalanceSheet
+resolution,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,1,,,19,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Resolution
+resource,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,,,11,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Resource
+respective shareholder,class,Entity,medium,"WordNet: person, organisation or social group",Concept,person,,shareholder,,5,0,ICICI,,http://bankkg.local/onto#RespectiveShareholder
+response,class,Concept,unclassified,no evidence for a more specific manual class,Concept,phenomenon,1,,,18,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Response
+responsibility,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,1,,,58,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Responsibility
+restricted stock units,class,Concept,unclassified,no evidence for a more specific manual class,Concept,quantity,,,,7,0,HDFC,,http://bankkg.local/onto#RestrictedStockUnits
+result,class,Concept,unclassified,no evidence for a more specific manual class,Concept,phenomenon,1,,,24,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Result
+retail banking,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,banking,,7,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#RetailBanking
+retail customer,class,Entity,medium,"WordNet: person, organisation or social group",Concept,person,,customer,,6,0,HDFC;SBI,,http://bankkg.local/onto#RetailCustomer
+retail loan,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,loan,,5,0,HDFC;ICICI,,http://bankkg.local/onto#RetailLoan
+return,class,Metric,low,V3 metric word as head only: no sentence gives it a value,Metric,communication,,,,15,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Return
+revaluation reserve,class,Metric,high,V3 metric word as head only: no sentence gives it a value,Metric,attribute,,reserve,revaluation reserves,4,0,ICICI;SBI,,http://bankkg.local/onto#RevaluationReserve
+revenue,class,Metric,medium,"V3 metric word as head, given a value in 1 sentences",Concept,possession,,,,20,1,HDFC;ICICI;SBI,,http://bankkg.local/onto#Revenue
+reverse repo,class,Concept,unclassified,no evidence for a more specific manual class,Concept,,,,reverse repos,8,0,HDFC;SBI,,http://bankkg.local/onto#ReverseRepo
+review,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,1,,reviews,36,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Review
+reward,class,Concept,unclassified,no evidence for a more specific manual class,Concept,event,,,,14,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Reward
+right,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,1,,rights,14,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Right
+risk,class,Concept,unclassified,no evidence for a more specific manual class,Concept,state,,,,217,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Risk
+risk and compliance culture,class,Concept,unclassified,no evidence for a more specific manual class,Concept,group,,culture,,5,0,ICICI,,http://bankkg.local/onto#RiskAndComplianceCulture
+risk appetite,class,Concept,unclassified,no evidence for a more specific manual class,Concept,feeling,,,,8,0,HDFC;ICICI,,http://bankkg.local/onto#RiskAppetite
+risk appetite framework,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,framework,RAF,8,0,HDFC;ICICI,,http://bankkg.local/onto#RiskAppetiteFramework
+risk assessment,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,assessment,,6,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#RiskAssessment
+risk category,class,Concept,unclassified,no evidence for a more specific manual class,Concept,group,,category,,7,0,HDFC;ICICI,,http://bankkg.local/onto#RiskCategory
+risk committee,class,Entity,high,"V3 organisation word as head, confirmed by WordNet",Entity,group,,committee,,8,0,ICICI,,http://bankkg.local/onto#RiskCommittee
+risk dashboard,class,Concept,unclassified,no evidence for a more specific manual class,Concept,artifact,,,,2,0,ICICI,,http://bankkg.local/onto#RiskDashboard
+risk management,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,management,,29,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#RiskManagement
+risk management committee,class,Entity,high,"V3 organisation word as head, confirmed by WordNet",Entity,group,,committee,risk management committees,12,0,SBI,,http://bankkg.local/onto#RiskManagementCommittee
+risk management framework,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,framework,,12,0,HDFC;ICICI,,http://bankkg.local/onto#RiskManagementFramework
+risk management group,class,Concept,unclassified,no evidence for a more specific manual class,Concept,Tops,,group,RMG,15,0,HDFC;ICICI,,http://bankkg.local/onto#RiskManagementGroup
+risk management policy,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,policy,,5,0,HDFC;ICICI,,http://bankkg.local/onto#RiskManagementPolicy
+risk management practice,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,practice,,5,0,HDFC;SBI,,http://bankkg.local/onto#RiskManagementPractice
+risk mitigation,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,mitigation,,2,0,HDFC;SBI,,http://bankkg.local/onto#RiskMitigation
+risk mitigation measure,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,measure,risk mitigation measures,2,0,SBI,,http://bankkg.local/onto#RiskMitigationMeasure
+role,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,1,,,30,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Role
+rpmc,class,Entity,medium,"WordNet: person, organisation or social group",Concept,,,,,10,0,HDFC,"ambiguous abbreviation, best expansion 'risk policy monitoring committee' has only 50%: not merged",http://bankkg.local/onto#Rpmc
+rule,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,1,,rules,26,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Rule
+rural customer,class,Entity,medium,"WordNet: person, organisation or social group",Concept,person,,customer,rural customers,6,0,HDFC,,http://bankkg.local/onto#RuralCustomer
+safety,class,Concept,unclassified,no evidence for a more specific manual class,Concept,state,1,,,14,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Safety
+sale,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,1,,sales,45,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Sale
+scalability,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,,,,17,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Scalability
+scale,class,Concept,unclassified,no evidence for a more specific manual class,Concept,relation,1,,,24,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Scale
+scheme,class,Scheme,high,the learned concept is the manual class itself,Scheme,cognition,,,,53,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Scheme_
+scope,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,,,,25,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Scope
+scope 2 emission,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,emission,,6,0,HDFC;ICICI,,http://bankkg.local/onto#Scope2Emission
+seamless banking,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,banking,,2,0,HDFC,,http://bankkg.local/onto#SeamlessBanking
+seamless banking experience,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,experience,,2,0,HDFC;ICICI,,http://bankkg.local/onto#SeamlessBankingExperience
+seamless customer experience,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,customer experience,,3,0,ICICI,,http://bankkg.local/onto#SeamlessCustomerExperience
+sebi,instance,Regulator,high,"V3 regulator word as head, and named as an organisation",Regulator,,,,,13,0,SBI,"proper name (ORG, 7 of 8 mentions)",http://bankkg.local/onto#Sebi
+secretarial audit,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,audit,,8,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#SecretarialAudit
+secretarial audit report,class,Report,high,head word 'report',Concept,communication,,report,,11,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#SecretarialAuditReport
+secretarial record,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,record,,8,0,HDFC;SBI,,http://bankkg.local/onto#SecretarialRecord
+sector,class,Concept,unclassified,no evidence for a more specific manual class,Concept,shape,1,,,22,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Sector
+security,class,Concept,unclassified,no evidence for a more specific manual class,Concept,state,,,,72,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Security
+security orchestration,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,,,2,0,HDFC,,http://bankkg.local/onto#SecurityOrchestration
+security receipt,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,receipt,security receipts,15,1,HDFC;ICICI;SBI,,http://bankkg.local/onto#SecurityReceipt
+segment,class,Concept,unclassified,no evidence for a more specific manual class,Concept,artifact,,,,38,1,HDFC;ICICI;SBI,,http://bankkg.local/onto#Segment
+self help group,class,Concept,unclassified,no evidence for a more specific manual class,Concept,Tops,,group,SHG; self help groups,10,0,HDFC;ICICI,,http://bankkg.local/onto#SelfHelpGroup
+senior management,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,management,,22,0,HDFC;ICICI,,http://bankkg.local/onto#SeniorManagement
+service,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,1,,services,136,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Service
+service first culture,class,Concept,unclassified,no evidence for a more specific manual class,Concept,group,,culture,,6,0,HDFC,,http://bankkg.local/onto#ServiceFirstCulture
+session,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,1,,,10,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Session
+share,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,,shares,36,2,HDFC;ICICI;SBI,,http://bankkg.local/onto#Share
+share linked instrument,class,Concept,unclassified,no evidence for a more specific manual class,Concept,artifact,,instrument,,13,0,HDFC;ICICI,,http://bankkg.local/onto#ShareLinkedInstrument
+shareholder,class,Entity,medium,"WordNet: person, organisation or social group",Concept,person,,,shareholders,47,1,HDFC;ICICI;SBI,,http://bankkg.local/onto#Shareholder
+simplicity,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,,,,10,0,HDFC;ICICI,,http://bankkg.local/onto#Simplicity
+sitting fee,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,fee,sitting fees,16,2,HDFC;ICICI;SBI,,http://bankkg.local/onto#SittingFee
+skill,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,,skills,20,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Skill
+skill development,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,development,,7,0,HDFC;ICICI,,http://bankkg.local/onto#SkillDevelopment
+slr investment,class,Metric,low,V3 metric word as head only: no sentence gives it a value,Metric,act,,investment,,2,0,SBI,,http://bankkg.local/onto#SlrInvestment
+small and marginal farmer,class,Entity,medium,"WordNet: person, organisation or social group",Concept,person,,farmer,,7,0,HDFC,,http://bankkg.local/onto#SmallAndMarginalFarmer
+society,class,Entity,medium,"WordNet: person, organisation or social group",Concept,group,,,,13,0,HDFC;ICICI,,http://bankkg.local/onto#Society
+solution,class,Concept,unclassified,no evidence for a more specific manual class,Concept,substance,,,,21,0,HDFC;ICICI,,http://bankkg.local/onto#Solution
+specialised branch,class,Concept,unclassified,no evidence for a more specific manual class,Concept,group,,branch,,2,0,SBI,,http://bankkg.local/onto#SpecialisedBranch
+specific provision,class,Metric,low,V3 metric word as head only: no sentence gives it a value,Metric,communication,,provision,,10,0,HDFC;ICICI,,http://bankkg.local/onto#SpecificProvision
+specified period,class,Concept,unclassified,no evidence for a more specific manual class,Concept,time,,period,,8,0,HDFC;ICICI,,http://bankkg.local/onto#SpecifiedPeriod
+staff,class,Entity,medium,"WordNet: person, organisation or social group",Concept,group,,,,8,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Staff
+stakeholder,class,Entity,medium,"WordNet: person, organisation or social group",Concept,person,,,bank stakeholder; stakeholders,71,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Stakeholder
+standalone balance sheet,class,Concept,unclassified,no evidence for a more specific manual class,Concept,object,,balance sheet,,2,0,HDFC;ICICI,,http://bankkg.local/onto#StandaloneBalanceSheet
+standalone financial statement,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,financial statement,standalone financial statements,53,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#StandaloneFinancialStatement
+standalone profit,class,Metric,low,V3 metric word as head only: no sentence gives it a value,Metric,possession,,profit,,2,0,HDFC;ICICI,,http://bankkg.local/onto#StandaloneProfit
+standard,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,1,,standards,29,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Standard
+standard asset,class,Metric,low,V3 metric word as head only: no sentence gives it a value,Metric,attribute,,asset,standard assets,8,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#StandardAsset
+standing committee,class,Entity,high,"V3 organisation word as head, confirmed by WordNet",Entity,group,,committee,,5,0,HDFC;ICICI,,http://bankkg.local/onto#StandingCommittee
+standing liquidity facility,class,Concept,unclassified,no evidence for a more specific manual class,Concept,artifact,,facility,,2,0,ICICI,,http://bankkg.local/onto#StandingLiquidityFacility
+state,class,Concept,unclassified,no evidence for a more specific manual class,Concept,location,1,,states,22,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#State
+state bank of india,instance,Company,high,one of the reporting banks,Concept,object,,,SBI,45,2,SBI,"proper name (ORG, 47 of 47 mentions)",http://bankkg.local/onto#StateBankOfIndia
+statutory auditor,class,Entity,high,"WordNet: person, organisation or social group",Concept,person,,auditor,SA; statutory auditors,8,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#StatutoryAuditor
+statutory liquidity ratio,class,Concept,unclassified,no evidence for a more specific manual class,Concept,relation,,ratio,SLR,3,0,HDFC;ICICI,,http://bankkg.local/onto#StatutoryLiquidityRatio
+statutory liquidity ratio security,class,Concept,unclassified,no evidence for a more specific manual class,Concept,state,,security,,4,2,HDFC;ICICI,,http://bankkg.local/onto#StatutoryLiquidityRatioSecurity
+step,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,1,,,11,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Step
+stock exchange,class,Concept,uncertain,"possible Regulator: V3 regulator word, but nothing shows an organisation",Concept,artifact,,exchange,stock exchanges,18,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#StockExchange
+stock option,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,option,,14,0,HDFC;ICICI,,http://bankkg.local/onto#StockOption
+straight line basis,class,Concept,unclassified,no evidence for a more specific manual class,Concept,relation,,,,19,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#StraightLineBasis
+strategic investment,class,Metric,low,V3 metric word as head only: no sentence gives it a value,Metric,act,,investment,,5,0,HDFC;SBI,,http://bankkg.local/onto#StrategicInvestment
+strategy,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,,,36,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Strategy
+strength,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,1,,,11,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Strength
+stress testing,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,,,9,0,HDFC;ICICI,,http://bankkg.local/onto#StressTesting
+stressed assets resolution group,class,Concept,unclassified,no evidence for a more specific manual class,Concept,Tops,,group,,9,0,SBI,,http://bankkg.local/onto#StressedAssetsResolutionGroup
+subsidiary,class,Entity,high,"V3 organisation word as head, confirmed by WordNet",Entity,person,,,subsidiaries,94,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Subsidiary
+subsidiary company,class,Entity,medium,"WordNet: person, organisation or social group",Concept,group,,company,,8,0,HDFC,,http://bankkg.local/onto#SubsidiaryCompany
+succession planning,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,,,11,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#SuccessionPlanning
+sufficient liquidity,class,Concept,unclassified,no evidence for a more specific manual class,Concept,state,,liquidity,,2,0,ICICI;SBI,,http://bankkg.local/onto#SufficientLiquidity
+superannuation fund,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,fund,,6,0,ICICI,,http://bankkg.local/onto#SuperannuationFund
+support,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,1,,,30,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Support
+surplus,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,,,,7,0,HDFC;ICICI,,http://bankkg.local/onto#Surplus
+sustainability,class,Concept,unclassified,no evidence for a more specific manual class,Concept,attribute,,,,36,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Sustainability
+sustainability goal,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,goal,,5,0,HDFC;ICICI,,http://bankkg.local/onto#SustainabilityGoal
+sustainable growth,class,Concept,unclassified,no evidence for a more specific manual class,Concept,process,,growth,,8,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#SustainableGrowth
+synergy,class,Concept,unclassified,no evidence for a more specific manual class,Concept,process,,,,10,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Synergy
+system,class,Concept,unclassified,no evidence for a more specific manual class,Concept,artifact,,,systems,53,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#System
+systemic liquidity,class,Concept,unclassified,no evidence for a more specific manual class,Concept,state,,liquidity,,2,0,ICICI,,http://bankkg.local/onto#SystemicLiquidity
+talent,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,1,,,10,0,HDFC;ICICI,,http://bankkg.local/onto#Talent
+tax,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,,,23,1,HDFC;ICICI;SBI,,http://bankkg.local/onto#Tax
+team,class,Entity,medium,"WordNet: person, organisation or social group",Concept,group,,,,35,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Team
+technology,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,,,62,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Technology
+term loan,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,loan,term loans,5,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#TermLoan
+time director,class,Entity,high,"WordNet: person, organisation or social group",Concept,person,,director,time directors,27,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#TimeDirector
+tool,class,Concept,unclassified,no evidence for a more specific manual class,Concept,artifact,,,,15,0,HDFC;ICICI,,http://bankkg.local/onto#Tool
+total asset,class,Metric,high,label in the KPI dictionary,Metric,attribute,,asset,,7,0,HDFC;ICICI,,http://bankkg.local/onto#TotalAsset
+total deposit,class,Metric,low,V3 metric word as head only: no sentence gives it a value,Concept,phenomenon,,deposit,,5,0,HDFC;SBI,,http://bankkg.local/onto#TotalDeposit
+total net cash outflow,class,Concept,unclassified,no evidence for a more specific manual class,Concept,event,,,,2,0,HDFC;SBI,,http://bankkg.local/onto#TotalNetCashOutflow
+total variable pay,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,variable pay,,5,0,HDFC;ICICI,,http://bankkg.local/onto#TotalVariablePay
+trade,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,1,,,13,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Trade
+trade credit,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,credit,trade credits,5,0,HDFC;SBI,,http://bankkg.local/onto#TradeCredit
+trade finance,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,finance,,9,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#TradeFinance
+trading,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,1,,,17,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Trading
+training,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,1,,,11,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Training
+transaction,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,,transactions,64,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Transaction
+transfer,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,1,,,13,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Transfer
+transition,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,,,12,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Transition
+transparency,class,Concept,unclassified,no evidence for a more specific manual class,Concept,phenomenon,,,,25,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Transparency
+treasury,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,,,13,0,HDFC;ICICI,,http://bankkg.local/onto#Treasury
+trust,class,Concept,uncertain,"possible Entity: V3 organisation word, but nothing shows an organisation",Entity,possession,,,,32,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Trust
+trustee,class,Entity,medium,"WordNet: person, organisation or social group",Concept,person,,,trustees,18,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Trustee
+unallocable asset,class,Metric,low,V3 metric word as head only: no sentence gives it a value,Metric,attribute,,asset,,2,0,HDFC,,http://bankkg.local/onto#UnallocableAsset
+unclaimed dividend,class,Metric,low,V3 metric word as head only: no sentence gives it a value,Metric,possession,,dividend,,2,0,HDFC;SBI,,http://bankkg.local/onto#UnclaimedDividend
+understanding,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,1,,,15,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Understanding
+unforeseen performance risk,class,Concept,unclassified,no evidence for a more specific manual class,Concept,state,,risk,,2,0,HDFC,,http://bankkg.local/onto#UnforeseenPerformanceRisk
+unit,class,Concept,unclassified,no evidence for a more specific manual class,Concept,quantity,1,,units,48,2,HDFC;ICICI;SBI,,http://bankkg.local/onto#Unit
+unpublished price sensitive information,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,information,,5,0,HDFC,,http://bankkg.local/onto#UnpublishedPriceSensitiveInformation
+unquoted equity share,class,Concept,unclassified,no evidence for a more specific manual class,Metric,possession,,equity share,,3,0,HDFC;ICICI,,http://bankkg.local/onto#UnquotedEquityShare
+unquoted government security,class,Concept,unclassified,no evidence for a more specific manual class,Concept,state,,government security,,2,0,HDFC;ICICI,,http://bankkg.local/onto#UnquotedGovernmentSecurity
+unsecured asset,class,Metric,low,V3 metric word as head only: no sentence gives it a value,Metric,attribute,,asset,,2,0,SBI,,http://bankkg.local/onto#UnsecuredAsset
+upi,class,Concept,unclassified,no evidence for a more specific manual class,Concept,,,,,14,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Upi
+user,class,Entity,medium,"WordNet: person, organisation or social group",Concept,person,,,,17,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#User
+valuation,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,,,25,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Valuation
+value,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,1,,,60,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Value
+value chain,class,Concept,unclassified,no evidence for a more specific manual class,Concept,group,,,,11,0,HDFC;ICICI,,http://bankkg.local/onto#ValueChain
+value chain partner,class,Entity,medium,"WordNet: person, organisation or social group",Concept,person,,partner,,13,0,HDFC;ICICI,,http://bankkg.local/onto#ValueChainPartner
+value proposition,class,Concept,unclassified,no evidence for a more specific manual class,Concept,communication,,,,6,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#ValueProposition
+variable pay,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,,,36,2,HDFC;ICICI,,http://bankkg.local/onto#VariablePay
+vendor,class,Entity,medium,"WordNet: person, organisation or social group",Concept,person,,,,11,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Vendor
+venture capital fund,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,fund,venture capital funds,5,0,ICICI,,http://bankkg.local/onto#VentureCapitalFund
+verification,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,,,,12,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Verification
+view,class,Concept,unclassified,no evidence for a more specific manual class,Concept,cognition,1,,,14,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#View
+village,class,Concept,unclassified,no evidence for a more specific manual class,Concept,group,1,,,12,0,HDFC;ICICI,,http://bankkg.local/onto#Village
+vulnerability,class,Concept,unclassified,no evidence for a more specific manual class,Concept,state,,,,10,0,HDFC,,http://bankkg.local/onto#Vulnerability
+wallet share,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,,,5,0,HDFC;ICICI,,http://bankkg.local/onto#WalletShare
+waste,class,Concept,unclassified,no evidence for a more specific manual class,Concept,substance,,,,31,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Waste
+water conservation,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,,,8,0,HDFC;ICICI,,http://bankkg.local/onto#WaterConservation
+whatsapp banking,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,,banking,,3,0,HDFC;SBI,,http://bankkg.local/onto#WhatsappBanking
+woman,class,Entity,medium,"WordNet: person, organisation or social group",Concept,person,,,,12,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Woman
+work,class,Concept,unclassified,no evidence for a more specific manual class,Concept,act,1,,,14,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Work
+work related hazard,class,Concept,unclassified,no evidence for a more specific manual class,Concept,state,,,,7,0,HDFC;ICICI,,http://bankkg.local/onto#WorkRelatedHazard
+workshop,class,Concept,unclassified,no evidence for a more specific manual class,Concept,artifact,,,,9,0,HDFC;ICICI;SBI,,http://bankkg.local/onto#Workshop
+xpress car loan,class,Concept,unclassified,no evidence for a more specific manual class,Concept,possession,,loan,XCL,4,1,HDFC,,http://bankkg.local/onto#XpressCarLoan

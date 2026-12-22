@@ -1,0 +1,11 @@
+﻿property,source_field,on_class,datatype,source,filled,records
+value,value,Observation,xsd:decimal,field names in extract.py / extract_investor.py (no data file found),0,0
+valueCrore,value_crore,Observation,xsd:decimal,field names in extract.py / extract_investor.py (no data file found),0,0
+unit,unit,Observation,xsd:string,field names in extract.py / extract_investor.py (no data file found),0,0
+basis,basis,Observation,xsd:string,field names in extract.py / extract_investor.py (no data file found),0,0
+matchedLabel,matched_label,Observation,xsd:string,field names in extract.py / extract_investor.py (no data file found),0,0
+tableIndex,table_index,Observation,xsd:integer,field names in extract.py / extract_investor.py (no data file found),0,0
+method,method,Observation,xsd:string,field names in extract.py / extract_investor.py (no data file found),0,0
+autoDetected,auto_detected,Observation,xsd:boolean,field names in extract.py / extract_investor.py (no data file found),0,0
+statementScore,statement_score,Observation,xsd:decimal,field names in extract.py / extract_investor.py (no data file found),0,0
+needsReview,needs_review,Observation,xsd:boolean,field names in extract.py / extract_investor.py (no data file found),0,0

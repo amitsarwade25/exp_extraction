@@ -1,0 +1,1002 @@
+﻿v3_concept,action,v4_concept,reason,v3_freq,v3_banks
+ability,keep,ability,,23,HDFC;ICICI;SBI
+access,keep,access,,39,HDFC;ICICI;SBI
+accessibility,keep,accessibility,,14,HDFC;ICICI;SBI
+accordance,noise,,used mainly inside fixed phrases,134,HDFC;ICICI;SBI
+account,keep,account,,71,HDFC;ICICI;SBI
+accountability,keep,accountability,,20,HDFC;SBI
+accounting,keep,accounting,,12,HDFC;ICICI;SBI
+accounting policy,keep,accounting policy,,8,HDFC;ICICI;SBI
+accounting standard,keep,accounting standard,,5,HDFC;ICICI
+accretion,keep,accretion,,7,HDFC;ICICI;SBI
+accrual basis,keep,accrual basis,,13,HDFC;ICICI;SBI
+accrued interest,keep,accrued interest,,6,HDFC;ICICI
+accuracy,keep,accuracy,,15,HDFC;ICICI;SBI
+acquisition,keep,acquisition,,18,HDFC;ICICI;SBI
+acquisition cost,keep,acquisition cost,,13,HDFC;ICICI;SBI
+act,keep,act,,40,HDFC;ICICI;SBI
+action,keep,action,,15,HDFC;ICICI;SBI
+activity,keep,activity,,35,HDFC;ICICI;SBI
+actuarial valuation,keep,actuarial valuation,,14,HDFC;ICICI;SBI
+additional gross npa,keep,additional gross npa,,2,HDFC
+additional provision,keep,additional provision,,7,HDFC;ICICI;SBI
+adequacy,keep,adequacy,,10,HDFC;ICICI;SBI
+adequate internal financial control,keep,adequate internal financial control,,7,HDFC;ICICI;SBI
+adherence,keep,adherence,,24,HDFC;ICICI;SBI
+adjustment,keep,adjustment,,10,HDFC;ICICI;SBI
+adoption,keep,adoption,,15,HDFC;ICICI;SBI
+advance,keep,advance,,67,HDFC;ICICI;SBI
+affair,keep,affair,,10,HDFC;ICICI;SBI
+affluent customer,keep,affluent customer,,2,SBI
+agenda,keep,agenda,,9,HDFC;SBI
+aggregate,keep,aggregate,,13,HDFC;ICICI;SBI
+agile risk management approach,keep,agile risk management approach,,2,ICICI
+agriculture,keep,agriculture,,11,HDFC;ICICI;SBI
+aif,keep,aif,"ambiguous abbreviation, best expansion 'alternative investment funds' has only 36%: not merged",10,HDFC;ICICI
+alco,merge,asset liability management committee,abbreviation: ALCO = asset liability management committee (75% of definitions),19,HDFC;ICICI;SBI
+alignment,keep,alignment,,24,HDFC;ICICI;SBI
+alternative investment fund,keep,alternative investment fund,,10,HDFC;SBI
+amalgamation,keep,amalgamation,,15,HDFC
+amalgamation reserve,keep,amalgamation reserve,,3,HDFC
+amendment,keep,amendment,,10,HDFC;ICICI;SBI
+amortisation,keep,amortisation,,7,HDFC;ICICI;SBI
+analysis,keep,analysis,,13,HDFC;ICICI;SBI
+and domestic subsidiary,noise,,starts with a function word,9,ICICI
+annual contribution,keep,annual contribution,,7,HDFC;ICICI;SBI
+annual general meeting,keep,annual general meeting,,8,HDFC;ICICI
+annual report,keep,annual report,,21,HDFC;ICICI;SBI
+annum,noise,,unit used after 'per',8,HDFC;ICICI
+app,keep,app,,12,HDFC;ICICI;SBI
+applicable law,keep,applicable law,,23,HDFC;ICICI;SBI
+applicable regulation,keep,applicable regulation,,7,HDFC;SBI
+applicable statutory provision,keep,applicable statutory provision,,2,HDFC;SBI
+application,keep,application,,23,HDFC;ICICI;SBI
+appointment,keep,appointment,,30,HDFC;ICICI;SBI
+approach,keep,approach,,38,HDFC;ICICI;SBI
+appropriateness,keep,appropriateness,,9,HDFC;ICICI;SBI
+approval,keep,approval,,38,HDFC;ICICI;SBI
+arrangement,keep,arrangement,,12,HDFC;ICICI;SBI
+artificial intelligence,keep,artificial intelligence,,27,HDFC;ICICI
+aspect,keep,aspect,,19,HDFC;ICICI;SBI
+assessment,keep,assessment,,40,HDFC;ICICI;SBI
+asset,keep,asset,,82,HDFC;ICICI;SBI
+asset classification,keep,asset classification,,17,HDFC;ICICI;SBI
+asset liability management,keep,asset liability management,,6,ICICI;SBI
+asset liability management committee,keep,asset liability management committee,,8,ICICI;SBI
+asset liability management policy,keep,asset liability management policy,,6,HDFC;SBI
+asset quality,keep,asset quality,,13,HDFC;SBI
+asset reconstruction company,keep,asset reconstruction company,,8,ICICI;SBI
+associate,keep,associate,,23,HDFC;ICICI;SBI
+assumption,keep,assumption,,9,HDFC;ICICI;SBI
+assurance,keep,assurance,,15,HDFC;ICICI;SBI
+atm,keep,atm,,11,ICICI;SBI
+attention,keep,attention,,9,HDFC;ICICI;SBI
+audit,keep,audit,,103,HDFC;ICICI;SBI
+audit committee,keep,audit committee,,27,HDFC;ICICI;SBI
+audit evidence,keep,audit evidence,,21,HDFC;ICICI;SBI
+audit function,keep,audit function,,5,HDFC;ICICI;SBI
+audit opinion,keep,audit opinion,,6,HDFC;ICICI;SBI
+audit procedure,keep,audit procedure,,7,HDFC;ICICI;SBI
+auditor,keep,auditor,,10,HDFC;ICICI;SBI
+auditor judgement,keep,auditor judgement,,5,HDFC;ICICI;SBI
+auditor report,keep,auditor report,,12,HDFC;ICICI;SBI
+automation,keep,automation,,12,HDFC;ICICI;SBI
+availability,keep,availability,,14,HDFC;ICICI;SBI
+available for sale,keep,available for sale,,16,HDFC;ICICI;SBI
+available for sale reserve,keep,available for sale reserve,,11,HDFC;ICICI;SBI
+awareness,keep,awareness,,21,HDFC;ICICI;SBI
+balance,keep,balance,,20,HDFC;ICICI;SBI
+balance sheet,keep,balance sheet,,35,HDFC;ICICI;SBI
+balance sheet date,keep,balance sheet date,,23,HDFC;ICICI;SBI
+balance sheet size,keep,balance sheet size,,6,HDFC;ICICI
+bank account,keep,bank account,,5,HDFC;ICICI;SBI
+bank approach,merge,approach,'the Bank's X' is X,9,HDFC;ICICI;SBI
+bank asset,merge,asset,'the Bank's X' is X,5,HDFC;SBI
+bank board,merge,board,'the Bank's X' is X,8,HDFC;ICICI;SBI
+bank branch,merge,branch,'the Bank's X' is X,7,HDFC;ICICI;SBI
+bank commensurate,noise,,adverbial expression,2,ICICI;SBI
+bank commitment,merge,commitment,'the Bank's X' is X,11,HDFC;ICICI;SBI
+bank complie,keep,bank complie,,4,HDFC;ICICI;SBI
+bank customer,merge,customer,'the Bank's X' is X,5,HDFC;ICICI;SBI
+bank employee,merge,employee,'the Bank's X' is X,6,HDFC;ICICI
+bank endeavour,keep,bank endeavour,,7,HDFC;ICICI
+bank guarantee,keep,bank guarantee,,5,HDFC;ICICI;SBI
+bank intranet,keep,bank intranet,,3,ICICI
+bank operation,merge,operation,'the Bank's X' is X,7,HDFC;ICICI
+bank policy,merge,policy,'the Bank's X' is X,7,HDFC;ICICI
+bank preparedness,keep,bank preparedness,,2,HDFC
+bank stakeholder,merge,stakeholder,'the Bank's X' is X,3,HDFC
+bank website,keep,bank website,,17,HDFC;ICICI;SBI
+banking,keep,banking,,21,HDFC;ICICI;SBI
+banking book,keep,banking book,,6,HDFC;ICICI;SBI
+banking product,keep,banking product,,7,HDFC;ICICI
+banking regulation act,instance,banking regulation act,"proper name (LAW, 28 of 28 mentions)",28,HDFC;ICICI;SBI
+banking sector,keep,banking sector,,8,HDFC;SBI
+banking service,keep,banking service,,13,HDFC;ICICI;SBI
+basel committee,instance,basel committee,"proper name (ORG, 1 of 1 mentions)",2,ICICI;SBI
+basel iii,keep,basel iii,,2,HDFC;SBI
+basel iii capital regulations,keep,basel iii capital regulations,,2,ICICI;SBI
+basel iii framework,keep,basel iii framework,,3,HDFC;ICICI
+basel iii guideline,keep,basel iii guideline,,3,ICICI;SBI
+basel iii ratio,keep,basel iii ratio,,2,HDFC
+basis point,keep,basis point,,11,HDFC;ICICI;SBI
+behalf,noise,,used mainly inside fixed phrases,11,HDFC;ICICI
+benefit,keep,benefit,,19,HDFC;ICICI;SBI
+bgrnc,keep,bgrnc,,15,ICICI
+bhavesh zaveri,instance,bhavesh zaveri,"proper name (PERSON, 8 of 8 mentions)",8,HDFC
+board,keep,board,,312,HDFC;ICICI;SBI
+board committee,keep,board committee,,5,HDFC;ICICI;SBI
+board governance,keep,board governance,,5,HDFC;ICICI
+board level committee,keep,board level committee,,11,HDFC;ICICI;SBI
+board meeting,keep,board meeting,,12,HDFC;SBI
+board member,keep,board member,,11,HDFC;ICICI;SBI
+bond,keep,bond,,14,HDFC;ICICI;SBI
+book,keep,book,,8,HDFC;ICICI;SBI
+borrower,keep,borrower,,26,HDFC;ICICI;SBI
+borrowing,keep,borrowing,,14,HDFC;ICICI;SBI
+branch,keep,branch,,84,HDFC;ICICI;SBI
+branch auditor,keep,branch auditor,,3,SBI
+branch network,keep,branch network,,8,HDFC;ICICI;SBI
+brokerage income,keep,brokerage income,,3,ICICI;SBI
+bullion borrowing,keep,bullion borrowing,,2,ICICI
+business,keep,business,,94,HDFC;ICICI;SBI
+business centre,keep,business centre,,28,ICICI
+business continuity programme,keep,business continuity programme,,6,HDFC
+business correspondent,keep,business correspondent,,15,HDFC;SBI
+business strategy,keep,business strategy,,7,HDFC;ICICI
+business unit,keep,business unit,,8,HDFC;ICICI;SBI
+capability,keep,capability,,14,HDFC;ICICI
+capacity,keep,capacity,,11,HDFC;ICICI;SBI
+capex investment,keep,capex investment,,2,HDFC;ICICI
+capital,keep,capital,,30,HDFC;ICICI;SBI
+capital adequacy,keep,capital adequacy,,4,HDFC;ICICI;SBI
+capital adequacy projection,keep,capital adequacy projection,,3,HDFC
+capital adequacy ratio,keep,capital adequacy ratio,,7,HDFC;ICICI;SBI
+carbon neutrality,keep,carbon neutrality,,7,HDFC;ICICI;SBI
+card,keep,card,,12,HDFC
+cash,keep,cash,,14,HDFC;ICICI;SBI
+cash credit,keep,cash credit,,6,SBI
+cash recycler machine,keep,cash recycler machine,,6,HDFC;ICICI
+cash variable pay,keep,cash variable pay,,8,HDFC
+category,keep,category,,32,HDFC;ICICI;SBI
+cent,noise,,measure or partitive noun,147,HDFC;SBI
+central board,keep,central board,,29,HDFC;SBI
+central government,instance,central government,"proper name (ORG, 10 of 10 mentions)",10,HDFC;ICICI;SBI
+centre,keep,centre,,18,HDFC;ICICI;SBI
+certificate,keep,certificate,,16,HDFC;ICICI;SBI
+chairman,keep,chairman,,32,HDFC;ICICI;SBI
+chairperson,merge,chairman,spelling variant or exact WordNet synonym,10,HDFC;ICICI
+chakraborty,instance,chakraborty,"proper name (PERSON, 11 of 11 mentions)",11,HDFC
+change,keep,change,,59,HDFC;ICICI;SBI
+channel,keep,channel,,24,HDFC;ICICI
+chief risk officer,keep,chief risk officer,,6,HDFC;ICICI;SBI
+choice,keep,choice,,8,HDFC;ICICI;SBI
+citizen,keep,citizen,,10,HDFC;ICICI;SBI
+city,keep,city,,10,HDFC;ICICI;SBI
+claim,keep,claim,,24,HDFC;ICICI;SBI
+class,keep,class,,18,HDFC;SBI
+classification,keep,classification,,16,HDFC;ICICI;SBI
+client,keep,client,,26,HDFC;ICICI;SBI
+climate change,keep,climate change,,23,HDFC;ICICI
+climate related risk,keep,climate related risk,,8,HDFC
+climate resilience,keep,climate resilience,,5,HDFC
+climate risk,keep,climate risk,,8,HDFC;ICICI
+climate risk assessment,keep,climate risk assessment,,5,HDFC;ICICI
+closing price,keep,closing price,,9,HDFC;ICICI;SBI
+code,keep,code,,28,HDFC;ICICI;SBI
+collaboration,keep,collaboration,,27,HDFC;ICICI;SBI
+collateral,keep,collateral,,14,ICICI;SBI
+collection,keep,collection,,22,HDFC;ICICI;SBI
+commercial paper,keep,commercial paper,,6,HDFC;ICICI;SBI
+commission,keep,commission,,17,HDFC;ICICI;SBI
+commitment,keep,commitment,,41,HDFC;ICICI;SBI
+committee,keep,committee,,93,HDFC;ICICI;SBI
+communication,keep,communication,,21,HDFC;ICICI;SBI
+community,keep,community,,32,HDFC;ICICI;SBI
+companies act,instance,companies act,"proper name (LAW, 25 of 25 mentions)",25,HDFC;ICICI
+company,keep,company,,101,HDFC;ICICI;SBI
+company secretary,keep,company secretary,,12,HDFC;ICICI
+compensation,keep,compensation,,23,HDFC;ICICI
+compensation policy,keep,compensation policy,,23,HDFC;ICICI;SBI
+competitive advantage,keep,competitive advantage,,9,HDFC;ICICI;SBI
+complaint,keep,complaint,,27,HDFC;ICICI;SBI
+completion,keep,completion,,9,HDFC;ICICI;SBI
+complexity,keep,complexity,,11,HDFC;ICICI
+compliance,keep,compliance,,125,HDFC;ICICI;SBI
+composition,keep,composition,,17,HDFC;ICICI;SBI
+comprehensive suite,noise,,measure or partitive noun,9,HDFC;ICICI;SBI
+concern,keep,concern,,13,HDFC;ICICI;SBI
+condition,keep,condition,,19,HDFC;ICICI;SBI
+conduct,keep,conduct,,17,HDFC;ICICI;SBI
+conflict,keep,conflict,,8,HDFC;ICICI;SBI
+consideration,keep,consideration,,17,HDFC;ICICI;SBI
+consistency,keep,consistency,,10,HDFC;SBI
+consolidated balance sheet,keep,consolidated balance sheet,,10,HDFC;ICICI;SBI
+consolidated financial statement,keep,consolidated financial statement,,56,HDFC;ICICI;SBI
+consolidated profit,keep,consolidated profit,,24,HDFC;ICICI;SBI
+constant yield basis,keep,constant yield basis,,5,HDFC;ICICI
+constitution,keep,constitution,,7,HDFC;ICICI;SBI
+content,keep,content,,9,HDFC;ICICI;SBI
+context,keep,context,,9,HDFC;ICICI;SBI
+contingency,keep,contingency,,7,HDFC;ICICI
+contingency provision,keep,contingency provision,,4,ICICI
+continuous improvement,keep,continuous improvement,,8,HDFC;ICICI;SBI
+contract,keep,contract,,26,HDFC;ICICI;SBI
+contract period,keep,contract period,,6,ICICI;SBI
+contribution,keep,contribution,,38,HDFC;ICICI;SBI
+control,keep,control,,35,HDFC;ICICI;SBI
+convenience,keep,convenience,,14,HDFC;ICICI;SBI
+core,keep,core,,16,HDFC;ICICI;SBI
+core banking system,keep,core banking system,,10,HDFC;ICICI
+core value,keep,core value,,8,HDFC;ICICI
+corporate,keep,corporate,,13,HDFC;ICICI;SBI
+corporate affairs,keep,corporate affairs,,10,HDFC;ICICI;SBI
+corporate banking,keep,corporate banking,,6,HDFC;ICICI;SBI
+corporate borrower,keep,corporate borrower,,2,HDFC
+corporate governance,keep,corporate governance,,29,HDFC;ICICI;SBI
+corporate social responsibility,keep,corporate social responsibility,,33,HDFC;ICICI;SBI
+corporate social responsibility activity,keep,corporate social responsibility activity,,17,HDFC;ICICI;SBI
+corporate social responsibility committee,keep,corporate social responsibility committee,,6,HDFC;ICICI;SBI
+corporate social responsibility fund,keep,corporate social responsibility fund,,5,HDFC;ICICI
+corporate social responsibility initiative,keep,corporate social responsibility initiative,,11,HDFC;ICICI;SBI
+corporate social responsibility policy,keep,corporate social responsibility policy,,14,HDFC;ICICI;SBI
+corporate social responsibility project,keep,corporate social responsibility project,,7,HDFC;ICICI
+corporate social responsibility rule,keep,corporate social responsibility rule,,9,HDFC;ICICI
+corrective action,keep,corrective action,,8,HDFC;ICICI;SBI
+corruption,keep,corruption,,12,HDFC;ICICI
+cost,keep,cost,,59,HDFC;ICICI;SBI
+counterparty credit risk,keep,counterparty credit risk,,4,HDFC;SBI
+country,keep,country,,66,HDFC;ICICI;SBI
+coverage,keep,coverage,,11,HDFC;ICICI
+credit,keep,credit,,41,HDFC;ICICI;SBI
+credit appetite memorandum,keep,credit appetite memorandum,,4,HDFC
+credit appraisal,keep,credit appraisal,,3,HDFC
+credit card,keep,credit card,,12,HDFC;ICICI;SBI
+credit facility,keep,credit facility,,6,HDFC;ICICI;SBI
+credit growth,keep,credit growth,,6,HDFC;ICICI;SBI
+credit guarantors,keep,credit guarantors,,2,HDFC
+credit risk,keep,credit risk,,24,HDFC;ICICI;SBI
+credit risk mitigant,keep,credit risk mitigant,,2,SBI
+credit support annex,keep,credit support annex,,6,HDFC;ICICI;SBI
+credit underwriting,keep,credit underwriting,,2,SBI
+criterion,keep,criterion,,25,HDFC;ICICI;SBI
+culture,keep,culture,,32,HDFC;ICICI;SBI
+currency,keep,currency,,10,HDFC;ICICI
+customer,keep,customer,,342,HDFC;ICICI;SBI
+customer appropriateness,keep,customer appropriateness,,2,SBI
+customer base,keep,customer base,,7,HDFC;SBI
+customer centric action,keep,customer centric action,,2,HDFC
+customer centric approach,keep,customer centric approach,,4,HDFC;ICICI
+customer centric ethos,keep,customer centric ethos,,2,ICICI;SBI
+customer centricity,keep,customer centricity,,8,HDFC;ICICI;SBI
+customer complaint,keep,customer complaint,,5,HDFC;ICICI
+customer convenience,keep,customer convenience,,5,HDFC;SBI
+customer datum,keep,customer datum,,7,HDFC;ICICI
+customer delight,keep,customer delight,,5,HDFC;ICICI
+customer effort score,keep,customer effort score,,5,SBI
+customer engagement,keep,customer engagement,,16,HDFC;ICICI;SBI
+customer expectation,keep,customer expectation,,5,HDFC;ICICI;SBI
+customer experience,keep,customer experience,,44,HDFC;ICICI;SBI
+customer feedback,keep,customer feedback,,8,HDFC;ICICI
+customer focus,keep,customer focus,,6,HDFC
+customer grievance,keep,customer grievance,,4,HDFC
+customer journey,keep,customer journey,,10,HDFC;ICICI
+customer lifecycle,keep,customer lifecycle,,2,HDFC;ICICI
+customer need,keep,customer need,,10,HDFC;ICICI;SBI
+customer onboarding,keep,customer onboarding,,3,HDFC;ICICI
+customer relationship,keep,customer relationship,,7,HDFC;ICICI
+customer satisfaction,keep,customer satisfaction,,6,HDFC;SBI
+customer segment,keep,customer segment,,12,HDFC;ICICI
+customer service,keep,customer service,,20,HDFC;ICICI;SBI
+customer service committee,keep,customer service committee,,6,HDFC;ICICI
+customer touchpoint,keep,customer touchpoint,,2,HDFC
+customer trust,keep,customer trust,,5,HDFC;ICICI
+cyber frauds,keep,cyber frauds,,2,HDFC;SBI
+cyber resilience,keep,cyber resilience,,2,HDFC
+cyber threat,keep,cyber threat,,9,HDFC;ICICI
+cybersecurity,keep,cybersecurity,,25,HDFC;ICICI;SBI
+data centre,keep,data centre,,8,HDFC;ICICI;SBI
+date,keep,date,,94,HDFC;ICICI;SBI
+datum,keep,datum,,31,HDFC;ICICI;SBI
+datum governance,keep,datum governance,,2,HDFC;ICICI
+datum security,keep,datum security,,3,HDFC
+debenture,keep,debenture,,14,HDFC;ICICI;SBI
+debt,keep,debt,,14,HDFC;ICICI;SBI
+debt security,keep,debt security,,8,HDFC;ICICI;SBI
+decade,keep,decade,,14,HDFC;ICICI;SBI
+decision,keep,decision,,12,HDFC;ICICI;SBI
+decision making,keep,decision making,,15,HDFC;ICICI;SBI
+declaration,keep,declaration,,8,HDFC;ICICI;SBI
+defence,keep,defence,,9,HDFC;ICICI
+deferred tax asset,keep,deferred tax asset,,5,ICICI;SBI
+defined benefit plan,keep,defined benefit plan,,7,HDFC;ICICI
+defined contribution plan,keep,defined contribution plan,,9,HDFC;ICICI;SBI
+department,keep,department,,9,HDFC;ICICI;SBI
+deposit,keep,deposit,,58,HDFC;ICICI;SBI
+deposit growth,keep,deposit growth,,5,HDFC;ICICI
+depository participant,keep,depository participant,,8,HDFC;ICICI;SBI
+depreciation,keep,depreciation,,10,HDFC;ICICI;SBI
+deputy managing director,keep,deputy managing director,,10,HDFC;SBI
+derivative,keep,derivative,,21,HDFC;ICICI;SBI
+derivative contract,keep,derivative contract,,20,HDFC;ICICI;SBI
+derivative transaction,keep,derivative transaction,,14,HDFC;ICICI;SBI
+design,keep,design,,10,HDFC;ICICI;SBI
+detail,keep,detail,,54,HDFC;ICICI;SBI
+development,keep,development,,32,HDFC;ICICI;SBI
+digital adoption,keep,digital adoption,,5,HDFC
+digital banking,keep,digital banking,,6,HDFC;ICICI;SBI
+digital banking units,keep,digital banking units,,14,HDFC;ICICI
+digital channel,keep,digital channel,,21,HDFC;ICICI;SBI
+digital footprint,keep,digital footprint,,3,HDFC;SBI
+digital fulfilment,keep,digital fulfilment,,3,HDFC
+digital innovation,keep,digital innovation,,6,HDFC;ICICI;SBI
+digital journey,keep,digital journey,,8,HDFC;ICICI
+digital offering,keep,digital offering,,8,HDFC;SBI
+digital onboarding,keep,digital onboarding,,2,HDFC;ICICI
+digital onboarding journey,keep,digital onboarding journey,,2,HDFC
+digital platform,keep,digital platform,,17,HDFC;ICICI
+digital public infrastructure,keep,digital public infrastructure,,5,ICICI
+digital solution,keep,digital solution,,5,HDFC;ICICI
+digital tool,keep,digital tool,,5,HDFC;ICICI
+digital transformation,keep,digital transformation,,10,HDFC;ICICI;SBI
+digitalisation,keep,digitalisation,,15,HDFC;SBI
+diminution,keep,diminution,,9,HDFC;ICICI;SBI
+direction,keep,direction,,15,HDFC;ICICI;SBI
+director,keep,director,,168,HDFC;ICICI;SBI
+disclosure,keep,disclosure,,28,HDFC;ICICI;SBI
+disclosure requirement,keep,disclosure requirement,,13,HDFC;ICICI;SBI
+discount,keep,discount,,19,HDFC;ICICI;SBI
+discussion,keep,discussion,,15,HDFC;ICICI;SBI
+diversified portfolio,keep,diversified portfolio,,2,HDFC;SBI
+diversity,keep,diversity,,13,HDFC;ICICI;SBI
+dividend,keep,dividend,,19,HDFC;ICICI;SBI
+document,keep,document,,10,HDFC;ICICI;SBI
+doorstep banking,keep,doorstep banking,,2,SBI
+doorstep banking service,keep,doorstep banking service,,3,HDFC;SBI
+dow jones sustainability index,keep,dow jones sustainability index,,2,ICICI
+ease,keep,ease,,10,HDFC;ICICI;SBI
+economic decision,keep,economic decision,,7,HDFC;ICICI;SBI
+economic growth,keep,economic growth,,8,HDFC;SBI
+economy,keep,economy,,12,HDFC;ICICI;SBI
+ecosystem,keep,ecosystem,,20,HDFC;ICICI
+education,keep,education,,16,HDFC;ICICI;SBI
+effect,keep,effect,,60,HDFC;ICICI;SBI
+effective risk management,keep,effective risk management,,5,HDFC
+effectiveness,keep,effectiveness,,28,HDFC;ICICI;SBI
+efficiency,keep,efficiency,,25,HDFC;ICICI;SBI
+effort,keep,effort,,39,HDFC;ICICI;SBI
+ehdfc limited,keep,ehdfc limited,,15,HDFC
+eligible employee,keep,eligible employee,,26,HDFC;ICICI;SBI
+emission,keep,emission,,13,HDFC;ICICI
+emphasis,keep,emphasis,,12,HDFC;ICICI;SBI
+employee,keep,employee,,310,HDFC;ICICI;SBI
+employee stock option,keep,employee stock option,,13,HDFC;ICICI
+employee stock option plan,keep,employee stock option plan,,11,HDFC
+employee welfare trust,keep,employee welfare trust,,6,HDFC
+employees provident fund,keep,employees provident fund,,4,HDFC;ICICI
+engagement,keep,engagement,,31,HDFC;ICICI;SBI
+enhanced customer experience,keep,enhanced customer experience,,6,HDFC;ICICI;SBI
+enterprise risk management,keep,enterprise risk management,,5,ICICI
+entire amount,keep,entire amount,,7,HDFC;ICICI
+entity,keep,entity,,79,HDFC;ICICI;SBI
+environment,keep,environment,,29,HDFC;ICICI;SBI
+environmental impact,keep,environmental impact,,10,HDFC;ICICI
+equity,keep,equity,,22,HDFC;ICICI;SBI
+equity share,keep,equity share,,44,HDFC;ICICI;SBI
+error,keep,error,,23,HDFC;ICICI;SBI
+erstwhile bank,keep,erstwhile bank,,4,ICICI
+erstwhile centurion bank,keep,erstwhile centurion bank,,2,HDFC
+erstwhile sangli bank,keep,erstwhile sangli bank,,2,ICICI
+esg,keep,esg,,15,HDFC
+esg agenda,keep,esg agenda,,4,HDFC
+esg apex council,keep,esg apex council,,3,HDFC
+esg committee,keep,esg committee,,14,HDFC
+esg disclosure,keep,esg disclosure,,3,HDFC
+esg framework,keep,esg framework,,3,HDFC
+esg function,keep,esg function,,2,HDFC
+esg kpi,keep,esg kpi,,2,HDFC
+esg performance,keep,esg performance,,2,HDFC
+esg principle,keep,esg principle,,4,HDFC
+esg priority,keep,esg priority,,3,HDFC
+esg risk,keep,esg risk,,3,HDFC
+esg risk management framework,keep,esg risk management framework,,5,HDFC
+esg strategy,keep,esg strategy,,4,HDFC
+esop reserve,keep,esop reserve,,2,ICICI
+ethic,keep,ethic,,15,HDFC;ICICI;SBI
+ethical requirement,keep,ethical requirement,,6,HDFC;ICICI;SBI
+euromoney private banking awards,instance,euromoney private banking awards,"proper name (ORG, 2 of 2 mentions)",2,HDFC
+evaluation,keep,evaluation,,14,HDFC;ICICI;SBI
+event,keep,event,,31,HDFC;ICICI;SBI
+excess provision,keep,excess provision,,7,HDFC;ICICI;SBI
+exchange,keep,exchange,,16,HDFC;ICICI;SBI
+execution,keep,execution,,12,HDFC;ICICI;SBI
+executive director,keep,executive director,,31,HDFC;ICICI;SBI
+exercise,keep,exercise,,19,HDFC;ICICI;SBI
+exercise period,keep,exercise period,,5,ICICI
+exercise price,keep,exercise price,,11,HDFC;ICICI
+expense,keep,expense,,34,HDFC;ICICI;SBI
+experience,keep,experience,,31,HDFC;ICICI;SBI
+expertise,keep,expertise,,14,HDFC;ICICI;SBI
+exposure,keep,exposure,,46,HDFC;ICICI;SBI
+extant regulatory guideline,keep,extant regulatory guideline,,2,HDFC
+external agency,keep,external agency,,8,HDFC;ICICI;SBI
+face value,keep,face value,,15,HDFC;ICICI;SBI
+facility,keep,facility,,16,HDFC;ICICI;SBI
+factor,keep,factor,,10,HDFC;SBI
+fair,keep,fair,,13,ICICI
+fair value,keep,fair value,,57,HDFC;ICICI;SBI
+fair value hierarchy viz,keep,fair value hierarchy viz,,3,HDFC;SBI
+farmer,keep,farmer,,21,HDFC;SBI
+fee,keep,fee,,16,HDFC;ICICI;SBI
+fee income,keep,fee income,,6,HDFC;ICICI;SBI
+feedback,keep,feedback,,20,HDFC;ICICI;SBI
+finance,keep,finance,,13,HDFC;SBI
+financed emission,keep,financed emission,,10,HDFC;ICICI
+financial asset,keep,financial asset,,9,HDFC;ICICI;SBI
+financial inclusion,keep,financial inclusion,,18,HDFC;ICICI;SBI
+financial institution,keep,financial institution,,17,HDFC;ICICI;SBI
+financial literacy,keep,financial literacy,,17,HDFC;ICICI;SBI
+financial market volatility,keep,financial market volatility,,4,HDFC
+financial reporting,keep,financial reporting,,8,HDFC;SBI
+financial reporting process,keep,financial reporting process,,5,HDFC;ICICI;SBI
+financial service,keep,financial service,,9,HDFC;ICICI;SBI
+financial statement,keep,financial statement,,25,HDFC;ICICI;SBI
+fixed asset,keep,fixed asset,,12,HDFC;ICICI;SBI
+fixed pay,keep,fixed pay,,20,HDFC;ICICI
+floating provision,keep,floating provision,,9,HDFC;ICICI
+focus,keep,focus,,56,HDFC;ICICI;SBI
+foreign exchange,keep,foreign exchange,,10,HDFC;ICICI
+foreign office,keep,foreign office,,11,SBI
+form,keep,form,,27,HDFC;ICICI;SBI
+foundation,keep,foundation,,11,HDFC;ICICI
+framework,keep,framework,,73,HDFC;ICICI;SBI
+fraud,keep,fraud,,41,HDFC;ICICI;SBI
+function,keep,function,,25,HDFC;ICICI;SBI
+functioning,keep,functioning,,8,HDFC;ICICI;SBI
+fund,keep,fund,,42,HDFC;ICICI;SBI
+fund manager,keep,fund manager,,5,HDFC
+funding,keep,funding,,9,HDFC;SBI
+future,keep,future,,20,HDFC;ICICI;SBI
+future growth,keep,future growth,,5,HDFC;ICICI
+future viability,keep,future viability,,8,HDFC;ICICI;SBI
+gain,keep,gain,,8,HDFC;ICICI;SBI
+genai,keep,genai,,12,HDFC
+general provision,keep,general provision,,5,HDFC;ICICI
+general reserve,keep,general reserve,,9,HDFC;ICICI;SBI
+geography,keep,geography,,10,HDFC;ICICI;SBI
+global growth,keep,global growth,,6,HDFC;SBI
+goal,keep,goal,,11,HDFC;ICICI
+going concern,keep,going concern,,7,HDFC;ICICI;SBI
+gold loan,keep,gold loan,,9,HDFC;ICICI;SBI
+good practice,keep,good practice,,9,HDFC;ICICI;SBI
+governance,keep,governance,,39,HDFC;ICICI;SBI
+governance framework,keep,governance framework,,7,HDFC;ICICI
+government,keep,government,,47,HDFC;ICICI;SBI
+government security,keep,government security,,12,HDFC;ICICI;SBI
+graded manner,keep,graded manner,,6,ICICI
+grant,keep,grant,,40,HDFC;ICICI
+grant date,keep,grant date,,7,HDFC;ICICI
+gratuity liability,keep,gratuity liability,,3,ICICI
+grievance,keep,grievance,,12,HDFC;ICICI
+gross non performing asset,keep,gross non performing asset,,7,HDFC;ICICI
+gross npa,merge,gross non performing asset,abbreviation: NPA = non performing asset (65% of definitions),4,HDFC;ICICI;SBI
+gross premium valuation method,keep,gross premium valuation method,,5,HDFC
+group,keep,group,,87,HDFC;ICICI;SBI
+group chief risk officer,keep,group chief risk officer,,9,HDFC;ICICI;SBI
+group entity,keep,group entity,,11,HDFC;ICICI;SBI
+group risk management committee,keep,group risk management committee,,11,HDFC;ICICI
+growth,keep,growth,,73,HDFC;ICICI;SBI
+guarantee,keep,guarantee,,14,HDFC;ICICI;SBI
+guidance,keep,guidance,,16,HDFC;ICICI;SBI
+guidance note,keep,guidance note,,15,HDFC;ICICI;SBI
+guideline,keep,guideline,,35,HDFC;ICICI;SBI
+guiding principle,keep,guiding principle,,7,HDFC;ICICI
+health,keep,health,,13,HDFC;ICICI;SBI
+healthcare,keep,healthcare,,13,HDFC;ICICI
+healthy capital adequacy,keep,healthy capital adequacy,,2,ICICI
+hedged item,keep,hedged item,,12,HDFC;ICICI;SBI
+hedging instrument,keep,hedging instrument,,9,HDFC;SBI
+held to maturity,keep,held to maturity,,10,HDFC;ICICI;SBI
+hereinafter,noise,,adverbial expression,7,HDFC;ICICI
+high level,keep,high level,,15,HDFC;ICICI;SBI
+high net worth,keep,high net worth,,5,HDFC
+high standard,keep,high standard,,11,HDFC;ICICI
+high trading volume,keep,high trading volume,,5,HDFC;ICICI
+historical cost,keep,historical cost,,6,HDFC;ICICI
+holistic rural development programme,keep,holistic rural development programme,,9,HDFC
+home loan,keep,home loan,,8,HDFC;ICICI;SBI
+host country regulation,keep,host country regulation,,8,ICICI
+house,keep,house,,10,HDFC;SBI
+human capital,keep,human capital,,8,HDFC;ICICI;SBI
+human right,keep,human right,,8,HDFC;ICICI
+identification,keep,identification,,19,HDFC;ICICI;SBI
+identified sustainability information,keep,identified sustainability information,,6,ICICI
+ifsc banking unit,keep,ifsc banking unit,,9,HDFC;ICICI
+impact,keep,impact,,47,HDFC;ICICI;SBI
+impairment,keep,impairment,,10,HDFC;ICICI;SBI
+implementation,keep,implementation,,46,HDFC;ICICI;SBI
+importance,keep,importance,,16,HDFC;ICICI;SBI
+improvement,keep,improvement,,17,HDFC;ICICI;SBI
+inception,keep,inception,,24,HDFC;ICICI;SBI
+inclusion,keep,inclusion,,20,HDFC;ICICI;SBI
+inclusive growth,keep,inclusive growth,,11,HDFC;ICICI
+income,keep,income,,53,HDFC;ICICI;SBI
+increase,keep,increase,,28,HDFC;ICICI;SBI
+incremental home loan customer,keep,incremental home loan customer,,2,HDFC
+independence,keep,independence,,17,HDFC;ICICI;SBI
+independent director,keep,independent director,,44,HDFC;ICICI;SBI
+indian economy,keep,indian economy,,10,HDFC;ICICI;SBI
+indian institute,keep,indian institute,,11,HDFC;ICICI;SBI
+individual,keep,individual,,27,HDFC;ICICI;SBI
+industry,keep,industry,,22,HDFC;ICICI;SBI
+inflation,keep,inflation,,12,HDFC;ICICI;SBI
+information,keep,information,,72,HDFC;ICICI;SBI
+information security,keep,information security,,12,HDFC;ICICI
+information security group,keep,information security group,,8,HDFC;ICICI
+information technology,keep,information technology,,7,HDFC;ICICI;SBI
+infrastructure,keep,infrastructure,,19,HDFC;ICICI;SBI
+initiative,keep,initiative,,106,HDFC;ICICI;SBI
+innovation,keep,innovation,,22,HDFC;ICICI;SBI
+input,keep,input,,16,HDFC;ICICI
+insight,keep,insight,,20,HDFC;ICICI;SBI
+instance,keep,instance,,16,HDFC;ICICI
+institute,keep,institute,,10,HDFC;SBI
+institution,keep,institution,,13,HDFC;ICICI;SBI
+institutional shareholder,keep,institutional shareholder,,4,HDFC;ICICI;SBI
+instrument,keep,instrument,,19,HDFC;ICICI;SBI
+insurance,keep,insurance,,12,HDFC;SBI
+insurance company,keep,insurance company,,13,HDFC;ICICI;SBI
+insurance subsidiary,keep,insurance subsidiary,,10,HDFC;ICICI
+integral part,keep,integral part,,10,HDFC;ICICI;SBI
+integrated annual report,keep,integrated annual report,,8,HDFC
+integration,keep,integration,,18,HDFC;ICICI;SBI
+integrity,keep,integrity,,21,HDFC;ICICI;SBI
+inter alia,noise,,adverbial expression,16,HDFC;ICICI;SBI
+interactive voice response,keep,interactive voice response,,7,HDFC;ICICI
+interest,keep,interest,,60,HDFC;ICICI;SBI
+interest capitalization,keep,interest capitalization,,2,HDFC
+interest expense,keep,interest expense,,5,HDFC;ICICI;SBI
+interest income,keep,interest income,,9,HDFC;ICICI;SBI
+interest payment,keep,interest payment,,8,HDFC;ICICI
+interest rate,keep,interest rate,,21,HDFC;ICICI;SBI
+interest rate derivative,keep,interest rate derivative,,5,ICICI;SBI
+interest rate risk,keep,interest rate risk,,10,HDFC;ICICI;SBI
+interest rate swap,keep,interest rate swap,,5,ICICI;SBI
+internal audit,keep,internal audit,,5,HDFC;ICICI;SBI
+internal audit function,keep,internal audit function,,5,HDFC;ICICI;SBI
+internal audit group,keep,internal audit group,,7,ICICI
+internal control,keep,internal control,,23,HDFC;ICICI;SBI
+internal financial control,keep,internal financial control,,27,HDFC;ICICI;SBI
+international banking,keep,international banking,,5,SBI
+international banking group,keep,international banking group,,5,SBI
+internet banking,keep,internet banking,,6,ICICI
+intrinsic value method,keep,intrinsic value method,,8,HDFC;ICICI
+investment,keep,investment,,125,HDFC;ICICI;SBI
+investment fluctuation reserve,keep,investment fluctuation reserve,,4,ICICI
+investment portfolio,keep,investment portfolio,,6,HDFC;ICICI;SBI
+investor,keep,investor,,24,HDFC;ICICI;SBI
+issue,keep,issue,,21,HDFC;ICICI;SBI
+job band,keep,job band,,10,HDFC
+joint venture,keep,joint venture,,15,HDFC;ICICI;SBI
+journey,keep,journey,,29,HDFC;ICICI
+kaizad bharucha,instance,kaizad bharucha,"proper name (PERSON, 8 of 8 mentions)",8,HDFC
+key managerial personnel,keep,key managerial personnel,,7,HDFC;ICICI
+kisan credit card,instance,kisan credit card,"proper name (ORG, 3 of 4 mentions)",4,HDFC;ICICI;SBI
+know your customer,keep,know your customer,,8,HDFC;ICICI;SBI
+knowledge,keep,knowledge,,16,HDFC;ICICI;SBI
+large value frauds,keep,large value frauds,,2,SBI
+late balance sheet,keep,late balance sheet,,5,HDFC;ICICI;SBI
+law,keep,law,,16,HDFC;ICICI;SBI
+leadership,keep,leadership,,18,HDFC;ICICI;SBI
+learning,keep,learning,,12,HDFC;ICICI;SBI
+lease term,keep,lease term,,5,HDFC;SBI
+lending,keep,lending,,6,HDFC;ICICI;SBI
+lending portfolio,keep,lending portfolio,,5,HDFC;ICICI
+letter,keep,letter,,28,HDFC;ICICI;SBI
+liability,keep,liability,,78,HDFC;ICICI;SBI
+life,keep,life,,23,HDFC;ICICI;SBI
+limit,keep,limit,,13,HDFC;ICICI;SBI
+liquidity,keep,liquidity,,14,HDFC;ICICI
+liquidity adjustment facility,keep,liquidity adjustment facility,,12,ICICI;SBI
+liquidity characteristic,keep,liquidity characteristic,,2,SBI
+liquidity condition,keep,liquidity condition,,2,ICICI;SBI
+liquidity coverage ratio,keep,liquidity coverage ratio,,17,HDFC;ICICI;SBI
+liquidity management,keep,liquidity management,,2,SBI
+liquidity need,keep,liquidity need,,4,HDFC;SBI
+liquidity position,keep,liquidity position,,4,HDFC;SBI
+liquidity requirement,keep,liquidity requirement,,3,HDFC
+liquidity risk,keep,liquidity risk,,7,HDFC;ICICI;SBI
+listing regulations,keep,listing regulations,,25,HDFC;ICICI;SBI
+livelihood,keep,livelihood,,14,HDFC;ICICI;SBI
+loan,keep,loan,,68,HDFC;ICICI;SBI
+loan asset,keep,loan asset,,5,HDFC;SBI
+loan portfolio,keep,loan portfolio,,7,HDFC;ICICI;SBI
+loan syndication,keep,loan syndication,,2,HDFC;SBI
+local regulation,keep,local regulation,,5,HDFC;SBI
+location,keep,location,,24,HDFC;ICICI;SBI
+long term value,keep,long term value,,9,HDFC;ICICI;SBI
+loss,keep,loss,,54,HDFC;ICICI;SBI
+loss account,keep,loss account,,51,HDFC;ICICI;SBI
+low carbon economy,keep,low carbon economy,,7,HDFC;ICICI
+machine learning,keep,machine learning,,9,HDFC;ICICI
+maintenance,keep,maintenance,,9,HDFC;ICICI;SBI
+management,keep,management,,88,HDFC;ICICI;SBI
+managing director,keep,managing director,,27,HDFC;ICICI;SBI
+manner,keep,manner,,11,HDFC;ICICI;SBI
+market,keep,market,,41,HDFC;ICICI;SBI
+market fluctuation,keep,market fluctuation,,2,HDFC
+market leader,keep,market leader,,5,HDFC;SBI
+market repurchase transaction,keep,market repurchase transaction,,2,ICICI
+market risk,keep,market risk,,12,HDFC;ICICI;SBI
+market share,keep,market share,,13,HDFC;SBI
+market value,keep,market value,,14,HDFC;SBI
+market value of equity,keep,market value of equity,,5,HDFC;SBI
+material misstatement,keep,material misstatement,,27,HDFC;ICICI;SBI
+material related party transaction,keep,material related party transaction,,10,HDFC;ICICI
+material respect,keep,material respect,,6,HDFC;ICICI;SBI
+material risk,keep,material risk,,8,HDFC;ICICI
+material risk taker,keep,material risk taker,,15,HDFC
+material topic,keep,material topic,,8,HDFC;ICICI
+material uncertainty,keep,material uncertainty,,6,HDFC;ICICI;SBI
+matter,keep,matter,,39,HDFC;ICICI;SBI
+maturity,keep,maturity,,17,HDFC;ICICI;SBI
+measure,keep,measure,,19,HDFC;ICICI;SBI
+mechanism,keep,mechanism,,16,HDFC;ICICI;SBI
+meeting,keep,meeting,,60,HDFC;ICICI;SBI
+member,keep,member,,65,HDFC;ICICI;SBI
+merchant,keep,merchant,,11,HDFC;ICICI;SBI
+merger,keep,merger,,32,HDFC;ICICI;SBI
+method,keep,method,,10,HDFC;ICICI;SBI
+ministry,keep,ministry,,13,HDFC;ICICI;SBI
+minute,keep,minute,,10,HDFC;SBI
+miscellaneous provisions act,keep,miscellaneous provisions act,,6,HDFC;ICICI
+mitigation,keep,mitigation,,8,HDFC;ICICI;SBI
+monetary policy committee,keep,monetary policy committee,,7,ICICI
+money,keep,money,,12,HDFC;ICICI;SBI
+monitoring,keep,monitoring,,30,HDFC;ICICI;SBI
+msme,keep,msme,,17,HDFC;SBI
+multi tier cropping,keep,multi tier cropping,,2,HDFC
+multiple channel,keep,multiple channel,,8,HDFC;ICICI;SBI
+mumbai,instance,mumbai,"proper name (GPE, 20 of 21 mentions)",26,HDFC;ICICI;SBI
+mutual fund,keep,mutual fund,,18,HDFC;ICICI;SBI
+national stock exchange,instance,national stock exchange,"proper name (ORG, 8 of 8 mentions)",8,ICICI;SBI
+nature,keep,nature,,39,HDFC;ICICI;SBI
+necessary provision thereon,noise,,adverbial expression,2,HDFC
+need,keep,need,,39,HDFC;ICICI;SBI
+net,keep,net,,27,HDFC;ICICI;SBI
+net asset value,keep,net asset value,,14,HDFC;ICICI;SBI
+net book value,keep,net book value,,5,SBI
+net interest income,keep,net interest income,,9,HDFC;ICICI;SBI
+net interest margin,keep,net interest margin,,7,HDFC;ICICI;SBI
+net npa,keep,net npa,,2,HDFC;SBI
+net profit,keep,net profit,,7,HDFC;ICICI;SBI
+net promoter score,keep,net promoter score,,9,HDFC;ICICI;SBI
+net stable funding ratio,keep,net stable funding ratio,,13,HDFC;SBI
+net worth,keep,net worth,,5,HDFC;ICICI;SBI
+new digital onboarding platform,keep,new digital onboarding platform,,2,ICICI
+new york stock exchange,instance,new york stock exchange,"proper name (ORG, 8 of 8 mentions)",9,HDFC;ICICI
+nomination and remuneration committee,keep,nomination and remuneration committee,,50,HDFC;SBI
+non banking finance company,keep,non banking finance company,,7,HDFC
+non banking financial company,merge,non banking finance company,same phrase with a derived word form,5,HDFC;ICICI;SBI
+non contractual asset,keep,non contractual asset,,3,HDFC;SBI
+non convertible debenture,keep,non convertible debenture,,2,ICICI
+non cooperative borrower,keep,non cooperative borrower,,3,HDFC;ICICI
+non deliverable option,keep,non deliverable option,,2,SBI
+non executive director,keep,non executive director,,5,HDFC;ICICI
+non executive directors,merge,non executive director,plural of an existing concept,16,HDFC;ICICI;SBI
+non performing advance,keep,non performing advance,,8,HDFC;ICICI
+non performing asset,keep,non performing asset,,19,HDFC;ICICI;SBI
+non performing investment,keep,non performing investment,,26,HDFC;ICICI;SBI
+non performing loan,keep,non performing loan,,6,ICICI
+non proportional reinsurance cost,keep,non proportional reinsurance cost,,2,SBI
+norm,keep,norm,,6,HDFC;SBI
+normal banking business,keep,normal banking business,,5,HDFC;ICICI
+normal course,keep,normal course,,6,HDFC;ICICI;SBI
+note,keep,note,,19,HDFC;ICICI
+notice,keep,notice,,13,HDFC;ICICI
+npa,merge,non performing asset,abbreviation: NPA = non performing asset (65% of definitions),52,HDFC;ICICI;SBI
+nps,keep,nps,"ambiguous abbreviation, best expansion 'net promoter score' has only 39%: not merged",20,HDFC;ICICI;SBI
+nri customer,keep,nri customer,,3,ICICI;SBI
+objective,keep,objective,,38,HDFC;ICICI;SBI
+obligation,keep,obligation,,22,HDFC;ICICI;SBI
+office,keep,office,,32,HDFC;ICICI;SBI
+offshore banking unit,keep,offshore banking unit,,6,HDFC;ICICI
+ongoing basis,keep,ongoing basis,,13,HDFC;ICICI;SBI
+operating effectiveness,keep,operating effectiveness,,8,HDFC;ICICI;SBI
+operation,keep,operation,,103,HDFC;ICICI;SBI
+operational efficiency,keep,operational efficiency,,19,HDFC;ICICI;SBI
+operational resilience,keep,operational resilience,,10,HDFC;ICICI
+operational risk,keep,operational risk,,15,HDFC;ICICI;SBI
+opinion,keep,opinion,,57,HDFC;ICICI;SBI
+opportunity,keep,opportunity,,57,HDFC;ICICI;SBI
+option,keep,option,,53,HDFC;ICICI;SBI
+organisation,keep,organisation,,23,HDFC;ICICI;SBI
+outstanding balance,keep,outstanding balance,,8,HDFC;SBI
+overall cyber security posture,keep,overall cyber security posture,,2,HDFC
+overseas branch,keep,overseas branch,,21,HDFC;ICICI
+overseas location,keep,overseas location,,6,HDFC;ICICI
+oversight,keep,oversight,,19,HDFC;ICICI;SBI
+owned subsidiary,keep,owned subsidiary,,9,HDFC;ICICI;SBI
+parameter,keep,parameter,,10,HDFC;SBI
+parivartan,instance,parivartan,"proper name (name of unclear type, 25 of 25 mentions)",24,HDFC
+participation,keep,participation,,13,HDFC;ICICI;SBI
+partner,keep,partner,,17,HDFC;ICICI
+partnership,keep,partnership,,22,HDFC;ICICI;SBI
+party,keep,party,,11,HDFC;ICICI
+payment,keep,payment,,39,HDFC;ICICI;SBI
+payzapp,instance,payzapp,"proper name (ORG, 13 of 13 mentions)",13,HDFC
+penalty,keep,penalty,,14,HDFC;ICICI;SBI
+pension,keep,pension,,10,HDFC;ICICI;SBI
+pension fund manager,keep,pension fund manager,,6,SBI
+performance,keep,performance,,55,HDFC;ICICI;SBI
+performance rating,keep,performance rating,,8,HDFC
+period,keep,period,,113,HDFC;ICICI;SBI
+person,keep,person,,23,HDFC;ICICI;SBI
+personal loan,keep,personal loan,,5,HDFC;ICICI;SBI
+physical form,keep,physical form,,7,HDFC;ICICI;SBI
+pillar,keep,pillar,,15,HDFC;ICICI
+place,noise,,used mainly inside fixed phrases,71,HDFC;ICICI;SBI
+plan,keep,plan,,20,HDFC;ICICI;SBI
+platform,keep,platform,,58,HDFC;ICICI;SBI
+pmjdy account opening,keep,pmjdy account opening,,2,SBI
+policy,keep,policy,,120,HDFC;ICICI;SBI
+policy rate,keep,policy rate,,11,HDFC;ICICI;SBI
+portfolio,keep,portfolio,,30,HDFC;ICICI;SBI
+portfolio diversification,keep,portfolio diversification,,3,HDFC;ICICI;SBI
+position,keep,position,,19,HDFC;ICICI;SBI
+possible slippage,keep,possible slippage,,3,HDFC
+postal ballot,keep,postal ballot,,7,HDFC;ICICI
+power,keep,power,,16,HDFC;ICICI;SBI
+practice,keep,practice,,16,HDFC;ICICI;SBI
+preference share,keep,preference share,,8,HDFC;SBI
+premise,keep,premise,,24,HDFC;ICICI;SBI
+premium,keep,premium,,48,HDFC;ICICI;SBI
+premium income,keep,premium income,,5,ICICI;SBI
+presence,keep,presence,,15,HDFC;ICICI;SBI
+price,keep,price,,11,HDFC;ICICI;SBI
+principal,keep,principal,,8,HDFC;ICICI;SBI
+principle,keep,principle,,38,HDFC;ICICI;SBI
+priority sector lending,keep,priority sector lending,,5,HDFC
+priority sector lending certificate,keep,priority sector lending certificate,,5,HDFC;ICICI
+pristine asset quality,keep,pristine asset quality,,2,HDFC
+private equity,keep,private equity,,5,HDFC;ICICI;SBI
+private investment,keep,private investment,,5,HDFC;SBI
+procedure,keep,procedure,,55,HDFC;ICICI;SBI
+process,keep,process,,104,HDFC;ICICI;SBI
+product,keep,product,,101,HDFC;ICICI;SBI
+product offering,keep,product offering,,8,HDFC;ICICI
+productivity,keep,productivity,,12,HDFC;ICICI;SBI
+professional judgment,keep,professional judgment,,6,HDFC;ICICI;SBI
+profit,keep,profit,,58,HDFC;ICICI;SBI
+profit and loss account,keep,profit and loss account,,48,HDFC;ICICI;SBI
+profitability,keep,profitability,,17,HDFC;ICICI;SBI
+program,merge,programme,spelling variant or exact WordNet synonym,15,HDFC;ICICI;SBI
+programme,keep,programme,,23,HDFC;ICICI;SBI
+progress,keep,progress,,18,HDFC;ICICI;SBI
+project,keep,project,,34,HDFC;ICICI;SBI
+projected unit credit method,keep,projected unit credit method,,6,HDFC;ICICI;SBI
+pronged strategy,keep,pronged strategy,,2,HDFC
+protection,keep,protection,,10,HDFC;ICICI;SBI
+provident fund,keep,provident fund,,9,HDFC;ICICI;SBI
+provident fund balance,keep,provident fund balance,,4,ICICI;SBI
+provident fund scheme,keep,provident fund scheme,,2,SBI
+provision,keep,provision,,130,HDFC;ICICI;SBI
+provisioning,keep,provisioning,,13,HDFC;ICICI;SBI
+prudent risk management,keep,prudent risk management,,6,HDFC;ICICI;SBI
+prudent risk taking,keep,prudent risk taking,,5,HDFC;ICICI
+public disclosure,keep,public disclosure,,7,HDFC;ICICI;SBI
+purchase,keep,purchase,,11,HDFC;ICICI;SBI
+purpose,keep,purpose,,44,HDFC;ICICI;SBI
+qualification,keep,qualification,,6,HDFC;ICICI
+quality,keep,quality,,16,HDFC;ICICI;SBI
+quantum,keep,quantum,,9,HDFC;ICICI
+range,noise,,measure or partitive noun,18,HDFC;ICICI;SBI
+rate,keep,rate,,15,HDFC;ICICI;SBI
+ratio,keep,ratio,,9,HDFC;ICICI;SBI
+reach,keep,reach,,14,HDFC;ICICI
+realisation basis,keep,realisation basis,,5,SBI
+reasonable assurance,keep,reasonable assurance,,21,HDFC;ICICI;SBI
+receipt,keep,receipt,,21,HDFC;ICICI;SBI
+recommendation,keep,recommendation,,12,HDFC;ICICI
+record,keep,record,,11,HDFC;ICICI;SBI
+recovery,keep,recovery,,23,HDFC;ICICI;SBI
+reduction,keep,reduction,,9,HDFC;ICICI;SBI
+reference,noise,,used mainly inside fixed phrases,45,HDFC;ICICI;SBI
+regional provident fund commissioner,keep,regional provident fund commissioner,,2,ICICI
+regulation,keep,regulation,,78,HDFC;ICICI;SBI
+regulator,keep,regulator,,30,HDFC;ICICI;SBI
+regulatory body,keep,regulatory body,,5,HDFC
+regulatory compliance,keep,regulatory compliance,,17,HDFC;ICICI;SBI
+regulatory compliance stakeholder relationship,keep,regulatory compliance stakeholder relationship,,2,ICICI
+regulatory expectation,keep,regulatory expectation,,6,HDFC;ICICI
+regulatory framework,keep,regulatory framework,,5,HDFC
+regulatory guideline,keep,regulatory guideline,,14,HDFC;ICICI;SBI
+regulatory requirement,keep,regulatory requirement,,14,HDFC;ICICI;SBI
+regulatory standard,keep,regulatory standard,,6,HDFC;ICICI;SBI
+reinsurance,keep,reinsurance,,14,ICICI;SBI
+related party transaction,keep,related party transaction,,23,HDFC;ICICI
+relation,noise,,used mainly inside fixed phrases,10,HDFC;ICICI;SBI
+relationship,keep,relationship,,14,HDFC;ICICI;SBI
+relationship manager,keep,relationship manager,,12,HDFC;ICICI;SBI
+reliability,keep,reliability,,12,HDFC;ICICI
+remaining period,keep,remaining period,,7,ICICI;SBI
+remuneration,keep,remuneration,,22,HDFC;ICICI;SBI
+remuneration policy,keep,remuneration policy,,7,HDFC;ICICI
+renewable energy,keep,renewable energy,,8,HDFC;ICICI;SBI
+report,keep,report,,54,HDFC;ICICI;SBI
+reporting,keep,reporting,,17,HDFC;ICICI;SBI
+reporting bank,keep,reporting bank,"the reporting bank; replaced by SBI, ICICI or HDFC in every assertion",1940,HDFC;ICICI;SBI
+reporting date,keep,reporting date,,7,HDFC;ICICI
+requirement,keep,requirement,,29,HDFC;ICICI;SBI
+requisite approval,keep,requisite approval,,5,HDFC;ICICI
+reserve,keep,reserve,,14,HDFC;ICICI;SBI
+reserve bank of india,instance,reserve bank of india,"proper name (ORG, 160 of 161 mentions)",162,HDFC;ICICI;SBI
+resilience,keep,resilience,,40,HDFC;ICICI;SBI
+resilient balance sheet,keep,resilient balance sheet,,4,ICICI
+resolution,keep,resolution,,19,HDFC;ICICI;SBI
+resource,keep,resource,,11,HDFC;ICICI;SBI
+respective shareholder,keep,respective shareholder,,5,ICICI
+response,keep,response,,18,HDFC;ICICI;SBI
+responsibility,keep,responsibility,,58,HDFC;ICICI;SBI
+restricted stock units,keep,restricted stock units,,7,HDFC
+result,keep,result,,24,HDFC;ICICI;SBI
+retail banking,keep,retail banking,,7,HDFC;ICICI;SBI
+retail customer,keep,retail customer,,6,HDFC;SBI
+retail loan,keep,retail loan,,5,HDFC;ICICI
+return,keep,return,,15,HDFC;ICICI;SBI
+revaluation reserve,keep,revaluation reserve,,4,ICICI;SBI
+revenue,keep,revenue,,20,HDFC;ICICI;SBI
+reverse repo,keep,reverse repo,,8,HDFC;SBI
+review,keep,review,,36,HDFC;ICICI;SBI
+reward,keep,reward,,14,HDFC;ICICI;SBI
+right,keep,right,,14,HDFC;ICICI;SBI
+risk,keep,risk,,217,HDFC;ICICI;SBI
+risk and compliance culture,keep,risk and compliance culture,,5,ICICI
+risk appetite,keep,risk appetite,,8,HDFC;ICICI
+risk appetite framework,keep,risk appetite framework,,8,HDFC;ICICI
+risk assessment,keep,risk assessment,,6,HDFC;ICICI;SBI
+risk category,keep,risk category,,7,HDFC;ICICI
+risk committee,keep,risk committee,,8,ICICI
+risk dashboard,keep,risk dashboard,,2,ICICI
+risk management,keep,risk management,,29,HDFC;ICICI;SBI
+risk management committee,keep,risk management committee,,12,SBI
+risk management framework,keep,risk management framework,,12,HDFC;ICICI
+risk management group,keep,risk management group,,15,HDFC;ICICI
+risk management policy,keep,risk management policy,,5,HDFC;ICICI
+risk management practice,keep,risk management practice,,5,HDFC;SBI
+risk mitigation,keep,risk mitigation,,2,HDFC;SBI
+risk mitigation measure,keep,risk mitigation measure,,2,SBI
+role,keep,role,,30,HDFC;ICICI;SBI
+rpmc,keep,rpmc,"ambiguous abbreviation, best expansion 'risk policy monitoring committee' has only 50%: not merged",10,HDFC
+rule,keep,rule,,26,HDFC;ICICI;SBI
+rural customer,keep,rural customer,,6,HDFC
+safety,keep,safety,,14,HDFC;ICICI;SBI
+sale,keep,sale,,45,HDFC;ICICI;SBI
+scalability,keep,scalability,,17,HDFC;ICICI;SBI
+scale,keep,scale,,24,HDFC;ICICI;SBI
+scheme,keep,scheme,,53,HDFC;ICICI;SBI
+scope,keep,scope,,25,HDFC;ICICI;SBI
+scope 2 emission,keep,scope 2 emission,,6,HDFC;ICICI
+seamless banking,keep,seamless banking,,2,HDFC
+seamless banking experience,keep,seamless banking experience,,2,HDFC;ICICI
+seamless customer experience,keep,seamless customer experience,,3,ICICI
+sebi,instance,sebi,"proper name (ORG, 7 of 8 mentions)",13,SBI
+secretarial audit,keep,secretarial audit,,8,HDFC;ICICI;SBI
+secretarial audit report,keep,secretarial audit report,,11,HDFC;ICICI;SBI
+secretarial record,keep,secretarial record,,8,HDFC;SBI
+sector,keep,sector,,22,HDFC;ICICI;SBI
+security,keep,security,,72,HDFC;ICICI;SBI
+security orchestration,keep,security orchestration,,2,HDFC
+security receipt,keep,security receipt,,15,HDFC;ICICI;SBI
+segment,keep,segment,,38,HDFC;ICICI;SBI
+self help group,keep,self help group,,10,HDFC;ICICI
+senior management,keep,senior management,,22,HDFC;ICICI
+service,keep,service,,136,HDFC;ICICI;SBI
+service first culture,keep,service first culture,,6,HDFC
+session,keep,session,,10,HDFC;ICICI;SBI
+share,keep,share,,36,HDFC;ICICI;SBI
+share linked instrument,keep,share linked instrument,,13,HDFC;ICICI
+shareholder,keep,shareholder,,47,HDFC;ICICI;SBI
+simplicity,keep,simplicity,,10,HDFC;ICICI
+sitting fee,keep,sitting fee,,16,HDFC;ICICI;SBI
+skill,keep,skill,,20,HDFC;ICICI;SBI
+skill development,keep,skill development,,7,HDFC;ICICI
+slr investment,keep,slr investment,,2,SBI
+small and marginal farmer,keep,small and marginal farmer,,7,HDFC
+society,keep,society,,13,HDFC;ICICI
+solution,keep,solution,,21,HDFC;ICICI
+specialised branch,keep,specialised branch,,2,SBI
+specific provision,keep,specific provision,,10,HDFC;ICICI
+specified period,keep,specified period,,8,HDFC;ICICI
+staff,keep,staff,,8,HDFC;ICICI;SBI
+stakeholder,keep,stakeholder,,68,HDFC;ICICI;SBI
+standalone balance sheet,keep,standalone balance sheet,,2,HDFC;ICICI
+standalone financial statement,keep,standalone financial statement,,53,HDFC;ICICI;SBI
+standalone profit,keep,standalone profit,,2,HDFC;ICICI
+standard,keep,standard,,29,HDFC;ICICI;SBI
+standard asset,keep,standard asset,,8,HDFC;ICICI;SBI
+standing committee,keep,standing committee,,5,HDFC;ICICI
+standing liquidity facility,keep,standing liquidity facility,,2,ICICI
+state,keep,state,,22,HDFC;ICICI;SBI
+state bank of india,instance,state bank of india,"proper name (ORG, 47 of 47 mentions)",45,SBI
+statutory auditor,keep,statutory auditor,,8,HDFC;ICICI;SBI
+statutory liquidity ratio,keep,statutory liquidity ratio,,3,HDFC;ICICI
+statutory liquidity ratio security,keep,statutory liquidity ratio security,,4,HDFC;ICICI
+step,keep,step,,11,HDFC;ICICI;SBI
+stock exchange,keep,stock exchange,,18,HDFC;ICICI;SBI
+stock option,keep,stock option,,14,HDFC;ICICI
+straight line basis,keep,straight line basis,,19,HDFC;ICICI;SBI
+strategic investment,keep,strategic investment,,5,HDFC;SBI
+strategy,keep,strategy,,36,HDFC;ICICI;SBI
+strength,keep,strength,,11,HDFC;ICICI;SBI
+stress testing,keep,stress testing,,9,HDFC;ICICI
+stressed assets resolution group,keep,stressed assets resolution group,,9,SBI
+subsidiary,keep,subsidiary,,94,HDFC;ICICI;SBI
+subsidiary company,keep,subsidiary company,,8,HDFC
+succession planning,keep,succession planning,,11,HDFC;ICICI;SBI
+sufficient liquidity,keep,sufficient liquidity,,2,ICICI;SBI
+superannuation fund,keep,superannuation fund,,6,ICICI
+support,keep,support,,30,HDFC;ICICI;SBI
+surplus,keep,surplus,,7,HDFC;ICICI
+sustainability,keep,sustainability,,36,HDFC;ICICI;SBI
+sustainability goal,keep,sustainability goal,,5,HDFC;ICICI
+sustainable growth,keep,sustainable growth,,8,HDFC;ICICI;SBI
+synergy,keep,synergy,,10,HDFC;ICICI;SBI
+system,keep,system,,53,HDFC;ICICI;SBI
+systemic liquidity,keep,systemic liquidity,,2,ICICI
+talent,keep,talent,,10,HDFC;ICICI
+tax,keep,tax,,23,HDFC;ICICI;SBI
+team,keep,team,,35,HDFC;ICICI;SBI
+technology,keep,technology,,62,HDFC;ICICI;SBI
+term loan,keep,term loan,,5,HDFC;ICICI;SBI
+time director,keep,time director,,27,HDFC;ICICI;SBI
+tool,keep,tool,,15,HDFC;ICICI
+total asset,keep,total asset,,7,HDFC;ICICI
+total deposit,keep,total deposit,,5,HDFC;SBI
+total net cash outflow,keep,total net cash outflow,,2,HDFC;SBI
+total variable pay,keep,total variable pay,,5,HDFC;ICICI
+trade,keep,trade,,13,HDFC;ICICI;SBI
+trade credit,keep,trade credit,,5,HDFC;SBI
+trade finance,keep,trade finance,,9,HDFC;ICICI;SBI
+trading,keep,trading,,17,HDFC;ICICI;SBI
+training,keep,training,,11,HDFC;ICICI;SBI
+transaction,keep,transaction,,64,HDFC;ICICI;SBI
+transfer,keep,transfer,,13,HDFC;ICICI;SBI
+transition,keep,transition,,12,HDFC;ICICI;SBI
+transparency,keep,transparency,,25,HDFC;ICICI;SBI
+treasury,keep,treasury,,13,HDFC;ICICI
+trust,keep,trust,,32,HDFC;ICICI;SBI
+trustee,keep,trustee,,18,HDFC;ICICI;SBI
+unallocable asset,keep,unallocable asset,,2,HDFC
+unclaimed dividend,keep,unclaimed dividend,,2,HDFC;SBI
+understanding,keep,understanding,,15,HDFC;ICICI;SBI
+unforeseen performance risk,keep,unforeseen performance risk,,2,HDFC
+unit,keep,unit,,48,HDFC;ICICI;SBI
+unpublished price sensitive information,keep,unpublished price sensitive information,,5,HDFC
+unquoted equity share,keep,unquoted equity share,,3,HDFC;ICICI
+unquoted government security,keep,unquoted government security,,2,HDFC;ICICI
+unsecured asset,keep,unsecured asset,,2,SBI
+upi,keep,upi,,14,HDFC;ICICI;SBI
+user,keep,user,,17,HDFC;ICICI;SBI
+valuation,keep,valuation,,25,HDFC;ICICI;SBI
+value,keep,value,,60,HDFC;ICICI;SBI
+value chain,keep,value chain,,11,HDFC;ICICI
+value chain partner,keep,value chain partner,,13,HDFC;ICICI
+value proposition,keep,value proposition,,6,HDFC;ICICI;SBI
+variable pay,keep,variable pay,,36,HDFC;ICICI
+vendor,keep,vendor,,11,HDFC;ICICI;SBI
+venture capital fund,keep,venture capital fund,,5,ICICI
+verification,keep,verification,,12,HDFC;ICICI;SBI
+view,keep,view,,14,HDFC;ICICI;SBI
+village,keep,village,,12,HDFC;ICICI
+vulnerability,keep,vulnerability,,10,HDFC
+wallet share,keep,wallet share,,5,HDFC;ICICI
+waste,keep,waste,,31,HDFC;ICICI;SBI
+water conservation,keep,water conservation,,8,HDFC;ICICI
+whatsapp banking,keep,whatsapp banking,,3,HDFC;SBI
+wide range,noise,,measure or partitive noun,20,HDFC;ICICI;SBI
+woman,keep,woman,,12,HDFC;ICICI;SBI
+work,keep,work,,14,HDFC;ICICI;SBI
+work related hazard,keep,work related hazard,,7,HDFC;ICICI
+workshop,keep,workshop,,9,HDFC;ICICI;SBI
+xpress car loan,keep,xpress car loan,,4,HDFC

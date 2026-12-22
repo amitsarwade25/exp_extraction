@@ -1,0 +1,400 @@
+[
+  {
+    "area": "Inputs",
+    "check": "Frozen V3 and V2 files are unchanged since the build",
+    "status": "pass",
+    "count": 0,
+    "examples": [],
+    "detail": ""
+  },
+  {
+    "area": "Inputs",
+    "check": "V4 files are the ones the build wrote",
+    "status": "pass",
+    "count": 0,
+    "examples": [],
+    "detail": ""
+  },
+  {
+    "area": "Concepts",
+    "check": "Every V3 concept has a recorded decision",
+    "status": "pass",
+    "count": 0,
+    "examples": [],
+    "detail": ""
+  },
+  {
+    "area": "Concepts",
+    "check": "Every mapping target exists in V4",
+    "status": "pass",
+    "count": 0,
+    "examples": [],
+    "detail": ""
+  },
+  {
+    "area": "Concepts",
+    "check": "No duplicate concepts",
+    "status": "pass",
+    "count": 0,
+    "examples": [],
+    "detail": ""
+  },
+  {
+    "area": "Concepts",
+    "check": "No alternative label points at two concepts",
+    "status": "pass",
+    "count": 0,
+    "examples": [],
+    "detail": ""
+  },
+  {
+    "area": "Concepts",
+    "check": "IRIs are unique",
+    "status": "pass",
+    "count": 0,
+    "examples": [],
+    "detail": ""
+  },
+  {
+    "area": "Hierarchy",
+    "check": "Endpoints exist",
+    "status": "pass",
+    "count": 0,
+    "examples": [],
+    "detail": ""
+  },
+  {
+    "area": "Hierarchy",
+    "check": "No circles",
+    "status": "pass",
+    "count": 0,
+    "examples": [],
+    "detail": ""
+  },
+  {
+    "area": "Hierarchy",
+    "check": "No redundant edges",
+    "status": "pass",
+    "count": 0,
+    "examples": [],
+    "detail": ""
+  },
+  {
+    "area": "Hierarchy",
+    "check": "Instances are never parents",
+    "status": "pass",
+    "count": 0,
+    "examples": [],
+    "detail": ""
+  },
+  {
+    "area": "Hierarchy",
+    "check": "Edge type fits class or instance",
+    "status": "pass",
+    "count": 0,
+    "examples": [],
+    "detail": ""
+  },
+  {
+    "area": "Hierarchy",
+    "check": "No concept sits under a conflicting upper class",
+    "status": "pass",
+    "count": 0,
+    "examples": [],
+    "detail": ""
+  },
+  {
+    "area": "Hierarchy",
+    "check": "Every V3 isA and partOf row has a decision",
+    "status": "pass",
+    "count": 0,
+    "examples": [],
+    "detail": ""
+  },
+  {
+    "area": "Relations",
+    "check": "Subject and object exist",
+    "status": "pass",
+    "count": 0,
+    "examples": [],
+    "detail": ""
+  },
+  {
+    "area": "Relations",
+    "check": "'reporting bank' never appears in an assertion",
+    "status": "pass",
+    "count": 0,
+    "examples": [],
+    "detail": ""
+  },
+  {
+    "area": "Relations",
+    "check": "Accepted assertions use accepted relation names",
+    "status": "pass",
+    "count": 0,
+    "examples": [],
+    "detail": ""
+  },
+  {
+    "area": "Relations",
+    "check": "Assertion ids are unique",
+    "status": "pass",
+    "count": 0,
+    "examples": [],
+    "detail": ""
+  },
+  {
+    "area": "Provenance",
+    "check": "Every V2 triple-sentence pair is still traceable",
+    "status": "pass",
+    "count": 0,
+    "examples": [],
+    "detail": "4268 pairs"
+  },
+  {
+    "area": "Provenance",
+    "check": "Every evidence id exists",
+    "status": "pass",
+    "count": 0,
+    "examples": [],
+    "detail": ""
+  },
+  {
+    "area": "Provenance",
+    "check": "The bank of an assertion is the bank of its sentence",
+    "status": "pass",
+    "count": 0,
+    "examples": [],
+    "detail": ""
+  },
+  {
+    "area": "Provenance",
+    "check": "Support equals the number of distinct sentences",
+    "status": "pass",
+    "count": 0,
+    "examples": [],
+    "detail": ""
+  },
+  {
+    "area": "Provenance",
+    "check": "Every row has a bank",
+    "status": "pass",
+    "count": 0,
+    "examples": [],
+    "detail": ""
+  },
+  {
+    "area": "Provenance",
+    "check": "Every row has a fiscal_year",
+    "status": "pass",
+    "count": 0,
+    "examples": [],
+    "detail": ""
+  },
+  {
+    "area": "Provenance",
+    "check": "Every row has a source_file",
+    "status": "pass",
+    "count": 0,
+    "examples": [],
+    "detail": ""
+  },
+  {
+    "area": "Provenance",
+    "check": "Every row has a sentence",
+    "status": "pass",
+    "count": 0,
+    "examples": [],
+    "detail": ""
+  },
+  {
+    "area": "Provenance",
+    "check": "Every row has a section",
+    "status": "warning",
+    "count": 2,
+    "examples": [
+      "dd89aea32dd6eb7c4a1a5463",
+      "babeb6471b96125085bd5120"
+    ],
+    "detail": ""
+  },
+  {
+    "area": "Modality",
+    "check": "Only known values",
+    "status": "pass",
+    "count": 0,
+    "examples": [],
+    "detail": ""
+  },
+  {
+    "area": "Modality",
+    "check": "One modality per assertion",
+    "status": "pass",
+    "count": 0,
+    "examples": [],
+    "detail": ""
+  },
+  {
+    "area": "Modality",
+    "check": "Nothing V2 called planned became factual without aspect wording ('continue to', 'help')",
+    "status": "pass",
+    "count": 0,
+    "examples": [],
+    "detail": ""
+  },
+  {
+    "area": "Properties",
+    "check": "Observed domain and range use manual upper classes only",
+    "status": "pass",
+    "count": 0,
+    "examples": [],
+    "detail": ""
+  },
+  {
+    "area": "Properties",
+    "check": "Accepted relations have an observed domain and range",
+    "status": "pass",
+    "count": 0,
+    "examples": [],
+    "detail": ""
+  },
+  {
+    "area": "Properties",
+    "check": "Datatypes are XSD types",
+    "status": "pass",
+    "count": 0,
+    "examples": [],
+    "detail": ""
+  },
+  {
+    "area": "Observations",
+    "check": "Every observed field has a KPI definition",
+    "status": "warning",
+    "count": 8,
+    "examples": [
+      "cash_from_investing",
+      "cash_from_financing",
+      "interest_expended",
+      "interest_earned",
+      "operating_expenses",
+      "other_income",
+      "cash_from_operations",
+      "provision_coverage_ratio"
+    ],
+    "detail": ""
+  },
+  {
+    "area": "Observations",
+    "check": "Values are inside the KPI dictionary's plausible range",
+    "status": "pass",
+    "count": 0,
+    "examples": [],
+    "detail": ""
+  },
+  {
+    "area": "Observations",
+    "check": "Every observation has a source file",
+    "status": "warning",
+    "count": 30,
+    "examples": [
+      "('HDFC_CONSOLIDATED', 'FY2024', 'net_interest_income')",
+      "('HDFC_CONSOLIDATED', 'FY2024', 'operating_profit')",
+      "('HDFC_CONSOLIDATED', 'FY2024', 'profit_before_tax')",
+      "('HDFC_CONSOLIDATED', 'FY2024', 'cost_to_income')",
+      "('HDFC_CONSOLIDATED', 'FY2024', 'credit_deposit_ratio')",
+      "('HDFC_CONSOLIDATED', 'FY2025', 'net_interest_income')",
+      "('HDFC_CONSOLIDATED', 'FY2025', 'operating_profit')",
+      "('HDFC_CONSOLIDATED', 'FY2025', 'profit_before_tax')"
+    ],
+    "detail": ""
+  },
+  {
+    "area": "KPIs",
+    "check": "Every KPI is linked to a concept",
+    "status": "warning",
+    "count": 26,
+    "examples": [
+      "capital",
+      "reserves_surplus",
+      "eps_basic",
+      "eps_diluted",
+      "gross_npa_amount",
+      "gross_npa_ratio",
+      "net_npa_ratio",
+      "pcr_excl_auca"
+    ],
+    "detail": "missing because the KPI is rare or absent in the report text"
+  },
+  {
+    "area": "RDF",
+    "check": "Files parse",
+    "status": "info",
+    "count": 0,
+    "examples": [],
+    "detail": "ontology_v4.ttl: 13016 triples, facts_v4.ttl: 40311 triples, statements_v4.ttl: 4745 triples"
+  },
+  {
+    "area": "RDF",
+    "check": "No undeclared bank IRIs",
+    "status": "pass",
+    "count": 0,
+    "examples": [],
+    "detail": ""
+  },
+  {
+    "area": "RDF",
+    "check": "Nothing is both a class and a named individual",
+    "status": "pass",
+    "count": 0,
+    "examples": [],
+    "detail": ""
+  },
+  {
+    "area": "RDF",
+    "check": "Every property has one kind",
+    "status": "pass",
+    "count": 0,
+    "examples": [],
+    "detail": ""
+  },
+  {
+    "area": "RDF",
+    "check": "Facts are not in the schema file",
+    "status": "pass",
+    "count": 0,
+    "examples": [],
+    "detail": ""
+  },
+  {
+    "area": "RDF",
+    "check": "The fact file holds only facts",
+    "status": "pass",
+    "count": 0,
+    "examples": [],
+    "detail": ""
+  },
+  {
+    "area": "RDF",
+    "check": "Learned relations carry no formal rdfs:domain or rdfs:range",
+    "status": "pass",
+    "count": 0,
+    "examples": [],
+    "detail": ""
+  },
+  {
+    "area": "RDF",
+    "check": "SHACL shapes for facts, statements, evidence and datatype properties",
+    "status": "pass",
+    "count": 0,
+    "examples": [],
+    "detail": ""
+  },
+  {
+    "area": "OWL",
+    "check": "HermiT reasoner",
+    "status": "info",
+    "count": 0,
+    "examples": [],
+    "detail": "not run (use --reasoner)"
+  }
+]

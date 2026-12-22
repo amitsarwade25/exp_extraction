@@ -1,0 +1,34 @@
+{
+  "settings": {
+    "v3": "C:\\Users\\STUDENT\\exp-extraction\\extracted_data\\ontology\\integration_v3",
+    "out": "C:\\Users\\STUDENT\\exp-extraction\\extracted_data\\ontology\\relations_v1",
+    "min_support": 3,
+    "min_pairs": 2,
+    "apply_merges": false,
+    "model": "en_core_web_lg",
+    "sample": 100,
+    "no_we": false
+  },
+  "summary": {
+    "evidence_sentences": 7248,
+    "raw_relation_wordings": 1389,
+    "merges_suggested": 29,
+    "merges_applied": false,
+    "relation_names": 1389,
+    "accepted_names": 298,
+    "candidate_names": 1091,
+    "accepted_triples": 2830,
+    "all_triples": 4310,
+    "v3_associatedWith_pairs": 468,
+    "v3_associatedWith_pairs_now_named": 61,
+    "rdf_triples": 5793
+  },
+  "input_sha256": {
+    "evidence.csv": "f0aa55af73ddeb29ce47ccb743a66a6add4e777adbdaaedfda31c28d37a8690b",
+    "concepts.csv": "f3fb85d46943bd8f5c26fd0f5206efeb02dfeda89d897af3259b1b221e40a2bd",
+    "concept_merges.csv": "b40515647829a2a6fae9d9a0430039c1c433b6f2b21a17dc2f8a545af96a4012",
+    "abbreviations.csv": "f2ff4bf8bb0d102b126ca5eaa41811f8bf5ac6637555efe6d4744858603936a9",
+    "bank_ontology.ttl": "fb9b80f876ea72f82056b7b6e2535b780e5132be84c8deacf2ea033133bfc323",
+    "relations.csv": "6dcacb064b618a3459fdc42f4205340314291c33525646bf0589dfd698bb3529"
+  }
+}
