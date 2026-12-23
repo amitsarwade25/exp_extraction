@@ -1,0 +1,174 @@
+﻿basis,group,metric,measure,field,unit,AXIS FY2026,AXIS FY2025,KOTAK FY2023,KOTAK FY2022,definition
+standalone,Income and profit,Interest income,total,interest_earned,crore,127032.23,122677.04,34250.85,27038.82,
+standalone,Income and profit,Interest income,from advances,interest_on_advances,crore,99508.19,97200.27,26978.45,19378.69,
+standalone,Income and profit,Interest income,from investments,income_on_investments,crore,25299.8,22928.34,6458.65,6689.26,
+standalone,Income and profit,Interest income,% of working funds,interest_income_to_working_funds,percent,,,7.72,6.73,
+standalone,Income and profit,Interest expense,total,interest_expended,crore,70984.19,68329.22,12698.94,10220.91,
+standalone,Income and profit,Interest expense,on deposits,interest_on_deposits,crore,56544.11,53901.68,11798.26,9315.56,
+standalone,Income and profit,Interest expense,"cost of deposits, reported %",cost_of_deposits,percent,4.85,5.12,3.65,3.22,as the bank defines it; some banks print domestic deposits only
+standalone,Income and profit,Interest expense,"cost of deposits, calculated %",cost_of_deposits_calculated,percent,4.51,,3.5,,"calculated: interest_on_deposits / average of deposits and the previous year's deposits * 100; uses the average of two year-end balances; banks use daily averages, and some print domestic deposits only"
+standalone,Income and profit,Net interest income,amount,net_interest_income,crore,56048.04,54347.82,21551.91,16817.91,calculated: interest_earned - interest_expended
+standalone,Income and profit,Net interest income,margin % (NIM),nim,percent,3.69,3.98,5.33,4.62,"net interest margin as the bank defines it; if it prints none, net interest income to working funds"
+standalone,Income and profit,Other income,total,other_income,crore,26130.85,25257.06,7083.05,5985.92,
+standalone,Income and profit,Other income,fees,fee_income,crore,22536.51,20545.08,5440.01,4200.69,"commission, exchange and brokerage"
+standalone,Income and profit,Other income,sale of investments,profit_on_sale_of_investments,crore,1613.88,1284.25,-755.71,-0.9181,
+standalone,Income and profit,Other income,fees % of net income,fee_income_share,percent,27.42,25.81,19.0,18.42,calculated: fee_income / (net_interest_income + other_income) * 100
+standalone,Income and profit,Other income,% of working funds,other_income_to_working_funds,percent,,,1.6,1.49,
+standalone,Income and profit,Operating profit,amount,operating_profit,crore,42816.81,42104.94,14847.97,12050.88,calculated: net_interest_income + other_income - operating_expenses
+standalone,Income and profit,Profit before tax,amount,profit_before_tax,crore,29553.98,34346.58,14390.99,11361.31,"from the cash flow statement; for the consolidated basis, after associates and minority interest"
+standalone,Income and profit,Tax,amount,tax_expense,crore,5097.32,7973.1,3451.69,2788.62,calculated: profit_before_tax - net_profit
+standalone,Income and profit,Net profit,amount,net_profit,crore,24456.66,26373.48,10939.3,8572.69,"profit after tax; for the consolidated basis, the part attributable to the group"
+standalone,Income and profit,Return,on assets %,roa,percent,1.45,1.74,2.47,2.13,
+standalone,Income and profit,Return,on equity %,roe,percent,13.15,16.52,,,
+standalone,Cost and efficiency,Operating expenses,total,operating_expenses,crore,39362.08,37499.94,13786.99,10752.95,
+standalone,Cost and efficiency,Operating expenses,employees,employee_expenses,crore,12265.92,12192.79,5547.78,4613.35,
+standalone,Cost and efficiency,Operating expenses,employees % of total,employee_cost_share,percent,31.16,32.51,40.24,42.9,calculated: employee_expenses / operating_expenses * 100
+standalone,Cost and efficiency,Cost to income,calculated %,cost_to_income,percent,47.9,47.11,48.15,47.15,calculated: operating_expenses / (net_interest_income + other_income) * 100
+standalone,Cost and efficiency,Cost to income,reported %,cost_to_income_reported,percent,42.0,49.0,48.0,47.0,
+standalone,Cost and efficiency,Reach,branches,branches,count,2924.0,,1780.0,,as the bank counts them: some give domestic branches only
+standalone,Cost and efficiency,Reach,ATMs,atms,count,12796.0,,870.0,,ATMs and cash recycling machines
+standalone,Cost and efficiency,Reach,employees,employees,count,,,5.0,1.0,as the bank counts them: permanent or all employees
+standalone,Cost and efficiency,Per employee,"business, calculated",business_per_employee_calculated,crore,,,136591.45,582937.71,calculated: (deposits + advances) / employees; year-end balances and year-end staff for every bank
+standalone,Cost and efficiency,Per employee,profit,profit_per_employee,crore,0.2379,0.2545,0.15,0.14,
+standalone,Growth,Growth over the previous year,deposits %,deposit_growth,percent,13.89,,16.49,,calculated: (deposits / deposits of the previous year - 1) * 100
+standalone,Growth,Growth over the previous year,advances %,advances_growth,percent,18.52,,17.92,,calculated: (advances / advances of the previous year - 1) * 100
+standalone,Growth,Growth over the previous year,total assets %,total_assets_growth,percent,17.2,,14.07,,calculated: (total_assets / total_assets of the previous year - 1) * 100
+standalone,Growth,Growth over the previous year,net interest income %,net_interest_income_growth,percent,3.13,,28.15,,calculated: (net_interest_income / net_interest_income of the previous year - 1) * 100
+standalone,Growth,Growth over the previous year,fee income %,fee_income_growth,percent,9.69,,29.5,,calculated: (fee_income / fee_income of the previous year - 1) * 100
+standalone,Growth,Growth over the previous year,operating profit %,operating_profit_growth,percent,1.69,,23.21,,calculated: (operating_profit / operating_profit of the previous year - 1) * 100
+standalone,Growth,Growth over the previous year,net profit %,net_profit_growth,percent,-7.27,,27.61,,calculated: (net_profit / net_profit of the previous year - 1) * 100
+standalone,Growth,Growth over the previous year,EPS %,eps_growth,percent,-7.58,,27.59,,calculated: (eps_basic / eps_basic of the previous year - 1) * 100
+standalone,Balance sheet,Total assets,amount,total_assets,crore,1886849.88,1609929.88,489862.48,429428.4,
+standalone,Balance sheet,Advances,total,advances,crore,1233569.88,1040811.32,319861.21,271253.6,
+standalone,Balance sheet,Advances,unsecured,unsecured_advances,crore,335252.19,282660.38,66348.92,61557.93,
+standalone,Balance sheet,Advances,unsecured %,unsecured_advances_share,percent,27.18,27.16,20.74,22.69,calculated: unsecured_advances / advances * 100
+standalone,Balance sheet,Advances,priority sector,priority_sector_advances,crore,443143.48,384558.93,147153.5,124518.66,
+standalone,Balance sheet,Advances,priority sector %,priority_sector_share,percent,35.92,36.95,46.01,45.9,calculated: priority_sector_advances / advances * 100
+standalone,Balance sheet,Investments,amount,investments,crore,445032.8,396141.79,121403.73,100580.22,
+standalone,Balance sheet,Borrowings,amount,borrowings,crore,235270.61,184146.52,23416.27,25967.12,
+standalone,Balance sheet,Net worth,total,net_worth,crore,204194.26,178616.94,83459.95,72456.47,calculated: capital + reserves_surplus
+standalone,Balance sheet,Net worth,share capital,capital,crore,621.63,619.47,1493.28,1492.33,
+standalone,Balance sheet,Net worth,reserves,reserves_surplus,crore,203572.63,177997.47,81966.67,70964.14,
+standalone,Balance sheet,Net worth,% of total assets,equity_to_assets,percent,10.82,11.09,17.04,16.87,calculated: net_worth / total_assets * 100
+standalone,Balance sheet,Contingent liabilities,amount,contingent_liabilities,crore,3029532.92,2875648.09,455693.74,266610.63,
+standalone,Balance sheet,Contingent liabilities,% of total assets,contingent_liabilities_to_assets,percent,160.56,178.62,93.02,62.09,calculated: contingent_liabilities / total_assets * 100
+standalone,Deposits and funding,Deposits,total,deposits,crore,1335833.97,1172952.02,363096.05,311684.11,
+standalone,Deposits and funding,Deposits,demand,demand_deposits,crore,184776.12,166798.68,70030.24,64661.98,calculated: demand_deposits_banks + demand_deposits_others
+standalone,Deposits and funding,Deposits,"demand, from banks",demand_deposits_banks,crore,5357.79,4184.17,243.52,350.5,
+standalone,Deposits and funding,Deposits,"demand, from others",demand_deposits_others,crore,179418.33,162614.51,69786.72,64311.48,
+standalone,Deposits and funding,Deposits,savings,savings_deposits,crore,344136.0,311389.33,121785.02,124472.17,
+standalone,Deposits and funding,CASA ratio,calculated %,casa_ratio,percent,39.59,40.77,52.83,60.68,"calculated: (demand_deposits + savings_deposits) / deposits * 100; year-end balances, all branches"
+standalone,Deposits and funding,CASA ratio,"reported, year end %",casa_ratio_reported,percent,40.0,,52.83,60.68,
+standalone,Deposits and funding,CASA ratio,"reported, average %",casa_ratio_average_reported,percent,38.0,39.0,,,"average over the year, not the year-end ratio"
+standalone,Deposits and funding,Credit to deposit ratio,calculated %,credit_deposit_ratio,percent,92.34,88.73,88.09,87.03,calculated: advances / deposits * 100
+standalone,Deposits and funding,Credit to deposit ratio,reported %,credit_deposit_ratio_reported,percent,91.45,,88.09,,
+standalone,Asset quality,Gross NPA,ratio %,gross_npa_ratio,percent,1.24,1.33,1.78,2.34,
+standalone,Asset quality,Net NPA,ratio %,net_npa_ratio,percent,0.39,0.35,0.37,0.64,
+standalone,Asset quality,Provisions,"as printed, with tax",provisions,crore,18360.15,15731.45,3908.68,3478.18,provisions and contingencies as printed in the profit and loss account; INCLUDES tax
+standalone,Asset quality,Provisions,without tax,provisions_excl_tax,crore,13262.83,7758.35,456.99,689.56,calculated: provisions - tax_expense
+standalone,Asset quality,Provisions,"without tax, % of average advances",provisions_to_average_advances,percent,1.17,,0.15,,calculated: provisions_excl_tax / average of advances and the previous year's advances * 100
+standalone,Capital,Capital ratio,total (CRAR) %,crar,percent,16.42,17.07,21.8,22.69,
+standalone,Capital,Capital ratio,Tier 1 %,tier1,percent,,,20.78,21.67,
+standalone,Capital,Capital ratio,CET 1 %,cet1,percent,,,20.64,21.51,
+standalone,Capital,Regulatory capital,total,total_capital_funds,crore,222283.9,197056.85,81353.69,70587.45,regulatory capital (Tier 1 + Tier 2)
+standalone,Capital,Regulatory capital,CET 1,cet1_capital,crore,194606.69,169352.18,77036.4,66920.01,
+standalone,Capital,Risk weighted assets,amount,risk_weighted_assets,crore,1353451.99,1154074.65,373170.24,311055.3,
+standalone,Capital,Risk weighted assets,% of total assets,rwa_to_assets,percent,71.73,71.68,76.18,72.43,calculated: risk_weighted_assets / total_assets * 100
+standalone,Capital,Leverage ratio,%,leverage_ratio,percent,9.03,9.18,14.13,14.03,
+standalone,Liquidity,Liquidity ratio,LCR %,lcr,percent,118.18,119.35,116.45,,average of the last quarter of the fiscal year
+standalone,Liquidity,Cash flow,operating,cash_from_operations,crore,-1330.09,49412.2,-8369.18,2161.33,
+standalone,Liquidity,Cash flow,investing,cash_from_investing,crore,-45842.33,-52008.75,490.86,-1334.92,
+standalone,Liquidity,Cash flow,financing,cash_from_financing,crore,51494.84,-12288.46,,,
+standalone,Concentration and exposure,Share of the 20 largest,depositors %,top20_depositors_share,percent,,,8.25,8.85,
+standalone,Concentration and exposure,Share of the 20 largest,borrowers %,top20_borrowers_share,percent,,,7.37,7.96,
+standalone,Concentration and exposure,Share of the 20 largest,exposures %,top20_exposure_share,percent,,,8.01,8.81,
+standalone,Concentration and exposure,Share of the 20 largest,NPA accounts %,top20_npa_share,percent,,,11.33,12.63,
+standalone,Concentration and exposure,Sensitive sectors,real estate,real_estate_exposure,crore,348367.86,306323.41,76594.86,64818.31,
+standalone,Concentration and exposure,Sensitive sectors,capital market,capital_market_exposure,,,,12934.33,7094.73,
+standalone,Shareholder returns and valuation,Earnings per share,basic,eps_basic,rupees,78.82,85.28,54.89,43.02,
+standalone,Shareholder returns and valuation,Earnings per share,diluted,eps_diluted,rupees,78.31,84.77,54.87,43.01,
+standalone,Shareholder returns and valuation,Book value per share,reported,book_value_per_share,rupees,656.96,,,,
+standalone,Shareholder returns and valuation,Book value per share,calculated,book_value_per_share_calculated,rupees,656.97,576.67,279.45,242.76,"calculated: net_worth / shares_outstanding; includes all reserves, also revaluation reserves, so it can be higher than the figure a bank prints"
+standalone,Shareholder returns and valuation,Shares,outstanding,shares_outstanding,crore shares,310.81,309.74,298.66,298.47,calculated: capital / face_value
+standalone,Shareholder returns and valuation,Shares,face value,face_value,rupees,2.0,2.0,5.0,5.0,
+standalone,Conduct and customers,Frauds,number reported,fraud_count,count,4098.0,19625.0,,,
+standalone,Conduct and customers,Complaints,received,complaints_received,count,514897.0,590540.0,35.0,49.0,RBI format; some banks state that complaints solved within one working day are left out
+standalone,Conduct and customers,Complaints,pending at year end,complaints_pending,count,20716.0,11143.0,0.0,2.0,
+standalone,Conduct and customers,Complaints,total,complaints_total,count,986852.0,1099448.0,,,including complaints solved within one working day
+standalone,Conduct and customers,Complaints,from the RBI Ombudsman,ombudsman_complaints,count,16808.0,14500.0,4921.0,5737.0,maintainable complaints from the RBI Ombudsman; the same definition for every bank
+consolidated,Income and profit,Interest income,total,interest_earned,crore,132538.24,127374.09,42151.06,33740.62,
+consolidated,Income and profit,Interest income,from advances,interest_on_advances,,104657.82,101582.06,307350622.0,226033185.0,
+consolidated,Income and profit,Interest income,from investments,income_on_investments,crore,25300.0,22928.0,98944138.0,95952418.0,
+consolidated,Income and profit,Interest expense,total,interest_expended,crore,74074.99,71036.31,14411.13,11553.54,
+consolidated,Income and profit,Interest expense,on deposits,interest_on_deposits,crore,56544.0,53902.0,117657645.0,92766562.0,
+consolidated,Income and profit,Interest expense,"cost of deposits, reported %",cost_of_deposits,percent,4.85,5.12,,,as the bank defines it; some banks print domestic deposits only
+consolidated,Income and profit,Interest expense,"cost of deposits, calculated %",cost_of_deposits_calculated,percent,4.52,,,,"calculated: interest_on_deposits / average of deposits and the previous year's deposits * 100; uses the average of two year-end balances; banks use daily averages, and some print domestic deposits only"
+consolidated,Income and profit,Net interest income,amount,net_interest_income,crore,58463.25,56337.78,27739.93,22187.08,calculated: interest_earned - interest_expended
+consolidated,Income and profit,Net interest income,margin % (NIM),nim,percent,3.69,3.98,5.36,4.69,"net interest margin as the bank defines it; if it prints none, net interest income to working funds"
+consolidated,Income and profit,Other income,total,other_income,crore,29673.71,28542.77,25990.97,24941.06,
+consolidated,Income and profit,Other income,fees,fee_income,,25935.33,23787.78,8236.83,7365.05,"commission, exchange and brokerage"
+consolidated,Income and profit,Other income,sale of investments,profit_on_sale_of_investments,,1738.7,1344.7,-906.86,-1966.19,
+consolidated,Income and profit,Other income,fees % of net income,fee_income_share,percent,,,15.33,15.63,calculated: fee_income / (net_interest_income + other_income) * 100
+consolidated,Income and profit,Operating profit,amount,operating_profit,crore,45910.55,44888.51,20085.87,16718.81,calculated: net_interest_income + other_income - operating_expenses
+consolidated,Income and profit,Profit before tax,amount,profit_before_tax,crore,32130.41,36586.47,19646.18,15948.3,"from the cash flow statement; for the consolidated basis, after associates and minority interest"
+consolidated,Income and profit,Tax,amount,tax_expense,crore,5745.56,8531.36,4721.17,3858.91,calculated: profit_before_tax - net_profit
+consolidated,Income and profit,Net profit,amount,net_profit,crore,26384.85,28055.11,14925.01,12089.39,"profit after tax; for the consolidated basis, the part attributable to the group"
+consolidated,Income and profit,Net profit,before minority interest,net_profit_before_minority,crore,26547.91,28190.8,,,"consolidated profit after associates, before minority interest"
+consolidated,Income and profit,Net profit,before associates and minority interest,net_profit_before_associates_and_minority,crore,26493.82,28111.74,14780.44,11931.87,consolidated profit before the share of associates and before minority interest
+consolidated,Income and profit,Return,on assets %,roa,percent,1.45,1.74,,,
+consolidated,Income and profit,Return,on equity %,roe,percent,13.15,16.52,14.36,13.42,
+consolidated,Cost and efficiency,Operating expenses,total,operating_expenses,crore,42226.41,39992.04,33645.03,30409.33,
+consolidated,Cost and efficiency,Operating expenses,employees,employee_expenses,,14006.05,13661.28,8479.03,7140.93,
+consolidated,Cost and efficiency,Operating expenses,employees % of total,employee_cost_share,percent,,,25.2,23.48,calculated: employee_expenses / operating_expenses * 100
+consolidated,Cost and efficiency,Cost to income,calculated %,cost_to_income,percent,47.91,47.12,62.62,64.52,calculated: operating_expenses / (net_interest_income + other_income) * 100
+consolidated,Cost and efficiency,Cost to income,reported %,cost_to_income_reported,percent,47.9,47.11,,,
+consolidated,Cost and efficiency,Per employee,profit,profit_per_employee,crore,0.2379,0.2545,,,
+consolidated,Growth,Growth over the previous year,deposits %,deposit_growth,percent,13.91,,16.51,,calculated: (deposits / deposits of the previous year - 1) * 100
+consolidated,Growth,Growth over the previous year,advances %,advances_growth,percent,18.6,,17.94,20.74,calculated: (advances / advances of the previous year - 1) * 100
+consolidated,Growth,Growth over the previous year,total assets %,total_assets_growth,percent,17.45,,13.53,14.13,calculated: (total_assets / total_assets of the previous year - 1) * 100
+consolidated,Growth,Growth over the previous year,net interest income %,net_interest_income_growth,percent,3.77,,25.03,,calculated: (net_interest_income / net_interest_income of the previous year - 1) * 100
+consolidated,Growth,Growth over the previous year,fee income %,fee_income_growth,percent,,,11.84,,calculated: (fee_income / fee_income of the previous year - 1) * 100
+consolidated,Growth,Growth over the previous year,operating profit %,operating_profit_growth,percent,2.28,,20.14,,calculated: (operating_profit / operating_profit of the previous year - 1) * 100
+consolidated,Growth,Growth over the previous year,net profit %,net_profit_growth,percent,-5.95,,23.46,21.01,calculated: (net_profit / net_profit of the previous year - 1) * 100
+consolidated,Growth,Growth over the previous year,EPS %,eps_growth,percent,-6.26,,23.37,,calculated: (eps_basic / eps_basic of the previous year - 1) * 100
+consolidated,Balance sheet,Total assets,amount,total_assets,crore,1946050.29,1656962.61,620429.73,546497.91,
+consolidated,Balance sheet,Advances,total,advances,crore,1282392.17,1081229.47,359107.46,304473.6,
+consolidated,Balance sheet,Advances,unsecured,unsecured_advances,crore,341754.04,287991.51,69625.11,64665.22,
+consolidated,Balance sheet,Advances,unsecured %,unsecured_advances_share,percent,26.65,26.64,19.39,21.24,calculated: unsecured_advances / advances * 100
+consolidated,Balance sheet,Advances,priority sector,priority_sector_advances,crore,443143.48,384558.93,147153.5,124518.66,
+consolidated,Balance sheet,Advances,priority sector %,priority_sector_share,percent,34.56,35.57,40.98,40.9,calculated: priority_sector_advances / advances * 100
+consolidated,Balance sheet,Investments,amount,investments,crore,446422.18,396685.07,195337.97,164529.41,
+consolidated,Balance sheet,Borrowings,amount,borrowings,crore,280510.62,220686.75,57033.92,55159.87,
+consolidated,Balance sheet,Net worth,total,net_worth,crore,213578.92,186052.83,112254.09,97134.03,calculated: capital + reserves_surplus
+consolidated,Balance sheet,Net worth,share capital,capital,crore,621.63,619.47,1493.28,1492.33,
+consolidated,Balance sheet,Net worth,reserves,reserves_surplus,crore,212957.29,185433.36,110760.81,95641.7,
+consolidated,Balance sheet,Net worth,% of total assets,equity_to_assets,percent,10.97,11.23,18.09,17.77,calculated: net_worth / total_assets * 100
+consolidated,Balance sheet,Contingent liabilities,amount,contingent_liabilities,crore,3031841.24,2878200.52,467640.38,274476.68,
+consolidated,Balance sheet,Contingent liabilities,% of total assets,contingent_liabilities_to_assets,percent,155.79,173.7,75.37,50.22,calculated: contingent_liabilities / total_assets * 100
+consolidated,Deposits and funding,Deposits,total,deposits,crore,1333791.44,1170920.89,361272.62,310086.89,
+consolidated,Deposits and funding,Deposits,demand,demand_deposits,crore,183801.11,165777.87,68886.92,63521.64,calculated: demand_deposits_banks + demand_deposits_others
+consolidated,Deposits and funding,Deposits,"demand, from banks",demand_deposits_banks,crore,5357.79,4184.17,243.52,350.5,
+consolidated,Deposits and funding,Deposits,"demand, from others",demand_deposits_others,crore,178443.32,161593.7,68643.4,63171.14,
+consolidated,Deposits and funding,Deposits,savings,savings_deposits,crore,344136.01,311389.33,121785.02,124472.17,
+consolidated,Deposits and funding,CASA ratio,calculated %,casa_ratio,percent,39.58,40.75,52.78,60.63,"calculated: (demand_deposits + savings_deposits) / deposits * 100; year-end balances, all branches"
+consolidated,Deposits and funding,Credit to deposit ratio,calculated %,credit_deposit_ratio,percent,96.15,92.34,99.4,98.19,calculated: advances / deposits * 100
+consolidated,Asset quality,Gross NPA,amount,gross_npa_amount,crore,,,6419.0,7334.0,gross non-performing advances (table 'classification of advances'); text that includes other customer assets gives a higher figure
+consolidated,Asset quality,Gross NPA,ratio %,gross_npa_ratio,percent,,,1.76,2.37,
+consolidated,Asset quality,Net NPA,amount,net_npa_amount,crore,,,1479.0,2149.0,net non-performing advances (table 'classification of advances')
+consolidated,Asset quality,Net NPA,ratio %,net_npa_ratio,percent,,,0.41,0.71,
+consolidated,Asset quality,Net NPA,% of net worth,net_npa_to_net_worth,percent,,,1.32,2.21,calculated: net_npa_amount / net_worth * 100
+consolidated,Asset quality,Provisions,"as printed, with tax",provisions,crore,19416.73,16776.77,5305.42,4786.93,provisions and contingencies as printed in the profit and loss account; INCLUDES tax
+consolidated,Asset quality,Provisions,without tax,provisions_excl_tax,crore,13671.17,8245.41,584.25,928.02,calculated: provisions - tax_expense
+consolidated,Asset quality,Provisions,"without tax, % of average advances",provisions_to_average_advances,percent,1.16,,0.18,0.33,calculated: provisions_excl_tax / average of advances and the previous year's advances * 100
+consolidated,Capital,Capital ratio,total (CRAR) %,crar,percent,16.42,17.07,23.3,23.7,
+consolidated,Capital,Capital ratio,Tier 1 %,tier1,percent,14.78,15.07,,,
+consolidated,Capital,Capital ratio,CET 1 %,cet1,percent,14.38,14.67,,,
+consolidated,Liquidity,Cash flow,operating,cash_from_operations,crore,-8636.71,44383.68,-1242.43,8308.36,
+consolidated,Liquidity,Cash flow,investing,cash_from_investing,crore,-45917.3,-51215.13,-10550.18,-10969.26,
+consolidated,Liquidity,Cash flow,financing,cash_from_financing,crore,60357.67,-7000.36,1883.0,7543.4,
+consolidated,Shareholder returns and valuation,Earnings per share,basic,eps_basic,rupees,85.04,90.72,74.96,60.76,
+consolidated,Shareholder returns and valuation,Earnings per share,diluted,eps_diluted,rupees,84.48,90.18,74.94,60.73,
+consolidated,Shareholder returns and valuation,Book value per share,reported,book_value_per_share,rupees,656.96,576.67,562.55,486.9,
+consolidated,Shareholder returns and valuation,Book value per share,calculated,book_value_per_share_calculated,rupees,687.17,600.67,375.86,325.44,"calculated: net_worth / shares_outstanding; includes all reserves, also revaluation reserves, so it can be higher than the figure a bank prints"
+consolidated,Shareholder returns and valuation,Shares,outstanding,shares_outstanding,crore shares,310.81,309.74,298.66,298.47,calculated: capital / face_value
+consolidated,Shareholder returns and valuation,Shares,face value,face_value,rupees,2.0,2.0,5.0,5.0,

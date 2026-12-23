@@ -1,0 +1,129 @@
+﻿company,basis,fiscal_year,check,calculated,reported,result
+AXIS,standalone,FY2026,operating profit - provisions (with tax) = profit after tax,24456.66,24456.66,ok
+AXIS,standalone,FY2026,net NPA / advances = net NPA ratio,,0.39,skipped
+AXIS,standalone,FY2026,net profit / total assets is near return on assets,1.3,1.45,ok
+AXIS,standalone,FY2026,gross NPA / (net advances + NPA provisions) = gross NPA ratio,,1.24,skipped
+AXIS,standalone,FY2026,opening gross NPA + additions - upgraded - recovered - written off = closing,,,skipped
+AXIS,standalone,FY2026,CET 1 capital / risk weighted assets = CET 1 ratio,14.378544007312739,,skipped
+AXIS,standalone,FY2026,total capital / risk weighted assets = CRAR,16.42,16.42,ok
+AXIS,standalone,FY2026,tax rate (tax / profit before tax) between 5% and 45%; outside only in unusual years,17.25,25,ok
+AXIS,standalone,FY2026,return on equity: net profit / average net worth is within 3 points of the reported one,12.78,13.15,ok
+AXIS,standalone,FY2026,net NPA: ratio x advances = amount,4810.922532,,skipped
+AXIS,standalone,FY2026,cost to income: calculated (before exceptional items) = reported,47.9,42.0,DIFFERENT
+AXIS,standalone,FY2025,operating profit - provisions (with tax) = profit after tax,26373.49,26373.48,ok
+AXIS,standalone,FY2025,net NPA / advances = net NPA ratio,,0.35,skipped
+AXIS,standalone,FY2025,net profit / total assets is near return on assets,1.64,1.74,ok
+AXIS,standalone,FY2025,gross NPA / (net advances + NPA provisions) = gross NPA ratio,,1.33,skipped
+AXIS,standalone,FY2025,opening gross NPA + additions - upgraded - recovered - written off = closing,,,skipped
+AXIS,standalone,FY2025,CET 1 capital / risk weighted assets = CET 1 ratio,14.6742829850738,,skipped
+AXIS,standalone,FY2025,total capital / risk weighted assets = CRAR,17.07,17.07,ok
+AXIS,standalone,FY2025,tax rate (tax / profit before tax) between 5% and 45%; outside only in unusual years,23.21,25,ok
+AXIS,standalone,FY2025,return on equity: net profit / average net worth is within 3 points of the reported one,,16.52,skipped
+AXIS,standalone,FY2025,net NPA: ratio x advances = amount,3642.8396199999993,,skipped
+AXIS,standalone,FY2025,cost to income: calculated (before exceptional items) = reported,47.11,49.0,DIFFERENT
+AXIS,consolidated,FY2026,operating profit - provisions (with tax) = profit after tax,26493.82,26493.82,ok
+AXIS,consolidated,FY2026,net NPA / advances = net NPA ratio,,,skipped
+AXIS,consolidated,FY2026,net profit / total assets is near return on assets,1.36,1.45,ok
+AXIS,consolidated,FY2026,gross NPA / (net advances + NPA provisions) = gross NPA ratio,,,skipped
+AXIS,consolidated,FY2026,opening gross NPA + additions - upgraded - recovered - written off = closing,,,skipped
+AXIS,consolidated,FY2026,CET 1 capital / risk weighted assets = CET 1 ratio,,14.38,skipped
+AXIS,consolidated,FY2026,total capital / risk weighted assets = CRAR,,16.42,skipped
+AXIS,consolidated,FY2026,tax rate (tax / profit before tax) between 5% and 45%; outside only in unusual years,17.88,25,ok
+AXIS,consolidated,FY2026,return on equity: net profit / average net worth is within 3 points of the reported one,13.2,13.15,ok
+AXIS,consolidated,FY2026,net NPA: ratio x advances = amount,,,skipped
+AXIS,consolidated,FY2026,cost to income: calculated (before exceptional items) = reported,47.91,47.9,ok
+AXIS,consolidated,FY2025,operating profit - provisions (with tax) = profit after tax,28111.74,28111.74,ok
+AXIS,consolidated,FY2025,net NPA / advances = net NPA ratio,,,skipped
+AXIS,consolidated,FY2025,net profit / total assets is near return on assets,1.69,1.74,ok
+AXIS,consolidated,FY2025,gross NPA / (net advances + NPA provisions) = gross NPA ratio,,,skipped
+AXIS,consolidated,FY2025,opening gross NPA + additions - upgraded - recovered - written off = closing,,,skipped
+AXIS,consolidated,FY2025,CET 1 capital / risk weighted assets = CET 1 ratio,,14.67,skipped
+AXIS,consolidated,FY2025,total capital / risk weighted assets = CRAR,,17.07,skipped
+AXIS,consolidated,FY2025,tax rate (tax / profit before tax) between 5% and 45%; outside only in unusual years,23.32,25,ok
+AXIS,consolidated,FY2025,return on equity: net profit / average net worth is within 3 points of the reported one,,16.52,skipped
+AXIS,consolidated,FY2025,net NPA: ratio x advances = amount,,,skipped
+AXIS,consolidated,FY2025,cost to income: calculated (before exceptional items) = reported,47.12,47.11,ok
+KOTAK,standalone,FY2023,operating profit - provisions (with tax) = profit after tax,10939.29,10939.3,ok
+KOTAK,standalone,FY2023,net NPA / advances = net NPA ratio,,0.37,skipped
+KOTAK,standalone,FY2023,net profit / total assets is near return on assets,2.23,2.47,ok
+KOTAK,standalone,FY2023,gross NPA / (net advances + NPA provisions) = gross NPA ratio,,1.78,skipped
+KOTAK,standalone,FY2023,opening gross NPA + additions - upgraded - recovered - written off = closing,,,skipped
+KOTAK,standalone,FY2023,CET 1 capital / risk weighted assets = CET 1 ratio,20.64,20.64,ok
+KOTAK,standalone,FY2023,total capital / risk weighted assets = CRAR,21.8,21.8,ok
+KOTAK,standalone,FY2023,tax rate (tax / profit before tax) between 5% and 45%; outside only in unusual years,23.99,25,ok
+KOTAK,standalone,FY2023,return on equity: net profit / average net worth is within 3 points of the reported one,14.032261643770424,,skipped
+KOTAK,standalone,FY2023,net NPA: ratio x advances = amount,1183.486477,,skipped
+KOTAK,standalone,FY2023,cost to income: calculated (before exceptional items) = reported,48.15,48.0,DIFFERENT
+KOTAK,standalone,FY2022,operating profit - provisions (with tax) = profit after tax,8572.7,8572.69,ok
+KOTAK,standalone,FY2022,net NPA / advances = net NPA ratio,,0.64,skipped
+KOTAK,standalone,FY2022,net profit / total assets is near return on assets,2.0,2.13,ok
+KOTAK,standalone,FY2022,gross NPA / (net advances + NPA provisions) = gross NPA ratio,,2.34,skipped
+KOTAK,standalone,FY2022,opening gross NPA + additions - upgraded - recovered - written off = closing,,,skipped
+KOTAK,standalone,FY2022,CET 1 capital / risk weighted assets = CET 1 ratio,21.51,21.51,ok
+KOTAK,standalone,FY2022,total capital / risk weighted assets = CRAR,22.69,22.69,ok
+KOTAK,standalone,FY2022,tax rate (tax / profit before tax) between 5% and 45%; outside only in unusual years,24.54,25,ok
+KOTAK,standalone,FY2022,return on equity: net profit / average net worth is within 3 points of the reported one,,,skipped
+KOTAK,standalone,FY2022,net NPA: ratio x advances = amount,1736.0230399999998,,skipped
+KOTAK,standalone,FY2022,cost to income: calculated (before exceptional items) = reported,47.15,47.0,DIFFERENT
+KOTAK,consolidated,FY2023,operating profit - provisions (with tax) = profit after tax,14780.45,14780.44,ok
+KOTAK,consolidated,FY2023,net NPA / advances = net NPA ratio,0.41,0.41,ok
+KOTAK,consolidated,FY2023,net profit / total assets is near return on assets,2.4055923303352986,,skipped
+KOTAK,consolidated,FY2023,gross NPA / (net advances + NPA provisions) = gross NPA ratio,1.76,1.76,ok
+KOTAK,consolidated,FY2023,opening gross NPA + additions - upgraded - recovered - written off = closing,,6419.0,skipped
+KOTAK,consolidated,FY2023,CET 1 capital / risk weighted assets = CET 1 ratio,,,skipped
+KOTAK,consolidated,FY2023,total capital / risk weighted assets = CRAR,,23.3,skipped
+KOTAK,consolidated,FY2023,tax rate (tax / profit before tax) between 5% and 45%; outside only in unusual years,24.03,25,ok
+KOTAK,consolidated,FY2023,return on equity: net profit / average net worth is within 3 points of the reported one,14.26,14.36,ok
+KOTAK,consolidated,FY2023,net NPA: ratio x advances = amount,1472.34,1479.0,ok
+KOTAK,consolidated,FY2023,cost to income: calculated (before exceptional items) = reported,62.62,,skipped
+KOTAK,consolidated,FY2022,operating profit - provisions (with tax) = profit after tax,11931.88,11931.87,ok
+KOTAK,consolidated,FY2022,net NPA / advances = net NPA ratio,0.71,0.71,ok
+KOTAK,consolidated,FY2022,net profit / total assets is near return on assets,2.2121566759514226,,skipped
+KOTAK,consolidated,FY2022,gross NPA / (net advances + NPA provisions) = gross NPA ratio,2.37,2.37,ok
+KOTAK,consolidated,FY2022,opening gross NPA + additions - upgraded - recovered - written off = closing,,7334.0,skipped
+KOTAK,consolidated,FY2022,CET 1 capital / risk weighted assets = CET 1 ratio,,,skipped
+KOTAK,consolidated,FY2022,total capital / risk weighted assets = CRAR,,23.7,skipped
+KOTAK,consolidated,FY2022,tax rate (tax / profit before tax) between 5% and 45%; outside only in unusual years,24.2,25,ok
+KOTAK,consolidated,FY2022,return on equity: net profit / average net worth is within 3 points of the reported one,,13.42,skipped
+KOTAK,consolidated,FY2022,net NPA: ratio x advances = amount,2161.76,2149.0,ok
+KOTAK,consolidated,FY2022,cost to income: calculated (before exceptional items) = reported,64.52,,skipped
+AXIS,standalone,FY2026,line 11886: items under '' add up to the printed total,18868498842.0,18868498842.0,ok
+AXIS,standalone,FY2025,line 11886: items under '' add up to the printed total,16099298793.0,16099298793.0,ok
+AXIS,standalone,FY2026,line 11886: items under 'Assets' add up to the printed total,18868498842.0,18868498842.0,ok
+AXIS,standalone,FY2025,line 11886: items under 'Assets' add up to the printed total,16099298793.0,16099298793.0,ok
+AXIS,standalone,FY2026,line 11945: items under '' add up to the printed total,1531630805.0,1531630805.0,ok
+AXIS,standalone,FY2025,line 11945: items under '' add up to the printed total,1479340963.0,1479340963.0,ok
+AXIS,standalone,FY2026,line 11945: items under 'Expenditure' add up to the printed total,1287064254.0,1287064254.0,ok
+AXIS,standalone,FY2025,line 11945: items under 'Expenditure' add up to the printed total,1215606144.0,1215606144.0,ok
+AXIS,standalone,FY2026,line 11945: items under 'Appropriations/Transfers:' add up to the printed total,1026946566.0,1026946566.0,ok
+AXIS,standalone,FY2025,line 11945: items under 'Appropriations/Transfers:' add up to the printed total,866275375.0,866275375.0,ok
+AXIS,consolidated,FY2026,line 14642: items under '' add up to the printed total,1946050.29,1946050.29,ok
+AXIS,consolidated,FY2025,line 14642: items under '' add up to the printed total,1656962.61,1656962.61,ok
+AXIS,consolidated,FY2026,line 14642: items under 'Assets' add up to the printed total,1946050.29,1946050.29,ok
+AXIS,consolidated,FY2025,line 14642: items under 'Assets' add up to the printed total,1656962.61,1656962.61,ok
+AXIS,consolidated,FY2026,line 14701: items under '' add up to the printed total,162211.95,162211.95,ok
+AXIS,consolidated,FY2025,line 14701: items under '' add up to the printed total,155916.86,155916.86,ok
+AXIS,consolidated,FY2026,line 14701: items under 'Expenditure' add up to the printed total,135718.13,135718.13,ok
+AXIS,consolidated,FY2025,line 14701: items under 'Expenditure' add up to the printed total,127805.12,127805.12,ok
+AXIS,consolidated,FY2026,line 14701: items under 'Appropriations/Transfers:' add up to the printed total,111198.93,111198.93,ok
+AXIS,consolidated,FY2025,line 14701: items under 'Appropriations/Transfers:' add up to the printed total,93336.28,93336.28,ok
+KOTAK,consolidated,FY2023,line 4072: items under '' add up to the printed total,6204297348.0,6204297348.0,ok
+KOTAK,consolidated,FY2022,line 4072: items under '' add up to the printed total,5464979078.0,5464979078.0,ok
+KOTAK,consolidated,FY2023,line 4072: items under 'ASSETS' add up to the printed total,6204297348.0,6204297348.0,ok
+KOTAK,consolidated,FY2022,line 4072: items under 'ASSETS' add up to the printed total,5464979078.0,5464979078.0,ok
+KOTAK,consolidated,FY2023,line 4128: items under '' add up to the printed total,681420272.0,681420272.0,ok
+KOTAK,consolidated,FY2022,line 4128: items under '' add up to the printed total,586816784.0,586816784.0,ok
+KOTAK,consolidated,FY2023,line 4128: items under 'EXPENDITURE' add up to the printed total,533615851.0,533615851.0,ok
+KOTAK,consolidated,FY2022,line 4128: items under 'EXPENDITURE' add up to the printed total,467498049.0,467498049.0,ok
+KOTAK,consolidated,FY2023,line 4128: items under 'APPROPRIATIONS' add up to the printed total,674054420.0,674054420.0,ok
+KOTAK,consolidated,FY2022,line 4128: items under 'APPROPRIATIONS' add up to the printed total,556116050.0,556116050.0,ok
+KOTAK,standalone,FY2023,line 5495: items under '' add up to the printed total,4898624773.0,4898624773.0,ok
+KOTAK,standalone,FY2022,line 5495: items under '' add up to the printed total,4294283954.0,4294283954.0,ok
+KOTAK,standalone,FY2023,line 5495: items under 'ASSETS' add up to the printed total,4898624773.0,4898624773.0,ok
+KOTAK,standalone,FY2022,line 5495: items under 'ASSETS' add up to the printed total,4294283954.0,4294283954.0,ok
+KOTAK,standalone,FY2023,line 5555: items under '' add up to the printed total,413339018.0,413339018.0,ok
+KOTAK,standalone,FY2022,line 5555: items under '' add up to the printed total,330247391.0,330247391.0,ok
+KOTAK,standalone,FY2023,line 5555: items under 'EXPENDITURE' add up to the printed total,303946067.0,303946067.0,ok
+KOTAK,standalone,FY2022,line 5555: items under 'EXPENDITURE' add up to the printed total,244520489.0,244520489.0,ok
+KOTAK,standalone,FY2023,line 5555: items under 'APPROPRIATIONS' add up to the printed total,413951486.0,413951486.0,ok
+KOTAK,standalone,FY2022,line 5555: items under 'APPROPRIATIONS' add up to the printed total,333224660.0,333224660.0,ok

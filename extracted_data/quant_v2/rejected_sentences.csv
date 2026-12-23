@@ -1,0 +1,13 @@
+﻿company,field,report_line,reason,sentence
+AXIS,cost_to_income_reported,4143,stands under the text about another company,- Cost to Income Ratio declined to 42% in fiscal 2026 from 49% in fiscal 2025
+HDFC,credit_deposit_ratio_reported,1365,"limit, change or approximation","The credit deposit ratio has been brought down to 96 per cent as on March 31, 2025 from a high of about 110 per cent at the time of the merger."
+HDFC,cost_to_income_reported,8144,stands under the text about another company,"Despite higher Staff and Infrastructure Expenses, the Cost to Income Ratio was 40.5 per cent as compared to 40.2 per cent during the previous year."
+ICICI,crar,6039,"limit, change or approximation","At March 31, 2025, the Bank’s consolidated Tier-1 capital adequacy ratio was 15.81% as against the requirement of 9.70% and consolidated total capital adequacy ratio was 16.41% as against the requirement of 11.70%."
+ICICI,tier1,6039,"limit, change or approximation","At March 31, 2025, the Bank’s consolidated Tier-1 capital adequacy ratio was 15.81% as against the requirement of 9.70% and consolidated total capital adequacy ratio was 16.41% as against the requirement of 11.70%."
+ICICI,tier1,6039,"limit, change or approximation","At March 31, 2025, the Bank’s consolidated Tier-1 capital adequacy ratio was 15.81% as against the requirement of 9.70% and consolidated total capital adequacy ratio was 16.41% as against the requirement of 11.70%."
+KOTAK,dividend_per_share,5235,stands under the text about another company,"(7) On 26th April, 2023, the Board of Directors of Kotak Mahindra Life Insurance Company Limited have proposed a final dividend of Rs. 3.00 per share amounting to Rs.153.09 Cr in respect of the year ending 31st March, 2023 subject to the approval of shareholders at the Annual General Meeting."
+KOTAK,lcr,6668,"limit, change or approximation","The average LCR for the quarter ended 31st March, 2023 was 116.45% which is above the regulatory requirement of 100%."
+SBI,credit_deposit_ratio_reported,1046,about the banking system,ASCB’s incremental credit-deposit (CD) ratio increased to 86.06% as on 21 March 2025.
+SBI,nsfr,6560,"limit, change or approximation",Bank’s NSFR comes to 121.76% as at the end of Q4 FY 2024-25 and is above the minimum regulatory requirement of 100% stipulated in the RBI guidelines effective from 01st October 2021.
+SBI,nsfr,6560,stands under the text about another company,Bank’s NSFR comes to 121.76% as at the end of Q4 FY 2024-25 and is above the minimum regulatory requirement of 100% stipulated in the RBI guidelines effective from 01st October 2021.
+SBI,nsfr,6572,"limit, change or approximation",SBI Group NSFR comes to 122.02% as on 31st March 2025 which is above the minimum regulatory requirement of 100%.

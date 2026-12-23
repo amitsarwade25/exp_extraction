@@ -1,18 +1,23 @@
 from pathlib import Path
 from llama_cloud import LlamaCloud
+from dotenv import load_dotenv
+
+load_dotenv()
+
+
+# Initialize LlamaCloud client
+client = LlamaCloud()
 
 # File paths
-pdf_path = Path("parsed_reports/HDFC_AR_25.pdf")
-output_path = Path("parsed_reports/HDFC_AR_25.md")
+pdf_path = Path("parsed_reports/IndusIND_AR_24.pdf")
+output_path = Path("parsed_reports/IndusIND_AR_24.md")
 
 # Check if PDF exists
 if not pdf_path.exists():
     raise FileNotFoundError(f"PDF not found: {pdf_path}")
 
-# Initialize LlamaCloud client
-client = LlamaCloud()
 
-print("Uploading SBI annual report...")
+print("Uploading annual report...")
 
 # Upload PDF
 file = client.files.create(

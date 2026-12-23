@@ -1,14 +1,15 @@
 """
 Compare integration_v4 and integration_v4_1 on the same labelled samples. Writes evaluation_v4_1/EVALUATION.md only.
 
-    python -m scripts.evaluate_v4_1
+    python -m scripts.evaluate_v4_1                   your labels where you gave one, otherwise Claude's
+    python -m scripts.evaluate_v4_1 --human-only      only rows that a person labelled -> EVALUATION_HUMAN.md
 
 The label files hold Claude's labels (LLM judgments). Fill `human_label` in any row and run again: a human label replaces
 Claude's for that row, and the report says how many rows a person has labelled.
     concepts    a class name, or several separated by "/" when more than one is right; "noise" if it is no concept
     hierarchy, facts, filter decisions    1 = correct, 0 = wrong
 """
-import csv, math
+import csv, math, argparse
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -48,25 +49,46 @@ class Version:
 
 
 def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--human-only", action="store_true", help="use only rows with a human label")
+    args = ap.parse_args()
     v4, v41 = Version("integration_v4"), Version("integration_v4_1")
     files = {n: read_csv(LABELS / f"{n}.csv") for n in ("concepts_same_120", "concepts_new_115", "hierarchy_same_110", "facts_same_50", "filter_decisions")}
     human = {n: sum(bool(r["human_label"].strip()) for r in rows) for n, rows in files.items()}
+    n_rows = sum(map(len, files.values()))
+    agree = {}                                              # Claude and the person, on the rows the person labelled
+    for n, rows in files.items():
+        field = "claude_label_v4_1_classes" if n == "concepts_same_120" else next(k for k in rows[0] if k.startswith("claude_label"))
+        both = [r for r in rows if r["human_label"].strip()]
+        agree[n] = (sum(bool(set(r["human_label"].strip().split("/")) & set(r[field].strip().split("/"))) for r in both), len(both))
+    if args.human_only:
+        files = {n: [r for r in rows if r["human_label"].strip()] for n, rows in files.items()}
+        if not any(files.values()):
+            raise SystemExit("No human labels yet. Run: python -m scripts.label_v4_1")
+    whose = "human" if args.human_only else "Claude's"
     old_view = lambda c: "Concept" if c in NEW else c
+
+    def in_v4_classes(r):
+        """A human label uses the new classes too; seen with V4's classes they are all Concept."""
+        h = r["human_label"].strip()
+        return {old_view(c) for c in h.split("/")} if h else set(r["claude_label_v4_classes"].split("/"))
     ok = lambda c, r, f: c in label(r, f).split("/")
     same, new = files["concepts_same_120"], files["concepts_new_115"]
-    f0, f1 = "claude_label_v4_classes", "claude_label_v4_1_classes"
+    f1 = "claude_label_v4_1_classes"
     out = ["# Evaluation: V4 and V4.1 on the same samples", "",
            "**Three kinds of evidence, kept apart**", "",
            "- **Automated checks** (structure, traceability): see `integration_v4_1/REPORT.md`.",
            "- **LLM judgments**: the labels below were given by Claude, the same model that wrote the rules.",
-           f"- **Human-validated labels**: {sum(human.values())} of {sum(map(len, files.values()))} rows so far.", "",
+           f"- **Human-validated labels**: {sum(human.values())} of {n_rows} rows so far.", "",
+           *(["**This version uses only the rows that a person labelled.**", ""] if args.human_only else []),
+           *(["| Sample | Claude and the person agree |", "|---|---:|", *[f"| {n} | {rate(*a)} |" for n, a in agree.items() if a[1]], ""] if any(a[1] for a in agree.values()) else []),
            "Percentages in brackets: share and 95% interval.", "",
            "## 1. Same samples for both versions", "", "| Sample | V4 | V4.1 |", "|---|---:|---:|",
-           f"| 120 concepts, V4's classes (new classes count as `Concept`) | {rate(sum(ok(v4.cls(r['concept']), r, f0) for r in same), len(same))} | "
-           f"{rate(sum(ok(old_view(v41.cls(r['concept'])), r, f0) for r in same), len(same))} |",
-           f"| 120 concepts, all classes including the five new ones | {rate(sum(ok(v4.cls(r['concept']), r, f1) for r in same), len(same))} | "
+           f"| {len(same)} concepts, V4's classes (new classes count as `Concept`) | {rate(sum(v4.cls(r['concept']) in in_v4_classes(r) for r in same), len(same))} | "
+           f"{rate(sum(old_view(v41.cls(r['concept'])) in in_v4_classes(r) for r in same), len(same))} |",
+           f"| {len(same)} concepts, all classes including the five new ones | {rate(sum(ok(v4.cls(r['concept']), r, f1) for r in same), len(same))} | "
            f"{rate(sum(ok(v41.cls(r['concept']), r, f1) for r in same), len(same))} |"]
-    for name, rows in (("110 hierarchy edges: correct among accepted", files["hierarchy_same_110"]),):
+    for name, rows in ((f"{len(files['hierarchy_same_110'])} hierarchy edges: correct among accepted", files["hierarchy_same_110"]),):
         cells = []
         for v in (v4, v41):
             kept = [r for r in rows if v.edges[(r["child"], r["parent"], r["method"])]["status"] in {"accepted", "duplicate"}]
@@ -78,7 +100,7 @@ def main():
         kept = [r for r in files["facts_same_50"] for x in [v.rows[(r["subject"], r["relation"], r["object"], r["sentence"])]]
                 if x["status"] == "accepted" and x["modality"] == "asserted"]
         cells.append(rate(sum(label(r, "claude_label_stated_as_fact") == "1" for r in kept), len(kept)))
-    out += [f"| 50 relations: stated as a fact, among those stored as facts | {cells[0]} | {cells[1]} |", "",
+    out += [f"| {len(files['facts_same_50'])} relations: stated as a fact, among those stored as facts | {cells[0]} | {cells[1]} |", "",
             "The second row cannot favour V4: it has no place for the new classes. The first row is the fair test of whether V4.1 broke anything.",
             "The facts row does not change because none of the filtered sentences is in that sample.", "",
             "## 2. New sample for the five classes", "",
@@ -110,12 +132,12 @@ def main():
         out.append(f"| {rule} | {dec} | {g(p)} of {len(p)} | {g(q)} of {len(q)} |")
     out += ["", "The rules were written after seeing errors in this corpus, so this table shows that they do what was intended here. It does not measure how they do elsewhere.", "",
             "## 4. What this does and does not show", "", "| Question | Status |", "|---|---|",
-            "| Improvement on the three FY2025 reports | measured above, with Claude's labels |",
+            f"| Improvement on the three FY2025 reports | measured above, with {whose} labels |",
             "| Behaviour on sentences that are not in the reports | `test_rules_v4_1.py`: invented sentences, not an accuracy measurement |",
             "| Accuracy on an unseen report (another bank or year) | **not measured**; use `check_unseen_v4_1.py` |",
             "| Effect on GraphRAG answers | **not measured** |",
             "| Fit with the 25 development questions | **not checked**: the questions were not available. The 35 held-out questions were not used |"]
-    (LABELS / "EVALUATION.md").write_text("\n".join(out) + "\n", encoding="utf-8")
+    (LABELS / ("EVALUATION_HUMAN.md" if args.human_only else "EVALUATION.md")).write_text("\n".join(out) + "\n", encoding="utf-8")
     print("\n".join(out))
 
 

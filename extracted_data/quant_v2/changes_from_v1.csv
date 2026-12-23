@@ -1,0 +1,1054 @@
+﻿company,basis,fiscal_year,field,v1,v2,status,v2_evidence
+SBI,standalone,FY2025,interest_earned,462489.35,462489.35,same,"Interest earned | (000s omitted) Year ended 31.03.2025 (Current Year) ₹ | 462489,35,35"
+SBI,standalone,FY2024,interest_earned,415130.66,415130.66,same,"Interest earned | (000s omitted) Year ended 31.03.2024 (Previous Year) ₹ | 415130,65,55"
+SBI,standalone,FY2025,interest_expended,295524.23,295524.23,same,"Interest expended | (000s omitted) Year ended 31.03.2025 (Current Year) ₹ | 295524,22,52"
+SBI,standalone,FY2024,interest_expended,255254.83,255254.83,same,"Interest expended | (000s omitted) Year ended 31.03.2024 (Previous Year) ₹ | 255254,82,88"
+SBI,standalone,FY2025,other_income,61683.06,61683.06,same,"Other Income | (000s omitted) Year ended 31.03.2025 (Current Year) ₹ | 61683,05,92"
+SBI,standalone,FY2024,other_income,51682.16,51682.16,same,"Other Income | (000s omitted) Year ended 31.03.2024 (Previous Year) ₹ | 51682,16,37"
+SBI,standalone,FY2025,operating_expenses,118069.02,118069.02,same,"Operating expenses | (000s omitted) Year ended 31.03.2025 (Current Year) ₹ | 118069,02,22"
+SBI,standalone,FY2024,operating_expenses,124860.81,124860.81,same,"Operating expenses | (000s omitted) Year ended 31.03.2024 (Previous Year) ₹ | 124860,81,35"
+SBI,standalone,FY2025,provisions,39678.54,39678.54,same,"Provisions and contingencies | mar 2025 | 39678,53,72"
+SBI,standalone,FY2024,provisions,25620.56,25620.56,same,"Provisions and contingencies | mar 2024 | 25620,55,67"
+SBI,standalone,FY2025,net_profit,70900.63,70900.63,same,"Net Profit for the year | mar 2025 | 70900,62,81"
+SBI,standalone,FY2024,net_profit,61076.62,61076.62,same,"Net Profit for the year | mar 2024 | 61076,62,02"
+SBI,standalone,FY2025,deposits,5382189.53,5382189.53,same,"Deposits | (000s omitted) As at 31.03.2025 (Current Year) ₹ | 5382189,52,83"
+SBI,standalone,FY2024,deposits,4916076.77,4916076.77,same,"Deposits | (000s omitted) As at 31.03.2024 (Previous Year) ₹ | 4916076,76,93"
+SBI,standalone,FY2025,borrowings,563572.52,563572.52,same,"Borrowings | (000s omitted) As at 31.03.2025 (Current Year) ₹ | 563572,52,36"
+SBI,standalone,FY2024,borrowings,597560.91,597560.91,same,"Borrowings | (000s omitted) As at 31.03.2024 (Previous Year) ₹ | 597560,90,78"
+SBI,standalone,FY2025,investments,1690572.75,1690572.75,same,"Investments | (000s omitted) As at 31.03.2025 (Current Year) ₹ | 1690572,74,65"
+SBI,standalone,FY2024,investments,1671339.66,1671339.66,same,"Investments | (000s omitted) As at 31.03.2024 (Previous Year) ₹ | 1671339,65,61"
+SBI,standalone,FY2025,advances,4163312.1,4163312.1,same,"Advances | (000s omitted) As at 31.03.2025 (Current Year) ₹ | 4163312,10,16"
+SBI,standalone,FY2024,advances,3703970.85,3703970.85,same,"Advances | (000s omitted) As at 31.03.2024 (Previous Year) ₹ | 3703970,85,40"
+SBI,standalone,FY2025,cash_from_operations,45859.87,45859.87,same,"NET CASH GENERATED FROM/ (USED IN) OPERATING ACTIVITIES A | mar 2025 | 45859,86,52"
+SBI,standalone,FY2024,cash_from_operations,19021.89,19021.89,same,"NET CASH GENERATED FROM/ (USED IN) OPERATING ACTIVITIES A | mar 2024 | 19021,89,23"
+SBI,standalone,FY2025,cash_from_investing,-2012.25,-2012.25,same,"NET CASH GENERATED FROM/ (USED IN) INVESTING ACTIVITIES B | mar 2025 | (2012,25,10)"
+SBI,standalone,FY2024,cash_from_investing,-3052.92,-3052.92,same,"NET CASH GENERATED FROM/ (USED IN) INVESTING ACTIVITIES B | mar 2024 | (3052,91,78)"
+SBI,standalone,FY2025,cash_from_financing,-16326.62,-16326.62,same,"NET CASH GENERATED FROM/ (USED IN) FINANCING ACTIVITIES C | mar 2025 | (16326,61,81)"
+SBI,standalone,FY2024,cash_from_financing,-13855.37,-13855.37,same,"NET CASH GENERATED FROM/ (USED IN) FINANCING ACTIVITIES C | mar 2024 | (13855,36,92)"
+SBI,standalone,FY2025,gross_npa_ratio,1.82,1.82,same,Gross NPA to Gross Advances | current year | 1.82%
+SBI,standalone,FY2024,gross_npa_ratio,2.24,2.24,same,Gross NPA to Gross Advances | previous year | 2.24%
+SBI,standalone,FY2025,net_npa_ratio,0.47,0.47,same,Net NPA to Net Advances | current year | 0.47%
+SBI,standalone,FY2024,net_npa_ratio,0.57,0.57,same,Net NPA to Net Advances | previous year | 0.57%
+SBI,standalone,FY2025,pcr_excl_auca,74.42,74.42,same,Provision Coverage Ratio (PCR) excluding AUCA | current year | 74.42%
+SBI,standalone,FY2024,pcr_excl_auca,75.02,75.02,same,Provision Coverage Ratio (PCR) excluding AUCA | previous year | 75.02%
+SBI,standalone,FY2025,pcr_incl_auca,92.08,92.08,same,Provision Coverage Ratio (PCR) including AUCA | current year | 92.08%
+SBI,standalone,FY2024,pcr_incl_auca,91.89,91.89,same,Provision Coverage Ratio (PCR) including AUCA | previous year | 91.89%
+SBI,consolidated,FY2025,interest_earned,490937.79,490937.79,same,"Interest earned | (000s omitted) As at 31.03.2025 (Current Year) ₹ | 490937,78,51"
+SBI,consolidated,FY2024,interest_earned,439188.51,439188.51,same,"Interest earned | (000s omitted) As at 31.03.2024 (Previous Year) ₹ | 439188,51,23"
+SBI,consolidated,FY2025,interest_expended,300943.34,300943.34,same,"Interest expended | (000s omitted) As at 31.03.2025 (Current Year) ₹ | 300943,33,53"
+SBI,consolidated,FY2024,interest_expended,259736.05,259736.05,same,"Interest expended | (000s omitted) As at 31.03.2024 (Previous Year) ₹ | 259736,04,81"
+SBI,consolidated,FY2025,other_income,172405.53,172405.53,same,"Other Income | (000s omitted) As at 31.03.2025 (Current Year) ₹ | 172405,53,23"
+SBI,consolidated,FY2024,other_income,155386.39,155386.39,same,"Other Income | (000s omitted) As at 31.03.2024 (Previous Year) ₹ | 155386,39,22"
+SBI,consolidated,FY2025,operating_expenses,236573.52,236573.52,same,"Operating expenses | (000s omitted) As at 31.03.2025 (Current Year) ₹ | 236573,51,86"
+SBI,consolidated,FY2024,operating_expenses,235893.84,235893.84,same,"Operating expenses | (000s omitted) As at 31.03.2024 (Previous Year) ₹ | 235893,83,88"
+SBI,consolidated,FY2025,provisions,46809.31,46809.31,same,"Provisions and contingencies | mar 2025 | 46809,30,91"
+SBI,consolidated,FY2024,provisions,30806.76,30806.76,same,"Provisions and contingencies | mar 2024 | 30806,75,67"
+SBI,consolidated,FY2025,net_profit_before_associates_and_minority,79017.15,79017.15,same,"Net Profit for the year (before adjustment for Share in Profit of Associates and Minority Interest) | mar 2025 | 79017,15,44"
+SBI,consolidated,FY2024,net_profit_before_associates_and_minority,68138.26,68138.26,same,"Net Profit for the year (before adjustment for Share in Profit of Associates and Minority Interest) | mar 2024 | 68138,26,09"
+SBI,consolidated,FY2025,net_profit,77561.34,77561.34,same,"Net Profit for the Group | mar 2025 | 77561,33,71"
+SBI,consolidated,FY2024,net_profit,67084.67,67084.67,same,"Net Profit for the Group | mar 2024 | 67084,66,61"
+SBI,consolidated,FY2025,deposits,5439898.02,5439898.02,same,"Deposits | (000s omitted) As at 31.03.2025 (Current Year) ₹ | 5439898,01,91"
+SBI,consolidated,FY2024,deposits,4966537.49,4966537.49,same,"Deposits | (000s omitted) As at 31.03.2024 (Previous Year) ₹ | 4966537,48,72"
+SBI,consolidated,FY2025,borrowings,610857.24,610857.24,same,"Borrowings | (000s omitted) As at 31.03.2025 (Current Year) ₹ | 610857,24,50"
+SBI,consolidated,FY2024,borrowings,639609.5,639609.5,same,"Borrowings | (000s omitted) As at 31.03.2024 (Previous Year) ₹ | 639609,50,29"
+SBI,consolidated,FY2025,investments,2205601.11,2205601.11,same,"Investments | (000s omitted) As at 31.03.2025 (Current Year) ₹ | 2205601,10,83"
+SBI,consolidated,FY2024,investments,2110548.23,2110548.23,same,"Investments | (000s omitted) As at 31.03.2024 (Previous Year) ₹ | 2110548,22,59"
+SBI,consolidated,FY2025,advances,4250830.74,4250830.74,same,"Advances | (000s omitted) As at 31.03.2025 (Current Year) ₹ | 4250830,73,64"
+SBI,consolidated,FY2024,advances,3784272.67,3784272.67,same,"Advances | (000s omitted) As at 31.03.2024 (Previous Year) ₹ | 3784272,67,05"
+SBI,consolidated,FY2025,cash_from_operations,48486.29,48486.29,same,"NET CASH GENERATED FROM / (USED IN) OPERATING ACTIVITIES (A) | mar 2025 | 48486,29,46"
+SBI,consolidated,FY2024,cash_from_operations,21632.43,21632.43,same,"NET CASH GENERATED FROM / (USED IN) OPERATING ACTIVITIES (A) | mar 2024 | 21632,43,10"
+SBI,consolidated,FY2025,cash_from_investing,-5634.74,-5634.74,same,"NET CASH GENERATED FROM / (USED IN) INVESTING ACTIVITIES (B) | mar 2025 | (5634,74,22)"
+SBI,consolidated,FY2024,cash_from_investing,-4251.72,-4251.72,same,"NET CASH GENERATED FROM / (USED IN) INVESTING ACTIVITIES (B) | mar 2024 | (4251,71,53)"
+SBI,consolidated,FY2025,cash_from_financing,-13739.08,-13739.08,same,"NET CASH GENERATED FROM / (USED IN) FINANCING ACTIVITIES (C) | mar 2025 | (13739,08,00)"
+SBI,consolidated,FY2024,cash_from_financing,-9896.28,-9896.28,same,"NET CASH GENERATED FROM / (USED IN) FINANCING ACTIVITIES (C) | mar 2024 | (9896,28,00)"
+ICICI,standalone,FY2025,interest_earned,163263.78,163263.78,same,"Interest earned | ₹ in ‘000s Year ended 31.03.2025 | 1,632,637,814"
+ICICI,standalone,FY2024,interest_earned,142890.94,142890.94,same,"Interest earned | ₹ in ‘000s Year ended 31.03.2024 | 1,428,909,420"
+ICICI,standalone,FY2025,interest_expended,82099.34,82099.34,same,"Interest expended | ₹ in ‘000s Year ended 31.03.2025 | 820,993,438"
+ICICI,standalone,FY2024,interest_expended,68585.22,68585.22,same,"Interest expended | ₹ in ‘000s Year ended 31.03.2024 | 685,852,236"
+ICICI,standalone,FY2025,other_income,28506.7,28506.7,same,"Other income | ₹ in ‘000s Year ended 31.03.2025 | 285,067,029"
+ICICI,standalone,FY2024,other_income,22957.77,22957.77,same,"Other income | ₹ in ‘000s Year ended 31.03.2024 | 229,577,689"
+ICICI,standalone,FY2025,operating_expenses,42372.32,42372.32,same,"Operating expenses | ₹ in ‘000s Year ended 31.03.2025 | 423,723,243"
+ICICI,standalone,FY2024,operating_expenses,39132.73,39132.73,same,"Operating expenses | ₹ in ‘000s Year ended 31.03.2024 | 391,327,336"
+ICICI,standalone,FY2025,provisions,20071.82,20071.82,same,"Provisions and contingencies (refer note 18.42) | mar 2025 | 200,718,235"
+ICICI,standalone,FY2024,provisions,17242.48,17242.48,same,"Provisions and contingencies (refer note 18.42) | mar 2024 | 172,424,843"
+ICICI,standalone,FY2025,net_profit,47226.99,47226.99,same,"Net profit/(loss) for the year | mar 2025 | 472,269,927"
+ICICI,standalone,FY2024,net_profit,40888.27,40888.27,same,"Net profit/(loss) for the year | mar 2024 | 408,882,694"
+ICICI,standalone,FY2025,deposits,1610348.02,1610348.02,same,"Deposits | ₹ in ‘000s At 31.03.2025 | 16,103,480,210"
+ICICI,standalone,FY2024,deposits,1412824.95,1412824.95,same,"Deposits | ₹ in ‘000s At 31.03.2024 | 14,128,249,513"
+ICICI,standalone,FY2025,borrowings,123538.26,123538.26,same,"Borrowings | ₹ in ‘000s At 31.03.2025 | 1,235,382,601"
+ICICI,standalone,FY2024,borrowings,124967.58,124967.58,same,"Borrowings | ₹ in ‘000s At 31.03.2024 | 1,249,675,779"
+ICICI,standalone,FY2025,investments,504756.74,504756.74,same,"Investments | ₹ in ‘000s At 31.03.2025 | 5,047,567,369"
+ICICI,standalone,FY2024,investments,461942.27,461942.27,same,"Investments | ₹ in ‘000s At 31.03.2024 | 4,619,422,722"
+ICICI,standalone,FY2025,advances,1341766.16,1341766.16,same,"Advances | ₹ in ‘000s At 31.03.2025 | 13,417,661,608"
+ICICI,standalone,FY2024,advances,1184406.39,1184406.39,same,"Advances | ₹ in ‘000s At 31.03.2024 | 11,844,063,894"
+ICICI,standalone,FY2025,cash_from_operations,122356.51,122356.51,same,"Net cash flow from/(used in) operating activities (i)+(ii)+(iii) | mar 2025 | 1,223,565,120"
+ICICI,standalone,FY2024,cash_from_operations,81656.59,81656.59,same,"Net cash flow from/(used in) operating activities (i)+(ii)+(iii) | mar 2024 | 816,565,936"
+ICICI,standalone,FY2025,cash_from_investing,-69581.81,-69581.81,same,"Net cash flow from/(used in) investing activities | mar 2025 | (695,818,129)"
+ICICI,standalone,FY2024,cash_from_investing,-62648.76,-62648.76,same,"Net cash flow from/(used in) investing activities | mar 2024 | (626,487,598)"
+ICICI,standalone,FY2025,cash_from_financing,-7295.57,-7295.57,same,"Net cash flow from/(used in) financing activities | mar 2025 | (72,955,673)"
+ICICI,standalone,FY2024,cash_from_financing,1075.85,1075.85,same,"Net cash flow from/(used in) financing activities | mar 2024 | 10,758,499"
+ICICI,standalone,FY2025,gross_npa_ratio,1.73,1.73,same,Gross NPA to Gross Advances | mar 2025 | 1.73%
+ICICI,standalone,FY2024,gross_npa_ratio,2.26,2.26,same,Gross NPA to Gross Advances | mar 2024 | 2.26%
+ICICI,standalone,FY2025,net_npa_ratio,0.42,0.42,same,Net NPA to Net Advances | mar 2025 | 0.42%
+ICICI,standalone,FY2024,net_npa_ratio,0.45,0.45,same,Net NPA to Net Advances | mar 2024 | 0.45%
+ICICI,standalone,FY2025,pcr_excl_auca,76.2,76.2,same,Provision coverage ratio | mar 2025 | 76.2%
+ICICI,standalone,FY2024,pcr_excl_auca,80.3,80.3,same,Provision coverage ratio | mar 2024 | 80.3%
+ICICI,consolidated,FY2025,interest_earned,186331.46,186331.46,same,"Interest earned | ₹ in ‘000s Year ended 31.03.2025 | 1,863,314,641"
+ICICI,consolidated,FY2024,interest_earned,159515.93,159515.93,same,"Interest earned | ₹ in ‘000s Year ended 31.03.2024 | 1,595,159,252"
+ICICI,consolidated,FY2025,interest_expended,89027.65,89027.65,same,"Interest expended | ₹ in ‘000s Year ended 31.03.2025 | 890,276,529"
+ICICI,consolidated,FY2024,interest_expended,74108.16,74108.16,same,"Interest expended | ₹ in ‘000s Year ended 31.03.2024 | 741,081,627"
+ICICI,consolidated,FY2025,other_income,108255.47,108255.47,same,"Other income | ₹ in ‘000s Year ended 31.03.2025 | 1,082,554,702"
+ICICI,consolidated,FY2024,other_income,76521.8,76521.8,same,"Other income | ₹ in ‘000s Year ended 31.03.2024 | 765,218,020"
+ICICI,consolidated,FY2025,operating_expenses,127799.98,127799.98,same,"Operating expenses | ₹ in ‘000s Year ended 31.03.2025 | 1,277,999,771"
+ICICI,consolidated,FY2024,operating_expenses,97782.79,97782.79,same,"Operating expenses | ₹ in ‘000s Year ended 31.03.2024 | 977,827,922"
+ICICI,consolidated,FY2025,provisions,23340.59,23340.59,same,"Provisions and contingencies (refer note 18.6) | mar 2025 | 233,405,909"
+ICICI,consolidated,FY2024,provisions,19140.03,19140.03,same,"Provisions and contingencies (refer note 18.6) | mar 2024 | 191,400,276"
+ICICI,consolidated,FY2025,net_profit_before_associates_and_minority,54418.71,54418.71,same,"Net profit for the year (before share in profit of associates and minority interest) | mar 2025 | 544,187,134"
+ICICI,consolidated,FY2024,net_profit_before_associates_and_minority,45006.74,45006.74,same,"Net profit for the year (before share in profit of associates and minority interest) | mar 2024 | 450,067,447"
+ICICI,consolidated,FY2025,net_profit_before_minority,54569.38,54569.38,same,"Net profit for the year before deducting minority interest | mar 2025 | 545,693,756"
+ICICI,consolidated,FY2024,net_profit_before_minority,46080.51,46080.51,same,"Net profit for the year before deducting minority interest | mar 2024 | 460,805,127"
+ICICI,consolidated,FY2025,net_profit,51029.2,51029.2,same,"Consolidated profit/(loss) for the year attributable to the Group | mar 2025 | 510,291,955"
+ICICI,consolidated,FY2024,net_profit,44256.37,44256.37,same,"Consolidated profit/(loss) for the year attributable to the Group | mar 2024 | 442,563,735"
+ICICI,consolidated,FY2025,deposits,1641637.4,1641637.4,same,"Deposits | ₹ in ‘000s At 31.03.2025 | 16,416,374,040"
+ICICI,consolidated,FY2024,deposits,1443579.95,1443579.95,same,"Deposits | ₹ in ‘000s At 31.03.2024 | 14,435,799,524"
+ICICI,consolidated,FY2025,borrowings,218883.45,218883.45,same,"Borrowings | ₹ in ‘000s At 31.03.2025 | 2,188,834,453"
+ICICI,consolidated,FY2024,borrowings,207428.0,207428.0,same,"Borrowings | ₹ in ‘000s At 31.03.2024 | 2,074,280,008"
+ICICI,consolidated,FY2025,investments,886376.81,886376.81,same,"Investments | ₹ in ‘000s At 31.03.2025 | 8,863,768,108"
+ICICI,consolidated,FY2024,investments,827162.51,827162.51,same,"Investments | ₹ in ‘000s At 31.03.2024 | 8,271,625,050"
+ICICI,consolidated,FY2025,advances,1420663.71,1420663.71,same,"Advances | ₹ in ‘000s At 31.03.2025 | 14,206,637,124"
+ICICI,consolidated,FY2024,advances,1260776.2,1260776.2,same,"Advances | ₹ in ‘000s At 31.03.2024 | 12,607,762,029"
+ICICI,consolidated,FY2025,cash_from_operations,122805.26,122805.26,same,"Net cash flow from/(used in) operating activities (i)+(ii)+(iii) | mar 2025 | 1,228,052,582"
+ICICI,consolidated,FY2024,cash_from_operations,157284.48,157284.48,same,"Net cash flow from/(used in) operating activities (i)+(ii)+(iii) | mar 2024 | 1,572,844,783"
+ICICI,consolidated,FY2025,cash_from_investing,-77288.36,-77288.36,same,"Net cash flow from/(used in) investing activities | mar 2025 | (772,883,605)"
+ICICI,consolidated,FY2024,cash_from_investing,-145931.09,-145931.09,same,"Net cash flow from/(used in) investing activities | mar 2024 | (1,459,310,924)"
+ICICI,consolidated,FY2025,cash_from_financing,5589.23,5589.23,same,"Net cash flow from/(used in) financing activities | mar 2025 | 55,892,342"
+ICICI,consolidated,FY2024,cash_from_financing,13764.51,13764.51,same,"Net cash flow from/(used in) financing activities | mar 2024 | 137,645,136"
+HDFC,standalone,FY2025,interest_earned,300517.04,300517.04,same,"Interest earned | (₹ in ‘000) Year ended March 31, 2025 | 3,005,170,417"
+HDFC,standalone,FY2024,interest_earned,258340.58,258340.58,same,"Interest earned | (₹ in ‘000) Year ended March 31, 2024 | 2,583,405,755"
+HDFC,standalone,FY2025,interest_expended,177846.95,177846.95,same,"Interest expended | (₹ in ‘000) Year ended March 31, 2025 | 1,778,469,527"
+HDFC,standalone,FY2024,interest_expended,149808.1,149808.1,same,"Interest expended | (₹ in ‘000) Year ended March 31, 2024 | 1,498,081,008"
+HDFC,standalone,FY2025,other_income,45632.28,45632.28,same,"Other income | (₹ in ‘000) Year ended March 31, 2025 | 456,322,818"
+HDFC,standalone,FY2024,other_income,49241.0,49241.0,same,"Other income | (₹ in ‘000) Year ended March 31, 2024 | 492,409,994"
+HDFC,standalone,FY2025,operating_expenses,68174.88,68174.88,same,"Operating expenses | (₹ in ‘000) Year ended March 31, 2025 | 681,748,820"
+HDFC,standalone,FY2024,operating_expenses,63386.02,63386.02,same,"Operating expenses | (₹ in ‘000) Year ended March 31, 2024 | 633,860,240"
+HDFC,standalone,FY2025,provisions,32780.13,32780.13,same,"Provisions and contingencies | mar 2025 | 327,801,307"
+HDFC,standalone,FY2024,provisions,33575.17,33575.17,same,"Provisions and contingencies | mar 2024 | 335,751,716"
+HDFC,standalone,FY2025,net_profit,67347.36,67347.36,same,"Net profit for the year | mar 2025 | 673,473,581"
+HDFC,standalone,FY2024,net_profit,60812.28,60812.28,same,"Net profit for the year | mar 2024 | 608,122,785"
+HDFC,standalone,FY2025,deposits,2714714.9,2714714.9,same,"Deposits | (₹ in ‘000) As at March 31, 2025 | 27,147,148,959"
+HDFC,standalone,FY2024,deposits,2379786.28,2379786.28,same,"Deposits | (₹ in ‘000) As at March 31, 2024 | 23,797,862,764"
+HDFC,standalone,FY2025,borrowings,547930.89,547930.89,same,"Borrowings | (₹ in ‘000) As at March 31, 2025 | 5,479,308,926"
+HDFC,standalone,FY2024,borrowings,662153.08,662153.08,same,"Borrowings | (₹ in ‘000) As at March 31, 2024 | 6,621,530,751"
+HDFC,standalone,FY2025,investments,836359.67,836359.67,same,"Investments | (₹ in ‘000) As at March 31, 2025 | 8,363,596,736"
+HDFC,standalone,FY2024,investments,702414.96,702414.96,same,"Investments | (₹ in ‘000) As at March 31, 2024 | 7,024,149,587"
+HDFC,standalone,FY2025,advances,2619608.62,2619608.62,same,"Advances | (₹ in ‘000) As at March 31, 2025 | 26,196,086,171"
+HDFC,standalone,FY2024,advances,2484861.52,2484861.52,same,"Advances | (₹ in ‘000) As at March 31, 2024 | 24,848,615,188"
+HDFC,standalone,FY2025,cash_from_operations,145177.3,145177.3,same,"Net cash flows from operating activities | mar 2025 | 1,451,773,037"
+HDFC,standalone,FY2024,cash_from_operations,35014.96,35014.96,same,"Net cash flows from operating activities | mar 2024 | 350,149,646"
+HDFC,standalone,FY2025,cash_from_investing,-2039.01,-2039.01,same,"Net cash flow (used in) / from investing activities | mar 2025 | (20,390,054)"
+HDFC,standalone,FY2024,cash_from_investing,7094.17,7094.17,same,"Net cash flow (used in) / from investing activities | mar 2024 | 70,941,730"
+HDFC,standalone,FY2025,cash_from_financing,-122908.88,-122908.88,same,"Net cash flow used in financing activities | mar 2025 | (1,229,088,782)"
+HDFC,standalone,FY2024,cash_from_financing,-22236.94,-22236.94,same,"Net cash flow used in financing activities | mar 2024 | (222,369,351)"
+HDFC,standalone,FY2025,gross_npa_ratio,1.33,1.33,same,Gross non-performing assets to gross advances¹ | mar 2025 | 1.33%
+HDFC,standalone,FY2024,gross_npa_ratio,1.24,1.24,same,Gross non-performing assets to gross advances¹ | mar 2024 | 1.24%
+HDFC,standalone,FY2025,net_npa_ratio,0.43,0.43,same,Net non-performing assets² to net advances³ | mar 2025 | 0.43%
+HDFC,standalone,FY2024,net_npa_ratio,0.33,0.33,same,Net non-performing assets² to net advances³ | mar 2024 | 0.33%
+HDFC,standalone,FY2025,pcr_excl_auca,67.86,67.86,same,Provision coverage ratio⁴ | mar 2025 | 67.86%
+HDFC,standalone,FY2024,pcr_excl_auca,74.04,74.04,same,Provision coverage ratio⁴ | mar 2024 | 74.04%
+HDFC,consolidated,FY2025,interest_earned,336367.43,336367.43,same,"Interest earned | ₹ in crore Year ended March 31, 2025 | 336,367.43"
+HDFC,consolidated,FY2024,interest_earned,283649.02,283649.02,same,"Interest earned | ₹ in crore Year ended March 31, 2024 | 283,649.02"
+HDFC,consolidated,FY2025,interest_expended,183894.2,183894.2,same,"Interest expended | ₹ in crore Year ended March 31, 2025 | 183,894.20"
+HDFC,consolidated,FY2024,interest_expended,154138.55,154138.55,same,"Interest expended | ₹ in crore Year ended March 31, 2024 | 154,138.55"
+HDFC,consolidated,FY2025,other_income,134548.5,134548.5,same,"Other income | ₹ in crore Year ended March 31, 2025 | 134,548.50"
+HDFC,consolidated,FY2024,other_income,124345.75,124345.75,same,"Other income | ₹ in crore Year ended March 31, 2024 | 124,345.75"
+HDFC,consolidated,FY2025,operating_expenses,176605.07,176605.07,same,"Operating expenses | ₹ in crore Year ended March 31, 2025 | 176,605.07"
+HDFC,consolidated,FY2024,operating_expenses,152269.34,152269.34,same,"Operating expenses | ₹ in crore Year ended March 31, 2024 | 152,269.34"
+HDFC,consolidated,FY2025,provisions,36976.49,36976.49,same,"Provisions and contingencies | mar 2025 | 36,976.49"
+HDFC,consolidated,FY2024,provisions,36140.38,36140.38,same,"Provisions and contingencies | mar 2024 | 36,140.38"
+HDFC,consolidated,FY2025,net_profit,70792.25,70792.25,same,"Consolidated Net Profit for the year attributable to the group | mar 2025 | 70,792.25"
+HDFC,consolidated,FY2024,net_profit,64062.04,64062.04,same,"Consolidated Net Profit for the year attributable to the group | mar 2024 | 64,062.04"
+HDFC,consolidated,FY2025,deposits,2710898.23,2710898.23,same,"Deposits | ₹ in crore As at March 31, 2025 | 2,710,898.23"
+HDFC,consolidated,FY2024,deposits,2376887.28,2376887.28,same,"Deposits | ₹ in crore As at March 31, 2024 | 2,376,887.28"
+HDFC,consolidated,FY2025,borrowings,634605.57,634605.57,same,"Borrowings | ₹ in crore As at March 31, 2025 | 634,605.57"
+HDFC,consolidated,FY2024,borrowings,730615.46,730615.46,same,"Borrowings | ₹ in crore As at March 31, 2024 | 730,615.46"
+HDFC,consolidated,FY2025,investments,1186472.89,1186472.89,same,"Investments | ₹ in crore As at March 31, 2025 | 1,186,472.89"
+HDFC,consolidated,FY2024,investments,1005681.63,1005681.63,same,"Investments | ₹ in crore As at March 31, 2024 | 1,005,681.63"
+HDFC,consolidated,FY2025,advances,2724938.16,2724938.16,same,"Advances | ₹ in crore As at March 31, 2025 | 2,724,938.16"
+HDFC,consolidated,FY2024,advances,2571916.65,2571916.65,same,"Advances | ₹ in crore As at March 31, 2024 | 2,571,916.65"
+HDFC,consolidated,FY2025,cash_from_operations,127241.84,127241.84,same,"Net cash flows from operating activities | mar 2025 | 127,241.84"
+HDFC,consolidated,FY2024,cash_from_operations,19069.34,19069.34,same,"Net cash flows from operating activities | mar 2024 | 19,069.34"
+HDFC,consolidated,FY2025,cash_from_investing,-3850.64,-3850.64,same,"Net cash flow from / (used in) investing activities | mar 2025 | (3,850.64)"
+HDFC,consolidated,FY2024,cash_from_investing,5313.77,5313.77,same,"Net cash flow from / (used in) investing activities | mar 2024 | 5,313.77"
+HDFC,consolidated,FY2025,cash_from_financing,-102477.54,-102477.54,same,"Net cash flow used in financing activities | mar 2025 | (102,477.54)"
+HDFC,consolidated,FY2024,cash_from_financing,-3983.06,-3983.06,same,"Net cash flow used in financing activities | mar 2024 | (3,983.06)"
+SBI,standalone,FY2025,eps_basic,79.44,79.44,same,Basic (in ₹) | mar 2025 | 79.44
+SBI,standalone,FY2024,eps_basic,68.44,68.44,same,Basic (in ₹) | mar 2024 | 68.44
+SBI,standalone,FY2025,eps_diluted,79.44,79.44,same,Diluted (in ₹) | mar 2025 | 79.44
+SBI,standalone,FY2024,eps_diluted,68.44,68.44,same,Diluted (in ₹) | mar 2024 | 68.44
+SBI,standalone,FY2025,net_npa_amount,19819.5,19666.92,changed,"Closing Balance | (₹ in Crore) Total Non-Performing Advances | 19,666.92$$"
+SBI,standalone,FY2025,gross_npa_ratio,1.82,1.82,duplicate removed,Gross NPA to Gross Advances | current year | 1.82%
+SBI,standalone,FY2025,net_npa_ratio,0.47,0.47,duplicate removed,Net NPA to Net Advances | current year | 0.47%
+SBI,standalone,FY2024,net_npa_ratio,0.57,0.57,duplicate removed,Net NPA to Net Advances | previous year | 0.57%
+SBI,standalone,FY2025,pcr_excl_auca,74.42,74.42,duplicate removed,Provision Coverage Ratio (PCR) excluding AUCA | current year | 74.42%
+SBI,standalone,FY2025,credit_cost,0.38,0.38,same,The credit cost at 0.38% increased by 9 bps from the previous year.
+SBI,standalone,FY2025,crar,14.25,14.25,same,Capital to Risk Weighted Assets Ratio (CRAR) (%) (Total capital as a percentage of RWAs) | mar 2025 | 14.25%
+SBI,standalone,FY2024,crar,14.28,14.28,same,Capital to Risk Weighted Assets Ratio (CRAR) (%) (Total capital as a percentage of RWAs) | mar 2024 | 14.28%
+SBI,standalone,FY2025,cet1,10.81,10.81,same,CET 1 Ratio (%) (CET 1 as a percentage of RWAs) | mar 2025 | 10.81%
+SBI,standalone,FY2024,cet1,10.36,10.36,same,CET 1 Ratio (%) (CET 1 as a percentage of RWAs) | mar 2024 | 10.36%
+SBI,standalone,FY2025,tier1,12.11,12.11,same,Tier 1 capital Ratio (%) (Tier 1 capital as a percentage of RWAs) | mar 2025 | 12.11%
+SBI,standalone,FY2024,tier1,11.93,11.93,same,Tier 1 capital Ratio (%) (Tier 1 capital as a percentage of RWAs) | mar 2024 | 11.93%
+SBI,standalone,FY2025,leverage_ratio,6.01,6.01,same,Leverage Ratio | mar 2025 | 6.01%
+SBI,standalone,FY2024,leverage_ratio,5.67,5.67,same,Leverage Ratio | mar 2024 | 5.67%
+SBI,standalone,FY2025,lcr,146.0,132.26,changed,Liquidity Coverage Ratio (%) | mar 2025 | 132.26%
+SBI,standalone,FY2025,nsfr,121.76,121.76,same,32. Net Stable Funding Ratio (%) | mar 2025 | 121.76%
+SBI,standalone,FY2024,nsfr,115.8,,not in V2,
+SBI,standalone,FY2025,casa_ratio_reported,39.97,39.97,same,"Consequently, your Bank’s CASA ratio stands at 39.97% as on end March 2025."
+SBI,standalone,FY2025,credit_deposit_ratio_reported,69.71,69.71,same,"The domestic CD ratio has improved to 69.71% in FY2025, compared to 68.34% in FY2024."
+SBI,standalone,FY2025,roa,1.1,1.1,same,Return on Average Assets (%) | 2024 25 | 1.10
+SBI,standalone,FY2024,roa,1.04,1.04,same,Return on Average Assets (%) | 2023 24 | 1.04
+SBI,standalone,FY2025,roe,19.87,19.87,same,Return on equity (%) | 2024 25 | 19.87
+SBI,standalone,FY2024,roe,20.32,20.32,same,Return on equity (%) | 2023 24 | 20.32
+SBI,standalone,FY2025,cost_to_income_reported,51.64,51.64,same,Expenses to Income (%) (operating Expenses to total Net Income) | 2024 25 | 51.64
+SBI,standalone,FY2025,dividend_per_share,15.9,15.9,same,Dividend Per Share (₹)* | 2024-25 | 15.90
+SBI,standalone,FY2024,dividend_per_share,13.7,13.7,same,Dividend Per Share (₹)* | 2023-24 | 13.70
+ICICI,standalone,FY2025,total_assets,2118239.97,2118239.97,same,"TOTAL ASSETS | mar 2025 | 21,182,399,687"
+ICICI,standalone,FY2024,total_assets,1871514.58,1871514.58,same,"TOTAL ASSETS | mar 2024 | 18,715,145,766"
+ICICI,standalone,FY2025,eps_basic,67.01,67.01,same,Basic (₹) | mar 2025 | 67.01
+ICICI,standalone,FY2024,eps_basic,58.38,58.38,same,Basic (₹) | mar 2024 | 58.38
+ICICI,standalone,FY2025,eps_diluted,65.89,65.89,same,Diluted (₹) | mar 2025 | 65.89
+ICICI,standalone,FY2024,eps_diluted,57.33,57.33,same,Diluted (₹) | mar 2024 | 57.33
+ICICI,standalone,FY2025,gross_npa_ratio,1.73,1.73,duplicate removed,Gross NPA to Gross Advances | mar 2025 | 1.73%
+ICICI,standalone,FY2024,gross_npa_ratio,2.26,2.26,duplicate removed,Gross NPA to Gross Advances | mar 2024 | 2.26%
+ICICI,standalone,FY2025,net_npa_ratio,0.42,0.42,duplicate removed,Net NPA to Net Advances | mar 2025 | 0.42%
+ICICI,standalone,FY2024,net_npa_ratio,0.45,0.45,duplicate removed,Net NPA to Net Advances | mar 2024 | 0.45%
+ICICI,standalone,FY2025,pcr_excl_auca,76.2,76.2,duplicate removed,Provision coverage ratio | mar 2025 | 76.2%
+ICICI,standalone,FY2024,pcr_excl_auca,80.3,80.3,duplicate removed,Provision coverage ratio | mar 2024 | 80.3%
+ICICI,standalone,FY2025,crar,16.55,16.55,same,Total CRAR (%) | mar 2025 | 16.55%
+ICICI,standalone,FY2024,crar,16.33,16.33,same,Total CRAR (%) | mar 2024 | 16.33%
+ICICI,standalone,FY2025,cet1,15.94,15.94,same,CET1 CRAR (%) | mar 2025 | 15.94%
+ICICI,standalone,FY2025,tier1,15.94,15.94,same,Tier-1 CRAR (%) | mar 2025 | 15.94%
+ICICI,standalone,FY2025,leverage_ratio,10.26,10.26,same,Leverage Ratio | mar 2025 | 10.26%
+ICICI,standalone,FY2024,leverage_ratio,9.79,9.79,same,Leverage Ratio | mar 2024 | 9.79%
+ICICI,standalone,FY2025,lcr,126.11,126.11,same,Liquidity coverage ratio (%) | mar 2025 | 126.11%
+ICICI,standalone,FY2024,lcr,122.84,122.84,same,Liquidity coverage ratio (%) | mar 2024 | 122.84%
+ICICI,standalone,FY2025,casa_ratio_average_reported,39.0,39.0,same,"Average CASA ratio was 39.0% at March 31, 2025 compared to 40.4% at March 31, 2024."
+ICICI,standalone,FY2025,nim,4.32,4.32,same,Net interest margin (%) | fiscal 2025 | 4.32
+ICICI,standalone,FY2024,nim,4.53,4.53,same,Net interest margin (%) | fiscal 2024 | 4.53
+ICICI,standalone,FY2025,roa,2.4,2.4,same,Return on average assets (%)² | fiscal 2025 | 2.40
+ICICI,standalone,FY2024,roa,2.37,2.37,same,Return on average assets (%)² | fiscal 2024 | 2.37
+ICICI,standalone,FY2025,roe,17.95,17.95,same,Return on average equity (%)¹ | fiscal 2025 | 17.95
+ICICI,standalone,FY2024,roe,18.71,18.71,same,Return on average equity (%)¹ | fiscal 2024 | 18.71
+ICICI,standalone,FY2025,cost_to_income_reported,38.63,38.63,same,Cost to income (%)³ | fiscal 2025 | 38.63
+ICICI,standalone,FY2024,cost_to_income_reported,40.23,40.23,same,Cost to income (%)³ | fiscal 2024 | 40.23
+ICICI,standalone,FY2025,dividend_per_share,11.0,11.0,same,Dividend per share³ | 2025 | 11.00
+ICICI,standalone,FY2024,dividend_per_share,10.0,10.0,same,Dividend per share³ | 2024 | 10.00
+ICICI,standalone,FY2025,book_value_per_share,410.11,410.11,same,Book value per share (₹) | fiscal 2025 | 410.11
+ICICI,standalone,FY2024,book_value_per_share,339.49,339.49,same,Book value per share (₹) | fiscal 2024 | 339.49
+HDFC,standalone,FY2025,eps_basic,88.29,88.29,same,Basic | mar 2025 | 88.29
+HDFC,standalone,FY2024,eps_basic,85.83,85.83,same,Basic | mar 2024 | 85.83
+HDFC,standalone,FY2025,eps_diluted,87.9,87.9,same,Diluted | mar 2025 | 87.90
+HDFC,standalone,FY2024,eps_diluted,85.44,85.44,same,Diluted | mar 2024 | 85.44
+HDFC,standalone,FY2025,gross_npa_ratio,1.33,1.33,duplicate removed,Gross non-performing assets to gross advances¹ | mar 2025 | 1.33%
+HDFC,standalone,FY2024,gross_npa_ratio,1.24,1.24,duplicate removed,Gross non-performing assets to gross advances¹ | mar 2024 | 1.24%
+HDFC,standalone,FY2025,net_npa_ratio,0.43,0.43,duplicate removed,Net non-performing assets² to net advances³ | mar 2025 | 0.43%
+HDFC,standalone,FY2024,net_npa_ratio,0.33,0.33,duplicate removed,Net non-performing assets² to net advances³ | mar 2024 | 0.33%
+HDFC,standalone,FY2025,pcr_excl_auca,67.86,67.86,duplicate removed,Provision coverage ratio⁴ | mar 2025 | 67.86%
+HDFC,standalone,FY2024,pcr_excl_auca,74.04,74.04,duplicate removed,Provision coverage ratio⁴ | mar 2024 | 74.04%
+HDFC,standalone,FY2019,crar,17.11,,not in V2,
+HDFC,standalone,FY2018,crar,14.82,,not in V2,
+HDFC,standalone,FY2025,cet1,17.23,17.23,same,CET 1 | mar 2025 | 17.23%
+HDFC,standalone,FY2024,cet1,16.3,16.3,same,CET 1 | mar 2024 | 16.30%
+HDFC,standalone,FY2025,tier1,17.69,17.69,same,Tier 1 | mar 2025 | 17.69%
+HDFC,standalone,FY2024,tier1,16.79,16.79,same,Tier 1 | mar 2024 | 16.79%
+HDFC,standalone,FY2025,leverage_ratio,10.91,10.91,same,Leverage Ratio | mar 2025 | 10.91%
+HDFC,standalone,FY2024,leverage_ratio,10.4,10.4,same,Leverage Ratio | mar 2024 | 10.40%
+HDFC,standalone,FY2025,nsfr,100.0,,not in V2,
+HDFC,standalone,FY2025,casa_ratio_reported,34.8,34.8,same,CASA Deposits accounted for 34.8 per cent of Total Deposits.
+HDFC,standalone,FY2025,credit_deposit_ratio_reported,96.0,96.0,same,"The credit deposit ratio has been brought down to 96 per cent as on March 31, 2025 from a high of about 110 per cent at the time of the merger."
+HDFC,standalone,FY2025,nim,3.48,3.48,same,Net interest income² as a percentage to working funds | mar 2025 | 3.48%
+HDFC,standalone,FY2025,roa,1.91,1.91,same,Return on assets (average) | mar 2025 | 1.91%
+HDFC,standalone,FY2024,roa,1.98,1.98,same,Return on assets (average) | mar 2024 | 1.98%
+HDFC,standalone,FY2019,roe,16.3,,not in V2,
+HDFC,standalone,FY2018,roe,18.22,,not in V2,
+HDFC,standalone,FY2025,cost_to_income_reported,40.5,40.5,same,The Cost to Income Ratio marginally increased to 40.5 per cent in FY25 from 40.2 per cent in FY24.
+HDFC,standalone,FY2019,dividend_per_share,7.5,,not in V2,
+HDFC,standalone,FY2018,dividend_per_share,6.5,,not in V2,
+HDFC,standalone,FY2019,book_value_per_share,273.94,,not in V2,
+HDFC,standalone,FY2018,book_value_per_share,204.8,,not in V2,
+HDFC,standalone,FY2024,net_interest_income,108532.48,108532.48,same,interest_earned - interest_expended: interest_earned FY2024 = 258340.58 (line 11375); interest_expended FY2024 = 149808.1 (line 11375)
+HDFC,standalone,FY2024,operating_profit,94387.46,94387.46,same,net_interest_income + other_income - operating_expenses: net_interest_income FY2024 = 108532.48; other_income FY2024 = 49241.0 (line 11375); operating_expenses FY2024 = 63386.02 (line 11375)
+HDFC,standalone,FY2024,profit_before_tax,60812.29,70895.31,changed,"Profit before income tax | mar 2024 | 708,953,051"
+HDFC,standalone,FY2024,cost_to_income,40.18,40.18,same,operating_expenses / (net_interest_income + other_income) * 100: operating_expenses FY2024 = 63386.02 (line 11375); net_interest_income FY2024 = 108532.48; other_income FY2024 = 49241.0 (line 11375)
+HDFC,standalone,FY2024,credit_deposit_ratio,104.42,104.42,same,advances / deposits * 100: advances FY2024 = 2484861.52 (line 11314); deposits FY2024 = 2379786.28 (line 11314)
+HDFC,standalone,FY2025,net_interest_income,122670.09,122670.09,same,interest_earned - interest_expended: interest_earned FY2025 = 300517.04 (line 11375); interest_expended FY2025 = 177846.95 (line 11375)
+HDFC,standalone,FY2025,operating_profit,100127.49,100127.49,same,net_interest_income + other_income - operating_expenses: net_interest_income FY2025 = 122670.09; other_income FY2025 = 45632.28 (line 11375); operating_expenses FY2025 = 68174.88 (line 11375)
+HDFC,standalone,FY2025,profit_before_tax,67347.36,88478.06,changed,"Profit before income tax | mar 2025 | 884,780,560"
+HDFC,standalone,FY2025,cost_to_income,40.51,40.51,same,operating_expenses / (net_interest_income + other_income) * 100: operating_expenses FY2025 = 68174.88 (line 11375); net_interest_income FY2025 = 122670.09; other_income FY2025 = 45632.28 (line 11375)
+HDFC,standalone,FY2025,credit_deposit_ratio,96.5,96.5,same,advances / deposits * 100: advances FY2025 = 2619608.62 (line 11314); deposits FY2025 = 2714714.9 (line 11314)
+HDFC,consolidated,FY2024,net_interest_income,129510.47,129510.47,same,interest_earned - interest_expended: interest_earned FY2024 = 283649.02 (line 14164); interest_expended FY2024 = 154138.55 (line 14164)
+HDFC,consolidated,FY2024,operating_profit,101586.88,101586.88,same,net_interest_income + other_income - operating_expenses: net_interest_income FY2024 = 129510.47; other_income FY2024 = 124345.75 (line 14164); operating_expenses FY2024 = 152269.34 (line 14164)
+HDFC,consolidated,FY2024,profit_before_tax,65446.5,75184.14,changed,"Consolidated profit before income tax and after minority interest | mar 2024 | 75,184.14"
+HDFC,consolidated,FY2024,cost_to_income,59.98,59.98,same,operating_expenses / (net_interest_income + other_income) * 100: operating_expenses FY2024 = 152269.34 (line 14164); net_interest_income FY2024 = 129510.47; other_income FY2024 = 124345.75 (line 14164)
+HDFC,consolidated,FY2024,credit_deposit_ratio,108.21,108.21,same,advances / deposits * 100: advances FY2024 = 2571916.65 (line 14104); deposits FY2024 = 2376887.28 (line 14104)
+HDFC,consolidated,FY2025,net_interest_income,152473.23,152473.23,same,interest_earned - interest_expended: interest_earned FY2025 = 336367.43 (line 14164); interest_expended FY2025 = 183894.2 (line 14164)
+HDFC,consolidated,FY2025,operating_profit,110416.66,110416.66,same,net_interest_income + other_income - operating_expenses: net_interest_income FY2025 = 152473.23; other_income FY2025 = 134548.5 (line 14164); operating_expenses FY2025 = 176605.07 (line 14164)
+HDFC,consolidated,FY2025,profit_before_tax,73440.17,93594.13,changed,"Consolidated profit before income tax and after minority interest | mar 2025 | 93,594.13"
+HDFC,consolidated,FY2025,cost_to_income,61.53,61.53,same,operating_expenses / (net_interest_income + other_income) * 100: operating_expenses FY2025 = 176605.07 (line 14164); net_interest_income FY2025 = 152473.23; other_income FY2025 = 134548.5 (line 14164)
+HDFC,consolidated,FY2025,credit_deposit_ratio,100.52,100.52,same,advances / deposits * 100: advances FY2025 = 2724938.16 (line 14104); deposits FY2025 = 2710898.23 (line 14104)
+ICICI,standalone,FY2024,net_interest_income,74305.72,74305.72,same,interest_earned - interest_expended: interest_earned FY2024 = 142890.94 (line 6423); interest_expended FY2024 = 68585.22 (line 6423)
+ICICI,standalone,FY2024,operating_profit,58130.76,58130.76,same,net_interest_income + other_income - operating_expenses: net_interest_income FY2024 = 74305.72; other_income FY2024 = 22957.77 (line 6423); operating_expenses FY2024 = 39132.73 (line 6423)
+ICICI,standalone,FY2024,profit_before_tax,40888.28,54487.83,changed,"Profit/(loss) before taxes | mar 2024 | 544,878,310"
+ICICI,standalone,FY2024,cost_to_income,40.23,40.23,same,operating_expenses / (net_interest_income + other_income) * 100: operating_expenses FY2024 = 39132.73 (line 6423); net_interest_income FY2024 = 74305.72; other_income FY2024 = 22957.77 (line 6423)
+ICICI,standalone,FY2024,credit_deposit_ratio,83.83,83.83,same,advances / deposits * 100: advances FY2024 = 1184406.39 (line 6366); deposits FY2024 = 1412824.95 (line 6366)
+ICICI,standalone,FY2025,net_interest_income,81164.44,81164.44,same,interest_earned - interest_expended: interest_earned FY2025 = 163263.78 (line 6423); interest_expended FY2025 = 82099.34 (line 6423)
+ICICI,standalone,FY2025,operating_profit,67298.82,67298.82,same,net_interest_income + other_income - operating_expenses: net_interest_income FY2025 = 81164.44; other_income FY2025 = 28506.7 (line 6423); operating_expenses FY2025 = 42372.32 (line 6423)
+ICICI,standalone,FY2025,profit_before_tax,47227.0,62616.2,changed,"Profit/(loss) before taxes | mar 2025 | 626,161,974"
+ICICI,standalone,FY2025,cost_to_income,38.64,38.64,same,operating_expenses / (net_interest_income + other_income) * 100: operating_expenses FY2025 = 42372.32 (line 6423); net_interest_income FY2025 = 81164.44; other_income FY2025 = 28506.7 (line 6423)
+ICICI,standalone,FY2025,credit_deposit_ratio,83.32,83.32,same,advances / deposits * 100: advances FY2025 = 1341766.16 (line 6366); deposits FY2025 = 1610348.02 (line 6366)
+ICICI,consolidated,FY2024,net_interest_income,85407.77,85407.77,same,interest_earned - interest_expended: interest_earned FY2024 = 159515.93 (line 9310); interest_expended FY2024 = 74108.16 (line 9310)
+ICICI,consolidated,FY2024,operating_profit,64146.78,64146.78,same,net_interest_income + other_income - operating_expenses: net_interest_income FY2024 = 85407.77; other_income FY2024 = 76521.8 (line 9310); operating_expenses FY2024 = 97782.79 (line 9310)
+ICICI,consolidated,FY2024,profit_before_tax,45006.75,59684.0,changed,"Profit/(loss) before taxes | mar 2024 | 596,839,961"
+ICICI,consolidated,FY2024,cost_to_income,60.39,60.39,same,operating_expenses / (net_interest_income + other_income) * 100: operating_expenses FY2024 = 97782.79 (line 9310); net_interest_income FY2024 = 85407.77; other_income FY2024 = 76521.8 (line 9310)
+ICICI,consolidated,FY2024,credit_deposit_ratio,87.34,87.34,same,advances / deposits * 100: advances FY2024 = 1260776.2 (line 9251); deposits FY2024 = 1443579.95 (line 9251)
+ICICI,consolidated,FY2025,net_interest_income,97303.81,97303.81,same,interest_earned - interest_expended: interest_earned FY2025 = 186331.46 (line 9310); interest_expended FY2025 = 89027.65 (line 9310)
+ICICI,consolidated,FY2025,operating_profit,77759.3,77759.3,same,net_interest_income + other_income - operating_expenses: net_interest_income FY2025 = 97303.81; other_income FY2025 = 108255.47 (line 9310); operating_expenses FY2025 = 127799.98 (line 9310)
+ICICI,consolidated,FY2025,profit_before_tax,54418.71,69464.02,changed,"Profit/(loss) before taxes | mar 2025 | 694,640,235"
+ICICI,consolidated,FY2025,cost_to_income,62.17,62.17,same,operating_expenses / (net_interest_income + other_income) * 100: operating_expenses FY2025 = 127799.98 (line 9310); net_interest_income FY2025 = 97303.81; other_income FY2025 = 108255.47 (line 9310)
+ICICI,consolidated,FY2025,credit_deposit_ratio,86.54,86.54,same,advances / deposits * 100: advances FY2025 = 1420663.71 (line 9251); deposits FY2025 = 1641637.4 (line 9251)
+SBI,standalone,FY2024,net_interest_income,159875.83,159875.83,same,interest_earned - interest_expended: interest_earned FY2024 = 415130.66 (line 5878); interest_expended FY2024 = 255254.83 (line 5878)
+SBI,standalone,FY2024,operating_profit,86697.18,86697.18,same,net_interest_income + other_income - operating_expenses: net_interest_income FY2024 = 159875.83; other_income FY2024 = 51682.16 (line 5878); operating_expenses FY2024 = 124860.81 (line 5878)
+SBI,standalone,FY2024,profit_before_tax,61076.62,81782.96,changed,"Net Profit / (Loss) before Taxes | mar 2024 | 81782,96,36"
+SBI,standalone,FY2024,cost_to_income,59.02,59.02,same,operating_expenses / (net_interest_income + other_income) * 100: operating_expenses FY2024 = 124860.81 (line 5878); net_interest_income FY2024 = 159875.83; other_income FY2024 = 51682.16 (line 5878)
+SBI,standalone,FY2024,credit_deposit_ratio,75.34,75.34,same,advances / deposits * 100: advances FY2024 = 3703970.85 (line 5689); deposits FY2024 = 4916076.77 (line 5689)
+SBI,standalone,FY2025,net_interest_income,166965.12,166965.12,same,interest_earned - interest_expended: interest_earned FY2025 = 462489.35 (line 5878); interest_expended FY2025 = 295524.23 (line 5878)
+SBI,standalone,FY2025,operating_profit,110579.16,110579.16,same,net_interest_income + other_income - operating_expenses: net_interest_income FY2025 = 166965.12; other_income FY2025 = 61683.06 (line 5878); operating_expenses FY2025 = 118069.02 (line 5878)
+SBI,standalone,FY2025,profit_before_tax,70900.62,95271.27,changed,"Net Profit / (Loss) before Taxes | mar 2025 | 95271,26,85"
+SBI,standalone,FY2025,cost_to_income,51.64,51.64,same,operating_expenses / (net_interest_income + other_income) * 100: operating_expenses FY2025 = 118069.02 (line 5878); net_interest_income FY2025 = 166965.12; other_income FY2025 = 61683.06 (line 5878)
+SBI,standalone,FY2025,credit_deposit_ratio,77.35,77.35,same,advances / deposits * 100: advances FY2025 = 4163312.1 (line 5689); deposits FY2025 = 5382189.53 (line 5689)
+SBI,consolidated,FY2024,net_interest_income,179452.46,179452.46,same,interest_earned - interest_expended: interest_earned FY2024 = 439188.51 (line 8051); interest_expended FY2024 = 259736.05 (line 8051)
+SBI,consolidated,FY2024,operating_profit,98945.01,98945.01,same,net_interest_income + other_income - operating_expenses: net_interest_income FY2024 = 179452.46; other_income FY2024 = 155386.39 (line 8051); operating_expenses FY2024 = 235893.84 (line 8051)
+SBI,consolidated,FY2024,profit_before_tax,68138.25,90186.45,changed,"Net Profit/(Loss) before taxes (including share in profit from associates and net of minority interest) | mar 2024 | 90186,44,73"
+SBI,consolidated,FY2024,cost_to_income,70.45,70.45,same,operating_expenses / (net_interest_income + other_income) * 100: operating_expenses FY2024 = 235893.84 (line 8051); net_interest_income FY2024 = 179452.46; other_income FY2024 = 155386.39 (line 8051)
+SBI,consolidated,FY2024,credit_deposit_ratio,76.2,76.2,same,advances / deposits * 100: advances FY2024 = 3784272.67 (line 7929); deposits FY2024 = 4966537.49 (line 7929)
+SBI,consolidated,FY2025,net_interest_income,189994.45,189994.45,same,interest_earned - interest_expended: interest_earned FY2025 = 490937.79 (line 8051); interest_expended FY2025 = 300943.34 (line 8051)
+SBI,consolidated,FY2025,operating_profit,125826.46,125826.46,same,net_interest_income + other_income - operating_expenses: net_interest_income FY2025 = 189994.45; other_income FY2025 = 172405.53 (line 8051); operating_expenses FY2025 = 236573.52 (line 8051)
+SBI,consolidated,FY2025,profit_before_tax,79017.15,104909.48,changed,"Net Profit/(Loss) before taxes (including share in profit from associates and net of minority interest) | mar 2025 | 104909,47,68"
+SBI,consolidated,FY2025,cost_to_income,65.28,65.28,same,operating_expenses / (net_interest_income + other_income) * 100: operating_expenses FY2025 = 236573.52 (line 8051); net_interest_income FY2025 = 189994.45; other_income FY2025 = 172405.53 (line 8051)
+SBI,consolidated,FY2025,credit_deposit_ratio,78.14,78.14,same,advances / deposits * 100: advances FY2025 = 4250830.74 (line 7929); deposits FY2025 = 5439898.02 (line 7929)
+HDFC,standalone,FY2025,atms,,21139.0,new,"hem with seamless access to world-class financial services through an extensive network of more than 9,455 branches and 21,139 ATMs/CDMs across 4,150 cities and towns as of March 31, 2025."
+HDFC,standalone,FY2025,book_value_per_share,,655.27,new,Book value per share as at March 31 (₹)¹ | 2024 25 | 655.27
+HDFC,standalone,FY2025,branches,,9455.0,new,"in our distribution channels. The Bank added over 700 branches in the financial year 2024-25 taking the total number of branches to 9,455 as of March 31, 2025 and will continue adding to these. Branches are the fulcrum of customer relationships especially i"
+HDFC,standalone,FY2025,business_per_employee,,23.62,new,Business⁵ per employee (₹ in crore) | mar 2025 | 23.62
+HDFC,standalone,FY2025,capital,,765.22,new,"Capital | (₹ in ‘000) As at March 31, 2025 | 7,652,222"
+HDFC,standalone,FY2025,capital_market_exposure,,58115.47,new,"Total exposure to capital market | mar 2025 | 58,115.47"
+HDFC,standalone,FY2025,cet1_capital,,458210.41,new,"CET 1 capital | mar 2025 | 458,210.41"
+HDFC,standalone,FY2025,complaints_pending,,16306.0,new,"Number of complaints pending at the end of the year | mar 2025 | 16,306"
+HDFC,standalone,FY2025,complaints_received,,457466.0,new,"Number of complaints received during the year | mar 2025 | 4,57,466"
+HDFC,standalone,FY2025,complaints_total,,725047.0,new,"Total number of complaints | mar 2025 | 7,25,047"
+HDFC,standalone,FY2025,contingent_liabilities,,2647417.0,new,"Contingent liabilities | (₹ in ‘000) As at March 31, 2025 | 26,474,170,018"
+HDFC,standalone,FY2025,cost_of_deposits,,5.21,new,Cost of Deposits³ | mar 2025 | 5.21%
+HDFC,standalone,FY2025,crar,,19.55,new,Total | mar 2025 | 19.55%
+HDFC,standalone,FY2025,demand_deposits_banks,,4149.85,new,"From banks | mar 2025 | 41,498,542"
+HDFC,standalone,FY2025,demand_deposits_others,,309943.78,new,"From others | mar 2025 | 3,099,437,830"
+HDFC,standalone,FY2025,dividend_per_share,,22.0,new,Dividend per share (₹)¹ | ₹ Crore 2024-25 | 22.00⁵
+HDFC,standalone,FY2025,employee_expenses,,23900.53,new,"Payments to and provisions for employees | mar 2025 | 239,005,294"
+HDFC,standalone,FY2025,employees,,214521.0,new,"All the permanent employees (2,14,521 as on March 31, 2025) were eligible for parental leave, subject to Government Regulations and Bank’s Policy."
+HDFC,standalone,FY2025,face_value,,1.0,new,V. EARNINGS PER EQUITY SHARE (Face value ₹ 1/- per share) 18 (31) ₹
+HDFC,standalone,FY2025,fee_income,,31898.55,new,"Commission, exchange and brokerage | mar 2025 | 318,985,521"
+HDFC,standalone,FY2025,fraud_amount,,801.24,new,Amount involved in fraud (₹ crore)* | mar 2025 | 801.24
+HDFC,standalone,FY2025,fraud_count,,39893.0,new,"No. of frauds reported* | mar 2025 | 39,893"
+HDFC,standalone,FY2025,gross_npa_additions,,31977.43,new,"Add: Additions during the year | (₹ crore) Non-Performing Total Non-Performing Assets | 31,977.43"
+HDFC,standalone,FY2025,gross_npa_amount,,35222.64,new,"Closing balance | (₹ crore) Non-Performing Total Non-Performing Assets | 35,222.64"
+HDFC,standalone,FY2025,income_on_investments,,53319.69,new,"Income on investments | mar 2025 | 533,196,899"
+HDFC,standalone,FY2025,interest_income_to_working_funds,,8.52,new,Interest income as a percentage to working funds¹ | mar 2025 | 8.52%
+HDFC,standalone,FY2025,interest_on_advances,,238444.43,new,"Interest / discount on advances / bills | mar 2025 | 2,384,444,278"
+HDFC,standalone,FY2025,interest_on_deposits,,125270.61,new,"Interest on deposits | mar 2025 | 1,252,706,143"
+HDFC,standalone,FY2025,lcr,,118.96,new,Liquidity Coverage Ratio(%) | mar 2025 | 118.96%
+HDFC,standalone,FY2025,market_price_per_share,,1828.2,new,"Market price per share as at March 31 (₹)² | 2024 25 | 1,828.20"
+HDFC,standalone,FY2025,net_npa_amount,,11320.43,new,"Closing Balance | (₹ crore) Non-Performing Total Non-Performing Assets | 11,320.43"
+HDFC,standalone,FY2025,npa_other_write_offs,,1791.48,new,"iv) Write-offs other than those under (iii) above | (₹ crore) Non-Performing Total Non-Performing Assets | 1,791.48"
+HDFC,standalone,FY2025,npa_recoveries,,4545.32,new,"ii) Recoveries (excluding recoveries from upgraded accounts) | (₹ crore) Non-Performing Total Non-Performing Assets | 4,545.32"
+HDFC,standalone,FY2025,npa_technical_write_offs,,10054.32,new,"iii) Technical / Prudential Write-offs | (₹ crore) Non-Performing Total Non-Performing Assets | 10,054.32"
+HDFC,standalone,FY2025,npa_upgradations,,11536.99,new,"i) Upgradation* | (₹ crore) Non-Performing Total Non-Performing Assets | 11,536.99"
+HDFC,standalone,FY2025,ombudsman_complaints,,13578.0,new,"Number of maintainable complaints received by the bank from RBIOs | mar 2025 | 13,578"
+HDFC,standalone,FY2025,opening_standard_advances,,2476770.96,new,"Opening Balance | (₹ crore) Standard Total Standard Advances | 2,476,770.96"
+HDFC,standalone,FY2025,operating_profit_to_working_funds,,2.84,new,Operating profit⁴ as a percentage to working funds | mar 2025 | 2.84%
+HDFC,standalone,FY2025,other_income_to_working_funds,,1.29,new,Non-interest income as a percentage to working funds | mar 2025 | 1.29%
+HDFC,standalone,FY2025,priority_sector_advances,,878598.87,new,"Priority sector | mar 2025 | 8,785,988,737"
+HDFC,standalone,FY2025,profit_on_sale_of_investments,,2022.72,new,"Profit / (loss) on sale of investments (net) | mar 2025 | 20,227,183"
+HDFC,standalone,FY2025,profit_per_employee,,0.32,new,Profit per employee⁶ (₹ in crore) | mar 2025 | 0.32
+HDFC,standalone,FY2025,real_estate_exposure,,925670.76,new,"Total exposure to real estate sector | mar 2025 | 925,670.76"
+HDFC,standalone,FY2025,reserves_surplus,,496854.22,new,"Reserves and surplus | (₹ in ‘000) As at March 31, 2025 | 4,968,542,229"
+HDFC,standalone,FY2025,risk_weighted_assets,,2660003.89,new,"Total risk weighted assets | mar 2025 | 2,660,003.89"
+HDFC,standalone,FY2025,roe,,14.56,new,Return on Equity Ratio⁸ | mar 2025 | 14.56%
+HDFC,standalone,FY2025,savings_deposits,,630466.61,new,"Savings bank deposits | mar 2025 | 6,304,666,061"
+HDFC,standalone,FY2025,top20_borrowers_share,,9.34,new,Percentage of advances of twenty largest borrowers to total advances of the Bank | mar 2025 | 9.34%
+HDFC,standalone,FY2025,top20_depositors_share,,4.32,new,Percentage of deposits of twenty largest depositors to total deposits of the Bank | mar 2025 | 4.32%
+HDFC,standalone,FY2025,top20_exposure_share,,9.62,new,Percentage of exposure of twenty largest borrowers / customers to total exposure of the Bank on borrowers / customers | mar 2025 | 9.62%
+HDFC,standalone,FY2025,top20_npa_share,,20.95,new,Exposures of the twenty largest NPA as a percentage of total Gross NPAs. | mar 2025 | 20.95%
+HDFC,standalone,FY2025,total_assets,,3910198.94,new,"Total | mar 2025 | 39,101,989,446"
+HDFC,standalone,FY2025,total_capital_funds,,520042.52,new,"Total capital | mar 2025 | 520,042.52"
+HDFC,standalone,FY2025,unsecured_advances,,552655.22,new,"Unsecured | mar 2025 | 5,526,552,173"
+HDFC,standalone,FY2024,book_value_per_share,,579.51,new,Book value per share as at March 31 (₹)¹ | 2023 24 | 579.51
+HDFC,standalone,FY2024,business_per_employee,,21.49,new,Business⁵ per employee (₹ in crore) | mar 2024 | 21.49
+HDFC,standalone,FY2024,capital,,759.69,new,"Capital | (₹ in ‘000) As at March 31, 2024 | 7,596,911"
+HDFC,standalone,FY2024,capital_market_exposure,,47273.27,new,"Total exposure to capital market | mar 2024 | 47,273.27"
+HDFC,standalone,FY2024,cet1_capital,,402231.82,new,"CET 1 capital | mar 2024 | 402,231.82"
+HDFC,standalone,FY2024,complaints_pending,,14232.0,new,"Number of complaints pending at the end of the year | mar 2024 | 14,232"
+HDFC,standalone,FY2024,complaints_received,,485339.0,new,"Number of complaints received during the year | mar 2024 | 4,85,339"
+HDFC,standalone,FY2024,complaints_total,,739759.0,new,"Total number of complaints | mar 2024 | 7,39,759"
+HDFC,standalone,FY2024,contingent_liabilities,,2296758.34,new,"Contingent liabilities | (₹ in ‘000) As at March 31, 2024 | 22,967,583,363"
+HDFC,standalone,FY2024,cost_of_deposits,,4.87,new,Cost of Deposits³ | mar 2024 | 4.87%
+HDFC,standalone,FY2024,cost_to_income_reported,,40.2,new,The Cost to Income Ratio marginally increased to 40.5 per cent in FY25 from 40.2 per cent in FY24.
+HDFC,standalone,FY2024,crar,,18.8,new,Total | mar 2024 | 18.80%
+HDFC,standalone,FY2024,demand_deposits_banks,,3704.74,new,"From banks | mar 2024 | 37,047,391"
+HDFC,standalone,FY2024,demand_deposits_others,,306310.96,new,"From others | mar 2024 | 3,063,109,564"
+HDFC,standalone,FY2024,dividend_per_share,,19.5,new,Dividend per share (₹)¹ | ₹ Crore 2023-24 | 19.50
+HDFC,standalone,FY2024,employee_expenses,,22240.21,new,"Payments to and provisions for employees | mar 2024 | 222,402,099"
+HDFC,standalone,FY2024,employees,,213527.0,new,"Permanent | 2,14,521 | 2,04,683 | 95 | 2,13,527 | 1,93,104 | 90"
+HDFC,standalone,FY2024,face_value,,1.0,new,V. EARNINGS PER EQUITY SHARE (Face value ₹ 1/- per share) 18 (31) ₹
+HDFC,standalone,FY2024,fee_income,,28160.65,new,"Commission, exchange and brokerage | mar 2024 | 281,606,512"
+HDFC,standalone,FY2024,fraud_amount,,751.15,new,Amount involved in fraud (₹ crore)* | mar 2024 | 751.15
+HDFC,standalone,FY2024,fraud_count,,11639.0,new,"No. of frauds reported* | mar 2024 | 11,639"
+HDFC,standalone,FY2024,gross_npa_additions,,27980.95,new,"Add: Additions during the year | (₹ crore) Non-Performing Total Non-Performing Assets | 27,980.95"
+HDFC,standalone,FY2024,gross_npa_amount,,31173.32,new,"Opening Balance | (₹ crore) Non-Performing Total Non-Performing Assets | 31,173.32"
+HDFC,standalone,FY2024,income_on_investments,,44364.28,new,"Income on investments | mar 2024 | 443,642,848"
+HDFC,standalone,FY2024,interest_income_to_working_funds,,8.41,new,Interest income as a percentage to working funds¹ | mar 2024 | 8.41%
+HDFC,standalone,FY2024,interest_on_advances,,207220.01,new,"Interest / discount on advances / bills | mar 2024 | 2,072,200,137"
+HDFC,standalone,FY2024,interest_on_deposits,,99432.96,new,"Interest on deposits | mar 2024 | 994,329,551"
+HDFC,standalone,FY2024,lcr,,114.73,new,Liquidity Coverage Ratio (%) | mar 2024 | 114.73%
+HDFC,standalone,FY2024,market_price_per_share,,1447.9,new,"Market price per share as at March 31 (₹)² | 2023 24 | 1,447.90"
+HDFC,standalone,FY2024,net_npa_amount,,8091.74,new,"Opening Balance | (₹ crore) Non-Performing Total Non-Performing Assets | 8,091.74"
+HDFC,standalone,FY2024,nim,,3.53,new,Net interest income² as a percentage to working funds | mar 2024 | 3.53%
+HDFC,standalone,FY2024,npa_added_by_merger,,12281.15,new,"Add: Addition on amalgamation (Refer Schedule 18(1))# | (₹ crore) Non-Performing Total Non-Performing Assets | 12,281.15"
+HDFC,standalone,FY2024,npa_other_write_offs,,1686.87,new,"iv) Write-offs other than those under (iii) above | (₹ crore) Non-Performing Total Non-Performing Assets | 1,686.87"
+HDFC,standalone,FY2024,npa_recoveries,,4183.95,new,"ii) Recoveries (excluding recoveries from upgraded accounts) | (₹ crore) Non-Performing Total Non-Performing Assets | 4,183.95"
+HDFC,standalone,FY2024,npa_technical_write_offs,,9343.08,new,"iii) Technical / Prudential Write-offs | (₹ crore) Non-Performing Total Non-Performing Assets | 9,343.08"
+HDFC,standalone,FY2024,npa_upgradations,,11893.91,new,"i) Upgradation* | (₹ crore) Non-Performing Total Non-Performing Assets | 11,893.91"
+HDFC,standalone,FY2024,ombudsman_complaints,,14563.0,new,"Number of maintainable complaints received by the bank from RBIOs | mar 2024 | 14,563"
+HDFC,standalone,FY2024,opening_standard_advances,,1596217.76,new,"Opening Balance | (₹ crore) Standard Total Standard Advances | 1,596,217.76"
+HDFC,standalone,FY2024,operating_profit_to_working_funds,,3.07,new,Operating profit⁴ as a percentage to working funds | mar 2024 | 3.07%
+HDFC,standalone,FY2024,other_income_to_working_funds,,1.6,new,Non-interest income as a percentage to working funds | mar 2024 | 1.60%
+HDFC,standalone,FY2024,priority_sector_advances,,775571.34,new,"Priority sector | mar 2024 | 7,755,713,447"
+HDFC,standalone,FY2024,profit_on_sale_of_investments,,10582.64,new,"Profit / (loss) on sale of investments (net) | mar 2024 | 105,826,427"
+HDFC,standalone,FY2024,profit_per_employee,,0.31,new,Profit per employee⁶ (₹ in crore) | mar 2024 | 0.31
+HDFC,standalone,FY2024,real_estate_exposure,,935943.56,new,"Total exposure to real estate sector | mar 2024 | 935,943.56"
+HDFC,standalone,FY2024,reserves_surplus,,436833.4,new,"Reserves and surplus | (₹ in ‘000) As at March 31, 2024 | 4,368,333,979"
+HDFC,standalone,FY2024,risk_weighted_assets,,2468028.06,new,"Total risk weighted assets | mar 2024 | 2,468,028.06"
+HDFC,standalone,FY2024,roe,,16.09,new,Return on Equity Ratio⁸ | mar 2024 | 16.09%
+HDFC,standalone,FY2024,savings_deposits,,598747.29,new,"Savings bank deposits | mar 2024 | 5,987,472,923"
+HDFC,standalone,FY2024,top20_borrowers_share,,10.96,new,Percentage of advances of twenty largest borrowers to total advances of the Bank | mar 2024 | 10.96%
+HDFC,standalone,FY2024,top20_depositors_share,,3.33,new,Percentage of deposits of twenty largest depositors to total deposits of the Bank | mar 2024 | 3.33%
+HDFC,standalone,FY2024,top20_exposure_share,,11.04,new,Percentage of exposure of twenty largest borrowers / customers to total exposure of the Bank on borrowers / customers | mar 2024 | 11.04%
+HDFC,standalone,FY2024,top20_npa_share,,27.68,new,Exposures of the twenty largest NPA as a percentage of total Gross NPAs. | mar 2024 | 27.68%
+HDFC,standalone,FY2024,total_assets,,3617623.09,new,"Total | mar 2024 | 36,176,230,869"
+HDFC,standalone,FY2024,total_capital_funds,,464002.82,new,"Total capital | mar 2024 | 464,002.82"
+HDFC,standalone,FY2024,unsecured_advances,,528929.05,new,"Unsecured | mar 2024 | 5,289,290,546"
+HDFC,consolidated,FY2025,capital,,765.22,new,"Capital | ₹ in crore As at March 31, 2025 | 765.22"
+HDFC,consolidated,FY2025,contingent_liabilities,,2709921.85,new,"Contingent liabilities | ₹ in crore As at March 31, 2025 | 2,709,921.85"
+HDFC,consolidated,FY2025,demand_deposits_banks,,4149.85,new,"(i) From banks | mar 2025 | 4,149.85"
+HDFC,consolidated,FY2025,demand_deposits_others,,307274.93,new,"(ii) From others | mar 2025 | 307,274.93"
+HDFC,consolidated,FY2025,employee_expenses,,34135.75,new,"Payments to and provisions for employees | mar 2025 | 34,135.75"
+HDFC,consolidated,FY2025,eps_basic,,92.81,new,Basic | mar 2025 | 92.81
+HDFC,consolidated,FY2025,eps_diluted,,92.39,new,Diluted | mar 2025 | 92.39
+HDFC,consolidated,FY2025,face_value,,1.0,new,V. EARNINGS PER EQUITY SHARE (Face value ₹ 1/- per share) 18 (19) ₹
+HDFC,consolidated,FY2025,fee_income,,35029.85,new,"Commission, exchange and brokerage | mar 2025 | 35,029.85"
+HDFC,consolidated,FY2025,income_on_investments,,73912.07,new,"Income on investments | mar 2025 | 73,912.07"
+HDFC,consolidated,FY2025,interest_on_advances,,251953.6,new,"Interest / discount on advances / bills | mar 2025 | 251,953.60"
+HDFC,consolidated,FY2025,interest_on_deposits,,125216.63,new,"Interest on deposits | mar 2025 | 125,216.63"
+HDFC,consolidated,FY2025,net_profit_before_minority,,73440.17,new,"Consolidated Net Profit for the year before Minority Interest | mar 2025 | 73,440.17"
+HDFC,consolidated,FY2025,nsfr,,119.8,new,"Based on guidelines issued by RBI, your Bank’s NSFR stood at 119.80 per cent on a consolidated basis at March 31, 2025."
+HDFC,consolidated,FY2025,priority_sector_advances,,880033.65,new,"Priority sector | mar 2025 | 880,033.65"
+HDFC,consolidated,FY2025,profit_on_sale_of_investments,,14325.38,new,"Profit / (loss) on sale of investments (net) | mar 2025 | 14,325.38"
+HDFC,consolidated,FY2025,reserves_surplus,,517218.98,new,"Reserves and surplus | ₹ in crore As at March 31, 2025 | 517,218.98"
+HDFC,consolidated,FY2025,savings_deposits,,630465.95,new,"II. Savings bank deposits | mar 2025 | 630,465.95"
+HDFC,consolidated,FY2025,total_assets,,4392417.42,new,"Total | mar 2025 | 4,392,417.42"
+HDFC,consolidated,FY2025,unsecured_advances,,580768.76,new,"Unsecured | mar 2025 | 580,768.76"
+HDFC,consolidated,FY2024,capital,,759.69,new,"Capital | ₹ in crore As at March 31, 2024 | 759.69"
+HDFC,consolidated,FY2024,contingent_liabilities,,2344487.73,new,"Contingent liabilities | ₹ in crore As at March 31, 2024 | 2,344,487.73"
+HDFC,consolidated,FY2024,demand_deposits_banks,,3704.74,new,"(i) From banks | mar 2024 | 3,704.74"
+HDFC,consolidated,FY2024,demand_deposits_others,,304071.93,new,"(ii) From others | mar 2024 | 304,071.93"
+HDFC,consolidated,FY2024,employee_expenses,,31023.0,new,"Payments to and provisions for employees | mar 2024 | 31,023.00"
+HDFC,consolidated,FY2024,eps_basic,,90.42,new,Basic | mar 2024 | 90.42
+HDFC,consolidated,FY2024,eps_diluted,,90.01,new,Diluted | mar 2024 | 90.01
+HDFC,consolidated,FY2024,face_value,,1.0,new,V. EARNINGS PER EQUITY SHARE (Face value ₹ 1/- per share) 18 (19) ₹
+HDFC,consolidated,FY2024,fee_income,,30621.36,new,"Commission, exchange and brokerage | mar 2024 | 30,621.36"
+HDFC,consolidated,FY2024,income_on_investments,,57524.8,new,"Income on investments | mar 2024 | 57,524.80"
+HDFC,consolidated,FY2024,interest_on_advances,,217979.34,new,"Interest / discount on advances / bills | mar 2024 | 217,979.34"
+HDFC,consolidated,FY2024,interest_on_deposits,,99401.5,new,"Interest on deposits | mar 2024 | 99,401.50"
+HDFC,consolidated,FY2024,net_profit_before_minority,,65446.5,new,"Consolidated Net Profit for the year before Minority Interest | mar 2024 | 65,446.50"
+HDFC,consolidated,FY2024,priority_sector_advances,,780715.25,new,"Priority sector | mar 2024 | 780,715.25"
+HDFC,consolidated,FY2024,profit_on_sale_of_investments,,20095.8,new,"Profit / (loss) on sale of investments (net) | mar 2024 | 20,095.80"
+HDFC,consolidated,FY2024,reserves_surplus,,452982.84,new,"Reserves and surplus | ₹ in crore As at March 31, 2024 | 452,982.84"
+HDFC,consolidated,FY2024,savings_deposits,,598743.72,new,"II. Savings bank deposits | mar 2024 | 598,743.72"
+HDFC,consolidated,FY2024,total_assets,,4030194.26,new,"Total | mar 2024 | 4,030,194.26"
+HDFC,consolidated,FY2024,unsecured_advances,,551184.86,new,"Unsecured | mar 2024 | 551,184.86"
+ICICI,standalone,FY2025,atms,,16285.0,new,"become increasingly important to our customers. At year-end fiscal 2025, we had a network of 6,983 business centres and 16,285 ATMs and cash recycler machines across several Indian states. Our 49.9% of business centres are in rural and semi-urban area"
+ICICI,standalone,FY2025,branches,,6983.0,new,"efficiency, enabling the Bank to serve more customers effectively. As of March 31, 2025, ICICI Bank’s network comprised 6,983 business centres."
+ICICI,standalone,FY2025,business_per_employee,,20.06,new,"Business (average deposits plus average advances) per employee5,6 (₹ in million) | mar 2025 | 200.6"
+ICICI,standalone,FY2025,capital,,1424.6,new,"Capital | ₹ in ‘000s At 31.03.2025 | 14,245,974"
+ICICI,standalone,FY2025,capital_market_exposure,,54468.57,new,"Total exposure to capital market¹ | mar 2025 | 544,685.7"
+ICICI,standalone,FY2025,cet1_capital,,256737.5,new,"Common Equity Tier 1 capital (CET 1) | mar 2025 | 2,567,375.0"
+ICICI,standalone,FY2025,complaints_pending,,45161.0,new,"No. of complaints pending at the end of the year | mar 2025 | 45,161"
+ICICI,standalone,FY2025,complaints_received,,534644.0,new,"No. of complaints received during the year | mar 2025 | 534,644"
+ICICI,standalone,FY2025,complaints_total,,700542.0,new,"Total number of complaints | mar 2025 | 700,542"
+ICICI,standalone,FY2025,contingent_liabilities,,6039713.65,new,"Contingent liabilities | ₹ in ‘000s At 31.03.2025 | 60,397,136,506"
+ICICI,standalone,FY2025,cost_of_deposits,,4.91,new,Cost of deposits | mar 2025 | 4.91%
+ICICI,standalone,FY2025,demand_deposits_banks,,5694.98,new,"i) From banks | mar 2025 | 56,949,843"
+ICICI,standalone,FY2025,demand_deposits_others,,227262.12,new,"ii) From others | mar 2025 | 2,272,621,210"
+ICICI,standalone,FY2025,employee_expenses,,16540.88,new,"Payments to and provisions for employees | mar 2025 | 165,408,783"
+ICICI,standalone,FY2025,employees,,129177.0,new,"e number of employees, as mentioned in the section on ‘Management’s Discussion & Analysis’ is 130,957. Out of this, the employees on permanent rolls of the Bank are 129,177 including employees in overseas locations."
+ICICI,standalone,FY2025,face_value,,2.0,new,Face value per share (₹)  2.00
+ICICI,standalone,FY2025,fee_income,,19411.65,new,"I. Commission, exchange and brokerage | mar 2025 | 194,116,547"
+ICICI,standalone,FY2025,fraud_amount,,630.47,new,"Amount involved in frauds | mar 2025 | 6,304.7"
+ICICI,standalone,FY2025,fraud_count,,13528.0,new,"Number of frauds reported | mar 2025 | 13,528"
+ICICI,standalone,FY2025,gross_npa_additions,,20201.13,new,"Add: Additions during the year | ₹ in million Non-Performing Total Non-Performing Advances | 202,011.3"
+ICICI,standalone,FY2025,gross_npa_amount,,23523.1,new,"Closing balance | ₹ in million Non-Performing Total Non-Performing Advances | 235,231.0"
+ICICI,standalone,FY2025,income_on_investments,,32980.23,new,"II. Income on investments | mar 2025 | 329,802,313"
+ICICI,standalone,FY2025,interest_income_to_working_funds,,8.35,new,Interest income to working funds¹ | mar 2025 | 8.35%
+ICICI,standalone,FY2025,interest_on_advances,,126404.72,new,"I. Interest/discount on advances/bills | mar 2025 | 1,264,047,229"
+ICICI,standalone,FY2025,interest_on_deposits,,70616.19,new,"I. Interest on deposits | mar 2025 | 706,161,934"
+ICICI,standalone,FY2025,net_npa_amount,,5589.41,new,"Closing balance | ₹ in million Non-Performing Total Non-Performing Advances | 55,894.1"
+ICICI,standalone,FY2025,npa_other_write_offs,,1897.44,new,"iv) Write-offs other than those under (iii) above | ₹ in million Non-Performing Total Non-Performing Advances | (18,974.4)"
+ICICI,standalone,FY2025,npa_recoveries,,8065.49,new,"ii) Recoveries (excluding recoveries from upgraded accounts) | ₹ in million Non-Performing Total Non-Performing Advances | (80,654.9)"
+ICICI,standalone,FY2025,npa_technical_write_offs,,8297.5,new,"iii) Technical/prudential write-offs | ₹ in million Non-Performing Total Non-Performing Advances | (82,975.0)"
+ICICI,standalone,FY2025,npa_upgradations,,5731.47,new,"i) Upgradation | ₹ in million Non-Performing Total Non-Performing Advances | (57,314.7)"
+ICICI,standalone,FY2025,ombudsman_complaints,,12720.0,new,"Number of maintainable complaints received by the Bank from Office of Banking Ombudsmans (OBOs)¹ | mar 2025 | 12,720"
+ICICI,standalone,FY2025,opening_standard_advances,,1179173.44,new,"Opening balance | ₹ in million Standard Total Standard Advances | 11,791,734.4"
+ICICI,standalone,FY2025,operating_profit_to_working_funds,,3.44,new,"Operating profit to working funds1,3 | mar 2025 | 3.44%"
+ICICI,standalone,FY2025,other_income_to_working_funds,,1.46,new,Non-interest income to working funds¹ | mar 2025 | 1.46%
+ICICI,standalone,FY2025,priority_sector_advances,,463010.4,new,"i) Priority sector | mar 2025 | 4,630,104,023"
+ICICI,standalone,FY2025,profit_on_sale_of_investments,,933.21,new,"II. Profit/(loss) on sale of investments (net) | mar 2025 | 9,332,064"
+ICICI,standalone,FY2025,profit_per_employee,,0.35,new,Net profit/(loss) per employee⁵ (₹ in million) | mar 2025 | 3.5
+ICICI,standalone,FY2025,real_estate_exposure,,602173.53,new,"Total exposure to real estate sector | mar 2025 | 6,021,735.3"
+ICICI,standalone,FY2025,reserves_surplus,,288581.86,new,"Reserves and surplus | ₹ in ‘000s At 31.03.2025 | 2,885,818,597"
+ICICI,standalone,FY2025,risk_weighted_assets,,1611104.4,new,"Total Risk Weighted Assets (RWAs) | mar 2025 | 16,111,044.0"
+ICICI,standalone,FY2025,savings_deposits,,440772.19,new,"II. Savings bank deposits | mar 2025 | 4,407,721,930"
+ICICI,standalone,FY2025,top20_borrowers_share,,8.87,new,Advances to 20 largest borrowers as a percentage of total advances of the Bank | mar 2025 | 8.87%
+ICICI,standalone,FY2025,top20_depositors_share,,4.16,new,Deposits of 20 largest depositors as a percentage of total deposits of the Bank | mar 2025 | 4.16%
+ICICI,standalone,FY2025,top20_exposure_share,,9.17,new,Exposures to 20 largest borrowers/customers as a percentage of total exposure of the Bank | mar 2025 | 9.17%
+ICICI,standalone,FY2025,top20_npa_share,,25.8,new,Exposure¹ of 20 largest NPA as a percentage of total Gross NPAs² | mar 2025 | 25.8%
+ICICI,standalone,FY2025,total_capital_funds,,266662.09,new,"Total capital (Tier 1+Tier 2) | mar 2025 | 2,666,620.9"
+ICICI,standalone,FY2025,unsecured_advances,,367539.51,new,"iii) Unsecured | mar 2025 | 3,675,395,147"
+ICICI,standalone,FY2024,business_per_employee,,16.84,new,"Business (average deposits plus average advances) per employee5,6 (₹ in million) | mar 2024 | 168.4"
+ICICI,standalone,FY2024,capital,,1404.68,new,"Capital | ₹ in ‘000s At 31.03.2024 | 14,046,790"
+ICICI,standalone,FY2024,capital_market_exposure,,47845.13,new,"Total exposure to capital market¹ | mar 2024 | 478,451.3"
+ICICI,standalone,FY2024,casa_ratio_average_reported,,40.4,new,"Average CASA ratio was 39.0% at March 31, 2025 compared to 40.4% at March 31, 2024."
+ICICI,standalone,FY2024,cet1,,15.6,new,CET1 CRAR (%) | mar 2024 | 15.60%
+ICICI,standalone,FY2024,cet1_capital,,214217.04,new,"Common Equity Tier 1 capital (CET 1) | mar 2024 | 2,142,170.4"
+ICICI,standalone,FY2024,complaints_pending,,22539.0,new,"No. of complaints pending at the end of the year | mar 2024 | 22,539"
+ICICI,standalone,FY2024,complaints_received,,346314.0,new,"No. of complaints received during the year | mar 2024 | 346,314"
+ICICI,standalone,FY2024,complaints_total,,534414.0,new,"Total number of complaints | mar 2024 | 534,414"
+ICICI,standalone,FY2024,contingent_liabilities,,4655761.78,new,"Contingent liabilities | ₹ in ‘000s At 31.03.2024 | 46,557,617,752"
+ICICI,standalone,FY2024,cost_of_deposits,,4.61,new,Cost of deposits | mar 2024 | 4.61%
+ICICI,standalone,FY2024,demand_deposits_banks,,4794.32,new,"i) From banks | mar 2024 | 47,943,206"
+ICICI,standalone,FY2024,demand_deposits_others,,188777.95,new,"ii) From others | mar 2024 | 1,887,779,486"
+ICICI,standalone,FY2024,employee_expenses,,15141.99,new,"Payments to and provisions for employees | mar 2024 | 151,419,918"
+ICICI,standalone,FY2024,employees,,135900.0,new,"Total permanent employees | 129,177 | Nil | - | 135,900"
+ICICI,standalone,FY2024,face_value,,2.0,new,Face value per share (₹)  2.00
+ICICI,standalone,FY2024,fee_income,,16875.3,new,"I. Commission, exchange and brokerage | mar 2024 | 168,752,999"
+ICICI,standalone,FY2024,fraud_amount,,816.61,new,"Amount involved in frauds | mar 2024 | 8,166.1"
+ICICI,standalone,FY2024,fraud_count,,29993.0,new,"Number of frauds reported | mar 2024 | 29,993²"
+ICICI,standalone,FY2024,gross_npa_additions,,18998.79,new,"Add: Additions during the year | Total Non-Performing Advances Loss | 189,987.9"
+ICICI,standalone,FY2024,gross_npa_amount,,27313.87,new,"Opening balance | ₹ in million Non-Performing Total Non-Performing Advances | 273,138.7"
+ICICI,standalone,FY2024,income_on_investments,,28630.99,new,"II. Income on investments | mar 2024 | 286,309,911"
+ICICI,standalone,FY2024,interest_income_to_working_funds,,8.29,new,Interest income to working funds¹ | mar 2024 | 8.29%
+ICICI,standalone,FY2024,interest_on_advances,,110943.93,new,"I. Interest/discount on advances/bills | mar 2024 | 1,109,439,334"
+ICICI,standalone,FY2024,interest_on_deposits,,57857.47,new,"I. Interest on deposits | mar 2024 | 578,574,729"
+ICICI,standalone,FY2024,net_npa_amount,,5377.79,new,"Opening balance | ₹ in million Non-Performing Total Non-Performing Advances | 53,777.9"
+ICICI,standalone,FY2024,npa_other_write_offs,,931.32,new,"iv) Write-offs other than those under (iii) above | Total Non-Performing Advances Loss | (9,313.2)"
+ICICI,standalone,FY2024,npa_recoveries,,6242.81,new,"ii) Recoveries (excluding recoveries from upgraded accounts) | Total Non-Performing Advances Loss | (62,428.1)"
+ICICI,standalone,FY2024,npa_technical_write_offs,,5266.93,new,"iii) Technical/prudential write-offs | Total Non-Performing Advances Loss | (52,669.3)"
+ICICI,standalone,FY2024,npa_upgradations,,9229.93,new,"i) Upgradation | Total Non-Performing Advances Loss | (92,299.3)"
+ICICI,standalone,FY2024,ombudsman_complaints,,14284.0,new,"Number of maintainable complaints received by the Bank from Office of Banking Ombudsmans (OBOs)¹ | mar 2024 | 14,284"
+ICICI,standalone,FY2024,opening_standard_advances,,1014666.63,new,"Opening balance | Standard | 10,146,666.3"
+ICICI,standalone,FY2024,operating_profit_to_working_funds,,3.37,new,"Operating profit to working funds1,3 | mar 2024 | 3.37%"
+ICICI,standalone,FY2024,other_income_to_working_funds,,1.33,new,Non-interest income to working funds¹ | mar 2024 | 1.33%
+ICICI,standalone,FY2024,priority_sector_advances,,373906.05,new,"i) Priority sector | mar 2024 | 3,739,060,521"
+ICICI,standalone,FY2024,profit_on_sale_of_investments,,707.99,new,"II. Profit/(loss) on sale of investments (net) | mar 2024 | 7,079,897"
+ICICI,standalone,FY2024,profit_per_employee,,0.29,new,Net profit/(loss) per employee⁵ (₹ in million) | mar 2024 | 2.9
+ICICI,standalone,FY2024,real_estate_exposure,,526885.98,new,"Total exposure to real estate sector | mar 2024 | 5,268,859.8"
+ICICI,standalone,FY2024,reserves_surplus,,235589.32,new,"Reserves and surplus | ₹ in ‘000s At 31.03.2024 | 2,355,893,246"
+ICICI,standalone,FY2024,risk_weighted_assets,,1372761.67,new,"Total Risk Weighted Assets (RWAs) | mar 2024 | 13,727,616.7"
+ICICI,standalone,FY2024,savings_deposits,,402299.89,new,"II. Savings bank deposits | mar 2024 | 4,022,998,921"
+ICICI,standalone,FY2024,tier1,,15.6,new,Tier-1 CRAR (%) | mar 2024 | 15.60%
+ICICI,standalone,FY2024,top20_borrowers_share,,8.59,new,Advances to 20 largest borrowers as a percentage of total advances of the Bank | mar 2024 | 8.59%
+ICICI,standalone,FY2024,top20_depositors_share,,3.44,new,Deposits of 20 largest depositors as a percentage of total deposits of the Bank | mar 2024 | 3.44%
+ICICI,standalone,FY2024,top20_exposure_share,,8.86,new,Exposures to 20 largest borrowers/customers as a percentage of total exposure of the Bank | mar 2024 | 8.86%
+ICICI,standalone,FY2024,top20_npa_share,,34.4,new,Exposure¹ of 20 largest NPA as a percentage of total Gross NPAs² | mar 2024 | 34.4%
+ICICI,standalone,FY2024,total_capital_funds,,224227.48,new,"Total capital (Tier 1+Tier 2) | mar 2024 | 2,242,274.8"
+ICICI,standalone,FY2024,unsecured_advances,,344864.24,new,"iii) Unsecured | mar 2024 | 3,448,642,432"
+ICICI,consolidated,FY2025,capital,,1424.6,new,"Capital | ₹ in ‘000s At 31.03.2025 | 14,245,974"
+ICICI,consolidated,FY2025,contingent_liabilities,,7885000.79,new,"Contingent liabilities | ₹ in ‘000s At 31.03.2025 | 78,850,007,864"
+ICICI,consolidated,FY2025,crar,,16.41,new,"At March 31, 2025, the Bank’s consolidated Tier-1 capital adequacy ratio was 15.81% as against the requirement of 9.70% and consolidated total capital adequacy ratio was 16.41% as against the requirement of 11.70%."
+ICICI,consolidated,FY2025,demand_deposits_banks,,5697.5,new,"i) From banks | mar 2025 | 56,975,019"
+ICICI,consolidated,FY2025,demand_deposits_others,,231858.81,new,"ii) From others | mar 2025 | 2,318,588,072"
+ICICI,consolidated,FY2025,employee_expenses,,23629.94,new,"I. Payments to and provisions for employees | mar 2025 | 236,299,361"
+ICICI,consolidated,FY2025,eps_basic,,72.41,new,Basic (₹) | mar 2025 | 72.41
+ICICI,consolidated,FY2025,eps_diluted,,71.14,new,Diluted (₹) | mar 2025 | 71.14
+ICICI,consolidated,FY2025,face_value,,2.0,new,Face value per share (₹)  2.00
+ICICI,consolidated,FY2025,fee_income,,27766.16,new,"I. Commission, exchange and brokerage | mar 2025 | 277,661,551"
+ICICI,consolidated,FY2025,income_on_investments,,47302.54,new,"II. Income on investments (including dividend) | mar 2025 | 473,025,439"
+ICICI,consolidated,FY2025,interest_on_advances,,133243.71,new,"I. Interest/discount on advances/bills | mar 2025 | 1,332,437,089"
+ICICI,consolidated,FY2025,interest_on_deposits,,71647.87,new,"I. Interest on deposits | mar 2025 | 716,478,741"
+ICICI,consolidated,FY2025,priority_sector_advances,,463010.4,new,"i) Priority sector | mar 2025 | 4,630,104,023"
+ICICI,consolidated,FY2025,profit_on_sale_of_investments,,3697.56,new,"II. Profit/(loss) on sale of investments (net) | mar 2025 | 36,975,602"
+ICICI,consolidated,FY2025,reserves_surplus,,310411.47,new,"Reserves and surplus | ₹ in ‘000s At 31.03.2025 | 3,104,114,654"
+ICICI,consolidated,FY2025,roe,,18.0,new,Consolidated return on equity of 18.0% in fiscal 2025
+ICICI,consolidated,FY2025,savings_deposits,,444254.25,new,"II. Savings bank deposits | mar 2025 | 4,442,542,504"
+ICICI,consolidated,FY2025,tier1,,15.81,new,"At March 31, 2025, the Bank’s consolidated Tier-1 capital adequacy ratio was 15.81% as against the requirement of 9.70% and consolidated total capital adequacy ratio was 16.41% as against the requirement of 11.70%."
+ICICI,consolidated,FY2025,total_assets,,2642241.41,new,"TOTAL ASSETS | mar 2025 | 26,422,414,134"
+ICICI,consolidated,FY2025,unsecured_advances,,374481.34,new,"iii) Unsecured | mar 2025 | 3,744,813,433"
+ICICI,consolidated,FY2024,capital,,1404.68,new,"Capital | ₹ in ‘000s At 31.03.2024 | 14,046,790"
+ICICI,consolidated,FY2024,contingent_liabilities,,5757816.33,new,"Contingent liabilities | ₹ in ‘000s At 31.03.2024 | 57,578,163,337"
+ICICI,consolidated,FY2024,demand_deposits_banks,,4761.36,new,"i) From banks | mar 2024 | 47,613,641"
+ICICI,consolidated,FY2024,demand_deposits_others,,194057.14,new,"ii) From others | mar 2024 | 1,940,571,390"
+ICICI,consolidated,FY2024,employee_expenses,,19171.98,new,"I. Payments to and provisions for employees | mar 2024 | 191,719,774"
+ICICI,consolidated,FY2024,eps_basic,,63.19,new,Basic (₹) | mar 2024 | 63.19
+ICICI,consolidated,FY2024,eps_diluted,,61.96,new,Diluted (₹) | mar 2024 | 61.96
+ICICI,consolidated,FY2024,face_value,,2.0,new,Face value per share (₹)  2.00
+ICICI,consolidated,FY2024,fee_income,,23571.87,new,"I. Commission, exchange and brokerage | mar 2024 | 235,718,656"
+ICICI,consolidated,FY2024,income_on_investments,,38107.07,new,"II. Income on investments (including dividend) | mar 2024 | 381,070,710"
+ICICI,consolidated,FY2024,interest_on_advances,,116589.78,new,"I. Interest/discount on advances/bills | mar 2024 | 1,165,897,763"
+ICICI,consolidated,FY2024,interest_on_deposits,,58784.46,new,"I. Interest on deposits | mar 2024 | 587,844,555"
+ICICI,consolidated,FY2024,priority_sector_advances,,373906.05,new,"i) Priority sector | mar 2024 | 3,739,060,521"
+ICICI,consolidated,FY2024,profit_on_sale_of_investments,,3668.92,new,"II. Profit/(loss) on sale of investments (net) | mar 2024 | 36,689,228"
+ICICI,consolidated,FY2024,reserves_surplus,,253333.84,new,"Reserves and surplus | ₹ in ‘000s At 31.03.2024 | 2,533,338,376"
+ICICI,consolidated,FY2024,savings_deposits,,406088.72,new,"II. Savings bank deposits | mar 2024 | 4,060,887,215"
+ICICI,consolidated,FY2024,total_assets,,2364063.03,new,"TOTAL ASSETS | mar 2024 | 23,640,630,275"
+ICICI,consolidated,FY2024,unsecured_advances,,351578.91,new,"iii) Unsecured | mar 2024 | 3,515,789,147"
+SBI,standalone,FY2025,atms,,63791.0,new,"ons, at any time and any place, for a unique customer experience. Your Bank operates India’s largest ATM networks, with 63,791 ATMs, including 13,366 Automated Deposit cum Withdrawal Machines (ADWMs) as of March 31, 2025. With 29% market share"
+SBI,standalone,FY2025,book_value_per_share,,435.95,new,Book value per share ₹435.95 as on 31.03.2025
+SBI,standalone,FY2025,branches,,22937.0,new,"Number of Domestic Branches | 2024 25 | 22,937"
+SBI,standalone,FY2025,business_per_employee,,37.37,new,Business (Deposits plus advances) per employee (₹ in Crore) | current year | 37.37
+SBI,standalone,FY2025,capital,,892.46,new,"Capital | (000s omitted) As at 31.03.2025 (Current Year) ₹ | 892,46,20"
+SBI,standalone,FY2025,capital_market_exposure,,53637.1,new,"Total Exposure to Capital Market | current year | 53,637.10"
+SBI,standalone,FY2025,cet1_capital,,394378.8,new,"Common Equity Tier 1 capital | mar 2025 | 3,94,378.80"
+SBI,standalone,FY2025,complaints_pending,,120120.0,new,"Number of complaints pending at the end of the year | current year | 1,20,120"
+SBI,standalone,FY2025,complaints_received,,2850520.0,new,"Number of complaints received during the year | current year | 28,50,520"
+SBI,standalone,FY2025,contingent_liabilities,,2668237.4,new,"Contingent Liabilities | (000s omitted) As at 31.03.2025 (Current Year) ₹ | 2668237,39,65"
+SBI,standalone,FY2025,cost_of_deposits,,5.11,new,Cost of Deposits (Domestic) | current year | 5.11%
+SBI,standalone,FY2025,demand_deposits_banks,,4511.89,new,"From Banks | mar 2025 | 4511,89,19"
+SBI,standalone,FY2025,demand_deposits_others,,371436.17,new,"From Others | mar 2025 | 371436,17,31"
+SBI,standalone,FY2025,employee_expenses,,64352.24,new,"Payments to and provisions for employees* | mar 2025 | 64352,24,48"
+SBI,standalone,FY2025,employees,,236226.0,new,"are practices have helped us maintain an attrition rate consistently below 2%. As of 31.03.2025, our workforce stood at 2,36,226 employees across Officers, Associates, and Subordinate Staff."
+SBI,standalone,FY2025,face_value,,1.0,new,V. EARNINGS PER EQUITY SHARE (Face value ₹ 1 per share)
+SBI,standalone,FY2025,fee_income,,30918.65,new,"Commission, exchange and brokerage | mar 2025 | 30918,64,52"
+SBI,standalone,FY2025,fraud_amount,,8079.31,new,"Amount involved in Fraud (₹ in Crore) | current year | 8,079.31"
+SBI,standalone,FY2025,fraud_count,,3437.0,new,"Number of Frauds reported | current year | 3,437"
+SBI,standalone,FY2025,gross_npa_additions,,20817.57,new,"B. Add: Additions during the year | (₹ in Crore) Total Non-Performing Advances | 20,817.57"
+SBI,standalone,FY2025,gross_npa_amount,,76880.2,new,"Closing balance (A+B-C) | (₹ in Crore) Total Non-Performing Advances | 76,880.20"
+SBI,standalone,FY2025,income_on_investments,,115031.34,new,"Income on Investments | mar 2025 | 115031,34,11"
+SBI,standalone,FY2025,interest_income_to_working_funds,,7.09,new,Interest Income as a percentage to Working Funds | current year | 7.09%
+SBI,standalone,FY2025,interest_on_advances,,330626.97,new,"Interest / discount on advances/ bills | mar 2025 | 330626,97,23"
+SBI,standalone,FY2025,interest_on_deposits,,257227.72,new,"Interest on Deposits | mar 2025 | 257227,72,00"
+SBI,standalone,FY2025,market_price_per_share,,771.5,new,Share Price (on NSE) (₹)* | 2024 25 | 771.50
+SBI,standalone,FY2025,nim,,3.09,new,Net Interest Margin | current year | 3.09%
+SBI,standalone,FY2025,npa_other_write_offs,,20308.71,new,"iv) Write-offs other than those under (iii) above | (₹ in Crore) Total Non-Performing Advances | 20,308.71"
+SBI,standalone,FY2025,npa_recoveries,,4941.73,new,"ii) Recoveries (excluding recoveries from upgraded accounts) | (₹ in Crore) Total Non-Performing Advances | 4,941.73"
+SBI,standalone,FY2025,npa_upgradations,,2963.26,new,"i) Upgradation | (₹ in Crore) Total Non-Performing Advances | 2,963.26"
+SBI,standalone,FY2025,ombudsman_complaints,,27338.0,new,"Number of maintainable complaints received by the bank from Office of Ombudsman | current year | 27,338@"
+SBI,standalone,FY2025,opening_standard_advances,,3683258.18,new,"A. Opening Balance | (₹ in Crore) Standard Advances | 36,83,258.18"
+SBI,standalone,FY2025,operating_profit_to_working_funds,,1.69,new,Operating Profit as a percentage to Working Funds | current year | 1.69%
+SBI,standalone,FY2025,other_income_to_working_funds,,0.95,new,Non-interest income as a percentage to Working Funds | current year | 0.95%
+SBI,standalone,FY2025,priority_sector_advances,,907348.32,new,"Priority Sector | mar 2025 | 907348,31,61"
+SBI,standalone,FY2025,profit_on_sale_of_investments,,9850.17,new,"Profit/ (Loss) on sale of investments (Net) | mar 2025 | 9850,17,35"
+SBI,standalone,FY2025,profit_per_employee,,0.2991,new,Profit per employee (₹ in Lakh) | current year | 29.91
+SBI,standalone,FY2025,real_estate_exposure,,1088703.32,new,"Total Exposure to Real Estate Sector | current year | 10,88,703.32"
+SBI,standalone,FY2025,reserves_surplus,,440269.66,new,"Reserves and Surplus | (000s omitted) As at 31.03.2025 (Current Year) ₹ | 440269,65,81"
+SBI,standalone,FY2025,risk_weighted_assets,,3649286.55,new,"Total Risk Weighted Assets (RWAs) | mar 2025 | 36,49 286.55"
+SBI,standalone,FY2025,savings_deposits,,1707929.52,new,"Savings Bank Deposits | mar 2025 | 1707929,51,93"
+SBI,standalone,FY2025,slippage_ratio,,0.55,new,The slippage ratio further improved by 7 bps to 0.55% during FY2025.
+SBI,standalone,FY2025,top20_borrowers_share,,9.48,new,Percentage of Advances to twenty largest borrowers to Total Gross Advances of the Bank | current year | 9.48%
+SBI,standalone,FY2025,top20_depositors_share,,5.21,new,Percentage of Deposits of twenty largest depositors to Total Deposits of the Bank | current year | 5.21%
+SBI,standalone,FY2025,top20_exposure_share,,9.59,new,Percentage of Exposures to twenty largest borrowers/customers to Total Exposure of the Bank on borrowers/customers | current year | 9.59%
+SBI,standalone,FY2025,top20_npa_share,,29.16,new,Percentage of exposures to the twenty largest NPA accounts to total gross NPAs | current year | 29.16%
+SBI,standalone,FY2025,total_assets,,6676053.27,new,"TOTAL | mar 2025 | 6676053,26,87"
+SBI,standalone,FY2025,total_capital_funds,,520062.1,new,"Total capital (Tier 1 + Tier 2) | mar 2025 | 5,20,062.10"
+SBI,standalone,FY2025,unsecured_advances,,1206046.47,new,"III. Unsecured | mar 2025 | 1206046,46,89"
+SBI,standalone,FY2024,branches,,22542.0,new,"Number of Domestic Branches | 2023 24 | 22,542"
+SBI,standalone,FY2024,business_per_employee,,34.1,new,Business (Deposits plus advances) per employee (₹ in Crore) | previous year | 34.10
+SBI,standalone,FY2024,capital,,892.46,new,"Capital | (000s omitted) As at 31.03.2024 (Previous Year) ₹ | 892,46,12"
+SBI,standalone,FY2024,capital_market_exposure,,42116.41,new,"Total Exposure to Capital Market | previous year | 42,116.41"
+SBI,standalone,FY2024,cet1_capital,,333705.96,new,"Common Equity Tier 1 capital | mar 2024 | 3,33,705.96"
+SBI,standalone,FY2024,complaints_pending,,131423.0,new,"Number of complaints pending at the end of the year | previous year | 1,31,423"
+SBI,standalone,FY2024,complaints_received,,3233561.0,new,"Number of complaints received during the year | previous year | 32,33,561"
+SBI,standalone,FY2024,contingent_liabilities,,2389320.82,new,"Contingent Liabilities | (000s omitted) As at 31.03.2024 (Previous Year) ₹ | 2389320,82,36"
+SBI,standalone,FY2024,cost_of_deposits,,4.81,new,Cost of Deposits (Domestic) | previous year | 4.81%
+SBI,standalone,FY2024,cost_to_income_reported,,55.66,new,Expenses to Income (%) (operating Expenses to total Net Income) | 2023 24 | 55.66
+SBI,standalone,FY2024,credit_deposit_ratio_reported,,68.34,new,"The domestic CD ratio has improved to 69.71% in FY2025, compared to 68.34% in FY2024."
+SBI,standalone,FY2024,demand_deposits_banks,,5960.27,new,"From Banks | mar 2024 | 5960,27,24"
+SBI,standalone,FY2024,demand_deposits_others,,293617.61,new,"From Others | mar 2024 | 293617,61,43"
+SBI,standalone,FY2024,employee_expenses,,78336.98,new,"Payments to and provisions for employees* | mar 2024 | 78336,98,41"
+SBI,standalone,FY2024,employees,,232296.0,new,"Total | 2,32,296 | 2,36,226"
+SBI,standalone,FY2024,exceptional_items,,7100.0,new,"\ Payments to and provisions for employees includes exceptional items Nil for Current year [Previous year provision of ₹7100,00,00 thousand (₹5400,00,00 thousand for estimated liability on account of pension at uniform rate of 50% for all pensioners prospectively, in place of existing dual rate of c"
+SBI,standalone,FY2024,face_value,,1.0,new,V. EARNINGS PER EQUITY SHARE (Face value ₹ 1 per share)
+SBI,standalone,FY2024,fee_income,,28126.12,new,"Commission, exchange and brokerage | mar 2024 | 28126,11,94"
+SBI,standalone,FY2024,fraud_amount,,3406.87,new,"Amount involved in Fraud (₹ in Crore) | previous year | 3,406.87"
+SBI,standalone,FY2024,fraud_count,,1586.0,new,"Number of Frauds reported | previous year | 1,586"
+SBI,standalone,FY2024,gross_npa_additions,,20316.9,new,"B. Add: Additions during the year | (₹ in Crore) Total Non-Performing Advances | 20,316.90"
+SBI,standalone,FY2024,gross_npa_amount,,84276.33,new,"A. Opening Balance | (₹ in Crore) Total Non-Performing Advances | 84,276.33"
+SBI,standalone,FY2024,income_on_investments,,108640.5,new,"Income on Investments | mar 2024 | 108640,50,37"
+SBI,standalone,FY2024,interest_income_to_working_funds,,7.07,new,Interest Income as a percentage to Working Funds | previous year | 7.07%
+SBI,standalone,FY2024,interest_on_advances,,289783.81,new,"Interest / discount on advances/ bills | mar 2024 | 289783,81,12"
+SBI,standalone,FY2024,interest_on_deposits,,221459.94,new,"Interest on Deposits | mar 2024 | 221459,94,10"
+SBI,standalone,FY2024,lcr,,129.02,new,Liquidity Coverage Ratio (%) | mar 2024 | 129.02%
+SBI,standalone,FY2024,market_price_per_share,,810.8,new,Share Price (on NSE) (₹)* | 2023 24 | 810.80
+SBI,standalone,FY2024,net_npa_amount,,21051.08,new,"Closing Balance | (₹ in Crore) Total Non-Performing Advances | 21,051.08$$"
+SBI,standalone,FY2024,nim,,3.28,new,Net Interest Margin | previous year | 3.28%
+SBI,standalone,FY2024,npa_other_write_offs,,16161.37,new,"iv) Write-offs other than those under (iii) above | (₹ in Crore) Total Non-Performing Advances | 16,161.37"
+SBI,standalone,FY2024,npa_recoveries,,7570.48,new,"ii) Recoveries (excluding recoveries from upgraded accounts) | (₹ in Crore) Total Non-Performing Advances | 7,570.48"
+SBI,standalone,FY2024,npa_upgradations,,3236.5,new,"i) Upgradation | (₹ in Crore) Total Non-Performing Advances | 3,236.50"
+SBI,standalone,FY2024,ombudsman_complaints,,31719.0,new,"Number of maintainable complaints received by the bank from Office of Ombudsman | previous year | 31,719#"
+SBI,standalone,FY2024,opening_standard_advances,,3178314.03,new,"A. Opening Balance | (₹ in Crore) Standard Advances | 31,78,314.03"
+SBI,standalone,FY2024,operating_profit_to_working_funds,,1.48,new,Operating Profit as a percentage to Working Funds | previous year | 1.48%
+SBI,standalone,FY2024,other_income_to_working_funds,,0.88,new,Non-interest income as a percentage to Working Funds | previous year | 0.88%
+SBI,standalone,FY2024,priority_sector_advances,,804184.21,new,"Priority Sector | mar 2024 | 804184,20,86"
+SBI,standalone,FY2024,profit_on_sale_of_investments,,6896.6,new,"Profit/ (Loss) on sale of investments (Net) | mar 2024 | 6896,60,13"
+SBI,standalone,FY2024,profit_per_employee,,0.262,new,Profit per employee (₹ in Lakh) | previous year | 26.20
+SBI,standalone,FY2024,real_estate_exposure,,947857.57,new,"Total Exposure to Real Estate Sector | previous year | 9,47,857.57"
+SBI,standalone,FY2024,reserves_surplus,,376354.07,new,"Reserves and Surplus | (000s omitted) As at 31.03.2024 (Previous Year) ₹ | 376354,07,25"
+SBI,standalone,FY2024,risk_weighted_assets,,3222358.28,new,"Total Risk Weighted Assets (RWAs) | mar 2024 | 32,22,358.28"
+SBI,standalone,FY2024,savings_deposits,,1661843.63,new,"Savings Bank Deposits | mar 2024 | 1661843,63,48"
+SBI,standalone,FY2024,top20_borrowers_share,,11.08,new,Percentage of Advances to twenty largest borrowers to Total Gross Advances of the Bank | previous year | 11.08%
+SBI,standalone,FY2024,top20_depositors_share,,4.74,new,Percentage of Deposits of twenty largest depositors to Total Deposits of the Bank | previous year | 4.74%
+SBI,standalone,FY2024,top20_exposure_share,,10.31,new,Percentage of Exposures to twenty largest borrowers/customers to Total Exposure of the Bank on borrowers/customers | previous year | 10.31%
+SBI,standalone,FY2024,top20_npa_share,,24.22,new,Percentage of exposures to the twenty largest NPA accounts to total gross NPAs | previous year | 24.22%
+SBI,standalone,FY2024,total_assets,,6179693.95,new,"TOTAL | mar 2024 | 6179693,94,50"
+SBI,standalone,FY2024,total_capital_funds,,460023.38,new,"Total capital (Tier 1 + Tier 2) | mar 2024 | 4,60,023.38"
+SBI,standalone,FY2024,unsecured_advances,,1119048.81,new,"III. Unsecured | mar 2024 | 1119048,81,49"
+SBI,consolidated,FY2025,capital,,892.46,new,"Capital | (000s omitted) As at 31.03.2025 (Current Year) ₹ | 892,46,20"
+SBI,consolidated,FY2025,contingent_liabilities,,2678111.54,new,"Contingent Liabilities | (000s omitted) As at 31.03.2025 (Current Year) ₹ | 2678111,54,07"
+SBI,consolidated,FY2025,demand_deposits_banks,,4327.57,new,"(i) From Banks | mar 2025 | 4327,57,21"
+SBI,consolidated,FY2025,demand_deposits_others,,383920.23,new,"(ii) From Others | mar 2025 | 383920,22,99"
+SBI,consolidated,FY2025,employee_expenses,,70395.7,new,"Payments to and provisions for employees # | mar 2025 | 70395,70,16"
+SBI,consolidated,FY2025,eps_basic,,86.91,new,Basic (in ₹) | mar 2025 | ₹86.91
+SBI,consolidated,FY2025,eps_diluted,,86.91,new,Diluted (in ₹) | mar 2025 | ₹86.91
+SBI,consolidated,FY2025,face_value,,1.0,new,V. EARNINGS PER EQUITY SHARE (Face value ₹1 per share)
+SBI,consolidated,FY2025,fee_income,,31356.52,new,"Commission, exchange and brokerage | mar 2025 | 31356,51,61"
+SBI,consolidated,FY2025,income_on_investments,,131143.83,new,"Income on Investments | mar 2025 | 131143,82,60"
+SBI,consolidated,FY2025,interest_on_advances,,340976.7,new,"Interest / discount on advances/ bills | mar 2025 | 340976,70,03"
+SBI,consolidated,FY2025,interest_on_deposits,,259228.12,new,"Interest on Deposits | mar 2025 | 259228,11,91"
+SBI,consolidated,FY2025,lcr,,132.83,new,15. Liquidity Coverage Ratio(%) | mar 2025 | 132.83%
+SBI,consolidated,FY2025,nsfr,,122.02,new,32) Net Stable Funding Ratio (%) | mar 2025 | 122.02%
+SBI,consolidated,FY2025,priority_sector_advances,,907348.32,new,"Priority Sector | mar 2025 | 907348,31,61"
+SBI,consolidated,FY2025,profit_on_sale_of_investments,,12279.64,new,"Profit / (Loss) on sale of investments (Net) | mar 2025 | 12279,64,29"
+SBI,consolidated,FY2025,reserves_surplus,,486144.3,new,"Reserves & Surplus | (000s omitted) As at 31.03.2025 (Current Year) ₹ | 486144,29,67"
+SBI,consolidated,FY2025,savings_deposits,,1720688.78,new,"Savings Bank Deposits | mar 2025 | 1720688,78,27"
+SBI,consolidated,FY2025,total_assets,,7314185.34,new,"TOTAL | mar 2025 | 7314185,34,08"
+SBI,consolidated,FY2025,unsecured_advances,,1265096.14,new,"Unsecured | mar 2025 | 1265096,13,97"
+SBI,consolidated,FY2024,capital,,892.46,new,"Capital | (000s omitted) As at 31.03.2024 (Previous Year) ₹ | 892,46,12"
+SBI,consolidated,FY2024,contingent_liabilities,,2397594.8,new,"Contingent Liabilities | (000s omitted) As at 31.03.2024 (Previous Year) ₹ | 2397594,80,24"
+SBI,consolidated,FY2024,demand_deposits_banks,,5745.87,new,"(i) From Banks | mar 2024 | 5745,87,30"
+SBI,consolidated,FY2024,demand_deposits_others,,303531.71,new,"(ii) From Others | mar 2024 | 303531,70,50"
+SBI,consolidated,FY2024,employee_expenses,,83671.19,new,"Payments to and provisions for employees # | mar 2024 | 83671,18,67"
+SBI,consolidated,FY2024,eps_basic,,75.17,new,Basic (in ₹) | mar 2024 | ₹75.17
+SBI,consolidated,FY2024,eps_diluted,,75.17,new,Diluted (in ₹) | mar 2024 | ₹75.17
+SBI,consolidated,FY2024,exceptional_items,,7100.0,new,"## Payment to and provisions for employees includes exceptional items for provision Nil for Current year (Previous year ₹7100,00,00 thousand)"
+SBI,consolidated,FY2024,face_value,,1.0,new,V. EARNINGS PER EQUITY SHARE (Face value ₹1 per share)
+SBI,consolidated,FY2024,fee_income,,28349.7,new,"Commission, exchange and brokerage | mar 2024 | 28349,70,13"
+SBI,consolidated,FY2024,income_on_investments,,122378.19,new,"Income on Investments | mar 2024 | 122378,19,49"
+SBI,consolidated,FY2024,interest_on_advances,,299055.72,new,"Interest / discount on advances/ bills | mar 2024 | 299055,72,12"
+SBI,consolidated,FY2024,interest_on_deposits,,223278.71,new,"Interest on Deposits | mar 2024 | 223278,71,35"
+SBI,consolidated,FY2024,lcr,,130.62,new,15. Liquidity Coverage Ratio(%) | mar 2024 | 130.62%
+SBI,consolidated,FY2024,priority_sector_advances,,804184.21,new,"Priority Sector | mar 2024 | 804184,20,86"
+SBI,consolidated,FY2024,profit_on_sale_of_investments,,8890.09,new,"Profit / (Loss) on sale of investments (Net) | mar 2024 | 8890,08,56"
+SBI,consolidated,FY2024,reserves_surplus,,414046.71,new,"Reserves & Surplus | (000s omitted) As at 31.03.2024 (Previous Year) ₹ | 414046,71,03"
+SBI,consolidated,FY2024,savings_deposits,,1673652.25,new,"Savings Bank Deposits | mar 2024 | 1673652,24,52"
+SBI,consolidated,FY2024,total_assets,,6733778.8,new,"TOTAL | mar 2024 | 6733778,79,97"
+SBI,consolidated,FY2024,unsecured_advances,,1172303.41,new,"Unsecured | mar 2024 | 1172303,40,80"
+HDFC,standalone,FY2025,tax_expense,,21130.7,new,profit_before_tax - net_profit: profit_before_tax FY2025 = 88478.06 (line 11439); net_profit FY2025 = 67347.36 (line 11375)
+HDFC,standalone,FY2024,tax_expense,,10083.03,new,profit_before_tax - net_profit: profit_before_tax FY2024 = 70895.31 (line 11439); net_profit FY2024 = 60812.28 (line 11375)
+HDFC,consolidated,FY2025,tax_expense,,22801.88,new,profit_before_tax - net_profit: profit_before_tax FY2025 = 93594.13 (line 14228); net_profit FY2025 = 70792.25 (line 14164)
+HDFC,consolidated,FY2024,tax_expense,,11122.1,new,profit_before_tax - net_profit: profit_before_tax FY2024 = 75184.14 (line 14228); net_profit FY2024 = 64062.04 (line 14164)
+ICICI,standalone,FY2025,tax_expense,,15389.21,new,profit_before_tax - net_profit: profit_before_tax FY2025 = 62616.2 (line 6483); net_profit FY2025 = 47226.99 (line 6423)
+ICICI,standalone,FY2024,tax_expense,,13599.56,new,profit_before_tax - net_profit: profit_before_tax FY2024 = 54487.83 (line 6483); net_profit FY2024 = 40888.27 (line 6423)
+ICICI,consolidated,FY2025,tax_expense,,18434.82,new,profit_before_tax - net_profit: profit_before_tax FY2025 = 69464.02 (line 9371); net_profit FY2025 = 51029.2 (line 9310)
+ICICI,consolidated,FY2024,tax_expense,,15427.63,new,profit_before_tax - net_profit: profit_before_tax FY2024 = 59684.0 (line 9371); net_profit FY2024 = 44256.37 (line 9310)
+SBI,standalone,FY2025,tax_expense,,24370.64,new,profit_before_tax - net_profit: profit_before_tax FY2025 = 95271.27 (line 7459); net_profit FY2025 = 70900.63 (line 5878)
+SBI,standalone,FY2024,tax_expense,,20706.34,new,profit_before_tax - net_profit: profit_before_tax FY2024 = 81782.96 (line 7459); net_profit FY2024 = 61076.62 (line 5878)
+SBI,consolidated,FY2025,tax_expense,,27348.14,new,profit_before_tax - net_profit: profit_before_tax FY2025 = 104909.48 (line 9163); net_profit FY2025 = 77561.34 (line 8051)
+SBI,consolidated,FY2024,tax_expense,,23101.78,new,profit_before_tax - net_profit: profit_before_tax FY2024 = 90186.45 (line 9163); net_profit FY2024 = 67084.67 (line 8051)
+HDFC,standalone,FY2025,provisions_excl_tax,,11649.43,new,provisions - tax_expense: provisions FY2025 = 32780.13 (line 11375); tax_expense FY2025 = 21130.7
+HDFC,standalone,FY2024,provisions_excl_tax,,23492.14,new,provisions - tax_expense: provisions FY2024 = 33575.17 (line 11375); tax_expense FY2024 = 10083.03
+HDFC,consolidated,FY2025,provisions_excl_tax,,14174.61,new,provisions - tax_expense: provisions FY2025 = 36976.49 (line 14164); tax_expense FY2025 = 22801.88
+HDFC,consolidated,FY2024,provisions_excl_tax,,25018.28,new,provisions - tax_expense: provisions FY2024 = 36140.38 (line 14164); tax_expense FY2024 = 11122.1
+ICICI,standalone,FY2025,provisions_excl_tax,,4682.61,new,provisions - tax_expense: provisions FY2025 = 20071.82 (line 6423); tax_expense FY2025 = 15389.21
+ICICI,standalone,FY2024,provisions_excl_tax,,3642.92,new,provisions - tax_expense: provisions FY2024 = 17242.48 (line 6423); tax_expense FY2024 = 13599.56
+ICICI,consolidated,FY2025,provisions_excl_tax,,4905.77,new,provisions - tax_expense: provisions FY2025 = 23340.59 (line 9310); tax_expense FY2025 = 18434.82
+ICICI,consolidated,FY2024,provisions_excl_tax,,3712.4,new,provisions - tax_expense: provisions FY2024 = 19140.03 (line 9310); tax_expense FY2024 = 15427.63
+SBI,standalone,FY2025,provisions_excl_tax,,15307.9,new,provisions - tax_expense: provisions FY2025 = 39678.54 (line 5878); tax_expense FY2025 = 24370.64
+SBI,standalone,FY2024,provisions_excl_tax,,4914.22,new,provisions - tax_expense: provisions FY2024 = 25620.56 (line 5878); tax_expense FY2024 = 20706.34
+SBI,consolidated,FY2025,provisions_excl_tax,,19461.17,new,provisions - tax_expense: provisions FY2025 = 46809.31 (line 8051); tax_expense FY2025 = 27348.14
+SBI,consolidated,FY2024,provisions_excl_tax,,7704.98,new,provisions - tax_expense: provisions FY2024 = 30806.76 (line 8051); tax_expense FY2024 = 23101.78
+HDFC,standalone,FY2025,demand_deposits,,314093.63,new,demand_deposits_banks + demand_deposits_others: demand_deposits_banks FY2025 = 4149.85 (line 11526); demand_deposits_others FY2025 = 309943.78 (line 11526)
+HDFC,standalone,FY2024,demand_deposits,,310015.7,new,demand_deposits_banks + demand_deposits_others: demand_deposits_banks FY2024 = 3704.74 (line 11526); demand_deposits_others FY2024 = 306310.96 (line 11526)
+HDFC,consolidated,FY2025,demand_deposits,,311424.78,new,demand_deposits_banks + demand_deposits_others: demand_deposits_banks FY2025 = 4149.85 (line 14320); demand_deposits_others FY2025 = 307274.93 (line 14320)
+HDFC,consolidated,FY2024,demand_deposits,,307776.67,new,demand_deposits_banks + demand_deposits_others: demand_deposits_banks FY2024 = 3704.74 (line 14320); demand_deposits_others FY2024 = 304071.93 (line 14320)
+ICICI,standalone,FY2025,demand_deposits,,232957.1,new,demand_deposits_banks + demand_deposits_others: demand_deposits_banks FY2025 = 5694.98 (line 6602); demand_deposits_others FY2025 = 227262.12 (line 6602)
+ICICI,standalone,FY2024,demand_deposits,,193572.27,new,demand_deposits_banks + demand_deposits_others: demand_deposits_banks FY2024 = 4794.32 (line 6602); demand_deposits_others FY2024 = 188777.95 (line 6602)
+ICICI,consolidated,FY2025,demand_deposits,,237556.31,new,demand_deposits_banks + demand_deposits_others: demand_deposits_banks FY2025 = 5697.5 (line 9501); demand_deposits_others FY2025 = 231858.81 (line 9501)
+ICICI,consolidated,FY2024,demand_deposits,,198818.5,new,demand_deposits_banks + demand_deposits_others: demand_deposits_banks FY2024 = 4761.36 (line 9501); demand_deposits_others FY2024 = 194057.14 (line 9501)
+SBI,standalone,FY2025,demand_deposits,,375948.06,new,demand_deposits_banks + demand_deposits_others: demand_deposits_banks FY2025 = 4511.89 (line 5821); demand_deposits_others FY2025 = 371436.17 (line 5821)
+SBI,standalone,FY2024,demand_deposits,,299577.88,new,demand_deposits_banks + demand_deposits_others: demand_deposits_banks FY2024 = 5960.27 (line 5821); demand_deposits_others FY2024 = 293617.61 (line 5821)
+SBI,consolidated,FY2025,demand_deposits,,388247.8,new,demand_deposits_banks + demand_deposits_others: demand_deposits_banks FY2025 = 4327.57 (line 7997); demand_deposits_others FY2025 = 383920.23 (line 7997)
+SBI,consolidated,FY2024,demand_deposits,,309277.58,new,demand_deposits_banks + demand_deposits_others: demand_deposits_banks FY2024 = 5745.87 (line 7997); demand_deposits_others FY2024 = 303531.71 (line 7997)
+HDFC,standalone,FY2025,net_worth,,497619.44,new,capital + reserves_surplus: capital FY2025 = 765.22 (line 11314); reserves_surplus FY2025 = 496854.22 (line 11314)
+HDFC,standalone,FY2024,net_worth,,437593.09,new,capital + reserves_surplus: capital FY2024 = 759.69 (line 11314); reserves_surplus FY2024 = 436833.4 (line 11314)
+HDFC,consolidated,FY2025,net_worth,,517984.2,new,capital + reserves_surplus: capital FY2025 = 765.22 (line 14104); reserves_surplus FY2025 = 517218.98 (line 14104)
+HDFC,consolidated,FY2024,net_worth,,453742.53,new,capital + reserves_surplus: capital FY2024 = 759.69 (line 14104); reserves_surplus FY2024 = 452982.84 (line 14104)
+ICICI,standalone,FY2025,net_worth,,290006.46,new,capital + reserves_surplus: capital FY2025 = 1424.6 (line 6366); reserves_surplus FY2025 = 288581.86 (line 6366)
+ICICI,standalone,FY2024,net_worth,,236994.0,new,capital + reserves_surplus: capital FY2024 = 1404.68 (line 6366); reserves_surplus FY2024 = 235589.32 (line 6366)
+ICICI,consolidated,FY2025,net_worth,,311836.07,new,capital + reserves_surplus: capital FY2025 = 1424.6 (line 9251); reserves_surplus FY2025 = 310411.47 (line 9251)
+ICICI,consolidated,FY2024,net_worth,,254738.52,new,capital + reserves_surplus: capital FY2024 = 1404.68 (line 9251); reserves_surplus FY2024 = 253333.84 (line 9251)
+SBI,standalone,FY2025,net_worth,,441162.12,new,capital + reserves_surplus: capital FY2025 = 892.46 (line 5689); reserves_surplus FY2025 = 440269.66 (line 5689)
+SBI,standalone,FY2024,net_worth,,377246.53,new,capital + reserves_surplus: capital FY2024 = 892.46 (line 5689); reserves_surplus FY2024 = 376354.07 (line 5689)
+SBI,consolidated,FY2025,net_worth,,487036.76,new,capital + reserves_surplus: capital FY2025 = 892.46 (line 7929); reserves_surplus FY2025 = 486144.3 (line 7929)
+SBI,consolidated,FY2024,net_worth,,414939.17,new,capital + reserves_surplus: capital FY2024 = 892.46 (line 7929); reserves_surplus FY2024 = 414046.71 (line 7929)
+HDFC,standalone,FY2025,casa_ratio,,34.79,new,(demand_deposits + savings_deposits) / deposits * 100: demand_deposits FY2025 = 314093.63; savings_deposits FY2025 = 630466.61 (line 11526); deposits FY2025 = 2714714.9 (line 11314)
+HDFC,standalone,FY2024,casa_ratio,,38.19,new,(demand_deposits + savings_deposits) / deposits * 100: demand_deposits FY2024 = 310015.7; savings_deposits FY2024 = 598747.29 (line 11526); deposits FY2024 = 2379786.28 (line 11314)
+HDFC,consolidated,FY2025,casa_ratio,,34.74,new,(demand_deposits + savings_deposits) / deposits * 100: demand_deposits FY2025 = 311424.78; savings_deposits FY2025 = 630465.95 (line 14320); deposits FY2025 = 2710898.23 (line 14104)
+HDFC,consolidated,FY2024,casa_ratio,,38.14,new,(demand_deposits + savings_deposits) / deposits * 100: demand_deposits FY2024 = 307776.67; savings_deposits FY2024 = 598743.72 (line 14320); deposits FY2024 = 2376887.28 (line 14104)
+ICICI,standalone,FY2025,casa_ratio,,41.84,new,(demand_deposits + savings_deposits) / deposits * 100: demand_deposits FY2025 = 232957.1; savings_deposits FY2025 = 440772.19 (line 6602); deposits FY2025 = 1610348.02 (line 6366)
+ICICI,standalone,FY2024,casa_ratio,,42.18,new,(demand_deposits + savings_deposits) / deposits * 100: demand_deposits FY2024 = 193572.27; savings_deposits FY2024 = 402299.89 (line 6602); deposits FY2024 = 1412824.95 (line 6366)
+ICICI,consolidated,FY2025,casa_ratio,,41.53,new,(demand_deposits + savings_deposits) / deposits * 100: demand_deposits FY2025 = 237556.31; savings_deposits FY2025 = 444254.25 (line 9501); deposits FY2025 = 1641637.4 (line 9251)
+ICICI,consolidated,FY2024,casa_ratio,,41.9,new,(demand_deposits + savings_deposits) / deposits * 100: demand_deposits FY2024 = 198818.5; savings_deposits FY2024 = 406088.72 (line 9501); deposits FY2024 = 1443579.95 (line 9251)
+SBI,standalone,FY2025,casa_ratio,,38.72,new,(demand_deposits + savings_deposits) / deposits * 100: demand_deposits FY2025 = 375948.06; savings_deposits FY2025 = 1707929.52 (line 5821); deposits FY2025 = 5382189.53 (line 5689)
+SBI,standalone,FY2024,casa_ratio,,39.9,new,(demand_deposits + savings_deposits) / deposits * 100: demand_deposits FY2024 = 299577.88; savings_deposits FY2024 = 1661843.63 (line 5821); deposits FY2024 = 4916076.77 (line 5689)
+SBI,consolidated,FY2025,casa_ratio,,38.77,new,(demand_deposits + savings_deposits) / deposits * 100: demand_deposits FY2025 = 388247.8; savings_deposits FY2025 = 1720688.78 (line 7997); deposits FY2025 = 5439898.02 (line 7929)
+SBI,consolidated,FY2024,casa_ratio,,39.93,new,(demand_deposits + savings_deposits) / deposits * 100: demand_deposits FY2024 = 309277.58; savings_deposits FY2024 = 1673652.25 (line 7997); deposits FY2024 = 4966537.49 (line 7929)
+HDFC,standalone,FY2025,npa_addition_rate,,1.29,new,gross_npa_additions / opening_standard_advances * 100: gross_npa_additions FY2025 = 31977.43 (line 12286); opening_standard_advances FY2025 = 2476770.96 (line 12286)
+HDFC,standalone,FY2024,npa_addition_rate,,1.75,new,gross_npa_additions / opening_standard_advances * 100: gross_npa_additions FY2024 = 27980.95 (line 12301); opening_standard_advances FY2024 = 1596217.76 (line 12301)
+ICICI,standalone,FY2025,npa_addition_rate,,1.71,new,gross_npa_additions / opening_standard_advances * 100: gross_npa_additions FY2025 = 20201.13 (line 7698); opening_standard_advances FY2025 = 1179173.44 (line 7698)
+ICICI,standalone,FY2024,npa_addition_rate,,1.87,new,gross_npa_additions / opening_standard_advances * 100: gross_npa_additions FY2024 = 18998.79 (line 7716); opening_standard_advances FY2024 = 1014666.63 (line 7716)
+SBI,standalone,FY2025,npa_addition_rate,,0.57,new,gross_npa_additions / opening_standard_advances * 100: gross_npa_additions FY2025 = 20817.57 (line 6679); opening_standard_advances FY2025 = 3683258.18 (line 6679)
+SBI,standalone,FY2024,npa_addition_rate,,0.64,new,gross_npa_additions / opening_standard_advances * 100: gross_npa_additions FY2024 = 20316.9 (line 6687); opening_standard_advances FY2024 = 3178314.03 (line 6687)
+HDFC,standalone,FY2025,cost_of_deposits_calculated,,4.92,new,interest_on_deposits / average of deposits and the previous year's deposits * 100: interest_on_deposits FY2025 = 125270.61 (line 11597); deposits FY2025 = 2714714.9 (line 11314); deposits FY2024 = 2379786.28 (line 11314)
+HDFC,standalone,FY2024,cost_of_deposits_calculated,,4.66,new,interest_on_deposits / average of deposits and the previous year's deposits * 100: interest_on_deposits FY2024 = 99432.96 (line 11597); deposits FY2024 = 2379786.28 (line 11314); deposits FY2023 = 1883394.65 (line 7693)
+HDFC,consolidated,FY2025,cost_of_deposits_calculated,,4.92,new,interest_on_deposits / average of deposits and the previous year's deposits * 100: interest_on_deposits FY2025 = 125216.63 (line 14394); deposits FY2025 = 2710898.23 (line 14104); deposits FY2024 = 2376887.28 (line 14104)
+ICICI,standalone,FY2025,cost_of_deposits_calculated,,4.67,new,interest_on_deposits / average of deposits and the previous year's deposits * 100: interest_on_deposits FY2025 = 70616.19 (line 6706); deposits FY2025 = 1610348.02 (line 6366); deposits FY2024 = 1412824.95 (line 6366)
+ICICI,standalone,FY2024,cost_of_deposits_calculated,,4.46,new,interest_on_deposits / average of deposits and the previous year's deposits * 100: interest_on_deposits FY2024 = 57857.47 (line 6706); deposits FY2024 = 1412824.95 (line 6366); deposits FY2023 = 1180841.0 (line 6110)
+ICICI,consolidated,FY2025,cost_of_deposits_calculated,,4.64,new,interest_on_deposits / average of deposits and the previous year's deposits * 100: interest_on_deposits FY2025 = 71647.87 (line 9622); deposits FY2025 = 1641637.4 (line 9251); deposits FY2024 = 1443579.95 (line 9251)
+SBI,standalone,FY2025,cost_of_deposits_calculated,,5.0,new,interest_on_deposits / average of deposits and the previous year's deposits * 100: interest_on_deposits FY2025 = 257227.72 (line 6000); deposits FY2025 = 5382189.53 (line 5689); deposits FY2024 = 4916076.77 (line 5689)
+SBI,standalone,FY2024,cost_of_deposits_calculated,,4.74,new,interest_on_deposits / average of deposits and the previous year's deposits * 100: interest_on_deposits FY2024 = 221459.94 (line 6000); deposits FY2024 = 4916076.77 (line 5689); deposits FY2023 = 4423778.0 (line 208)
+SBI,consolidated,FY2025,cost_of_deposits_calculated,,4.98,new,interest_on_deposits / average of deposits and the previous year's deposits * 100: interest_on_deposits FY2025 = 259228.12 (line 8100); deposits FY2025 = 5439898.02 (line 7929); deposits FY2024 = 4966537.49 (line 7929)
+SBI,standalone,FY2024,operating_profit_before_exceptional,,93797.18,new,operating_profit + exceptional_items: operating_profit FY2024 = 86697.18; exceptional_items FY2024 = 7100.0 (line 6009)
+SBI,consolidated,FY2024,operating_profit_before_exceptional,,106045.01,new,operating_profit + exceptional_items: operating_profit FY2024 = 98945.01; exceptional_items FY2024 = 7100.0 (line 8106)
+SBI,standalone,FY2024,cost_to_income_before_exceptional,,55.66,new,(operating_expenses - exceptional_items) / (net_interest_income + other_income) * 100: operating_expenses FY2024 = 124860.81 (line 5878); exceptional_items FY2024 = 7100.0 (line 6009); net_interest_income FY2024 = 159875.83; other_income FY2024 = 51682.16 (line 5878)
+SBI,consolidated,FY2024,cost_to_income_before_exceptional,,68.33,new,(operating_expenses - exceptional_items) / (net_interest_income + other_income) * 100: operating_expenses FY2024 = 235893.84 (line 8051); exceptional_items FY2024 = 7100.0 (line 8106); net_interest_income FY2024 = 179452.46; other_income FY2024 = 155386.39 (line 8051)
+HDFC,standalone,FY2025,business_per_employee_calculated,,24.87,new,(deposits + advances) / employees: deposits FY2025 = 2714714.9 (line 11314); advances FY2025 = 2619608.62 (line 11314); employees FY2025 = 214521.0 (line 6482)
+HDFC,standalone,FY2024,business_per_employee_calculated,,22.78,new,(deposits + advances) / employees: deposits FY2024 = 2379786.28 (line 11314); advances FY2024 = 2484861.52 (line 11314); employees FY2024 = 213527.0 (line 16794)
+ICICI,standalone,FY2025,business_per_employee_calculated,,22.85,new,(deposits + advances) / employees: deposits FY2025 = 1610348.02 (line 6366); advances FY2025 = 1341766.16 (line 6366); employees FY2025 = 129177.0 (line 4300)
+ICICI,standalone,FY2024,business_per_employee_calculated,,19.11,new,(deposits + advances) / employees: deposits FY2024 = 1412824.95 (line 6366); advances FY2024 = 1184406.39 (line 6366); employees FY2024 = 135900.0 (line 11874)
+SBI,standalone,FY2025,business_per_employee_calculated,,40.41,new,(deposits + advances) / employees: deposits FY2025 = 5382189.53 (line 5689); advances FY2025 = 4163312.1 (line 5689); employees FY2025 = 236226.0 (line 658)
+SBI,standalone,FY2024,business_per_employee_calculated,,37.11,new,(deposits + advances) / employees: deposits FY2024 = 4916076.77 (line 5689); advances FY2024 = 3703970.85 (line 5689); employees FY2024 = 232296.0 (line 2355)
+HDFC,standalone,FY2025,shares_outstanding,,765.22,new,capital / face_value: capital FY2025 = 765.22 (line 11314); face_value FY2025 = 1.0 (line 11375)
+HDFC,standalone,FY2024,shares_outstanding,,759.69,new,capital / face_value: capital FY2024 = 759.69 (line 11314); face_value FY2024 = 1.0 (line 11375)
+HDFC,consolidated,FY2025,shares_outstanding,,765.22,new,capital / face_value: capital FY2025 = 765.22 (line 14104); face_value FY2025 = 1.0 (line 14164)
+HDFC,consolidated,FY2024,shares_outstanding,,759.69,new,capital / face_value: capital FY2024 = 759.69 (line 14104); face_value FY2024 = 1.0 (line 14164)
+ICICI,standalone,FY2025,shares_outstanding,,712.3,new,capital / face_value: capital FY2025 = 1424.6 (line 6366); face_value FY2025 = 2.0 (line 6423)
+ICICI,standalone,FY2024,shares_outstanding,,702.34,new,capital / face_value: capital FY2024 = 1404.68 (line 6366); face_value FY2024 = 2.0 (line 6423)
+ICICI,consolidated,FY2025,shares_outstanding,,712.3,new,capital / face_value: capital FY2025 = 1424.6 (line 9251); face_value FY2025 = 2.0 (line 9310)
+ICICI,consolidated,FY2024,shares_outstanding,,702.34,new,capital / face_value: capital FY2024 = 1404.68 (line 9251); face_value FY2024 = 2.0 (line 9310)
+SBI,standalone,FY2025,shares_outstanding,,892.46,new,capital / face_value: capital FY2025 = 892.46 (line 5689); face_value FY2025 = 1.0 (line 5878)
+SBI,standalone,FY2024,shares_outstanding,,892.46,new,capital / face_value: capital FY2024 = 892.46 (line 5689); face_value FY2024 = 1.0 (line 5878)
+SBI,consolidated,FY2025,shares_outstanding,,892.46,new,capital / face_value: capital FY2025 = 892.46 (line 7929); face_value FY2025 = 1.0 (line 8051)
+SBI,consolidated,FY2024,shares_outstanding,,892.46,new,capital / face_value: capital FY2024 = 892.46 (line 7929); face_value FY2024 = 1.0 (line 8051)
+HDFC,standalone,FY2025,book_value_per_share_calculated,,650.3,new,net_worth / shares_outstanding: net_worth FY2025 = 497619.44; shares_outstanding FY2025 = 765.22
+HDFC,standalone,FY2024,book_value_per_share_calculated,,576.02,new,net_worth / shares_outstanding: net_worth FY2024 = 437593.09; shares_outstanding FY2024 = 759.69
+HDFC,consolidated,FY2025,book_value_per_share_calculated,,676.91,new,net_worth / shares_outstanding: net_worth FY2025 = 517984.2; shares_outstanding FY2025 = 765.22
+HDFC,consolidated,FY2024,book_value_per_share_calculated,,597.27,new,net_worth / shares_outstanding: net_worth FY2024 = 453742.53; shares_outstanding FY2024 = 759.69
+ICICI,standalone,FY2025,book_value_per_share_calculated,,407.14,new,net_worth / shares_outstanding: net_worth FY2025 = 290006.46; shares_outstanding FY2025 = 712.3
+ICICI,standalone,FY2024,book_value_per_share_calculated,,337.43,new,net_worth / shares_outstanding: net_worth FY2024 = 236994.0; shares_outstanding FY2024 = 702.34
+ICICI,consolidated,FY2025,book_value_per_share_calculated,,437.79,new,net_worth / shares_outstanding: net_worth FY2025 = 311836.07; shares_outstanding FY2025 = 712.3
+ICICI,consolidated,FY2024,book_value_per_share_calculated,,362.7,new,net_worth / shares_outstanding: net_worth FY2024 = 254738.52; shares_outstanding FY2024 = 702.34
+SBI,standalone,FY2025,book_value_per_share_calculated,,494.32,new,net_worth / shares_outstanding: net_worth FY2025 = 441162.12; shares_outstanding FY2025 = 892.46
+SBI,standalone,FY2024,book_value_per_share_calculated,,422.7,new,net_worth / shares_outstanding: net_worth FY2024 = 377246.53; shares_outstanding FY2024 = 892.46
+SBI,consolidated,FY2025,book_value_per_share_calculated,,545.72,new,net_worth / shares_outstanding: net_worth FY2025 = 487036.76; shares_outstanding FY2025 = 892.46
+SBI,consolidated,FY2024,book_value_per_share_calculated,,464.94,new,net_worth / shares_outstanding: net_worth FY2024 = 414939.17; shares_outstanding FY2024 = 892.46
+HDFC,standalone,FY2025,deposit_growth,,14.07,new,(deposits / deposits of the previous year - 1) * 100: deposits FY2025 = 2714714.9 (line 11314); deposits FY2024 = 2379786.28 (line 11314)
+HDFC,standalone,FY2024,deposit_growth,,26.36,new,(deposits / deposits of the previous year - 1) * 100: deposits FY2024 = 2379786.28 (line 11314); deposits FY2023 = 1883394.65 (line 7693)
+HDFC,consolidated,FY2025,deposit_growth,,14.05,new,(deposits / deposits of the previous year - 1) * 100: deposits FY2025 = 2710898.23 (line 14104); deposits FY2024 = 2376887.28 (line 14104)
+ICICI,standalone,FY2025,deposit_growth,,13.98,new,(deposits / deposits of the previous year - 1) * 100: deposits FY2025 = 1610348.02 (line 6366); deposits FY2024 = 1412824.95 (line 6366)
+ICICI,standalone,FY2024,deposit_growth,,19.65,new,(deposits / deposits of the previous year - 1) * 100: deposits FY2024 = 1412824.95 (line 6366); deposits FY2023 = 1180841.0 (line 6110)
+ICICI,consolidated,FY2025,deposit_growth,,13.72,new,(deposits / deposits of the previous year - 1) * 100: deposits FY2025 = 1641637.4 (line 9251); deposits FY2024 = 1443579.95 (line 9251)
+SBI,standalone,FY2025,deposit_growth,,9.48,new,(deposits / deposits of the previous year - 1) * 100: deposits FY2025 = 5382189.53 (line 5689); deposits FY2024 = 4916076.77 (line 5689)
+SBI,standalone,FY2024,deposit_growth,,11.13,new,(deposits / deposits of the previous year - 1) * 100: deposits FY2024 = 4916076.77 (line 5689); deposits FY2023 = 4423778.0 (line 208)
+SBI,consolidated,FY2025,deposit_growth,,9.53,new,(deposits / deposits of the previous year - 1) * 100: deposits FY2025 = 5439898.02 (line 7929); deposits FY2024 = 4966537.49 (line 7929)
+HDFC,standalone,FY2025,advances_growth,,5.42,new,(advances / advances of the previous year - 1) * 100: advances FY2025 = 2619608.62 (line 11314); advances FY2024 = 2484861.52 (line 11314)
+HDFC,standalone,FY2024,advances_growth,,55.25,new,(advances / advances of the previous year - 1) * 100: advances FY2024 = 2484861.52 (line 11314); advances FY2023 = 1600585.9 (line 7693)
+HDFC,consolidated,FY2025,advances_growth,,5.95,new,(advances / advances of the previous year - 1) * 100: advances FY2025 = 2724938.16 (line 14104); advances FY2024 = 2571916.65 (line 14104)
+ICICI,standalone,FY2025,advances_growth,,13.29,new,(advances / advances of the previous year - 1) * 100: advances FY2025 = 1341766.16 (line 6366); advances FY2024 = 1184406.39 (line 6366)
+ICICI,standalone,FY2024,advances_growth,,16.16,new,(advances / advances of the previous year - 1) * 100: advances FY2024 = 1184406.39 (line 6366); advances FY2023 = 1019638.0 (line 6110)
+ICICI,consolidated,FY2025,advances_growth,,12.68,new,(advances / advances of the previous year - 1) * 100: advances FY2025 = 1420663.71 (line 9251); advances FY2024 = 1260776.2 (line 9251)
+SBI,standalone,FY2025,advances_growth,,12.4,new,(advances / advances of the previous year - 1) * 100: advances FY2025 = 4163312.1 (line 5689); advances FY2024 = 3703970.85 (line 5689)
+SBI,standalone,FY2024,advances_growth,,15.78,new,(advances / advances of the previous year - 1) * 100: advances FY2024 = 3703970.85 (line 5689); advances FY2023 = 3199269.0 (line 208)
+SBI,consolidated,FY2025,advances_growth,,12.33,new,(advances / advances of the previous year - 1) * 100: advances FY2025 = 4250830.74 (line 7929); advances FY2024 = 3784272.67 (line 7929)
+HDFC,standalone,FY2025,dividend_payout_ratio,,24.92,new,dividend_per_share / eps_basic * 100: dividend_per_share FY2025 = 22.0 (line 7693); eps_basic FY2025 = 88.29 (line 11375)
+HDFC,standalone,FY2024,dividend_payout_ratio,,22.72,new,dividend_per_share / eps_basic * 100: dividend_per_share FY2024 = 19.5 (line 7693); eps_basic FY2024 = 85.83 (line 11375)
+ICICI,standalone,FY2025,dividend_payout_ratio,,16.42,new,dividend_per_share / eps_basic * 100: dividend_per_share FY2025 = 11.0 (line 6110); eps_basic FY2025 = 67.01 (line 6423)
+ICICI,standalone,FY2024,dividend_payout_ratio,,17.13,new,dividend_per_share / eps_basic * 100: dividend_per_share FY2024 = 10.0 (line 6110); eps_basic FY2024 = 58.38 (line 6423)
+SBI,standalone,FY2025,dividend_payout_ratio,,20.02,new,dividend_per_share / eps_basic * 100: dividend_per_share FY2025 = 15.9 (line 208); eps_basic FY2025 = 79.44 (line 5878)
+SBI,standalone,FY2024,dividend_payout_ratio,,20.02,new,dividend_per_share / eps_basic * 100: dividend_per_share FY2024 = 13.7 (line 208); eps_basic FY2024 = 68.44 (line 5878)
+HDFC,standalone,FY2025,price_to_earnings,,20.71,new,market_price_per_share / eps_basic: market_price_per_share FY2025 = 1828.2 (line 7693); eps_basic FY2025 = 88.29 (line 11375)
+HDFC,standalone,FY2024,price_to_earnings,,16.87,new,market_price_per_share / eps_basic: market_price_per_share FY2024 = 1447.9 (line 7693); eps_basic FY2024 = 85.83 (line 11375)
+SBI,standalone,FY2025,price_to_earnings,,9.71,new,market_price_per_share / eps_basic: market_price_per_share FY2025 = 771.5 (line 208); eps_basic FY2025 = 79.44 (line 5878)
+SBI,standalone,FY2024,price_to_earnings,,11.85,new,market_price_per_share / eps_basic: market_price_per_share FY2024 = 810.8 (line 208); eps_basic FY2024 = 68.44 (line 5878)
+HDFC,standalone,FY2025,price_to_book,,2.79,new,market_price_per_share / book_value_per_share: market_price_per_share FY2025 = 1828.2 (line 7693); book_value_per_share FY2025 = 655.27 (line 7693)
+HDFC,standalone,FY2024,price_to_book,,2.5,new,market_price_per_share / book_value_per_share: market_price_per_share FY2024 = 1447.9 (line 7693); book_value_per_share FY2024 = 579.51 (line 7693)
+SBI,standalone,FY2025,price_to_book,,1.77,new,market_price_per_share / book_value_per_share: market_price_per_share FY2025 = 771.5 (line 208); book_value_per_share FY2025 = 435.95 (line 5033)
+HDFC,standalone,FY2025,fee_income_share,,18.95,new,fee_income / (net_interest_income + other_income) * 100: fee_income FY2025 = 31898.55 (line 11593); net_interest_income FY2025 = 122670.09; other_income FY2025 = 45632.28 (line 11375)
+HDFC,standalone,FY2024,fee_income_share,,17.85,new,fee_income / (net_interest_income + other_income) * 100: fee_income FY2024 = 28160.65 (line 11593); net_interest_income FY2024 = 108532.48; other_income FY2024 = 49241.0 (line 11375)
+HDFC,consolidated,FY2025,fee_income_share,,12.2,new,fee_income / (net_interest_income + other_income) * 100: fee_income FY2025 = 35029.85 (line 14390); net_interest_income FY2025 = 152473.23; other_income FY2025 = 134548.5 (line 14164)
+HDFC,consolidated,FY2024,fee_income_share,,12.06,new,fee_income / (net_interest_income + other_income) * 100: fee_income FY2024 = 30621.36 (line 14390); net_interest_income FY2024 = 129510.47; other_income FY2024 = 124345.75 (line 14164)
+ICICI,standalone,FY2025,fee_income_share,,17.7,new,fee_income / (net_interest_income + other_income) * 100: fee_income FY2025 = 19411.65 (line 6702); net_interest_income FY2025 = 81164.44; other_income FY2025 = 28506.7 (line 6423)
+ICICI,standalone,FY2024,fee_income_share,,17.35,new,fee_income / (net_interest_income + other_income) * 100: fee_income FY2024 = 16875.3 (line 6702); net_interest_income FY2024 = 74305.72; other_income FY2024 = 22957.77 (line 6423)
+ICICI,consolidated,FY2025,fee_income_share,,13.51,new,fee_income / (net_interest_income + other_income) * 100: fee_income FY2025 = 27766.16 (line 9618); net_interest_income FY2025 = 97303.81; other_income FY2025 = 108255.47 (line 9310)
+ICICI,consolidated,FY2024,fee_income_share,,14.56,new,fee_income / (net_interest_income + other_income) * 100: fee_income FY2024 = 23571.87 (line 9618); net_interest_income FY2024 = 85407.77; other_income FY2024 = 76521.8 (line 9310)
+SBI,standalone,FY2025,fee_income_share,,13.52,new,fee_income / (net_interest_income + other_income) * 100: fee_income FY2025 = 30918.65 (line 5994); net_interest_income FY2025 = 166965.12; other_income FY2025 = 61683.06 (line 5878)
+SBI,standalone,FY2024,fee_income_share,,13.29,new,fee_income / (net_interest_income + other_income) * 100: fee_income FY2024 = 28126.12 (line 5994); net_interest_income FY2024 = 159875.83; other_income FY2024 = 51682.16 (line 5878)
+SBI,consolidated,FY2025,fee_income_share,,8.65,new,fee_income / (net_interest_income + other_income) * 100: fee_income FY2025 = 31356.52 (line 8096); net_interest_income FY2025 = 189994.45; other_income FY2025 = 172405.53 (line 8051)
+SBI,consolidated,FY2024,fee_income_share,,8.47,new,fee_income / (net_interest_income + other_income) * 100: fee_income FY2024 = 28349.7 (line 8096); net_interest_income FY2024 = 179452.46; other_income FY2024 = 155386.39 (line 8051)
+HDFC,standalone,FY2025,employee_cost_share,,35.06,new,employee_expenses / operating_expenses * 100: employee_expenses FY2025 = 23900.53 (line 11601); operating_expenses FY2025 = 68174.88 (line 11375)
+HDFC,standalone,FY2024,employee_cost_share,,35.09,new,employee_expenses / operating_expenses * 100: employee_expenses FY2024 = 22240.21 (line 11601); operating_expenses FY2024 = 63386.02 (line 11375)
+HDFC,consolidated,FY2025,employee_cost_share,,19.33,new,employee_expenses / operating_expenses * 100: employee_expenses FY2025 = 34135.75 (line 14398); operating_expenses FY2025 = 176605.07 (line 14164)
+HDFC,consolidated,FY2024,employee_cost_share,,20.37,new,employee_expenses / operating_expenses * 100: employee_expenses FY2024 = 31023.0 (line 14398); operating_expenses FY2024 = 152269.34 (line 14164)
+ICICI,standalone,FY2025,employee_cost_share,,39.04,new,employee_expenses / operating_expenses * 100: employee_expenses FY2025 = 16540.88 (line 6714); operating_expenses FY2025 = 42372.32 (line 6423)
+ICICI,standalone,FY2024,employee_cost_share,,38.69,new,employee_expenses / operating_expenses * 100: employee_expenses FY2024 = 15141.99 (line 6714); operating_expenses FY2024 = 39132.73 (line 6423)
+ICICI,consolidated,FY2025,employee_cost_share,,18.49,new,employee_expenses / operating_expenses * 100: employee_expenses FY2025 = 23629.94 (line 9632); operating_expenses FY2025 = 127799.98 (line 9310)
+ICICI,consolidated,FY2024,employee_cost_share,,19.61,new,employee_expenses / operating_expenses * 100: employee_expenses FY2024 = 19171.98 (line 9632); operating_expenses FY2024 = 97782.79 (line 9310)
+SBI,standalone,FY2025,employee_cost_share,,54.5,new,employee_expenses / operating_expenses * 100: employee_expenses FY2025 = 64352.24 (line 6007); operating_expenses FY2025 = 118069.02 (line 5878)
+SBI,standalone,FY2024,employee_cost_share,,62.74,new,employee_expenses / operating_expenses * 100: employee_expenses FY2024 = 78336.98 (line 6007); operating_expenses FY2024 = 124860.81 (line 5878)
+SBI,consolidated,FY2025,employee_cost_share,,29.76,new,employee_expenses / operating_expenses * 100: employee_expenses FY2025 = 70395.7 (line 8104); operating_expenses FY2025 = 236573.52 (line 8051)
+SBI,consolidated,FY2024,employee_cost_share,,35.47,new,employee_expenses / operating_expenses * 100: employee_expenses FY2024 = 83671.19 (line 8104); operating_expenses FY2024 = 235893.84 (line 8051)
+HDFC,standalone,FY2025,provisions_to_average_advances,,0.46,new,provisions_excl_tax / average of advances and the previous year's advances * 100: provisions_excl_tax FY2025 = 11649.43; advances FY2025 = 2619608.62 (line 11314); advances FY2024 = 2484861.52 (line 11314)
+HDFC,standalone,FY2024,provisions_to_average_advances,,1.15,new,provisions_excl_tax / average of advances and the previous year's advances * 100: provisions_excl_tax FY2024 = 23492.14; advances FY2024 = 2484861.52 (line 11314); advances FY2023 = 1600585.9 (line 7693)
+HDFC,consolidated,FY2025,provisions_to_average_advances,,0.54,new,provisions_excl_tax / average of advances and the previous year's advances * 100: provisions_excl_tax FY2025 = 14174.61; advances FY2025 = 2724938.16 (line 14104); advances FY2024 = 2571916.65 (line 14104)
+ICICI,standalone,FY2025,provisions_to_average_advances,,0.37,new,provisions_excl_tax / average of advances and the previous year's advances * 100: provisions_excl_tax FY2025 = 4682.61; advances FY2025 = 1341766.16 (line 6366); advances FY2024 = 1184406.39 (line 6366)
+ICICI,standalone,FY2024,provisions_to_average_advances,,0.33,new,provisions_excl_tax / average of advances and the previous year's advances * 100: provisions_excl_tax FY2024 = 3642.92; advances FY2024 = 1184406.39 (line 6366); advances FY2023 = 1019638.0 (line 6110)
+ICICI,consolidated,FY2025,provisions_to_average_advances,,0.37,new,provisions_excl_tax / average of advances and the previous year's advances * 100: provisions_excl_tax FY2025 = 4905.77; advances FY2025 = 1420663.71 (line 9251); advances FY2024 = 1260776.2 (line 9251)
+SBI,standalone,FY2025,provisions_to_average_advances,,0.39,new,provisions_excl_tax / average of advances and the previous year's advances * 100: provisions_excl_tax FY2025 = 15307.9; advances FY2025 = 4163312.1 (line 5689); advances FY2024 = 3703970.85 (line 5689)
+SBI,standalone,FY2024,provisions_to_average_advances,,0.14,new,provisions_excl_tax / average of advances and the previous year's advances * 100: provisions_excl_tax FY2024 = 4914.22; advances FY2024 = 3703970.85 (line 5689); advances FY2023 = 3199269.0 (line 208)
+SBI,consolidated,FY2025,provisions_to_average_advances,,0.48,new,provisions_excl_tax / average of advances and the previous year's advances * 100: provisions_excl_tax FY2025 = 19461.17; advances FY2025 = 4250830.74 (line 7929); advances FY2024 = 3784272.67 (line 7929)
+HDFC,standalone,FY2025,npa_write_offs,,11845.8,new,npa_technical_write_offs + npa_other_write_offs: npa_technical_write_offs FY2025 = 10054.32 (line 12286); npa_other_write_offs FY2025 = 1791.48 (line 12286)
+HDFC,standalone,FY2024,npa_write_offs,,11029.95,new,npa_technical_write_offs + npa_other_write_offs: npa_technical_write_offs FY2024 = 9343.08 (line 12301); npa_other_write_offs FY2024 = 1686.87 (line 12301)
+ICICI,standalone,FY2025,npa_write_offs,,10194.94,new,npa_technical_write_offs + npa_other_write_offs: npa_technical_write_offs FY2025 = 8297.5 (line 7698); npa_other_write_offs FY2025 = 1897.44 (line 7698)
+ICICI,standalone,FY2024,npa_write_offs,,6198.25,new,npa_technical_write_offs + npa_other_write_offs: npa_technical_write_offs FY2024 = 5266.93 (line 7716); npa_other_write_offs FY2024 = 931.32 (line 7716)
+SBI,standalone,FY2025,npa_write_offs,,20308.71,new,npa_technical_write_offs + npa_other_write_offs: npa_technical_write_offs FY2025 = 0.0; npa_other_write_offs FY2025 = 20308.71 (line 6679)
+SBI,standalone,FY2024,npa_write_offs,,16161.37,new,npa_technical_write_offs + npa_other_write_offs: npa_technical_write_offs FY2024 = 0.0; npa_other_write_offs FY2024 = 16161.37 (line 6687)
+HDFC,standalone,FY2025,npa_recovery_rate,,51.59,new,(npa_upgradations + npa_recoveries) / gross_npa_amount of the previous year * 100: npa_upgradations FY2025 = 11536.99 (line 12286); npa_recoveries FY2025 = 4545.32 (line 12286); gross_npa_amount FY2024 = 31173.32 (line 12286)
+HDFC,standalone,FY2024,npa_recovery_rate,,89.23,new,(npa_upgradations + npa_recoveries) / gross_npa_amount of the previous year * 100: npa_upgradations FY2024 = 11893.91 (line 12301); npa_recoveries FY2024 = 4183.95 (line 12301); gross_npa_amount FY2023 = 18019.03 (line 12301)
+ICICI,standalone,FY2025,npa_recovery_rate,,50.51,new,(npa_upgradations + npa_recoveries) / gross_npa_amount of the previous year * 100: npa_upgradations FY2025 = 5731.47 (line 7698); npa_recoveries FY2025 = 8065.49 (line 7698); gross_npa_amount FY2024 = 27313.87 (line 7698)
+ICICI,standalone,FY2024,npa_recovery_rate,,51.6,new,(npa_upgradations + npa_recoveries) / gross_npa_amount of the previous year * 100: npa_upgradations FY2024 = 9229.93 (line 7716); npa_recoveries FY2024 = 6242.81 (line 7716); gross_npa_amount FY2023 = 29986.07 (line 7716)
+SBI,standalone,FY2025,npa_recovery_rate,,9.38,new,(npa_upgradations + npa_recoveries) / gross_npa_amount of the previous year * 100: npa_upgradations FY2025 = 2963.26 (line 6679); npa_recoveries FY2025 = 4941.73 (line 6679); gross_npa_amount FY2024 = 84276.33 (line 6679)
+SBI,standalone,FY2024,npa_recovery_rate,,11.89,new,(npa_upgradations + npa_recoveries) / gross_npa_amount of the previous year * 100: npa_upgradations FY2024 = 3236.5 (line 6687); npa_recoveries FY2024 = 7570.48 (line 6687); gross_npa_amount FY2023 = 90927.78 (line 6687)
+HDFC,standalone,FY2025,net_npa_to_net_worth,,2.27,new,net_npa_amount / net_worth * 100: net_npa_amount FY2025 = 11320.43 (line 12286); net_worth FY2025 = 497619.44
+HDFC,standalone,FY2024,net_npa_to_net_worth,,1.85,new,net_npa_amount / net_worth * 100: net_npa_amount FY2024 = 8091.74 (line 12286); net_worth FY2024 = 437593.09
+ICICI,standalone,FY2025,net_npa_to_net_worth,,1.93,new,net_npa_amount / net_worth * 100: net_npa_amount FY2025 = 5589.41 (line 7698); net_worth FY2025 = 290006.46
+ICICI,standalone,FY2024,net_npa_to_net_worth,,2.27,new,net_npa_amount / net_worth * 100: net_npa_amount FY2024 = 5377.79 (line 7698); net_worth FY2024 = 236994.0
+SBI,standalone,FY2025,net_npa_to_net_worth,,4.46,new,net_npa_amount / net_worth * 100: net_npa_amount FY2025 = 19666.92 (line 6679); net_worth FY2025 = 441162.12
+SBI,standalone,FY2024,net_npa_to_net_worth,,5.58,new,net_npa_amount / net_worth * 100: net_npa_amount FY2024 = 21051.08 (line 6687); net_worth FY2024 = 377246.53
+HDFC,standalone,FY2025,equity_to_assets,,12.73,new,net_worth / total_assets * 100: net_worth FY2025 = 497619.44; total_assets FY2025 = 3910198.94 (line 11314)
+HDFC,standalone,FY2024,equity_to_assets,,12.1,new,net_worth / total_assets * 100: net_worth FY2024 = 437593.09; total_assets FY2024 = 3617623.09 (line 11314)
+HDFC,consolidated,FY2025,equity_to_assets,,11.79,new,net_worth / total_assets * 100: net_worth FY2025 = 517984.2; total_assets FY2025 = 4392417.42 (line 14104)
+HDFC,consolidated,FY2024,equity_to_assets,,11.26,new,net_worth / total_assets * 100: net_worth FY2024 = 453742.53; total_assets FY2024 = 4030194.26 (line 14104)
+ICICI,standalone,FY2025,equity_to_assets,,13.69,new,net_worth / total_assets * 100: net_worth FY2025 = 290006.46; total_assets FY2025 = 2118239.97 (line 6366)
+ICICI,standalone,FY2024,equity_to_assets,,12.66,new,net_worth / total_assets * 100: net_worth FY2024 = 236994.0; total_assets FY2024 = 1871514.58 (line 6366)
+ICICI,consolidated,FY2025,equity_to_assets,,11.8,new,net_worth / total_assets * 100: net_worth FY2025 = 311836.07; total_assets FY2025 = 2642241.41 (line 9251)
+ICICI,consolidated,FY2024,equity_to_assets,,10.78,new,net_worth / total_assets * 100: net_worth FY2024 = 254738.52; total_assets FY2024 = 2364063.03 (line 9251)
+SBI,standalone,FY2025,equity_to_assets,,6.61,new,net_worth / total_assets * 100: net_worth FY2025 = 441162.12; total_assets FY2025 = 6676053.27 (line 5689)
+SBI,standalone,FY2024,equity_to_assets,,6.1,new,net_worth / total_assets * 100: net_worth FY2024 = 377246.53; total_assets FY2024 = 6179693.95 (line 5689)
+SBI,consolidated,FY2025,equity_to_assets,,6.66,new,net_worth / total_assets * 100: net_worth FY2025 = 487036.76; total_assets FY2025 = 7314185.34 (line 7929)
+SBI,consolidated,FY2024,equity_to_assets,,6.16,new,net_worth / total_assets * 100: net_worth FY2024 = 414939.17; total_assets FY2024 = 6733778.8 (line 7929)
+HDFC,standalone,FY2025,rwa_to_assets,,68.03,new,risk_weighted_assets / total_assets * 100: risk_weighted_assets FY2025 = 2660003.89 (line 11965); total_assets FY2025 = 3910198.94 (line 11314)
+HDFC,standalone,FY2024,rwa_to_assets,,68.22,new,risk_weighted_assets / total_assets * 100: risk_weighted_assets FY2024 = 2468028.06 (line 11965); total_assets FY2024 = 3617623.09 (line 11314)
+ICICI,standalone,FY2025,rwa_to_assets,,76.06,new,risk_weighted_assets / total_assets * 100: risk_weighted_assets FY2025 = 1611104.4 (line 7173); total_assets FY2025 = 2118239.97 (line 6366)
+ICICI,standalone,FY2024,rwa_to_assets,,73.35,new,risk_weighted_assets / total_assets * 100: risk_weighted_assets FY2024 = 1372761.67 (line 7173); total_assets FY2024 = 1871514.58 (line 6366)
+SBI,standalone,FY2025,rwa_to_assets,,54.66,new,risk_weighted_assets / total_assets * 100: risk_weighted_assets FY2025 = 3649286.55 (line 6457); total_assets FY2025 = 6676053.27 (line 5689)
+SBI,standalone,FY2024,rwa_to_assets,,52.14,new,risk_weighted_assets / total_assets * 100: risk_weighted_assets FY2024 = 3222358.28 (line 6457); total_assets FY2024 = 6179693.95 (line 5689)
+HDFC,standalone,FY2025,unsecured_advances_share,,21.1,new,unsecured_advances / advances * 100: unsecured_advances FY2025 = 552655.22 (line 11559); advances FY2025 = 2619608.62 (line 11314)
+HDFC,standalone,FY2024,unsecured_advances_share,,21.29,new,unsecured_advances / advances * 100: unsecured_advances FY2024 = 528929.05 (line 11559); advances FY2024 = 2484861.52 (line 11314)
+HDFC,consolidated,FY2025,unsecured_advances_share,,21.31,new,unsecured_advances / advances * 100: unsecured_advances FY2025 = 580768.76 (line 14355); advances FY2025 = 2724938.16 (line 14104)
+HDFC,consolidated,FY2024,unsecured_advances_share,,21.43,new,unsecured_advances / advances * 100: unsecured_advances FY2024 = 551184.86 (line 14355); advances FY2024 = 2571916.65 (line 14104)
+ICICI,standalone,FY2025,unsecured_advances_share,,27.39,new,unsecured_advances / advances * 100: unsecured_advances FY2025 = 367539.51 (line 6649); advances FY2025 = 1341766.16 (line 6366)
+ICICI,standalone,FY2024,unsecured_advances_share,,29.12,new,unsecured_advances / advances * 100: unsecured_advances FY2024 = 344864.24 (line 6649); advances FY2024 = 1184406.39 (line 6366)
+ICICI,consolidated,FY2025,unsecured_advances_share,,26.36,new,unsecured_advances / advances * 100: unsecured_advances FY2025 = 374481.34 (line 9561); advances FY2025 = 1420663.71 (line 9251)
+ICICI,consolidated,FY2024,unsecured_advances_share,,27.89,new,unsecured_advances / advances * 100: unsecured_advances FY2024 = 351578.91 (line 9561); advances FY2024 = 1260776.2 (line 9251)
+SBI,standalone,FY2025,unsecured_advances_share,,28.97,new,unsecured_advances / advances * 100: unsecured_advances FY2025 = 1206046.47 (line 5854); advances FY2025 = 4163312.1 (line 5689)
+SBI,standalone,FY2024,unsecured_advances_share,,30.21,new,unsecured_advances / advances * 100: unsecured_advances FY2024 = 1119048.81 (line 5854); advances FY2024 = 3703970.85 (line 5689)
+SBI,consolidated,FY2025,unsecured_advances_share,,29.76,new,unsecured_advances / advances * 100: unsecured_advances FY2025 = 1265096.14 (line 8029); advances FY2025 = 4250830.74 (line 7929)
+SBI,consolidated,FY2024,unsecured_advances_share,,30.98,new,unsecured_advances / advances * 100: unsecured_advances FY2024 = 1172303.41 (line 8029); advances FY2024 = 3784272.67 (line 7929)
+HDFC,standalone,FY2025,priority_sector_share,,33.54,new,priority_sector_advances / advances * 100: priority_sector_advances FY2025 = 878598.87 (line 11559); advances FY2025 = 2619608.62 (line 11314)
+HDFC,standalone,FY2024,priority_sector_share,,31.21,new,priority_sector_advances / advances * 100: priority_sector_advances FY2024 = 775571.34 (line 11559); advances FY2024 = 2484861.52 (line 11314)
+HDFC,consolidated,FY2025,priority_sector_share,,32.3,new,priority_sector_advances / advances * 100: priority_sector_advances FY2025 = 880033.65 (line 14355); advances FY2025 = 2724938.16 (line 14104)
+HDFC,consolidated,FY2024,priority_sector_share,,30.36,new,priority_sector_advances / advances * 100: priority_sector_advances FY2024 = 780715.25 (line 14355); advances FY2024 = 2571916.65 (line 14104)
+ICICI,standalone,FY2025,priority_sector_share,,34.51,new,priority_sector_advances / advances * 100: priority_sector_advances FY2025 = 463010.4 (line 6649); advances FY2025 = 1341766.16 (line 6366)
+ICICI,standalone,FY2024,priority_sector_share,,31.57,new,priority_sector_advances / advances * 100: priority_sector_advances FY2024 = 373906.05 (line 6649); advances FY2024 = 1184406.39 (line 6366)
+ICICI,consolidated,FY2025,priority_sector_share,,32.59,new,priority_sector_advances / advances * 100: priority_sector_advances FY2025 = 463010.4 (line 9561); advances FY2025 = 1420663.71 (line 9251)
+ICICI,consolidated,FY2024,priority_sector_share,,29.66,new,priority_sector_advances / advances * 100: priority_sector_advances FY2024 = 373906.05 (line 9561); advances FY2024 = 1260776.2 (line 9251)
+SBI,standalone,FY2025,priority_sector_share,,21.79,new,priority_sector_advances / advances * 100: priority_sector_advances FY2025 = 907348.32 (line 5856); advances FY2025 = 4163312.1 (line 5689)
+SBI,standalone,FY2024,priority_sector_share,,21.71,new,priority_sector_advances / advances * 100: priority_sector_advances FY2024 = 804184.21 (line 5856); advances FY2024 = 3703970.85 (line 5689)
+SBI,consolidated,FY2025,priority_sector_share,,21.35,new,priority_sector_advances / advances * 100: priority_sector_advances FY2025 = 907348.32 (line 8029); advances FY2025 = 4250830.74 (line 7929)
+SBI,consolidated,FY2024,priority_sector_share,,21.25,new,priority_sector_advances / advances * 100: priority_sector_advances FY2024 = 804184.21 (line 8029); advances FY2024 = 3784272.67 (line 7929)
+HDFC,standalone,FY2025,contingent_liabilities_to_assets,,67.71,new,contingent_liabilities / total_assets * 100: contingent_liabilities FY2025 = 2647417.0 (line 11314); total_assets FY2025 = 3910198.94 (line 11314)
+HDFC,standalone,FY2024,contingent_liabilities_to_assets,,63.49,new,contingent_liabilities / total_assets * 100: contingent_liabilities FY2024 = 2296758.34 (line 11314); total_assets FY2024 = 3617623.09 (line 11314)
+HDFC,consolidated,FY2025,contingent_liabilities_to_assets,,61.7,new,contingent_liabilities / total_assets * 100: contingent_liabilities FY2025 = 2709921.85 (line 14104); total_assets FY2025 = 4392417.42 (line 14104)
+HDFC,consolidated,FY2024,contingent_liabilities_to_assets,,58.17,new,contingent_liabilities / total_assets * 100: contingent_liabilities FY2024 = 2344487.73 (line 14104); total_assets FY2024 = 4030194.26 (line 14104)
+ICICI,standalone,FY2025,contingent_liabilities_to_assets,,285.13,new,contingent_liabilities / total_assets * 100: contingent_liabilities FY2025 = 6039713.65 (line 6366); total_assets FY2025 = 2118239.97 (line 6366)
+ICICI,standalone,FY2024,contingent_liabilities_to_assets,,248.77,new,contingent_liabilities / total_assets * 100: contingent_liabilities FY2024 = 4655761.78 (line 6366); total_assets FY2024 = 1871514.58 (line 6366)
+ICICI,consolidated,FY2025,contingent_liabilities_to_assets,,298.42,new,contingent_liabilities / total_assets * 100: contingent_liabilities FY2025 = 7885000.79 (line 9251); total_assets FY2025 = 2642241.41 (line 9251)
+ICICI,consolidated,FY2024,contingent_liabilities_to_assets,,243.56,new,contingent_liabilities / total_assets * 100: contingent_liabilities FY2024 = 5757816.33 (line 9251); total_assets FY2024 = 2364063.03 (line 9251)
+SBI,standalone,FY2025,contingent_liabilities_to_assets,,39.97,new,contingent_liabilities / total_assets * 100: contingent_liabilities FY2025 = 2668237.4 (line 5689); total_assets FY2025 = 6676053.27 (line 5689)
+SBI,standalone,FY2024,contingent_liabilities_to_assets,,38.66,new,contingent_liabilities / total_assets * 100: contingent_liabilities FY2024 = 2389320.82 (line 5689); total_assets FY2024 = 6179693.95 (line 5689)
+SBI,consolidated,FY2025,contingent_liabilities_to_assets,,36.62,new,contingent_liabilities / total_assets * 100: contingent_liabilities FY2025 = 2678111.54 (line 7929); total_assets FY2025 = 7314185.34 (line 7929)
+SBI,consolidated,FY2024,contingent_liabilities_to_assets,,35.61,new,contingent_liabilities / total_assets * 100: contingent_liabilities FY2024 = 2397594.8 (line 7929); total_assets FY2024 = 6733778.8 (line 7929)
+HDFC,standalone,FY2025,net_interest_income_growth,,13.03,new,(net_interest_income / net_interest_income of the previous year - 1) * 100: net_interest_income FY2025 = 122670.09; net_interest_income FY2024 = 108532.48
+HDFC,standalone,FY2024,net_interest_income_growth,,24.98,new,(net_interest_income / net_interest_income of the previous year - 1) * 100: net_interest_income FY2024 = 108532.48; net_interest_income FY2023 = 86842.22 (line 7693)
+HDFC,consolidated,FY2025,net_interest_income_growth,,17.73,new,(net_interest_income / net_interest_income of the previous year - 1) * 100: net_interest_income FY2025 = 152473.23; net_interest_income FY2024 = 129510.47
+ICICI,standalone,FY2025,net_interest_income_growth,,9.23,new,(net_interest_income / net_interest_income of the previous year - 1) * 100: net_interest_income FY2025 = 81164.44; net_interest_income FY2024 = 74305.72
+ICICI,standalone,FY2024,net_interest_income_growth,,19.6,new,(net_interest_income / net_interest_income of the previous year - 1) * 100: net_interest_income FY2024 = 74305.72; net_interest_income FY2023 = 62129.0 (line 6110)
+ICICI,consolidated,FY2025,net_interest_income_growth,,13.93,new,(net_interest_income / net_interest_income of the previous year - 1) * 100: net_interest_income FY2025 = 97303.81; net_interest_income FY2024 = 85407.77
+SBI,standalone,FY2025,net_interest_income_growth,,4.43,new,(net_interest_income / net_interest_income of the previous year - 1) * 100: net_interest_income FY2025 = 166965.12; net_interest_income FY2024 = 159875.83
+SBI,standalone,FY2024,net_interest_income_growth,,10.38,new,(net_interest_income / net_interest_income of the previous year - 1) * 100: net_interest_income FY2024 = 159875.83; net_interest_income FY2023 = 144841.0 (line 208)
+SBI,consolidated,FY2025,net_interest_income_growth,,5.87,new,(net_interest_income / net_interest_income of the previous year - 1) * 100: net_interest_income FY2025 = 189994.45; net_interest_income FY2024 = 179452.46
+HDFC,standalone,FY2025,operating_profit_growth,,6.08,new,(operating_profit / operating_profit of the previous year - 1) * 100: operating_profit FY2025 = 100127.49; operating_profit FY2024 = 94387.46
+HDFC,consolidated,FY2025,operating_profit_growth,,8.69,new,(operating_profit / operating_profit of the previous year - 1) * 100: operating_profit FY2025 = 110416.66; operating_profit FY2024 = 101586.88
+ICICI,standalone,FY2025,operating_profit_growth,,15.77,new,(operating_profit / operating_profit of the previous year - 1) * 100: operating_profit FY2025 = 67298.82; operating_profit FY2024 = 58130.76
+ICICI,consolidated,FY2025,operating_profit_growth,,21.22,new,(operating_profit / operating_profit of the previous year - 1) * 100: operating_profit FY2025 = 77759.3; operating_profit FY2024 = 64146.78
+SBI,standalone,FY2025,operating_profit_growth,,27.55,new,(operating_profit / operating_profit of the previous year - 1) * 100: operating_profit FY2025 = 110579.16; operating_profit FY2024 = 86697.18
+SBI,consolidated,FY2025,operating_profit_growth,,27.17,new,(operating_profit / operating_profit of the previous year - 1) * 100: operating_profit FY2025 = 125826.46; operating_profit FY2024 = 98945.01
+SBI,standalone,FY2025,operating_profit_growth_before_exceptional,,17.89,new,(operating_profit / (operating_profit + exceptional_items of the previous year) - 1) * 100: operating_profit FY2025 = 110579.16; operating_profit FY2024 = 86697.18; exceptional_items FY2024 = 7100.0 (line 6009)
+SBI,consolidated,FY2025,operating_profit_growth_before_exceptional,,18.65,new,(operating_profit / (operating_profit + exceptional_items of the previous year) - 1) * 100: operating_profit FY2025 = 125826.46; operating_profit FY2024 = 98945.01; exceptional_items FY2024 = 7100.0 (line 8106)
+HDFC,standalone,FY2025,fee_income_growth,,13.27,new,(fee_income / fee_income of the previous year - 1) * 100: fee_income FY2025 = 31898.55 (line 11593); fee_income FY2024 = 28160.65 (line 11593)
+HDFC,consolidated,FY2025,fee_income_growth,,14.4,new,(fee_income / fee_income of the previous year - 1) * 100: fee_income FY2025 = 35029.85 (line 14390); fee_income FY2024 = 30621.36 (line 14390)
+ICICI,standalone,FY2025,fee_income_growth,,15.03,new,(fee_income / fee_income of the previous year - 1) * 100: fee_income FY2025 = 19411.65 (line 6702); fee_income FY2024 = 16875.3 (line 6702)
+ICICI,consolidated,FY2025,fee_income_growth,,17.79,new,(fee_income / fee_income of the previous year - 1) * 100: fee_income FY2025 = 27766.16 (line 9618); fee_income FY2024 = 23571.87 (line 9618)
+SBI,standalone,FY2025,fee_income_growth,,9.93,new,(fee_income / fee_income of the previous year - 1) * 100: fee_income FY2025 = 30918.65 (line 5994); fee_income FY2024 = 28126.12 (line 5994)
+SBI,consolidated,FY2025,fee_income_growth,,10.61,new,(fee_income / fee_income of the previous year - 1) * 100: fee_income FY2025 = 31356.52 (line 8096); fee_income FY2024 = 28349.7 (line 8096)
+HDFC,standalone,FY2025,total_assets_growth,,8.09,new,(total_assets / total_assets of the previous year - 1) * 100: total_assets FY2025 = 3910198.94 (line 11314); total_assets FY2024 = 3617623.09 (line 11314)
+HDFC,standalone,FY2024,total_assets_growth,,46.7,new,(total_assets / total_assets of the previous year - 1) * 100: total_assets FY2024 = 3617623.09 (line 11314); total_assets FY2023 = 2466081.47 (line 7693)
+HDFC,consolidated,FY2025,total_assets_growth,,8.99,new,(total_assets / total_assets of the previous year - 1) * 100: total_assets FY2025 = 4392417.42 (line 14104); total_assets FY2024 = 4030194.26 (line 14104)
+ICICI,standalone,FY2025,total_assets_growth,,13.18,new,(total_assets / total_assets of the previous year - 1) * 100: total_assets FY2025 = 2118239.97 (line 6366); total_assets FY2024 = 1871514.58 (line 6366)
+ICICI,standalone,FY2024,total_assets_growth,,18.14,new,(total_assets / total_assets of the previous year - 1) * 100: total_assets FY2024 = 1871514.58 (line 6366); total_assets FY2023 = 1584207.0 (line 6110)
+ICICI,consolidated,FY2025,total_assets_growth,,11.77,new,(total_assets / total_assets of the previous year - 1) * 100: total_assets FY2025 = 2642241.41 (line 9251); total_assets FY2024 = 2364063.03 (line 9251)
+SBI,standalone,FY2025,total_assets_growth,,8.03,new,(total_assets / total_assets of the previous year - 1) * 100: total_assets FY2025 = 6676053.27 (line 5689); total_assets FY2024 = 6179693.95 (line 5689)
+SBI,standalone,FY2024,total_assets_growth,,12.01,new,(total_assets / total_assets of the previous year - 1) * 100: total_assets FY2024 = 6179693.95 (line 5689); total_assets FY2023 = 5516979.0 (line 208)
+SBI,consolidated,FY2025,total_assets_growth,,8.62,new,(total_assets / total_assets of the previous year - 1) * 100: total_assets FY2025 = 7314185.34 (line 7929); total_assets FY2024 = 6733778.8 (line 7929)
+HDFC,standalone,FY2025,eps_growth,,2.87,new,(eps_basic / eps_basic of the previous year - 1) * 100: eps_basic FY2025 = 88.29 (line 11375); eps_basic FY2024 = 85.83 (line 11375)
+HDFC,standalone,FY2024,eps_growth,,8.3,new,(eps_basic / eps_basic of the previous year - 1) * 100: eps_basic FY2024 = 85.83 (line 11375); eps_basic FY2023 = 79.25 (line 7693)
+HDFC,consolidated,FY2025,eps_growth,,2.64,new,(eps_basic / eps_basic of the previous year - 1) * 100: eps_basic FY2025 = 92.81 (line 14164); eps_basic FY2024 = 90.42 (line 14164)
+ICICI,standalone,FY2025,eps_growth,,14.78,new,(eps_basic / eps_basic of the previous year - 1) * 100: eps_basic FY2025 = 67.01 (line 6423); eps_basic FY2024 = 58.38 (line 6423)
+ICICI,standalone,FY2024,eps_growth,,27.5,new,(eps_basic / eps_basic of the previous year - 1) * 100: eps_basic FY2024 = 58.38 (line 6423); eps_basic FY2023 = 45.79 (line 6110)
+ICICI,consolidated,FY2025,eps_growth,,14.59,new,(eps_basic / eps_basic of the previous year - 1) * 100: eps_basic FY2025 = 72.41 (line 9310); eps_basic FY2024 = 63.19 (line 9310)
+SBI,standalone,FY2025,eps_growth,,16.07,new,(eps_basic / eps_basic of the previous year - 1) * 100: eps_basic FY2025 = 79.44 (line 5878); eps_basic FY2024 = 68.44 (line 5878)
+SBI,standalone,FY2024,eps_growth,,21.58,new,(eps_basic / eps_basic of the previous year - 1) * 100: eps_basic FY2024 = 68.44 (line 5878); eps_basic FY2023 = 56.29 (line 208)
+SBI,consolidated,FY2025,eps_growth,,15.62,new,(eps_basic / eps_basic of the previous year - 1) * 100: eps_basic FY2025 = 86.91 (line 8051); eps_basic FY2024 = 75.17 (line 8051)
+HDFC,standalone,FY2025,net_profit_growth,,10.75,new,(net_profit / net_profit of the previous year - 1) * 100: net_profit FY2025 = 67347.36 (line 11375); net_profit FY2024 = 60812.28 (line 11375)
+HDFC,standalone,FY2024,net_profit_growth,,37.87,new,(net_profit / net_profit of the previous year - 1) * 100: net_profit FY2024 = 60812.28 (line 11375); net_profit FY2023 = 44108.71 (line 7693)
+HDFC,consolidated,FY2025,net_profit_growth,,10.51,new,(net_profit / net_profit of the previous year - 1) * 100: net_profit FY2025 = 70792.25 (line 14164); net_profit FY2024 = 64062.04 (line 14164)
+ICICI,standalone,FY2025,net_profit_growth,,15.5,new,(net_profit / net_profit of the previous year - 1) * 100: net_profit FY2025 = 47226.99 (line 6423); net_profit FY2024 = 40888.27 (line 6423)
+ICICI,standalone,FY2024,net_profit_growth,,28.19,new,(net_profit / net_profit of the previous year - 1) * 100: net_profit FY2024 = 40888.27 (line 6423); net_profit FY2023 = 31896.0 (line 6110)
+ICICI,consolidated,FY2025,net_profit_growth,,15.3,new,(net_profit / net_profit of the previous year - 1) * 100: net_profit FY2025 = 51029.2 (line 9310); net_profit FY2024 = 44256.37 (line 9310)
+SBI,standalone,FY2025,net_profit_growth,,16.08,new,(net_profit / net_profit of the previous year - 1) * 100: net_profit FY2025 = 70900.63 (line 5878); net_profit FY2024 = 61076.62 (line 5878)
+SBI,standalone,FY2024,net_profit_growth,,21.59,new,(net_profit / net_profit of the previous year - 1) * 100: net_profit FY2024 = 61076.62 (line 5878); net_profit FY2023 = 50232.0 (line 208)
+SBI,consolidated,FY2025,net_profit_growth,,15.62,new,(net_profit / net_profit of the previous year - 1) * 100: net_profit FY2025 = 77561.34 (line 8051); net_profit FY2024 = 67084.67 (line 8051)

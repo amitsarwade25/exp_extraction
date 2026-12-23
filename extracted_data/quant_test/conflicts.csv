@@ -1,0 +1,27 @@
+﻿company,fiscal_year,basis,field,chosen,chosen_line,other,other_line,other_evidence
+AXIS,FY2026,consolidated,income_on_investments,25300.0,8877,,14937,"Income on investments (including dividend) | mar 2026 | 25,443.75"
+AXIS,FY2026,consolidated,interest_on_deposits,56544.0,8877,,14947,"Interest on deposits | mar 2026 | 56,481.10"
+AXIS,FY2025,consolidated,income_on_investments,22928.0,8877,,14937,"Income on investments (including dividend) | mar 2025 | 23,057.01"
+AXIS,FY2025,consolidated,interest_on_deposits,53902.0,8877,,14947,"Interest on deposits | mar 2025 | 53,837.24"
+KOTAK,FY2023,standalone,advances,319861.21,5495,,3749,"Advances | fy 2023 | 319,861"
+KOTAK,FY2023,standalone,complaints_pending,0.0,6386,11218.0,6392,"Number of complaints pending at the end of the year | mar 2023 | 11,218"
+KOTAK,FY2023,standalone,complaints_received,35.0,6386,235655.0,6392,"Number of complaints received during the year | mar 2023 | 235,655"
+KOTAK,FY2023,standalone,crar,21.8,6011,28.39,10123,Capital Adequacy Ratio % | mar 2023 | 28.39%
+KOTAK,FY2023,standalone,crar,21.8,6011,28.65,10143,Capital Adequacy Ratio % | mar 2023 | 28.65%
+KOTAK,FY2023,standalone,deposits,363096.05,5495,,3749,"Deposits | fy 2023 | 363,096"
+KOTAK,FY2023,standalone,net_npa_ratio,0.37,9817,0.83,10123,Net NPA % | mar 2023 | 0.83%
+KOTAK,FY2023,standalone,net_npa_ratio,0.37,9817,0.49,10143,Net NPA % | mar 2023 | 0.49%
+KOTAK,FY2023,standalone,net_profit,10939.3,5555,,3749,"Net Profit | fy 2023 | 10,939"
+KOTAK,FY2023,standalone,total_assets,489862.48,5495,,3749,"Total Assets | fy 2023 | 489,862"
+KOTAK,FY2022,standalone,advances,271253.6,5495,,3749,"Advances | fy 2022 | 271,254"
+KOTAK,FY2022,standalone,complaints_pending,2.0,6386,8195.0,6392,"Number of complaints pending at the end of the year | mar 2022 | 8,195"
+KOTAK,FY2022,standalone,complaints_received,49.0,6386,198146.0,6392,"Number of complaints received during the year | mar 2022 | 198,146"
+KOTAK,FY2022,standalone,crar,22.69,6011,30.07,10123,Capital Adequacy Ratio % | mar 2022 | 30.07%
+KOTAK,FY2022,standalone,crar,22.69,6011,34.59,10143,Capital Adequacy Ratio % | mar 2022 | 34.59%
+KOTAK,FY2022,standalone,deposits,311684.11,5495,,3749,"Deposits | fy 2022 | 311,684"
+KOTAK,FY2022,standalone,net_npa_ratio,0.64,9817,1.56,10123,Net NPA % | mar 2022 | 1.56%
+KOTAK,FY2022,standalone,net_npa_ratio,0.64,9817,0.48,10143,Net NPA % | mar 2022 | 0.48%
+KOTAK,FY2022,standalone,net_profit,8572.69,5555,,3749,"Net Profit | fy 2022 | 8,573"
+KOTAK,FY2022,standalone,total_assets,429428.4,5495,,3749,"Total Assets | fy 2022 | 429,428"
+KOTAK,FY2023,consolidated,profit_on_sale_of_investments,-906.86,4139,906.86,4261,"Profit on sale of Investments (net) | mar 2023 | 9,068,640"
+KOTAK,FY2022,consolidated,profit_on_sale_of_investments,-1966.19,4139,1966.19,4261,"Profit on sale of Investments (net) | mar 2022 | 19,661,884"

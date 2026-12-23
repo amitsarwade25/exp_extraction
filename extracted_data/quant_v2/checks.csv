@@ -1,0 +1,391 @@
+﻿company,basis,fiscal_year,check,calculated,reported,result
+AXIS,standalone,FY2026,operating profit - provisions (with tax) = profit after tax,24456.66,24456.66,ok
+AXIS,standalone,FY2026,net NPA / advances = net NPA ratio,0.39,0.39,ok
+AXIS,standalone,FY2026,net profit / total assets is near return on assets,1.3,1.45,ok
+AXIS,standalone,FY2026,gross NPA / (net advances + NPA provisions) = gross NPA ratio,1.24,1.24,ok
+AXIS,standalone,FY2026,opening gross NPA + additions - upgraded - recovered - written off = closing,15470.16,15470.16,ok
+AXIS,standalone,FY2026,CET 1 capital / risk weighted assets = CET 1 ratio,14.38,14.38,ok
+AXIS,standalone,FY2026,total capital / risk weighted assets = CRAR,16.42,16.42,ok
+AXIS,standalone,FY2026,tax rate (tax / profit before tax) between 5% and 45%; outside only in unusual years,17.25,25,ok
+AXIS,standalone,FY2026,return on equity: net profit / average net worth is within 3 points of the reported one,12.78,13.15,ok
+AXIS,standalone,FY2026,net NPA: ratio x advances = amount,4810.92,4789.59,ok
+AXIS,standalone,FY2026,cost to income: calculated (before exceptional items) = reported,47.9,47.9,ok
+AXIS,standalone,FY2025,operating profit - provisions (with tax) = profit after tax,26373.49,26373.48,ok
+AXIS,standalone,FY2025,net NPA / advances = net NPA ratio,0.35,0.35,ok
+AXIS,standalone,FY2025,net profit / total assets is near return on assets,1.64,1.74,ok
+AXIS,standalone,FY2025,gross NPA / (net advances + NPA provisions) = gross NPA ratio,1.33,1.33,ok
+AXIS,standalone,FY2025,opening gross NPA + additions - upgraded - recovered - written off = closing,13961.19,13961.19,ok
+AXIS,standalone,FY2025,CET 1 capital / risk weighted assets = CET 1 ratio,14.67,14.67,ok
+AXIS,standalone,FY2025,total capital / risk weighted assets = CRAR,17.07,17.07,ok
+AXIS,standalone,FY2025,tax rate (tax / profit before tax) between 5% and 45%; outside only in unusual years,23.21,25,ok
+AXIS,standalone,FY2025,return on equity: net profit / average net worth is within 3 points of the reported one,,16.52,skipped
+AXIS,standalone,FY2025,net NPA: ratio x advances = amount,3642.84,3685.45,ok
+AXIS,standalone,FY2025,cost to income: calculated (before exceptional items) = reported,47.11,47.11,ok
+AXIS,consolidated,FY2026,operating profit - provisions (with tax) = profit after tax,26493.82,26493.82,ok
+AXIS,consolidated,FY2026,net NPA / advances = net NPA ratio,,,skipped
+AXIS,consolidated,FY2026,net profit / total assets is near return on assets,1.36,1.46,ok
+AXIS,consolidated,FY2026,gross NPA / (net advances + NPA provisions) = gross NPA ratio,,,skipped
+AXIS,consolidated,FY2026,opening gross NPA + additions - upgraded - recovered - written off = closing,,,skipped
+AXIS,consolidated,FY2026,CET 1 capital / risk weighted assets = CET 1 ratio,,,skipped
+AXIS,consolidated,FY2026,total capital / risk weighted assets = CRAR,,,skipped
+AXIS,consolidated,FY2026,tax rate (tax / profit before tax) between 5% and 45%; outside only in unusual years,17.88,25,ok
+AXIS,consolidated,FY2026,return on equity: net profit / average net worth is within 3 points of the reported one,13.2,13.59,ok
+AXIS,consolidated,FY2026,net NPA: ratio x advances = amount,,,skipped
+AXIS,consolidated,FY2026,cost to income: calculated (before exceptional items) = reported,47.91,,skipped
+AXIS,consolidated,FY2025,operating profit - provisions (with tax) = profit after tax,28111.74,28111.74,ok
+AXIS,consolidated,FY2025,net NPA / advances = net NPA ratio,,,skipped
+AXIS,consolidated,FY2025,net profit / total assets is near return on assets,1.6931649411207899,,skipped
+AXIS,consolidated,FY2025,gross NPA / (net advances + NPA provisions) = gross NPA ratio,,,skipped
+AXIS,consolidated,FY2025,opening gross NPA + additions - upgraded - recovered - written off = closing,,,skipped
+AXIS,consolidated,FY2025,CET 1 capital / risk weighted assets = CET 1 ratio,,,skipped
+AXIS,consolidated,FY2025,total capital / risk weighted assets = CRAR,,,skipped
+AXIS,consolidated,FY2025,tax rate (tax / profit before tax) between 5% and 45%; outside only in unusual years,23.32,25,ok
+AXIS,consolidated,FY2025,return on equity: net profit / average net worth is within 3 points of the reported one,,,skipped
+AXIS,consolidated,FY2025,net NPA: ratio x advances = amount,,,skipped
+AXIS,consolidated,FY2025,cost to income: calculated (before exceptional items) = reported,47.12,,skipped
+HDFC,standalone,FY2025,operating profit - provisions (with tax) = profit after tax,67347.36,67347.36,ok
+HDFC,standalone,FY2025,net NPA / advances = net NPA ratio,0.43,0.43,ok
+HDFC,standalone,FY2025,net profit / total assets is near return on assets,1.72,1.91,ok
+HDFC,standalone,FY2025,gross NPA / (net advances + NPA provisions) = gross NPA ratio,1.33,1.33,ok
+HDFC,standalone,FY2025,opening gross NPA + additions - upgraded - recovered - written off = closing,35222.64,35222.64,ok
+HDFC,standalone,FY2025,CET 1 capital / risk weighted assets = CET 1 ratio,17.23,17.23,ok
+HDFC,standalone,FY2025,total capital / risk weighted assets = CRAR,19.55,19.55,ok
+HDFC,standalone,FY2025,tax rate (tax / profit before tax) between 5% and 45%; outside only in unusual years,23.88,25,ok
+HDFC,standalone,FY2025,return on equity: net profit / average net worth is within 3 points of the reported one,14.4,14.56,ok
+HDFC,standalone,FY2025,net NPA: ratio x advances = amount,11264.32,11320.43,ok
+HDFC,standalone,FY2025,cost to income: calculated (before exceptional items) = reported,40.51,40.5,ok
+HDFC,standalone,FY2024,operating profit - provisions (with tax) = profit after tax,60812.29,60812.28,ok
+HDFC,standalone,FY2024,net NPA / advances = net NPA ratio,0.33,0.33,ok
+HDFC,standalone,FY2024,net profit / total assets is near return on assets,1.68,1.98,ok
+HDFC,standalone,FY2024,gross NPA / (net advances + NPA provisions) = gross NPA ratio,1.24,1.24,ok
+HDFC,standalone,FY2024,opening gross NPA + additions - upgraded - recovered - written off = closing,31173.32,31173.32,ok
+HDFC,standalone,FY2024,CET 1 capital / risk weighted assets = CET 1 ratio,16.3,16.3,ok
+HDFC,standalone,FY2024,total capital / risk weighted assets = CRAR,18.8,18.8,ok
+HDFC,standalone,FY2024,tax rate (tax / profit before tax) between 5% and 45%; outside only in unusual years,14.22,25,ok
+HDFC,standalone,FY2024,return on equity: net profit / average net worth is within 3 points of the reported one,,16.09,skipped
+HDFC,standalone,FY2024,net NPA: ratio x advances = amount,8200.04,8091.74,ok
+HDFC,standalone,FY2024,cost to income: calculated (before exceptional items) = reported,40.18,40.2,ok
+HDFC,consolidated,FY2025,operating profit - provisions (with tax) = profit after tax,73440.17,73440.17,ok
+HDFC,consolidated,FY2025,net NPA / advances = net NPA ratio,,,skipped
+HDFC,consolidated,FY2025,net profit / total assets is near return on assets,1.6116922239143654,,skipped
+HDFC,consolidated,FY2025,gross NPA / (net advances + NPA provisions) = gross NPA ratio,,,skipped
+HDFC,consolidated,FY2025,opening gross NPA + additions - upgraded - recovered - written off = closing,,,skipped
+HDFC,consolidated,FY2025,CET 1 capital / risk weighted assets = CET 1 ratio,,,skipped
+HDFC,consolidated,FY2025,total capital / risk weighted assets = CRAR,,,skipped
+HDFC,consolidated,FY2025,tax rate (tax / profit before tax) between 5% and 45%; outside only in unusual years,24.36,25,ok
+HDFC,consolidated,FY2025,return on equity: net profit / average net worth is within 3 points of the reported one,14.570402936224674,,skipped
+HDFC,consolidated,FY2025,net NPA: ratio x advances = amount,,,skipped
+HDFC,consolidated,FY2025,cost to income: calculated (before exceptional items) = reported,61.53,,skipped
+HDFC,consolidated,FY2024,operating profit - provisions (with tax) = profit after tax,65446.5,65446.5,ok
+HDFC,consolidated,FY2024,net NPA / advances = net NPA ratio,,,skipped
+HDFC,consolidated,FY2024,net profit / total assets is near return on assets,1.5895521621828723,,skipped
+HDFC,consolidated,FY2024,gross NPA / (net advances + NPA provisions) = gross NPA ratio,,,skipped
+HDFC,consolidated,FY2024,opening gross NPA + additions - upgraded - recovered - written off = closing,,,skipped
+HDFC,consolidated,FY2024,CET 1 capital / risk weighted assets = CET 1 ratio,,,skipped
+HDFC,consolidated,FY2024,total capital / risk weighted assets = CRAR,,,skipped
+HDFC,consolidated,FY2024,tax rate (tax / profit before tax) between 5% and 45%; outside only in unusual years,14.79,25,ok
+HDFC,consolidated,FY2024,return on equity: net profit / average net worth is within 3 points of the reported one,,,skipped
+HDFC,consolidated,FY2024,net NPA: ratio x advances = amount,,,skipped
+HDFC,consolidated,FY2024,cost to income: calculated (before exceptional items) = reported,59.98,,skipped
+ICICI,standalone,FY2025,operating profit - provisions (with tax) = profit after tax,47227.0,47226.99,ok
+ICICI,standalone,FY2025,net NPA / advances = net NPA ratio,0.42,0.42,ok
+ICICI,standalone,FY2025,net profit / total assets is near return on assets,2.23,2.4,ok
+ICICI,standalone,FY2025,gross NPA / (net advances + NPA provisions) = gross NPA ratio,1.73,1.73,ok
+ICICI,standalone,FY2025,opening gross NPA + additions - upgraded - recovered - written off = closing,23523.1,23523.1,ok
+ICICI,standalone,FY2025,CET 1 capital / risk weighted assets = CET 1 ratio,15.94,15.94,ok
+ICICI,standalone,FY2025,total capital / risk weighted assets = CRAR,16.55,16.55,ok
+ICICI,standalone,FY2025,tax rate (tax / profit before tax) between 5% and 45%; outside only in unusual years,24.58,25,ok
+ICICI,standalone,FY2025,return on equity: net profit / average net worth is within 3 points of the reported one,17.92,17.95,ok
+ICICI,standalone,FY2025,net NPA: ratio x advances = amount,5635.42,5589.41,ok
+ICICI,standalone,FY2025,cost to income: calculated (before exceptional items) = reported,38.64,38.63,ok
+ICICI,standalone,FY2024,operating profit - provisions (with tax) = profit after tax,40888.28,40888.27,ok
+ICICI,standalone,FY2024,net NPA / advances = net NPA ratio,0.45,0.45,ok
+ICICI,standalone,FY2024,net profit / total assets is near return on assets,2.18,2.37,ok
+ICICI,standalone,FY2024,gross NPA / (net advances + NPA provisions) = gross NPA ratio,2.26,2.26,ok
+ICICI,standalone,FY2024,opening gross NPA + additions - upgraded - recovered - written off = closing,27313.87,27313.87,ok
+ICICI,standalone,FY2024,CET 1 capital / risk weighted assets = CET 1 ratio,15.6,15.6,ok
+ICICI,standalone,FY2024,total capital / risk weighted assets = CRAR,16.33,16.33,ok
+ICICI,standalone,FY2024,tax rate (tax / profit before tax) between 5% and 45%; outside only in unusual years,24.96,25,ok
+ICICI,standalone,FY2024,return on equity: net profit / average net worth is within 3 points of the reported one,,18.71,skipped
+ICICI,standalone,FY2024,net NPA: ratio x advances = amount,5329.83,5377.79,ok
+ICICI,standalone,FY2024,cost to income: calculated (before exceptional items) = reported,40.23,40.23,ok
+ICICI,consolidated,FY2025,operating profit - provisions (with tax) = profit after tax,54418.71,54418.71,ok
+ICICI,consolidated,FY2025,net NPA / advances = net NPA ratio,,,skipped
+ICICI,consolidated,FY2025,net profit / total assets is near return on assets,1.931284545267951,,skipped
+ICICI,consolidated,FY2025,gross NPA / (net advances + NPA provisions) = gross NPA ratio,,,skipped
+ICICI,consolidated,FY2025,opening gross NPA + additions - upgraded - recovered - written off = closing,,,skipped
+ICICI,consolidated,FY2025,CET 1 capital / risk weighted assets = CET 1 ratio,,,skipped
+ICICI,consolidated,FY2025,total capital / risk weighted assets = CRAR,,16.41,skipped
+ICICI,consolidated,FY2025,tax rate (tax / profit before tax) between 5% and 45%; outside only in unusual years,26.54,25,ok
+ICICI,consolidated,FY2025,return on equity: net profit / average net worth is within 3 points of the reported one,18.01,18.0,ok
+ICICI,consolidated,FY2025,net NPA: ratio x advances = amount,,,skipped
+ICICI,consolidated,FY2025,cost to income: calculated (before exceptional items) = reported,62.17,,skipped
+ICICI,consolidated,FY2024,operating profit - provisions (with tax) = profit after tax,45006.75,45006.74,ok
+ICICI,consolidated,FY2024,net NPA / advances = net NPA ratio,,,skipped
+ICICI,consolidated,FY2024,net profit / total assets is near return on assets,1.8720469563791624,,skipped
+ICICI,consolidated,FY2024,gross NPA / (net advances + NPA provisions) = gross NPA ratio,,,skipped
+ICICI,consolidated,FY2024,opening gross NPA + additions - upgraded - recovered - written off = closing,,,skipped
+ICICI,consolidated,FY2024,CET 1 capital / risk weighted assets = CET 1 ratio,,,skipped
+ICICI,consolidated,FY2024,total capital / risk weighted assets = CRAR,,,skipped
+ICICI,consolidated,FY2024,tax rate (tax / profit before tax) between 5% and 45%; outside only in unusual years,25.85,25,ok
+ICICI,consolidated,FY2024,return on equity: net profit / average net worth is within 3 points of the reported one,,,skipped
+ICICI,consolidated,FY2024,net NPA: ratio x advances = amount,,,skipped
+ICICI,consolidated,FY2024,cost to income: calculated (before exceptional items) = reported,60.39,,skipped
+INDUSIND,standalone,FY2025,operating profit - provisions (with tax) = profit after tax,2642.88,2642.9,ok
+INDUSIND,standalone,FY2025,net NPA / advances = net NPA ratio,0.95,0.95,ok
+INDUSIND,standalone,FY2025,net profit / total assets is near return on assets,0.48,0.5,ok
+INDUSIND,standalone,FY2025,gross NPA / (net advances + NPA provisions) = gross NPA ratio,3.13,3.13,ok
+INDUSIND,standalone,FY2025,opening gross NPA + additions - upgraded - recovered - written off = closing,11046.4,11046.4,ok
+INDUSIND,standalone,FY2025,CET 1 capital / risk weighted assets = CET 1 ratio,15.1,15.1,ok
+INDUSIND,standalone,FY2025,total capital / risk weighted assets = CRAR,16.24,16.24,ok
+INDUSIND,standalone,FY2025,tax rate (tax / profit before tax) between 5% and 45%; outside only in unusual years,26.88,25,ok
+INDUSIND,standalone,FY2025,return on equity: net profit / average net worth is within 3 points of the reported one,4.16,4.17,ok
+INDUSIND,standalone,FY2025,net NPA: ratio x advances = amount,3277.68,3287.14,ok
+INDUSIND,standalone,FY2025,cost to income: calculated (before exceptional items) = reported,60.15,,skipped
+INDUSIND,standalone,FY2024,operating profit - provisions (with tax) = profit after tax,8949.78,8949.78,ok
+INDUSIND,standalone,FY2024,net NPA / advances = net NPA ratio,0.57,0.57,ok
+INDUSIND,standalone,FY2024,net profit / total assets is near return on assets,1.74,1.92,ok
+INDUSIND,standalone,FY2024,gross NPA / (net advances + NPA provisions) = gross NPA ratio,1.92,1.92,ok
+INDUSIND,standalone,FY2024,opening gross NPA + additions - upgraded - recovered - written off = closing,6693.38,6693.38,ok
+INDUSIND,standalone,FY2024,CET 1 capital / risk weighted assets = CET 1 ratio,15.82,15.82,ok
+INDUSIND,standalone,FY2024,total capital / risk weighted assets = CRAR,17.23,17.23,ok
+INDUSIND,standalone,FY2024,tax rate (tax / profit before tax) between 5% and 45%; outside only in unusual years,25.05,25,ok
+INDUSIND,standalone,FY2024,return on equity: net profit / average net worth is within 3 points of the reported one,,15.32,skipped
+INDUSIND,standalone,FY2024,net NPA: ratio x advances = amount,1956.8,1968.9,ok
+INDUSIND,standalone,FY2024,cost to income: calculated (before exceptional items) = reported,47.54,,skipped
+INDUSIND,consolidated,FY2025,operating profit - provisions (with tax) = profit after tax,2575.41,2575.42,ok
+INDUSIND,consolidated,FY2025,net NPA / advances = net NPA ratio,,,skipped
+INDUSIND,consolidated,FY2025,net profit / total assets is near return on assets,0.46478738623679844,,skipped
+INDUSIND,consolidated,FY2025,gross NPA / (net advances + NPA provisions) = gross NPA ratio,,,skipped
+INDUSIND,consolidated,FY2025,opening gross NPA + additions - upgraded - recovered - written off = closing,,,skipped
+INDUSIND,consolidated,FY2025,CET 1 capital / risk weighted assets = CET 1 ratio,,,skipped
+INDUSIND,consolidated,FY2025,total capital / risk weighted assets = CRAR,,,skipped
+INDUSIND,consolidated,FY2025,tax rate (tax / profit before tax) between 5% and 45%; outside only in unusual years,26.95,25,ok
+INDUSIND,consolidated,FY2025,return on equity: net profit / average net worth is within 3 points of the reported one,4.0304902640017914,,skipped
+INDUSIND,consolidated,FY2025,net NPA: ratio x advances = amount,,,skipped
+INDUSIND,consolidated,FY2025,cost to income: calculated (before exceptional items) = reported,60.1,,skipped
+INDUSIND,consolidated,FY2024,operating profit - provisions (with tax) = profit after tax,8976.99,8976.99,ok
+INDUSIND,consolidated,FY2024,net NPA / advances = net NPA ratio,,,skipped
+INDUSIND,consolidated,FY2024,net profit / total assets is near return on assets,1.7427868549888093,,skipped
+INDUSIND,consolidated,FY2024,gross NPA / (net advances + NPA provisions) = gross NPA ratio,,,skipped
+INDUSIND,consolidated,FY2024,opening gross NPA + additions - upgraded - recovered - written off = closing,,,skipped
+INDUSIND,consolidated,FY2024,CET 1 capital / risk weighted assets = CET 1 ratio,,,skipped
+INDUSIND,consolidated,FY2024,total capital / risk weighted assets = CRAR,,,skipped
+INDUSIND,consolidated,FY2024,tax rate (tax / profit before tax) between 5% and 45%; outside only in unusual years,25.06,25,ok
+INDUSIND,consolidated,FY2024,return on equity: net profit / average net worth is within 3 points of the reported one,,,skipped
+INDUSIND,consolidated,FY2024,net NPA: ratio x advances = amount,,,skipped
+INDUSIND,consolidated,FY2024,cost to income: calculated (before exceptional items) = reported,47.14,,skipped
+KOTAK,standalone,FY2023,operating profit - provisions (with tax) = profit after tax,10939.29,10939.3,ok
+KOTAK,standalone,FY2023,net NPA / advances = net NPA ratio,0.37,0.37,ok
+KOTAK,standalone,FY2023,net profit / total assets is near return on assets,2.23,2.47,ok
+KOTAK,standalone,FY2023,gross NPA / (net advances + NPA provisions) = gross NPA ratio,1.78,1.78,ok
+KOTAK,standalone,FY2023,opening gross NPA + additions - upgraded - recovered - written off = closing,5768.32,5768.32,ok
+KOTAK,standalone,FY2023,CET 1 capital / risk weighted assets = CET 1 ratio,20.64,20.64,ok
+KOTAK,standalone,FY2023,total capital / risk weighted assets = CRAR,21.8,21.8,ok
+KOTAK,standalone,FY2023,tax rate (tax / profit before tax) between 5% and 45%; outside only in unusual years,23.99,25,ok
+KOTAK,standalone,FY2023,return on equity: net profit / average net worth is within 3 points of the reported one,14.032261643770424,,skipped
+KOTAK,standalone,FY2023,net NPA: ratio x advances = amount,1183.49,1193.3,ok
+KOTAK,standalone,FY2023,cost to income: calculated (before exceptional items) = reported,48.15,48.0,ok
+KOTAK,standalone,FY2022,operating profit - provisions (with tax) = profit after tax,8572.7,8572.69,ok
+KOTAK,standalone,FY2022,net NPA / advances = net NPA ratio,0.64,0.64,ok
+KOTAK,standalone,FY2022,net profit / total assets is near return on assets,2.0,2.13,ok
+KOTAK,standalone,FY2022,gross NPA / (net advances + NPA provisions) = gross NPA ratio,2.34,2.34,ok
+KOTAK,standalone,FY2022,opening gross NPA + additions - upgraded - recovered - written off = closing,6469.74,6469.74,ok
+KOTAK,standalone,FY2022,CET 1 capital / risk weighted assets = CET 1 ratio,21.51,21.51,ok
+KOTAK,standalone,FY2022,total capital / risk weighted assets = CRAR,22.69,22.69,ok
+KOTAK,standalone,FY2022,tax rate (tax / profit before tax) between 5% and 45%; outside only in unusual years,24.54,25,ok
+KOTAK,standalone,FY2022,return on equity: net profit / average net worth is within 3 points of the reported one,,,skipped
+KOTAK,standalone,FY2022,net NPA: ratio x advances = amount,1736.02,1736.71,ok
+KOTAK,standalone,FY2022,cost to income: calculated (before exceptional items) = reported,47.15,47.0,ok
+KOTAK,consolidated,FY2023,operating profit - provisions (with tax) = profit after tax,14780.45,14780.44,ok
+KOTAK,consolidated,FY2023,net NPA / advances = net NPA ratio,0.41,0.41,ok
+KOTAK,consolidated,FY2023,net profit / total assets is near return on assets,2.41,2.62,ok
+KOTAK,consolidated,FY2023,gross NPA / (net advances + NPA provisions) = gross NPA ratio,1.76,1.76,ok
+KOTAK,consolidated,FY2023,opening gross NPA + additions - upgraded - recovered - written off = closing,,6419.0,skipped
+KOTAK,consolidated,FY2023,CET 1 capital / risk weighted assets = CET 1 ratio,,22.27,skipped
+KOTAK,consolidated,FY2023,total capital / risk weighted assets = CRAR,,23.25,skipped
+KOTAK,consolidated,FY2023,tax rate (tax / profit before tax) between 5% and 45%; outside only in unusual years,24.03,25,ok
+KOTAK,consolidated,FY2023,return on equity: net profit / average net worth is within 3 points of the reported one,14.26,14.36,ok
+KOTAK,consolidated,FY2023,net NPA: ratio x advances = amount,1472.34,1479.0,ok
+KOTAK,consolidated,FY2023,cost to income: calculated (before exceptional items) = reported,62.62,,skipped
+KOTAK,consolidated,FY2022,operating profit - provisions (with tax) = profit after tax,11931.88,11931.87,ok
+KOTAK,consolidated,FY2022,net NPA / advances = net NPA ratio,0.71,0.71,ok
+KOTAK,consolidated,FY2022,net profit / total assets is near return on assets,2.21,2.36,ok
+KOTAK,consolidated,FY2022,gross NPA / (net advances + NPA provisions) = gross NPA ratio,2.37,2.37,ok
+KOTAK,consolidated,FY2022,opening gross NPA + additions - upgraded - recovered - written off = closing,,7334.0,skipped
+KOTAK,consolidated,FY2022,CET 1 capital / risk weighted assets = CET 1 ratio,,22.7,skipped
+KOTAK,consolidated,FY2022,total capital / risk weighted assets = CRAR,,23.68,skipped
+KOTAK,consolidated,FY2022,tax rate (tax / profit before tax) between 5% and 45%; outside only in unusual years,24.2,25,ok
+KOTAK,consolidated,FY2022,return on equity: net profit / average net worth is within 3 points of the reported one,,13.42,skipped
+KOTAK,consolidated,FY2022,net NPA: ratio x advances = amount,2161.76,2149.0,ok
+KOTAK,consolidated,FY2022,cost to income: calculated (before exceptional items) = reported,64.52,,skipped
+SBI,standalone,FY2025,operating profit - provisions (with tax) = profit after tax,70900.62,70900.63,ok
+SBI,standalone,FY2025,net NPA / advances = net NPA ratio,0.47,0.47,ok
+SBI,standalone,FY2025,net profit / total assets is near return on assets,1.06,1.1,ok
+SBI,standalone,FY2025,gross NPA / (net advances + NPA provisions) = gross NPA ratio,1.82,1.82,ok
+SBI,standalone,FY2025,opening gross NPA + additions - upgraded - recovered - written off = closing,76880.2,76880.2,ok
+SBI,standalone,FY2025,CET 1 capital / risk weighted assets = CET 1 ratio,10.81,10.81,ok
+SBI,standalone,FY2025,total capital / risk weighted assets = CRAR,14.25,14.25,ok
+SBI,standalone,FY2025,tax rate (tax / profit before tax) between 5% and 45%; outside only in unusual years,25.58,25,ok
+SBI,standalone,FY2025,return on equity: net profit / average net worth is within 3 points of the reported one,17.33,19.87,ok
+SBI,standalone,FY2025,net NPA: ratio x advances = amount,19567.57,19666.92,ok
+SBI,standalone,FY2025,cost to income: calculated (before exceptional items) = reported,51.64,51.64,ok
+SBI,standalone,FY2024,operating profit - provisions (with tax) = profit after tax,61076.62,61076.62,ok
+SBI,standalone,FY2024,net NPA / advances = net NPA ratio,0.57,0.57,ok
+SBI,standalone,FY2024,net profit / total assets is near return on assets,0.99,1.04,ok
+SBI,standalone,FY2024,gross NPA / (net advances + NPA provisions) = gross NPA ratio,2.24,2.24,ok
+SBI,standalone,FY2024,opening gross NPA + additions - upgraded - recovered - written off = closing,84276.33,84276.33,ok
+SBI,standalone,FY2024,CET 1 capital / risk weighted assets = CET 1 ratio,10.36,10.36,ok
+SBI,standalone,FY2024,total capital / risk weighted assets = CRAR,14.28,14.28,ok
+SBI,standalone,FY2024,tax rate (tax / profit before tax) between 5% and 45%; outside only in unusual years,25.32,25,ok
+SBI,standalone,FY2024,return on equity: net profit / average net worth is within 3 points of the reported one,,20.32,skipped
+SBI,standalone,FY2024,net NPA: ratio x advances = amount,21112.63,21051.08,ok
+SBI,standalone,FY2024,cost to income: calculated (before exceptional items) = reported,55.66,55.66,ok
+SBI,consolidated,FY2025,operating profit - provisions (with tax) = profit after tax,79017.15,79017.15,ok
+SBI,consolidated,FY2025,net NPA / advances = net NPA ratio,,,skipped
+SBI,consolidated,FY2025,net profit / total assets is near return on assets,1.0604234975538642,,skipped
+SBI,consolidated,FY2025,gross NPA / (net advances + NPA provisions) = gross NPA ratio,,,skipped
+SBI,consolidated,FY2025,opening gross NPA + additions - upgraded - recovered - written off = closing,,,skipped
+SBI,consolidated,FY2025,CET 1 capital / risk weighted assets = CET 1 ratio,,,skipped
+SBI,consolidated,FY2025,total capital / risk weighted assets = CRAR,,,skipped
+SBI,consolidated,FY2025,tax rate (tax / profit before tax) between 5% and 45%; outside only in unusual years,26.07,25,ok
+SBI,consolidated,FY2025,return on equity: net profit / average net worth is within 3 points of the reported one,17.19809529728803,,skipped
+SBI,consolidated,FY2025,net NPA: ratio x advances = amount,,,skipped
+SBI,consolidated,FY2025,cost to income: calculated (before exceptional items) = reported,65.28,,skipped
+SBI,consolidated,FY2024,operating profit - provisions (with tax) = profit after tax,68138.25,68138.26,ok
+SBI,consolidated,FY2024,net NPA / advances = net NPA ratio,,,skipped
+SBI,consolidated,FY2024,net profit / total assets is near return on assets,0.9962410704670013,,skipped
+SBI,consolidated,FY2024,gross NPA / (net advances + NPA provisions) = gross NPA ratio,,,skipped
+SBI,consolidated,FY2024,opening gross NPA + additions - upgraded - recovered - written off = closing,,,skipped
+SBI,consolidated,FY2024,CET 1 capital / risk weighted assets = CET 1 ratio,,,skipped
+SBI,consolidated,FY2024,total capital / risk weighted assets = CRAR,,,skipped
+SBI,consolidated,FY2024,tax rate (tax / profit before tax) between 5% and 45%; outside only in unusual years,25.62,25,ok
+SBI,consolidated,FY2024,return on equity: net profit / average net worth is within 3 points of the reported one,,,skipped
+SBI,consolidated,FY2024,net NPA: ratio x advances = amount,,,skipped
+SBI,consolidated,FY2024,cost to income: calculated (before exceptional items) = reported,68.33,,skipped
+HDFC,standalone,FY2025,net interest income: calculated = printed,122670.09,122670.09,ok
+HDFC,standalone,FY2024,net interest income: calculated = printed,108532.48,108532.48,ok
+ICICI,standalone,FY2025,net interest income: calculated = printed,81164.44,81165.0,ok
+ICICI,standalone,FY2024,net interest income: calculated = printed,74305.72,74306.0,ok
+SBI,standalone,FY2025,net interest income: calculated = printed,166965.12,166965.0,ok
+SBI,standalone,FY2024,net interest income: calculated = printed,159875.83,159876.0,ok
+AXIS,standalone,FY2026,line 11886: items under '' add up to the printed total,18868498842.0,18868498842.0,ok
+AXIS,standalone,FY2025,line 11886: items under '' add up to the printed total,16099298793.0,16099298793.0,ok
+AXIS,standalone,FY2026,line 11886: items under 'Assets' add up to the printed total,18868498842.0,18868498842.0,ok
+AXIS,standalone,FY2025,line 11886: items under 'Assets' add up to the printed total,16099298793.0,16099298793.0,ok
+AXIS,standalone,FY2026,line 11945: items under '' add up to the printed total,1531630805.0,1531630805.0,ok
+AXIS,standalone,FY2025,line 11945: items under '' add up to the printed total,1479340963.0,1479340963.0,ok
+AXIS,standalone,FY2026,line 11945: items under 'Expenditure' add up to the printed total,1287064254.0,1287064254.0,ok
+AXIS,standalone,FY2025,line 11945: items under 'Expenditure' add up to the printed total,1215606144.0,1215606144.0,ok
+AXIS,standalone,FY2026,line 11945: items under 'Appropriations/Transfers:' add up to the printed total,1026946566.0,1026946566.0,ok
+AXIS,standalone,FY2025,line 11945: items under 'Appropriations/Transfers:' add up to the printed total,866275375.0,866275375.0,ok
+AXIS,consolidated,FY2026,line 14642: items under '' add up to the printed total,1946050.29,1946050.29,ok
+AXIS,consolidated,FY2025,line 14642: items under '' add up to the printed total,1656962.61,1656962.61,ok
+AXIS,consolidated,FY2026,line 14642: items under 'Assets' add up to the printed total,1946050.29,1946050.29,ok
+AXIS,consolidated,FY2025,line 14642: items under 'Assets' add up to the printed total,1656962.61,1656962.61,ok
+AXIS,consolidated,FY2026,line 14701: items under '' add up to the printed total,162211.95,162211.95,ok
+AXIS,consolidated,FY2025,line 14701: items under '' add up to the printed total,155916.86,155916.86,ok
+AXIS,consolidated,FY2026,line 14701: items under 'Expenditure' add up to the printed total,135718.13,135718.13,ok
+AXIS,consolidated,FY2025,line 14701: items under 'Expenditure' add up to the printed total,127805.12,127805.12,ok
+AXIS,consolidated,FY2026,line 14701: items under 'Appropriations/Transfers:' add up to the printed total,111198.93,111198.93,ok
+AXIS,consolidated,FY2025,line 14701: items under 'Appropriations/Transfers:' add up to the printed total,93336.28,93336.28,ok
+HDFC,standalone,FY2025,line 11314: items under '' add up to the printed total,39101989446.0,39101989446.0,ok
+HDFC,standalone,FY2024,line 11314: items under '' add up to the printed total,36176230869.0,36176230869.0,ok
+HDFC,standalone,FY2025,line 11314: items under 'ASSETS' add up to the printed total,39101989446.0,39101989446.0,ok
+HDFC,standalone,FY2024,line 11314: items under 'ASSETS' add up to the printed total,36176230869.0,36176230869.0,ok
+HDFC,standalone,FY2025,line 11375: items under '' add up to the printed total,3461493235.0,3461493235.0,ok
+HDFC,standalone,FY2024,line 11375: items under '' add up to the printed total,3075815749.0,3075815749.0,ok
+HDFC,standalone,FY2025,line 11375: items under 'II. EXPENDITURE' add up to the printed total,2788019654.0,2788019654.0,ok
+HDFC,standalone,FY2024,line 11375: items under 'II. EXPENDITURE' add up to the printed total,2467692964.0,2467692964.0,ok
+HDFC,standalone,FY2025,line 11375: items under 'IV. APPROPRIATIONS' add up to the printed total,2069271887.0,2069271887.0,ok
+HDFC,standalone,FY2024,line 11375: items under 'IV. APPROPRIATIONS' add up to the printed total,1773423845.0,1773423845.0,ok
+HDFC,consolidated,FY2025,line 14104: items under '' add up to the printed total,4392417.42,4392417.42,ok
+HDFC,consolidated,FY2024,line 14104: items under '' add up to the printed total,4030194.26,4030194.26,ok
+HDFC,consolidated,FY2025,line 14104: items under 'ASSETS' add up to the printed total,4392417.42,4392417.42,ok
+HDFC,consolidated,FY2024,line 14104: items under 'ASSETS' add up to the printed total,4030194.26,4030194.26,ok
+HDFC,consolidated,FY2025,line 14164: items under '' add up to the printed total,470915.93,470915.93,ok
+HDFC,consolidated,FY2024,line 14164: items under '' add up to the printed total,407994.77,407994.77,ok
+HDFC,consolidated,FY2025,line 14164: items under 'II. EXPENDITURE' add up to the printed total,397475.76,397475.76,ok
+HDFC,consolidated,FY2024,line 14164: items under 'II. EXPENDITURE' add up to the printed total,342548.27,342548.27,ok
+HDFC,consolidated,FY2025,line 14164: items under 'IV. APPROPRIATIONS' add up to the printed total,220837.82,220837.82,ok
+HDFC,consolidated,FY2024,line 14164: items under 'IV. APPROPRIATIONS' add up to the printed total,188001.49,188001.49,ok
+ICICI,standalone,FY2025,line 6366: items under '' add up to the printed total,21182399687.0,21182399687.0,ok
+ICICI,standalone,FY2024,line 6366: items under '' add up to the printed total,18715145766.0,18715145766.0,ok
+ICICI,standalone,FY2025,line 6366: items under 'ASSETS' add up to the printed total,21182399687.0,21182399687.0,ok
+ICICI,standalone,FY2024,line 6366: items under 'ASSETS' add up to the printed total,18715145766.0,18715145766.0,ok
+ICICI,standalone,FY2025,line 6423: items under '' add up to the printed total,1917704843.0,1917704843.0,ok
+ICICI,standalone,FY2024,line 6423: items under '' add up to the printed total,1658487109.0,1658487109.0,ok
+ICICI,standalone,FY2025,line 6423: items under 'II. EXPENDITURE' add up to the printed total,1445434916.0,1445434916.0,ok
+ICICI,standalone,FY2024,line 6423: items under 'II. EXPENDITURE' add up to the printed total,1249604415.0,1249604415.0,ok
+ICICI,standalone,FY2025,line 6423: items under 'IV. APPROPRIATIONS/TRANSFERS' add up to the printed total,1246047140.0,1246047140.0,ok
+ICICI,standalone,FY2024,line 6423: items under 'IV. APPROPRIATIONS/TRANSFERS' add up to the printed total,972452577.0,972452577.0,ok
+ICICI,consolidated,FY2025,line 9251: items under '' add up to the printed total,26422414134.0,26422414134.0,ok
+ICICI,consolidated,FY2024,line 9251: items under '' add up to the printed total,23640630275.0,23640630275.0,ok
+ICICI,consolidated,FY2025,line 9251: items under 'ASSETS' add up to the printed total,26422414134.0,26422414134.0,ok
+ICICI,consolidated,FY2024,line 9251: items under 'ASSETS' add up to the printed total,23640630275.0,23640630275.0,ok
+ICICI,consolidated,FY2025,line 9310: items under '' add up to the printed total,2945869343.0,2945869343.0,ok
+ICICI,consolidated,FY2024,line 9310: items under '' add up to the printed total,2360377272.0,2360377272.0,ok
+ICICI,consolidated,FY2025,line 9310: items under 'II. EXPENDITURE' add up to the printed total,2401682209.0,2401682209.0,ok
+ICICI,consolidated,FY2024,line 9310: items under 'II. EXPENDITURE' add up to the printed total,1910309825.0,1910309825.0,ok
+ICICI,consolidated,FY2025,line 9310: items under 'IV. APPROPRIATIONS/TRANSFERS' add up to the printed total,1408549755.0,1408549755.0,ok
+ICICI,consolidated,FY2024,line 9310: items under 'IV. APPROPRIATIONS/TRANSFERS' add up to the printed total,1098950504.0,1098950504.0,ok
+INDUSIND,standalone,FY2025,line 9763: items under '' add up to the printed total,5540184307.0,5540184307.0,ok
+INDUSIND,standalone,FY2024,line 9763: items under '' add up to the printed total,5149351448.0,5149351448.0,ok
+INDUSIND,standalone,FY2025,line 9763: items under 'Assets' add up to the printed total,5540184307.0,5540184307.0,ok
+INDUSIND,standalone,FY2024,line 9763: items under 'Assets' add up to the printed total,5149351448.0,5149351448.0,ok
+INDUSIND,standalone,FY2025,line 9837: items under '' add up to the printed total,563518585.0,563518585.0,ok
+INDUSIND,standalone,FY2024,line 9837: items under '' add up to the printed total,551360564.0,551360564.0,ok
+INDUSIND,standalone,FY2025,line 9837: items under 'II. Expenditure' add up to the printed total,537089630.0,537089630.0,ok
+INDUSIND,standalone,FY2024,line 9837: items under 'II. Expenditure' add up to the printed total,461862762.0,461862762.0,ok
+INDUSIND,standalone,FY2025,line 9837: items under 'IV. Appropriations' add up to the printed total,318189190.0,318189190.0,ok
+INDUSIND,standalone,FY2024,line 9837: items under 'IV. Appropriations' add up to the printed total,327431401.0,327431401.0,ok
+INDUSIND,consolidated,FY2025,line 12133: items under '' add up to the printed total,5541071158.0,5541071158.0,ok
+INDUSIND,consolidated,FY2024,line 12133: items under '' add up to the printed total,5150939711.0,5150939711.0,ok
+INDUSIND,consolidated,FY2025,line 12133: items under 'Assets' add up to the printed total,5541071158.0,5541071158.0,ok
+INDUSIND,consolidated,FY2024,line 12133: items under 'Assets' add up to the printed total,5150939711.0,5150939711.0,ok
+INDUSIND,consolidated,FY2025,line 12207: items under '' add up to the printed total,563581003.0,563581003.0,ok
+INDUSIND,consolidated,FY2024,line 12207: items under '' add up to the printed total,551439839.0,551439839.0,ok
+INDUSIND,consolidated,FY2025,line 12207: items under 'II. Expenditure' add up to the printed total,537826843.0,537826843.0,ok
+INDUSIND,consolidated,FY2024,line 12207: items under 'II. Expenditure' add up to the printed total,461669985.0,461669985.0,ok
+INDUSIND,consolidated,FY2025,line 12207: items under 'IV. Appropriations' add up to the printed total,321620242.0,321620242.0,ok
+INDUSIND,consolidated,FY2024,line 12207: items under 'IV. Appropriations' add up to the printed total,331535933.0,331535933.0,ok
+KOTAK,consolidated,FY2023,line 4072: items under '' add up to the printed total,6204297348.0,6204297348.0,ok
+KOTAK,consolidated,FY2022,line 4072: items under '' add up to the printed total,5464979078.0,5464979078.0,ok
+KOTAK,consolidated,FY2023,line 4072: items under 'ASSETS' add up to the printed total,6204297348.0,6204297348.0,ok
+KOTAK,consolidated,FY2022,line 4072: items under 'ASSETS' add up to the printed total,5464979078.0,5464979078.0,ok
+KOTAK,consolidated,FY2023,line 4128: items under '' add up to the printed total,681420272.0,681420272.0,ok
+KOTAK,consolidated,FY2022,line 4128: items under '' add up to the printed total,586816784.0,586816784.0,ok
+KOTAK,consolidated,FY2023,line 4128: items under 'EXPENDITURE' add up to the printed total,533615851.0,533615851.0,ok
+KOTAK,consolidated,FY2022,line 4128: items under 'EXPENDITURE' add up to the printed total,467498049.0,467498049.0,ok
+KOTAK,consolidated,FY2023,line 4128: items under 'APPROPRIATIONS' add up to the printed total,674054420.0,674054420.0,ok
+KOTAK,consolidated,FY2022,line 4128: items under 'APPROPRIATIONS' add up to the printed total,556116050.0,556116050.0,ok
+KOTAK,standalone,FY2023,line 5495: items under '' add up to the printed total,4898624773.0,4898624773.0,ok
+KOTAK,standalone,FY2022,line 5495: items under '' add up to the printed total,4294283954.0,4294283954.0,ok
+KOTAK,standalone,FY2023,line 5495: items under 'ASSETS' add up to the printed total,4898624773.0,4898624773.0,ok
+KOTAK,standalone,FY2022,line 5495: items under 'ASSETS' add up to the printed total,4294283954.0,4294283954.0,ok
+KOTAK,standalone,FY2023,line 5555: items under '' add up to the printed total,413339018.0,413339018.0,ok
+KOTAK,standalone,FY2022,line 5555: items under '' add up to the printed total,330247391.0,330247391.0,ok
+KOTAK,standalone,FY2023,line 5555: items under 'EXPENDITURE' add up to the printed total,303946067.0,303946067.0,ok
+KOTAK,standalone,FY2022,line 5555: items under 'EXPENDITURE' add up to the printed total,244520489.0,244520489.0,ok
+KOTAK,standalone,FY2023,line 5555: items under 'APPROPRIATIONS' add up to the printed total,413951486.0,413951486.0,ok
+KOTAK,standalone,FY2022,line 5555: items under 'APPROPRIATIONS' add up to the printed total,333224660.0,333224660.0,ok
+SBI,standalone,FY2025,line 5689: items under '' add up to the printed total,66760532687.0,66760532687.0,ok
+SBI,standalone,FY2024,line 5689: items under '' add up to the printed total,61796939450.0,61796939450.0,ok
+SBI,standalone,FY2025,line 5689: items under 'ASSETS' add up to the printed total,66760532687.0,66760532687.0,ok
+SBI,standalone,FY2024,line 5689: items under 'ASSETS' add up to the printed total,61796939450.0,61796939450.0,ok
+SBI,standalone,FY2025,line 5878: items under '' add up to the printed total,5241724127.0,5241724127.0,ok
+SBI,standalone,FY2024,line 5878: items under '' add up to the printed total,4668128192.0,4668128192.0,ok
+SBI,standalone,FY2025,line 5878: items under 'II. EXPENDITURE' add up to the printed total,4532717846.0,4532717846.0,ok
+SBI,standalone,FY2024,line 5878: items under 'II. EXPENDITURE' add up to the printed total,4057361990.0,4057361990.0,ok
+SBI,standalone,FY2025,line 5878: items under 'IV. APPROPRIATIONS' add up to the printed total,1210285387.0,1210285387.0,ok
+SBI,standalone,FY2024,line 5878: items under 'IV. APPROPRIATIONS' add up to the printed total,851753384.0,851753384.0,ok
+SBI,consolidated,FY2025,line 7929: items under '' add up to the printed total,73141853408.0,73141853408.0,ok
+SBI,consolidated,FY2024,line 7929: items under '' add up to the printed total,67337787997.0,67337787997.0,ok
+SBI,consolidated,FY2025,line 7929: items under 'ASSETS' add up to the printed total,73141853408.0,73141853408.0,ok
+SBI,consolidated,FY2024,line 7929: items under 'ASSETS' add up to the printed total,67337787997.0,67337787997.0,ok
+SBI,consolidated,FY2025,line 8051: items under '' add up to the printed total,6633433174.0,6633433174.0,ok
+SBI,consolidated,FY2024,line 8051: items under '' add up to the printed total,5945749045.0,5945749045.0,ok
+SBI,consolidated,FY2025,line 8051: items under 'II. EXPENDITURE' add up to the printed total,5843261630.0,5843261630.0,ok
+SBI,consolidated,FY2024,line 8051: items under 'II. EXPENDITURE' add up to the printed total,5264366436.0,5264366436.0,ok
+SBI,consolidated,FY2025,line 8051: items under 'IV. APPROPRIATIONS' add up to the printed total,1495805164.0,1495805164.0,ok
+SBI,consolidated,FY2024,line 8051: items under 'IV. APPROPRIATIONS' add up to the printed total,1090079689.0,1090079689.0,ok
