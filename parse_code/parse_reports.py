@@ -9,8 +9,8 @@ load_dotenv()
 client = LlamaCloud()
 
 # File paths
-pdf_path = Path("parsed_reports/IndusIND_AR_24.pdf")
-output_path = Path("parsed_reports/IndusIND_AR_24.md")
+pdf_path = Path("parsed_reports/PNB_AR_25.pdf")
+output_path = Path("parsed_reports/PNB_AR_25.md")
 
 # Check if PDF exists
 if not pdf_path.exists():

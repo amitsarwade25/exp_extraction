@@ -130,7 +130,8 @@ def clean_label(raw):
     t = re.sub(r"\(\s*(?:in\s*)?(?:₹|`|rs\b\.?|rupees|inr|%)[^)]*\)", " ", t, flags=re.I)
     t = re.sub(r"\(\s*(?:[IVXLCivxlc]+|[A-Za-z]{1,2}\d*|\d{1,2})(?:\s*[-+/&,–]\s*(?:[IVXLCivxlc]+|[A-Za-z]{1,2}\d*|\d{1,2}))*\s*\)(?!\s*\w)", " ", t)
     number_ = re.compile(r"^[\s*•–\-]*(?:\(?(?:[ivxlc]{1,6}|[IVXLC]{1,6}|[A-Za-z]|\d{1,2}(?:\.\d{1,2})*)[).:]\)?(?=\s*\S)|\((?:[ivxlc]{1,6}|[IVXLC]{1,6}|[A-Za-z]|\d{1,2})\)"
-                         r"|(?:I{1,3}|IV|VI{0,3}|IX|XI{0,2}|XI?V|X)(?=\s+[A-Z(])|[A-H](?=\s+[IVX]{1,4}\s+[A-Z])|(?:[IVX]{1,5}|[B-H])(?=\s+[A-Z(]{2})|\d{1,2}(?:\.\d{1,2})+(?=\s))\s*")
+                         r"|(?:I{1,3}|IV|VI{0,3}|IX|XI{0,2}|XI?V|X)(?=\s+[A-Z(])|[A-H](?=\s+[IVX]{1,4}\s+[A-Z])|(?:[IVX]{1,5}|[B-H])(?=\s+[A-Z(]{2})|\d{1,2}(?:\.\d{1,2})+(?=\s)"
+                         r"|\d{1,2}(?=\s+[A-Z][a-z])(?!\s+(?:Largest|Top|Months?|Years?|Days?)\b))\s*")
     while True:
         new = number_.sub("", t, count=1)
         if new == t or len(re.findall(r"[A-Za-z]", new)) < 3:
@@ -576,6 +577,8 @@ def table_candidates(tables, fy):
                     by_column = t["periods"][c] if c < len(t["periods"]) else None
                     if field not in ("lcr", "nsfr") and c < len(t["partial"]) and t["partial"][c]:
                         continue                               # figures of a quarter or a half year
+                    if c < len(t["head"]) and re.search(r"\bq[1-3]\b", t["head"][c], re.I):
+                        continue                               # LCR: only the last quarter of the year
                     if t["type"] == "cf" and re.match(r"\W*\(\s*(?:profit|gain|increase)", raw, re.I):
                         continue                               # an adjustment with the opposite sign: "(Profit) / Loss on sale"
                     if rule["kind"] == "ratio" and "%" not in shown + raw + (t["head"][c] if c < len(t["head"]) else ""):

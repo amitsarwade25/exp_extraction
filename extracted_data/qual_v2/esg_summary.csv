@@ -1,0 +1,157 @@
+﻿company,fiscal_year,pillar,theme,findings,target,commitment,outcome,figure,action,practice,risk
+AXIS,FY2026,E,green and sustainable finance,54,2,3,12,3,14,20,0
+AXIS,FY2026,E,emissions and carbon neutrality,35,3,3,5,3,1,19,1
+AXIS,FY2026,E,energy and renewable energy,39,0,2,6,7,8,16,0
+AXIS,FY2026,E,waste and paper,17,0,1,3,3,2,8,0
+AXIS,FY2026,E,water,11,0,1,0,1,3,5,1
+AXIS,FY2026,E,biodiversity and trees,27,4,0,9,0,6,8,0
+AXIS,FY2026,E,climate risk,56,0,1,3,0,12,38,2
+AXIS,FY2026,S,community and CSR,126,0,2,37,9,22,56,0
+AXIS,FY2026,S,health and education,33,0,1,9,2,7,14,0
+AXIS,FY2026,S,financial inclusion,89,0,6,17,8,16,41,1
+AXIS,FY2026,S,employees and well-being,134,1,3,26,15,27,62,0
+AXIS,FY2026,S,diversity and inclusion,67,1,3,11,8,9,34,1
+AXIS,FY2026,S,human rights and labour,3,0,0,0,0,0,3,0
+AXIS,FY2026,S,customer protection,70,0,4,8,8,8,42,0
+AXIS,FY2026,S,data privacy,19,0,1,0,2,2,14,0
+AXIS,FY2026,G,board and leadership,230,0,2,1,52,33,142,0
+AXIS,FY2026,G,board committees,137,0,1,1,22,24,89,0
+AXIS,FY2026,G,compliance and regulation,274,0,5,4,48,52,165,0
+AXIS,FY2026,G,penalties and litigation,23,0,0,0,10,7,4,2
+AXIS,FY2026,G,remuneration,146,0,3,1,47,14,81,0
+AXIS,FY2026,G,ethics and conduct,47,0,2,0,2,6,35,2
+AXIS,FY2026,G,internal controls and audit,82,0,2,0,3,16,60,1
+AXIS,FY2026,G,risk governance,81,0,1,0,3,8,68,1
+AXIS,FY2026,G,shareholders and transparency,6,0,0,0,0,1,5,0
+AXIS,FY2026,ESG,ESG strategy and reporting,54,0,3,2,4,15,30,0
+AXIS,FY2026,E,other environmental,54,6,2,2,8,9,25,2
+HDFC,FY2025,E,green and sustainable finance,45,0,4,8,4,1,28,0
+HDFC,FY2025,E,emissions and carbon neutrality,158,12,14,20,8,17,86,1
+HDFC,FY2025,E,energy and renewable energy,106,2,4,24,18,18,40,0
+HDFC,FY2025,E,waste and paper,72,0,3,12,7,5,45,0
+HDFC,FY2025,E,water,27,0,1,2,6,4,14,0
+HDFC,FY2025,E,biodiversity and trees,11,0,0,3,1,2,5,0
+HDFC,FY2025,E,climate risk,125,1,15,1,4,11,89,4
+HDFC,FY2025,S,community and CSR,177,1,8,21,14,28,105,0
+HDFC,FY2025,S,health and education,78,2,8,14,3,16,35,0
+HDFC,FY2025,S,financial inclusion,109,0,7,17,6,14,65,0
+HDFC,FY2025,S,employees and well-being,209,0,9,26,26,18,130,0
+HDFC,FY2025,S,diversity and inclusion,56,2,2,3,6,4,39,0
+HDFC,FY2025,S,human rights and labour,16,0,1,1,0,2,12,0
+HDFC,FY2025,S,customer protection,98,0,10,7,3,14,64,0
+HDFC,FY2025,S,data privacy,33,0,1,1,3,4,24,0
+HDFC,FY2025,G,board and leadership,180,0,2,0,39,35,104,0
+HDFC,FY2025,G,board committees,151,0,1,0,54,23,73,0
+HDFC,FY2025,G,compliance and regulation,200,0,4,0,35,23,136,2
+HDFC,FY2025,G,penalties and litigation,35,0,0,0,16,12,5,2
+HDFC,FY2025,G,remuneration,261,0,13,0,92,10,143,3
+HDFC,FY2025,G,ethics and conduct,72,0,2,2,1,9,56,2
+HDFC,FY2025,G,internal controls and audit,57,0,2,0,5,8,42,0
+HDFC,FY2025,G,risk governance,99,0,2,0,2,10,81,4
+HDFC,FY2025,G,shareholders and transparency,48,0,2,0,27,4,15,0
+HDFC,FY2025,ESG,ESG strategy and reporting,68,0,2,2,3,9,52,0
+HDFC,FY2025,E,other environmental,51,0,4,3,7,6,31,0
+ICICI,FY2025,E,green and sustainable finance,8,0,0,2,1,1,4,0
+ICICI,FY2025,E,emissions and carbon neutrality,21,3,1,1,3,2,11,0
+ICICI,FY2025,E,energy and renewable energy,30,0,0,4,10,1,15,0
+ICICI,FY2025,E,waste and paper,28,0,0,3,3,3,19,0
+ICICI,FY2025,E,water,11,0,0,2,2,1,6,0
+ICICI,FY2025,E,biodiversity and trees,7,0,0,2,0,2,3,0
+ICICI,FY2025,E,climate risk,23,0,1,0,1,4,17,0
+ICICI,FY2025,S,community and CSR,82,0,3,24,17,10,28,0
+ICICI,FY2025,S,health and education,41,0,0,3,6,13,19,0
+ICICI,FY2025,S,financial inclusion,23,0,0,3,3,4,13,0
+ICICI,FY2025,S,employees and well-being,95,0,1,8,14,9,62,1
+ICICI,FY2025,S,diversity and inclusion,26,0,6,1,1,3,15,0
+ICICI,FY2025,S,human rights and labour,14,0,3,1,0,0,10,0
+ICICI,FY2025,S,customer protection,64,0,4,1,6,11,42,0
+ICICI,FY2025,S,data privacy,19,0,2,0,0,2,15,0
+ICICI,FY2025,G,board and leadership,107,0,0,0,33,20,54,0
+ICICI,FY2025,G,board committees,84,0,0,0,17,9,58,0
+ICICI,FY2025,G,compliance and regulation,145,0,4,0,26,24,90,1
+ICICI,FY2025,G,penalties and litigation,12,0,0,0,5,5,2,0
+ICICI,FY2025,G,remuneration,116,0,0,0,41,9,65,1
+ICICI,FY2025,G,ethics and conduct,20,0,2,0,2,4,12,0
+ICICI,FY2025,G,internal controls and audit,41,0,0,0,12,5,24,0
+ICICI,FY2025,G,risk governance,35,0,1,0,1,3,30,0
+ICICI,FY2025,G,shareholders and transparency,4,0,0,0,0,3,1,0
+ICICI,FY2025,ESG,ESG strategy and reporting,17,0,0,1,2,5,9,0
+ICICI,FY2025,E,other environmental,39,0,0,4,8,11,14,2
+INDUSIND,FY2025,E,green and sustainable finance,29,0,2,1,4,3,19,0
+INDUSIND,FY2025,E,emissions and carbon neutrality,32,2,4,1,0,8,17,0
+INDUSIND,FY2025,E,energy and renewable energy,38,0,1,2,2,7,26,0
+INDUSIND,FY2025,E,waste and paper,19,0,1,1,2,3,12,0
+INDUSIND,FY2025,E,water,27,0,1,3,9,4,10,0
+INDUSIND,FY2025,E,biodiversity and trees,10,0,0,2,1,0,7,0
+INDUSIND,FY2025,E,climate risk,33,0,4,1,1,6,21,0
+INDUSIND,FY2025,S,community and CSR,201,0,16,35,27,29,94,0
+INDUSIND,FY2025,S,health and education,55,0,4,15,3,7,26,0
+INDUSIND,FY2025,S,financial inclusion,90,0,3,16,8,14,49,0
+INDUSIND,FY2025,S,employees and well-being,114,0,7,16,7,16,68,0
+INDUSIND,FY2025,S,diversity and inclusion,43,0,4,5,4,7,23,0
+INDUSIND,FY2025,S,human rights and labour,9,0,2,0,0,2,5,0
+INDUSIND,FY2025,S,customer protection,52,0,1,3,2,13,33,0
+INDUSIND,FY2025,S,data privacy,8,0,0,0,1,2,5,0
+INDUSIND,FY2025,G,board and leadership,189,0,1,0,28,45,114,1
+INDUSIND,FY2025,G,board committees,109,0,0,0,16,18,75,0
+INDUSIND,FY2025,G,compliance and regulation,159,0,4,0,29,40,85,1
+INDUSIND,FY2025,G,penalties and litigation,25,0,0,0,19,1,5,0
+INDUSIND,FY2025,G,remuneration,119,0,0,0,39,19,61,0
+INDUSIND,FY2025,G,ethics and conduct,34,0,1,1,1,5,26,0
+INDUSIND,FY2025,G,internal controls and audit,102,0,2,0,25,21,53,1
+INDUSIND,FY2025,G,risk governance,55,0,1,0,4,6,42,2
+INDUSIND,FY2025,G,shareholders and transparency,6,0,0,0,0,0,6,0
+INDUSIND,FY2025,ESG,ESG strategy and reporting,50,0,2,1,5,8,34,0
+INDUSIND,FY2025,E,other environmental,46,0,5,3,3,10,25,0
+KOTAK,FY2023,E,green and sustainable finance,2,0,0,0,0,1,1,0
+KOTAK,FY2023,E,emissions and carbon neutrality,71,0,8,10,3,8,38,4
+KOTAK,FY2023,E,energy and renewable energy,58,0,5,9,6,7,30,1
+KOTAK,FY2023,E,waste and paper,51,0,8,8,2,3,30,0
+KOTAK,FY2023,E,water,14,0,4,0,2,3,5,0
+KOTAK,FY2023,E,biodiversity and trees,3,0,0,1,0,1,1,0
+KOTAK,FY2023,E,climate risk,50,0,2,2,1,4,37,4
+KOTAK,FY2023,S,community and CSR,189,0,7,48,29,32,71,2
+KOTAK,FY2023,S,health and education,72,0,6,26,6,17,17,0
+KOTAK,FY2023,S,financial inclusion,103,0,6,16,16,18,47,0
+KOTAK,FY2023,S,employees and well-being,251,0,9,44,31,33,134,0
+KOTAK,FY2023,S,diversity and inclusion,87,0,4,13,6,11,53,0
+KOTAK,FY2023,S,human rights and labour,25,0,3,2,0,0,20,0
+KOTAK,FY2023,S,customer protection,105,0,7,2,5,16,75,0
+KOTAK,FY2023,S,data privacy,23,0,0,0,2,3,16,2
+KOTAK,FY2023,G,board and leadership,164,0,1,0,9,41,112,1
+KOTAK,FY2023,G,board committees,127,0,3,0,10,14,99,1
+KOTAK,FY2023,G,compliance and regulation,176,0,6,1,29,22,116,2
+KOTAK,FY2023,G,penalties and litigation,17,0,0,0,6,2,5,4
+KOTAK,FY2023,G,remuneration,134,0,6,0,29,8,90,1
+KOTAK,FY2023,G,ethics and conduct,78,0,0,1,3,7,66,1
+KOTAK,FY2023,G,internal controls and audit,74,0,0,0,2,6,65,1
+KOTAK,FY2023,G,risk governance,124,0,1,0,1,8,110,4
+KOTAK,FY2023,G,shareholders and transparency,22,0,0,0,1,8,13,0
+KOTAK,FY2023,ESG,ESG strategy and reporting,70,0,6,0,3,12,48,1
+KOTAK,FY2023,E,other environmental,38,0,7,4,3,6,17,1
+SBI,FY2025,E,green and sustainable finance,32,1,2,10,2,7,10,0
+SBI,FY2025,E,emissions and carbon neutrality,9,0,2,2,1,0,4,0
+SBI,FY2025,E,energy and renewable energy,30,0,3,9,5,3,10,0
+SBI,FY2025,E,waste and paper,13,0,0,1,0,4,8,0
+SBI,FY2025,E,water,5,0,1,1,0,2,1,0
+SBI,FY2025,E,biodiversity and trees,6,0,0,2,0,1,3,0
+SBI,FY2025,E,climate risk,12,0,3,0,0,1,8,0
+SBI,FY2025,S,community and CSR,79,0,0,14,30,10,25,0
+SBI,FY2025,S,health and education,36,0,1,8,5,7,15,0
+SBI,FY2025,S,financial inclusion,33,0,2,10,17,0,4,0
+SBI,FY2025,S,employees and well-being,112,0,4,28,13,18,49,0
+SBI,FY2025,S,diversity and inclusion,28,0,5,7,3,4,9,0
+SBI,FY2025,S,human rights and labour,1,0,0,0,0,0,1,0
+SBI,FY2025,S,customer protection,44,0,2,7,6,9,20,0
+SBI,FY2025,S,data privacy,1,0,0,0,0,0,1,0
+SBI,FY2025,G,board and leadership,64,0,0,0,21,11,32,0
+SBI,FY2025,G,board committees,84,0,0,1,15,16,52,0
+SBI,FY2025,G,compliance and regulation,113,0,1,1,34,13,63,1
+SBI,FY2025,G,penalties and litigation,8,0,0,0,3,4,1,0
+SBI,FY2025,G,remuneration,11,0,1,2,1,1,6,0
+SBI,FY2025,G,ethics and conduct,17,0,5,3,2,4,3,0
+SBI,FY2025,G,internal controls and audit,30,0,0,0,8,4,18,0
+SBI,FY2025,G,risk governance,59,0,2,1,1,4,50,1
+SBI,FY2025,G,shareholders and transparency,1,0,0,0,0,0,1,0
+SBI,FY2025,ESG,ESG strategy and reporting,4,0,1,1,0,0,2,0
+SBI,FY2025,E,other environmental,6,0,1,0,0,1,4,0

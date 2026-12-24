@@ -99,7 +99,7 @@ standalone,Capital,Regulatory capital,CET 1,cet1_capital,crore,194606.69,169352.
 standalone,Capital,Risk weighted assets,amount,risk_weighted_assets,crore,1353451.99,1154074.65,2660003.89,2468028.06,1611104.4,1372761.67,419535.45,383660.91,373170.24,311055.3,3649286.55,3222358.28,
 standalone,Capital,Risk weighted assets,% of total assets,rwa_to_assets,percent,71.73,71.68,68.03,68.22,76.06,73.35,75.73,74.51,76.18,72.43,54.66,52.14,calculated: risk_weighted_assets / total_assets * 100
 standalone,Capital,Leverage ratio,%,leverage_ratio,percent,9.03,9.18,10.91,10.4,10.26,9.79,9.55,9.78,14.13,14.03,6.01,5.67,
-standalone,Liquidity,Liquidity ratio,LCR %,lcr,percent,118.18,119.35,118.96,114.73,126.11,122.84,118.43,117.95,116.45,,132.26,129.02,average of the last quarter of the fiscal year
+standalone,Liquidity,Liquidity ratio,LCR %,lcr,percent,118.18,119.35,118.96,114.73,126.11,122.84,118.43,117.95,116.45,124.58,132.26,129.02,average of the last quarter of the fiscal year
 standalone,Liquidity,Liquidity ratio,NSFR %,nsfr,percent,,,,,,,,,,,121.76,,position at the end of the fiscal year
 standalone,Liquidity,Cash flow,operating,cash_from_operations,crore,-1330.09,49412.2,145177.3,35014.96,122356.51,81656.59,18112.54,-16843.41,-8369.18,2161.33,45859.87,19021.89,
 standalone,Liquidity,Cash flow,investing,cash_from_investing,crore,-45842.33,-52008.75,-2039.01,7094.17,-69581.81,-62648.76,-647.25,-632.76,490.86,-1334.92,-2012.25,-3052.92,
